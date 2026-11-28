@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-28T12:31:48Z",
+"fetchedAt": "2026-11-28T13:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-28T12:31:41Z",
+"fetchedAt": "2026-11-28T13:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-28T12:31:42Z",
+"fetchedAt": "2026-11-28T13:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-28T12:31:48Z",
-"count": 200,
+"fetchedAt": "2026-11-28T13:31:47Z",
+"count": 202,
 "error": null
 }
 },
@@ -3338,6 +3338,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/OMFRIEGHT_25112026210209_Disclosure_final-Signed_s.pdf"
 },
 {
+"symbol": "ONGC",
+"date": "2026-11-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Oil & Natural Gas Corporation Limited has informed the Exchange about Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ONGC_28112026184531_fine28112026SD.pdf"
+},
+{
 "symbol": "ORTINGLOBE",
 "date": "2026-11-28",
 "kind": "meeting",
@@ -3921,6 +3930,15 @@
 "title": "Litigation",
 "detail": "Vikran Engineering Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/VIKRAN123_25112026181116_REPLY_TO_SEBI_06_11_2026.pdf"
+},
+{
+"symbol": "VINNY",
+"date": "2026-11-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vinny Overseas Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/VINNY_28112026185714_Disclosure_S.pdf"
 },
 {
 "symbol": "VOGL",
