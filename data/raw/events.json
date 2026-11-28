@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-28T14:31:50Z",
+"fetchedAt": "2026-11-28T15:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-28T14:31:42Z",
+"fetchedAt": "2026-11-28T15:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-28T14:31:43Z",
+"fetchedAt": "2026-11-28T15:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-28T14:31:50Z",
-"count": 202,
+"fetchedAt": "2026-11-28T15:31:46Z",
+"count": 204,
 "error": null
 }
 },
@@ -3854,6 +3854,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/TRANSRAIL_28112026152545_IntimationReg30LitigationGoodrich.pdf"
 },
 {
+"symbol": "TURTLEMINT",
+"date": "2026-11-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations ), and in continuation of our earlier disclosure dated November 24,",
+"link": "https://nsearchives.nseindia.in/corporate/TURTLEMINT_28112026205436_Intimation_for_GST_Search_completion.pdf"
+},
+{
 "symbol": "TVVISION",
 "date": "2026-11-25",
 "kind": "news",
@@ -3983,6 +3992,15 @@
 "title": "Credit rating update",
 "detail": "West Coast Paper Mills Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/WSTCSTPAPR_27112026175545_CreditRatingIcraTwentySevenNovTwentysix.pdf"
+},
+{
+"symbol": "YESBANK",
+"date": "2026-11-28",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Intimation of Bank Ratings Excluding Government Support Assigned by S&P Global Ratings",
+"link": "https://nsearchives.nseindia.in/corporate/YESBANK_28112026204617_SE_Intimation_SPRXG_signed.pdf"
 },
 {
 "symbol": "ZEEL",
