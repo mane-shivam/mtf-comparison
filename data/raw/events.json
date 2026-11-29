@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-29T14:31:46Z",
+"fetchedAt": "2026-11-29T15:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-29T14:31:41Z",
+"fetchedAt": "2026-11-29T15:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-29T14:31:42Z",
+"fetchedAt": "2026-11-29T15:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-29T14:31:46Z",
-"count": 166,
+"fetchedAt": "2026-11-29T15:31:44Z",
+"count": 167,
 "error": null
 }
 },
@@ -2887,6 +2887,14 @@
 "title": "Regulatory/tax order",
 "detail": "Ircon International Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/IRCON_28112026002816_STXINTIMATIONSigned.pdf"
+},
+{
+"symbol": "IREDA",
+"date": "2026-12-04",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "To consider and approve the proposal for raising of funds through the issuance of equity shares by way of a qualified institutions placement ( QIP ).",
+"link": "https://nsearchives.nseindia.in/corporate/IREDAEQ_29112026205439_PriorIntimationBMQIP29112026.pdf"
 },
 {
 "symbol": "ISGEC",
