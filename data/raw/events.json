@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-29T06:31:49Z",
+"fetchedAt": "2026-11-29T07:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-29T06:31:43Z",
+"fetchedAt": "2026-11-29T07:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-29T06:31:44Z",
+"fetchedAt": "2026-11-29T07:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-29T06:31:49Z",
-"count": 164,
+"fetchedAt": "2026-11-29T07:31:44Z",
+"count": 165,
 "error": null
 }
 },
@@ -2678,6 +2678,15 @@
 "title": "Litigation",
 "detail": "Eureka Forbes Limited has informed the Exchange about the Update on Karnataka High Court GST Matter",
 "link": "https://nsearchives.nseindia.in/corporate/SHILPAJAIN_26112026184637_Regulation30signed.pdf"
+},
+{
+"symbol": "FCONSUMER",
+"date": "2026-11-29",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Future Consumer Limited has informed the Exchange about meeting of committee of creditors",
+"link": "https://nsearchives.nseindia.in/corporate/FCEL1_29112026124847_Intimation_for_4th_meeting_of_CoC_of_Future_Consumer_Limited.pdf"
 },
 {
 "symbol": "FEDERALBNK",
