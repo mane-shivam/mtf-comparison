@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-29T08:31:51Z",
+"fetchedAt": "2026-11-29T09:03:24Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-29T08:31:46Z",
+"fetchedAt": "2026-11-29T09:03:19Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-29T08:31:47Z",
+"fetchedAt": "2026-11-29T09:03:20Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-29T08:31:51Z",
-"count": 165,
+"fetchedAt": "2026-11-29T09:03:24Z",
+"count": 166,
 "error": null
 }
 },
@@ -3262,6 +3262,15 @@
 "title": "Material issue",
 "detail": "Corrigendum to the Intimation Regarding Incorporation of Step-down Subsidiary submitted on 25th November, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_27112026194459_Intimation_Corrigendum.pdf"
+},
+{
+"symbol": "RACE",
+"date": "2026-11-29",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Race Eco Chain Limited has informed regarding Disclosure of material issue on further Investment in Subsidiary Company",
+"link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_29112026142001_Intimation_Subsidiary.pdf"
 },
 {
 "symbol": "RACLGEAR",
