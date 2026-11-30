@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-30T13:31:45Z",
+"fetchedAt": "2026-11-30T14:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T13:31:40Z",
+"fetchedAt": "2026-11-30T14:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T13:31:42Z",
+"fetchedAt": "2026-11-30T14:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T13:31:45Z",
-"count": 150,
+"fetchedAt": "2026-11-30T14:31:49Z",
+"count": 157,
 "error": null
 }
 },
@@ -2253,6 +2253,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/AMBER_27112026182228_SE_Disclosure_Regulation_30_Amber_Order_dated_27112026.pdf"
 },
 {
+"symbol": "ANNAPURNA",
+"date": "2026-12-03",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Annapurna Swadisht Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20914_20261130_192431540_WEB.html"
+},
+{
 "symbol": "ASIANTILES",
 "date": "2026-11-30",
 "kind": "news",
@@ -2472,6 +2480,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DELHIVERYLTD_27112026195029_StockExchangeIntimation_Abritration.pdf"
 },
 {
+"symbol": "DEVX",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Dev Accelerator Limited has informed the Exchange about Credit Rating for proposed issue of Non Convertible Debentures",
+"link": "https://nsearchives.nseindia.in/corporate/DEVACCE_30112026191142_SE_REG30_CreditRating.pdf"
+},
+{
 "symbol": "DEVYANI",
 "date": "2026-11-27",
 "kind": "news",
@@ -2620,6 +2637,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Filatex Fashions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
 "link": "-"
+},
+{
+"symbol": "FINOPB",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Fino Payments Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/FINOPB_ROID_105403_KMP_Doc.zip"
 },
 {
 "symbol": "FUSIONCX",
@@ -2978,6 +3004,22 @@
 "link": "https://nsearchives.nseindia.in/corporate/MUFIN_28112026003502_Credit_Rating_Intimation_Signed.pdf"
 },
 {
+"symbol": "MUTHOOTCAP",
+"date": "2026-12-03",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Muthoot Capital Services Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13008_20261130_192847486_WEB.html"
+},
+{
+"symbol": "NAGAFERT",
+"date": "2026-11-30",
+"kind": "result",
+"title": "Results out",
+"detail": "Nagarjuna Fertilizers and Chemicals Limited has informed the Exchange about reasons for Delayed/Non-submission of Financial Results for the quarter / half year ended September 30,2026",
+"link": "https://nsearchives.nseindia.in/corporate/NAGAFERT_30112026192523_Disclosure.pdf"
+},
+{
 "symbol": "NDRINVIT",
 "date": "2026-11-28",
 "kind": "meeting",
@@ -3010,6 +3052,15 @@
 "title": "Demerger",
 "detail": "Narayana Hrudayalaya Ltd. has informed the Exchange about Effective Date of the Scheme of Arrangement between NH Integrated Care Private Limited (WOS) and Narayana Hrudayalaya Limited and their respective Shareholders and Creditors",
 "link": "https://nsearchives.nseindia.in/corporate/Narayana_30112026160608_SEDemerger_Effective_date_Intimation_Nov_30_2026.pdf"
+},
+{
+"symbol": "OBEROIRLTY",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Oberoi Realty Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_ROID_105411_KMP_Doc.zip"
 },
 {
 "symbol": "OMAXE",
@@ -3304,6 +3355,15 @@
 "title": "Fund raising",
 "detail": "SHUKRA MEDTECH LIMITED has informed the Exchange about Board Meeting to be held on 02-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28577_20261126_121236687_WEB.html"
+},
+{
+"symbol": "SMLMAH",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "SML Mahindra Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SML_30112026190745_SML_SE_Communication_Credit_Rating30112026Sd.pdf"
 },
 {
 "symbol": "SONA",
