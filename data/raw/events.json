@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-30T15:31:48Z",
+"fetchedAt": "2026-11-30T16:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T15:31:43Z",
+"fetchedAt": "2026-11-30T16:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T15:31:44Z",
+"fetchedAt": "2026-11-30T16:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T15:31:48Z",
-"count": 157,
+"fetchedAt": "2026-11-30T16:31:45Z",
+"count": 161,
 "error": null
 }
 },
@@ -2296,6 +2296,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17690_20261127_171305362_WEB.html"
 },
 {
+"symbol": "AUBANK",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "AU Small Finance Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/AUBANK_30112026211112_20261130_Care_Rating_SE_submission.pdf"
+},
+{
 "symbol": "AXISBANK",
 "date": "2026-11-27",
 "kind": "news",
@@ -2952,6 +2961,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1580_20261127_161008703_WEB.html"
 },
 {
+"symbol": "LEEL",
+"date": "2026-12-01",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "LEEL : 01-Dec-2026 : The Company has informed the Exchange that a Board meeting to be held on November 30, 2026 has been adjourned. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company wil",
+"link": "https://nsearchives.nseindia.in/corporate/LEEL_30112026215743_Adjournment_30112026_.pdf"
+},
+{
 "symbol": "LORDSCHLO",
 "date": "2026-11-30",
 "kind": "news",
@@ -3450,6 +3467,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=TECHM"
 },
 {
+"symbol": "TECHM",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Tech Mahindra Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_30112026215615_Signed_SE_intimation_MergerPPLPDSLF.pdf"
+},
+{
 "symbol": "TMPV",
 "date": "2026-11-27",
 "kind": "news",
@@ -3535,6 +3561,14 @@
 "title": "Director/KMP resigned",
 "detail": "VIP Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/VIPIND_ROID_105359_KMP_Doc.zip"
+},
+{
+"symbol": "VIPIND",
+"date": "2026-12-03",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "In continuation to our letter dated September 18, 2026 wherein the Board of Directors of the Company approved the proposal for raising fund through issue of securities by the Company for an amount not exceeding &#8377;500 crores (Rupees Fiv",
+"link": "https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_30112026215732_SEUpload.pdf"
 },
 {
 "symbol": "VOGL",
