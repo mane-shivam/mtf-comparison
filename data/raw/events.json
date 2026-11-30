@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-30T11:31:45Z",
+"fetchedAt": "2026-11-30T12:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T11:31:40Z",
+"fetchedAt": "2026-11-30T12:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T11:31:41Z",
+"fetchedAt": "2026-11-30T12:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T11:31:45Z",
-"count": 139,
+"fetchedAt": "2026-11-30T12:31:47Z",
+"count": 143,
 "error": null
 }
 },
@@ -2347,6 +2347,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BALMLAWRIE_27112026211302_SignedReg30.pdf"
 },
 {
+"symbol": "BALMLAWRIE",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulati",
+"link": "https://nsearchives.nseindia.in/corporate/BALMLAWRIE_30112026174710_SignedReg30BL30112026.pdf"
+},
+{
 "symbol": "BANKINDIA",
 "date": "2026-11-30",
 "kind": "news",
@@ -2790,6 +2799,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_9019_20261129_210345674_WEB.html"
 },
 {
+"symbol": "JAGSNPHARM",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Jagsonpal Pharmaceuticals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/JAGSNPHARM_ROID_105377_KMP_Doc.zip"
+},
+{
 "symbol": "JAIBALAJI",
 "date": "2026-11-27",
 "kind": "news",
@@ -2953,7 +2971,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Melstar Information Technologies Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_112152503_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_170656029_WEB.html"
 },
 {
 "symbol": "MUFIN",
@@ -3100,6 +3118,15 @@
 "title": "Credit rating update",
 "detail": "Puravankara Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/PURVA_27112026183110_SEintimation.pdf"
+},
+{
+"symbol": "PVSL",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Popular Vehicles and Services Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/9072530155_30112026173424_Intimation_AuditorPMPL_Sd.pdf"
 },
 {
 "symbol": "RACE",
@@ -3255,6 +3282,15 @@
 "title": "Fund raising",
 "detail": "SHUKRA MEDTECH LIMITED has informed the Exchange about Board Meeting to be held on 02-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28577_20261126_121236687_WEB.html"
+},
+{
+"symbol": "SONA",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Sonaselection India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SONA_ROID_105383_KMP_Doc.zip"
 },
 {
 "symbol": "SPAL",
