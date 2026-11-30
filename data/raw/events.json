@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-30T10:14:07Z",
+"fetchedAt": "2026-11-30T11:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T10:14:02Z",
+"fetchedAt": "2026-11-30T11:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T10:14:03Z",
+"fetchedAt": "2026-11-30T11:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T10:14:07Z",
-"count": 130,
+"fetchedAt": "2026-11-30T11:31:45Z",
+"count": 139,
 "error": null
 }
 },
@@ -2285,6 +2285,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/AMBER_27112026182228_SE_Disclosure_Regulation_30_Amber_Order_dated_27112026.pdf"
 },
 {
+"symbol": "ASIANTILES",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Asian Granito India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANTILES_ROID_105361_KMP_Doc.zip"
+},
+{
 "symbol": "ASTRON",
 "date": "2026-11-28",
 "kind": "news",
@@ -2336,6 +2345,24 @@
 "title": "Regulatory/tax order",
 "detail": "Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulati",
 "link": "https://nsearchives.nseindia.in/corporate/BALMLAWRIE_27112026211302_SignedReg30.pdf"
+},
+{
+"symbol": "BANKINDIA",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bank Of India has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_30112026161939_issuer_infomerics.pdf"
+},
+{
+"symbol": "BEML",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "BEML Limited has informed the Exchange about Imposition Of Fine By Stock Exchange For Quarter ended 30.09.2026.",
+"link": "https://nsearchives.nseindia.in/corporate/BEML_30112026160111_Intimation_letter_of_fine.pdf"
 },
 {
 "symbol": "BHARTIARTL",
@@ -2565,6 +2592,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/FCEL1_29112026124847_Intimation_for_4th_meeting_of_CoC_of_Future_Consumer_Limited.pdf"
 },
 {
+"symbol": "FCONSUMER",
+"date": "2026-11-30",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Future Consumer Limited has informed the Exchange about Postponement of meeting of committee of creditors",
+"link": "https://nsearchives.nseindia.in/corporate/FCEL1_30112026160715_Postponement_4th_CoC.pdf"
+},
+{
 "symbol": "FEDERALBNK",
 "date": "2026-11-27",
 "kind": "news",
@@ -2683,6 +2719,15 @@
 "title": "Default",
 "detail": "HMT Limited has informed the Exchange about Delay/default in the payment of fines/penalties/dues etc. to authority",
 "link": "https://nsearchives.nseindia.in/corporate/HMT_30112026115519_HMT.pdf"
+},
+{
+"symbol": "HTMEDIA",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "HT Media Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/HTMEDIA_ROID_105366_KMP_Doc.zip"
 },
 {
 "symbol": "ICICIBANK",
@@ -2900,7 +2945,7 @@
 "level": "watch",
 "title": "Director/KMP resigned",
 "detail": "Meesho Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/MEESHO_ROID_105352_KMP_Doc.zip"
+"link": "https://nsearchives.nseindia.in/corporate/MEESHO_ROID_105355_KMP_Doc.zip"
 },
 {
 "symbol": "MELSTAR",
@@ -2943,6 +2988,15 @@
 "title": "Regulatory/tax order",
 "detail": "Nestle India Limited has informed the Exchange about the Intimation regarding receipt of an Order from the Regional Office of Employees Provident Fund Organisation, Mysuru-19",
 "link": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_27112026133602_STXIntimationPFOrder27112026signed.pdf"
+},
+{
+"symbol": "NH",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Demerger",
+"detail": "Narayana Hrudayalaya Ltd. has informed the Exchange about Effective Date of the Scheme of Arrangement between NH Integrated Care Private Limited (WOS) and Narayana Hrudayalaya Limited and their respective Shareholders and Creditors",
+"link": "https://nsearchives.nseindia.in/corporate/Narayana_30112026160608_SEDemerger_Effective_date_Intimation_Nov_30_2026.pdf"
 },
 {
 "symbol": "OMAXE",
@@ -2994,6 +3048,15 @@
 "title": "Credit rating update",
 "detail": "Pavna Industries Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/PAVNA_27112026170027_CreditRatingDisclosure27112026sd.pdf"
+},
+{
+"symbol": "PAVNAIND",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Pavna Industries Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/PAVNA_30112026160102_RationalCreditRatingDisclosure30112026sd.pdf"
 },
 {
 "symbol": "PILANIINVS",
@@ -3064,6 +3127,15 @@
 "title": "Regulatory/tax order",
 "detail": "Railtel Corporation Of India Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/RAILTEL_30112026112045_Intimation_SE_Penalty-Q2.pdf"
+},
+{
+"symbol": "RAMCOIND",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ramco Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOIND_30112026162103_CRintCrisil_30112026.pdf"
 },
 {
 "symbol": "RCF",
@@ -3336,6 +3408,15 @@
 "title": "Regulatory/tax order",
 "detail": "Vinny Overseas Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/VINNY_28112026185714_Disclosure_S.pdf"
+},
+{
+"symbol": "VIPIND",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "VIP Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/VIPIND_ROID_105359_KMP_Doc.zip"
 },
 {
 "symbol": "VOGL",
