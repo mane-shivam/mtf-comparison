@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-11-30T16:31:39Z",
+"fetchedAt": "2026-11-30T23:33:08Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 438,
-"fetchedAt": "2026-11-30T16:31:39Z",
+"count": 445,
+"fetchedAt": "2026-11-30T23:33:08Z",
 "error": null
 }
 },
@@ -800,6 +800,16 @@
 "since": "2026-08-28"
 },
 {
+"symbol": "RATNAVEER",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
+},
+{
 "symbol": "RAYMOND",
 "ex": "NSE",
 "list": "ASM",
@@ -1050,6 +1060,16 @@
 "since": "2026-09-18"
 },
 {
+"symbol": "TECHERA",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
+},
+{
 "symbol": "TFCILTD",
 "ex": "NSE",
 "list": "ASM",
@@ -1260,16 +1280,6 @@
 "since": "2026-11-20"
 },
 {
-"symbol": "BPLPHARMA",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-11-20"
-},
-{
 "symbol": "CADSYS",
 "ex": "NSE",
 "list": "ASM",
@@ -1280,14 +1290,14 @@
 "since": "2026-11-23"
 },
 {
-"symbol": "DCAL",
+"symbol": "DHARARAIL",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-11-20"
+"since": "2026-12-01",
+"exact": true
 },
 {
 "symbol": "DHARIWAL",
@@ -1300,6 +1310,16 @@
 "since": "2026-11-19"
 },
 {
+"symbol": "DUGLOBAL",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
+},
+{
 "symbol": "GREAVESCOT",
 "ex": "NSE",
 "list": "ASM",
@@ -1308,6 +1328,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-27"
+},
+{
+"symbol": "GSTL",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
 },
 {
 "symbol": "HALDER",
@@ -1360,6 +1390,16 @@
 "since": "2026-11-20"
 },
 {
+"symbol": "MARINETRAN",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
+},
+{
 "symbol": "NECCLTD",
 "ex": "NSE",
 "list": "ASM",
@@ -1378,16 +1418,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-30"
-},
-{
-"symbol": "ORIANA",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-11-20"
 },
 {
 "symbol": "PARAMATRIX",
@@ -1420,14 +1450,24 @@
 "since": "2026-11-10"
 },
 {
-"symbol": "RKFAL",
+"symbol": "RITEZONE",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": false,
-"since": "2026-11-04"
+"since": "2026-12-01",
+"exact": true
+},
+{
+"symbol": "RKFAL",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "II",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
+"since": "2026-12-01",
+"exact": true
 },
 {
 "symbol": "RMC",
@@ -1490,6 +1530,16 @@
 "since": "2026-11-27"
 },
 {
+"symbol": "UNITECH",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
+},
+{
 "symbol": "URBAN",
 "ex": "NSE",
 "list": "ASM",
@@ -1498,6 +1548,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-27"
+},
+{
+"symbol": "VCL",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-01",
+"exact": true
 },
 {
 "symbol": "VEEFIN",
@@ -2660,6 +2720,16 @@
 "since": "2026-11-23"
 },
 {
+"symbol": "BALKRISHNA",
+"ex": "NSE",
+"list": "ESM",
+"term": null,
+"stage": "I",
+"desc": "ESM Stage I and GSM Stage 0",
+"since": "2026-12-01",
+"exact": true
+},
+{
 "symbol": "BALPHARMA",
 "ex": "NSE",
 "list": "ESM",
@@ -2844,10 +2914,10 @@
 "ex": "NSE",
 "list": "ESM",
 "term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
+"stage": "II",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage II",
+"since": "2026-12-01",
+"exact": true
 },
 {
 "symbol": "CPCAP",

@@ -251,6 +251,10 @@
 "exact": true,
 "since": "2026-11-23"
 },
+"BALKRISHNA|ESM|None|I": {
+"exact": true,
+"since": "2026-12-01"
+},
 "BALKRISHNA|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
@@ -327,10 +331,6 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"BPLPHARMA|ASM|short|I": {
-"exact": true,
-"since": "2026-11-20"
-},
 "BRACEPORT|ESM|None|I": {
 "exact": true,
 "since": "2026-11-27"
@@ -399,9 +399,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"COREIN|ESM|None|I": {
-"exact": false,
-"since": "2026-11-08"
+"COREIN|ESM|None|II": {
+"exact": true,
+"since": "2026-12-01"
 },
 "CPCAP|ESM|None|I": {
 "exact": false,
@@ -439,10 +439,6 @@
 "exact": true,
 "since": "2026-10-12"
 },
-"DCAL|ASM|short|I": {
-"exact": true,
-"since": "2026-11-20"
-},
 "DCG|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -479,6 +475,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"DHARARAIL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
+},
 "DHARIWAL|ASM|short|I": {
 "exact": true,
 "since": "2026-11-19"
@@ -494,6 +494,10 @@
 "DNAMEDIA|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
+},
+"DUGLOBAL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
 },
 "E2E|ASM|long|I": {
 "exact": true,
@@ -650,6 +654,10 @@
 "GSLSU|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"GSTL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
 },
 "GTECJAINX|GSM|None|0": {
 "exact": false,
@@ -927,6 +935,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"MARINETRAN|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
+},
 "MAWANASUG|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -1079,10 +1091,6 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"ORIANA|ASM|short|I": {
-"exact": true,
-"since": "2026-11-20"
-},
 "ORTEL|GSM|None|II": {
 "exact": true,
 "since": "2026-11-08"
@@ -1227,6 +1235,10 @@
 "exact": true,
 "since": "2026-11-10"
 },
+"RATNAVEER|ASM|long|I": {
+"exact": true,
+"since": "2026-12-01"
+},
 "RAYMOND|ASM|long|I": {
 "exact": true,
 "since": "2026-09-23"
@@ -1255,9 +1267,13 @@
 "exact": true,
 "since": "2026-06-25"
 },
-"RKFAL|ASM|short|I": {
-"exact": false,
-"since": "2026-11-04"
+"RITEZONE|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
+},
+"RKFAL|ASM|short|II": {
+"exact": true,
+"since": "2026-12-01"
 },
 "RMC|ASM|short|I": {
 "exact": true,
@@ -1511,6 +1527,10 @@
 "exact": true,
 "since": "2026-06-25"
 },
+"TECHERA|ASM|long|I": {
+"exact": true,
+"since": "2026-12-01"
+},
 "TECILCHEM|GSM|None|0": {
 "exact": true,
 "since": "2025-07-14"
@@ -1599,6 +1619,10 @@
 "exact": true,
 "since": "2026-11-19"
 },
+"UNITECH|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
+},
 "UNIVAFOODS|GSM|None|IV": {
 "exact": true,
 "since": "2026-11-12"
@@ -1638,6 +1662,10 @@
 "VASA|GSM|None|0": {
 "exact": false,
 "since": "2026-11-04"
+},
+"VCL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-01"
 },
 "VEEFIN|ASM|short|I": {
 "exact": true,

@@ -2064,12 +2064,6 @@
 "type": "equity"
 },
 {
-"symbol": "BGLOBAL",
-"name": "Bharatiya Global Infomedia Limited",
-"isin": "INE224M01013",
-"type": "equity"
-},
-{
 "symbol": "BGRENERGY",
 "name": "BGR Energy Systems Limited",
 "isin": "INE661I01014",
@@ -2397,6 +2391,12 @@
 "symbol": "BONLON",
 "name": "Bonlon Industries Limited",
 "isin": "INE0B9A01018",
+"type": "equity"
+},
+{
+"symbol": "BONLON-RE",
+"name": "Bonlon Industries Limited-RE",
+"isin": "INE0B9A20018",
 "type": "equity"
 },
 {
@@ -2796,12 +2796,6 @@
 "type": "equity"
 },
 {
-"symbol": "CEREBRAINT",
-"name": "Cerebra Integrated Technologies Limited",
-"isin": "INE345B01019",
-"type": "equity"
-},
-{
 "symbol": "CESC",
 "name": "CESC Limited",
 "isin": "INE486A01021",
@@ -2946,12 +2940,6 @@
 "type": "equity"
 },
 {
-"symbol": "CLCIND",
-"name": "CLC Industries Limited",
-"isin": "INE376C01038",
-"type": "equity"
-},
-{
 "symbol": "CLEAN",
 "name": "Clean Science and Technology Limited",
 "isin": "INE227W01023",
@@ -2973,12 +2961,6 @@
 "symbol": "CLSEL",
 "name": "Chaman Lal Setia Exports Limited",
 "isin": "INE419D01026",
-"type": "equity"
-},
-{
-"symbol": "CMICABLES",
-"name": "CMI Limited",
-"isin": "INE981B01011",
 "type": "equity"
 },
 {
@@ -4005,12 +3987,6 @@
 "symbol": "EDELWEISS",
 "name": "Edelweiss Financial Services Limited",
 "isin": "INE532F01054",
-"type": "equity"
-},
-{
-"symbol": "EDUCOMP",
-"name": "Educomp Solutions Limited",
-"isin": "INE216H01027",
 "type": "equity"
 },
 {
@@ -6516,6 +6492,12 @@
 "type": "equity"
 },
 {
+"symbol": "INFINIUM",
+"name": "Infinium Pharmachem Limited",
+"isin": "INE0MRE01011",
+"type": "equity"
+},
+{
 "symbol": "INFOBEAN",
 "name": "InfoBeans Technologies Limited",
 "isin": "INE344S01016",
@@ -7974,12 +7956,6 @@
 "type": "equity"
 },
 {
-"symbol": "LASA",
-"name": "Lasa Supergenerics Limited",
-"isin": "INE670X01014",
-"type": "equity"
-},
-{
 "symbol": "LASERPOWER",
 "name": "Laser Power & Infra Limited",
 "isin": "INE17IR01028",
@@ -9375,12 +9351,6 @@
 "symbol": "NACLIND",
 "name": "NACL Industries Limited",
 "isin": "INE295D01020",
-"type": "equity"
-},
-{
-"symbol": "NAGAFERT",
-"name": "Nagarjuna Fertilizers and Chemicals Limited",
-"isin": "INE454M01024",
 "type": "equity"
 },
 {
@@ -10908,12 +10878,6 @@
 "type": "equity"
 },
 {
-"symbol": "PRAXIS-RE3",
-"name": "Praxis Home Retail Limited-RE",
-"isin": "INE546Y20048",
-"type": "equity"
-},
-{
 "symbol": "PRECAM",
 "name": "Precision Camshafts Limited",
 "isin": "INE484I01029",
@@ -11277,12 +11241,6 @@
 "symbol": "RAJTV",
 "name": "Raj Television Network Limited",
 "isin": "INE952H01027",
-"type": "equity"
-},
-{
-"symbol": "RAJVIR",
-"name": "Rajvir Industries Limited",
-"isin": "INE011H01014",
 "type": "equity"
 },
 {
@@ -12366,12 +12324,6 @@
 "type": "equity"
 },
 {
-"symbol": "SELMC",
-"name": "SEL Manufacturing Company Limited",
-"isin": "INE105I01020",
-"type": "equity"
-},
-{
 "symbol": "SEMAC",
 "name": "Semac Construction Limited",
 "isin": "INE617A01013",
@@ -12987,12 +12939,6 @@
 "symbol": "SKFINDUS",
 "name": "SKF India (Industrial) Limited",
 "isin": "INE2J8701016",
-"type": "equity"
-},
-{
-"symbol": "SKIL",
-"name": "SKIL Infrastructure Limited",
-"isin": "INE429F01012",
 "type": "equity"
 },
 {
@@ -14847,12 +14793,6 @@
 "symbol": "UNITEDTEA",
 "name": "The United Nilgiri Tea Estates Company Limited",
 "isin": "INE458F01011",
-"type": "equity"
-},
-{
-"symbol": "UNIVAFOODS",
-"name": "Univa Foods Limited",
-"isin": "INE275F01019",
 "type": "equity"
 },
 {
