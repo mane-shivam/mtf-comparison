@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-30T08:31:44Z",
+"fetchedAt": "2026-11-30T09:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T08:31:38Z",
+"fetchedAt": "2026-11-30T09:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T08:31:39Z",
+"fetchedAt": "2026-11-30T09:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T08:31:44Z",
-"count": 126,
+"fetchedAt": "2026-11-30T09:31:46Z",
+"count": 129,
 "error": null
 }
 },
@@ -2668,6 +2668,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_27112026195910_HCLReg30GSTSearch27112026.pdf"
 },
 {
+"symbol": "HINDWAREAP",
+"date": "2026-11-30",
+"kind": "result",
+"title": "Results out",
+"detail": "Hindware Home Innovation Limited has informed the Exchange regarding Outcome of Board Meeting held on November 30, 2026.Ref: Composite Scheme of Arrangement amongst Hindware Home Innovation Limited ( Company / Demerged Company / Remaining T",
+"link": "https://nsearchives.nseindia.in/corporate/SHIL_30112026142931_BMOutcome_HHIL_Scheme.pdf"
+},
+{
 "symbol": "HMT",
 "date": "2026-11-30",
 "kind": "news",
@@ -2928,6 +2936,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_27112026133602_STXIntimationPFOrder27112026signed.pdf"
 },
 {
+"symbol": "OMAXE",
+"date": "2026-11-30",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Omaxe Limited has informed the Exchange about Granting of Regulatory Approvals",
+"link": "https://nsearchives.nseindia.in/corporate/OMAXE_30112026140918_Intimation_RERA_ONCDPL_301126.pdf"
+},
+{
 "symbol": "ONGC",
 "date": "2026-11-28",
 "kind": "news",
@@ -3080,6 +3097,15 @@
 "title": "Board meeting",
 "detail": "RUBFILA INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 01-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19047_20261124_161415168_WEB.html"
+},
+{
+"symbol": "RVNL",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by NSE & BSE for the quarter ended 30th September, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/RVNL_30112026140452_Finedetails.pdf"
 },
 {
 "symbol": "SADHNANIQ",
