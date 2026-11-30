@@ -1,35 +1,31 @@
 {
-"fetchedAt": "2026-11-30T12:31:47Z",
+"fetchedAt": "2026-11-30T13:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T12:31:41Z",
+"fetchedAt": "2026-11-30T13:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T12:31:43Z",
+"fetchedAt": "2026-11-30T13:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T12:31:47Z",
-"count": 143,
+"fetchedAt": "2026-11-30T13:31:45Z",
+"count": 150,
 "error": null
 }
 },
 "ban": {
-"date": "2026-11-30",
+"date": "2026-12-01",
 "symbols": [
 "APLAPOLLO",
 "MANAPPURAM"
 ]
 },
 "bands": {
-"ABAN": {
-"band": 2,
-"series": "BE"
-},
 "ABMINTLLTD": {
 "band": 2,
 "series": "BE"
@@ -37,10 +33,6 @@
 "AGASTYAEN": {
 "band": 2,
 "series": "BE"
-},
-"ANKITMETAL": {
-"band": 2,
-"series": "BZ"
 },
 "ANSALAPI": {
 "band": 2,
@@ -106,10 +98,6 @@
 "band": 2,
 "series": "BE"
 },
-"RELINFRA": {
-"band": 2,
-"series": "BE"
-},
 "RETAIL": {
 "band": 2,
 "series": "BE"
@@ -125,10 +113,6 @@
 "SEYAIND": {
 "band": 2,
 "series": "BE"
-},
-"SIMBHALS": {
-"band": 2,
-"series": "BZ"
 },
 "SITINET": {
 "band": 2,
@@ -150,10 +134,6 @@
 "band": 2,
 "series": "BE"
 },
-"VIVIMEDLAB": {
-"band": 2,
-"series": "BZ"
-},
 "21STCENMGM": {
 "band": 5,
 "series": "BE"
@@ -169,6 +149,10 @@
 "AASTHA": {
 "band": 5,
 "series": "EQ"
+},
+"ABAN": {
+"band": 5,
+"series": "BE"
 },
 "ABANSENT": {
 "band": 5,
@@ -229,6 +213,10 @@
 "AMDIND": {
 "band": 5,
 "series": "BE"
+},
+"ANKITMETAL": {
+"band": 5,
+"series": "BZ"
 },
 "ANMOL": {
 "band": 5,
@@ -310,10 +298,6 @@
 "band": 5,
 "series": "BE"
 },
-"BGLOBAL": {
-"band": 5,
-"series": "BZ"
-},
 "BGRENERGY": {
 "band": 5,
 "series": "BE"
@@ -374,21 +358,9 @@
 "band": 5,
 "series": "EQ"
 },
-"CEREBRAINT": {
-"band": 5,
-"series": "BZ"
-},
 "CFEL": {
 "band": 5,
 "series": "BE"
-},
-"CLCIND": {
-"band": 5,
-"series": "BE"
-},
-"CMICABLES": {
-"band": 5,
-"series": "BZ"
 },
 "COMFINTE": {
 "band": 5,
@@ -501,10 +473,6 @@
 "EBIX": {
 "band": 5,
 "series": "EQ"
-},
-"EDUCOMP": {
-"band": 5,
-"series": "BZ"
 },
 "EKI": {
 "band": 5,
@@ -766,10 +734,6 @@
 "band": 5,
 "series": "BE"
 },
-"LASA": {
-"band": 5,
-"series": "BE"
-},
 "LCCINFOTEC": {
 "band": 5,
 "series": "EQ"
@@ -934,10 +898,6 @@
 "band": 5,
 "series": "EQ"
 },
-"NAGAFERT": {
-"band": 5,
-"series": "BZ"
-},
 "NATCAPSUQ": {
 "band": 5,
 "series": "BE"
@@ -977,6 +937,10 @@
 "OILCOUNTUB": {
 "band": 5,
 "series": "EQ"
+},
+"OLIL": {
+"band": 5,
+"series": "BE"
 },
 "OMFREIGHT": {
 "band": 5,
@@ -1078,10 +1042,6 @@
 "band": 5,
 "series": "EQ"
 },
-"RAJVIR": {
-"band": 5,
-"series": "BZ"
-},
 "RAMASTEEL": {
 "band": 5,
 "series": "EQ"
@@ -1095,6 +1055,10 @@
 "series": "BE"
 },
 "RCOM": {
+"band": 5,
+"series": "BE"
+},
+"RELINFRA": {
 "band": 5,
 "series": "BE"
 },
@@ -1162,10 +1126,6 @@
 "band": 5,
 "series": "EQ"
 },
-"SELMC": {
-"band": 5,
-"series": "BE"
-},
 "SETCO": {
 "band": 5,
 "series": "EQ"
@@ -1222,13 +1182,13 @@
 "band": 5,
 "series": "BE"
 },
+"SIMBHALS": {
+"band": 5,
+"series": "BZ"
+},
 "SIMPLXREA": {
 "band": 5,
 "series": "EQ"
-},
-"SKIL": {
-"band": 5,
-"series": "BZ"
 },
 "SMLMAH": {
 "band": 5,
@@ -1237,6 +1197,10 @@
 "SMLT": {
 "band": 5,
 "series": "BE"
+},
+"SONAL": {
+"band": 5,
+"series": "EQ"
 },
 "SONAMLTD": {
 "band": 5,
@@ -1410,10 +1374,6 @@
 "band": 5,
 "series": "BE"
 },
-"UNIVAFOODS": {
-"band": 5,
-"series": "BE"
-},
 "UNIVASTU": {
 "band": 5,
 "series": "BE"
@@ -1473,6 +1433,10 @@
 "VISL": {
 "band": 5,
 "series": "EQ"
+},
+"VIVIMEDLAB": {
+"band": 5,
+"series": "BZ"
 },
 "VLEGOV": {
 "band": 5,
@@ -1746,7 +1710,15 @@
 "band": 10,
 "series": "EQ"
 },
+"GOYALALUM": {
+"band": 10,
+"series": "EQ"
+},
 "GRANDOAK": {
+"band": 10,
+"series": "EQ"
+},
+"GREAVESCOT": {
 "band": 10,
 "series": "EQ"
 },
@@ -2114,10 +2086,6 @@
 "band": 10,
 "series": "EQ"
 },
-"SONAL": {
-"band": 10,
-"series": "EQ"
-},
 "STEAMHOUSE": {
 "band": 10,
 "series": "EQ"
@@ -2234,7 +2202,7 @@
 "band": 10,
 "series": "EQ"
 },
-"PRAXIS-RE3": {
+"SMLMAH-RE": {
 "band": 40,
 "series": "BE"
 }
@@ -2292,6 +2260,15 @@
 "title": "Director/KMP resigned",
 "detail": "Asian Granito India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/ASIANTILES_ROID_105361_KMP_Doc.zip"
+},
+{
+"symbol": "ASTRAL",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Astral Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ASTRAL_ROID_105392_KMP_Doc.zip"
 },
 {
 "symbol": "ASTRON",
@@ -2424,6 +2401,24 @@
 "title": "Board meeting",
 "detail": "Consolidated Construction Consortium Limited has informed the Exchange about Board Meeting to be held on 27-Nov-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2662_20261124_172629561_WEB.html"
+},
+{
+"symbol": "CGPOWER",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "CG Power and Industrial Solutions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/CGPOWER_ROID_105395_KMP_Doc.zip"
+},
+{
+"symbol": "CMPDI",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Central Mine Planning & Design Institute Limited has informed the Exchange about imposition of FInes by NSE and BSE",
+"link": "https://nsearchives.nseindia.in/corporate/CMPDI_30112026184800_Letter_to_SE_for_Fine-3.pdf"
 },
 {
 "symbol": "COMSYN",
@@ -3207,6 +3202,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19047_20261124_161415168_WEB.html"
 },
 {
+"symbol": "RUSTOMJEE",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Keystone Realtors Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_30112026183524_Credit_Rating_ICRA.pdf"
+},
+{
 "symbol": "RVNL",
 "date": "2026-11-30",
 "kind": "news",
@@ -3231,6 +3235,24 @@
 "title": "Credit rating update",
 "detail": "Salasar Techno Engineering Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/SALASAR_27112026171830_Intimation_Revision_CreditRating.pdf"
+},
+{
+"symbol": "SATIN",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Satin Creditcare Network Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SATIN_30112026183748_SCNL_Intimation.pdf"
+},
+{
+"symbol": "SECURKLOUD",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "SECUREKLOUD TECHNOLOGIES LIMITED has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SECURKLOUD_ROID_105399_KMP_Doc.zip"
 },
 {
 "symbol": "SEPC",
@@ -3462,6 +3484,15 @@
 "title": "Regulatory/tax order",
 "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/VOGL1_27112026121658_VOGLSEIntimation_PenaltyOrderCustom.pdf"
+},
+{
+"symbol": "WELCORP",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Welspun Corp Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/WELCORP_30112026185526_SEintimationsigned.pdf"
 },
 {
 "symbol": "WSTCSTPAPR",
