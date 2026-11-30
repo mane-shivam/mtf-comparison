@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-11-30T01:31:39Z",
+"fetchedAt": "2026-11-30T02:31:38Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 438,
-"fetchedAt": "2026-11-30T01:31:39Z",
+"fetchedAt": "2026-11-30T02:31:38Z",
 "error": null
 }
 },
@@ -226,8 +226,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "BNAGROCHEM",
@@ -236,8 +236,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "BODALCHEM",
@@ -946,8 +946,8 @@
 "term": "long",
 "stage": "III",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage III",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "SKYGOLD",
@@ -1116,8 +1116,8 @@
 "term": "long",
 "stage": "II",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "VGL",
@@ -1376,8 +1376,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "ORIANA",
@@ -1436,8 +1436,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "SGFIN",
@@ -1446,8 +1446,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "SMT",
@@ -2866,8 +2866,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "CURIS",
@@ -3176,8 +3176,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "IEML",
@@ -3606,8 +3606,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "ONELIFECAP",
@@ -4286,8 +4286,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-11-30",
-"exact": true
+"exact": true,
+"since": "2026-11-30"
 },
 {
 "symbol": "VALUE360",
