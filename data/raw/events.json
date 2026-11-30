@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-11-30T06:31:43Z",
+"fetchedAt": "2026-11-30T07:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-11-30T06:31:38Z",
+"fetchedAt": "2026-11-30T07:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-11-30T06:31:39Z",
+"fetchedAt": "2026-11-30T07:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-11-30T06:31:43Z",
-"count": 124,
+"fetchedAt": "2026-11-30T07:31:48Z",
+"count": 125,
 "error": null
 }
 },
@@ -2849,6 +2849,15 @@
 "title": "Board meeting",
 "detail": "LEEL ELECTRICALS LIMITED has informed the Exchange about Board Meeting to be held on 30-Nov-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1580_20261127_161008703_WEB.html"
+},
+{
+"symbol": "LORDSCHLO",
+"date": "2026-11-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Lords Chloro Alkali Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/LCAL_30112026125337_Credit_Rating_INtimation.pdf"
 },
 {
 "symbol": "LTF",
