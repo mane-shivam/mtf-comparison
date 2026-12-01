@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T03:31:48Z",
+"fetchedAt": "2026-12-01T04:31:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T03:31:42Z",
+"fetchedAt": "2026-12-01T04:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T03:31:44Z",
+"fetchedAt": "2026-12-01T04:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T03:31:48Z",
-"count": 100,
+"fetchedAt": "2026-12-01T04:31:43Z",
+"count": 101,
 "error": null
 }
 },
@@ -2347,6 +2347,15 @@
 "title": "Board meeting",
 "detail": "COMMERCIAL SYN BAGS LIMITED has informed the Exchange about Board Meeting to be held on 01-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22749_20261126_182751909_WEB.html"
+},
+{
+"symbol": "DABUR",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
+"link": "https://nsearchives.nseindia.in/corporate/DABURA_01122026094837_Scan.pdf"
 },
 {
 "symbol": "DAVANGERE",
