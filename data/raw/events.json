@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T08:31:42Z",
+"fetchedAt": "2026-12-01T09:31:54Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T08:31:37Z",
+"fetchedAt": "2026-12-01T09:31:49Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T08:31:38Z",
+"fetchedAt": "2026-12-01T09:31:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T08:31:42Z",
-"count": 116,
+"fetchedAt": "2026-12-01T09:31:54Z",
+"count": 123,
 "error": null
 }
 },
@@ -2499,6 +2499,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GLOBAL_01122026111928_clsoure.pdf"
 },
 {
+"symbol": "GRWRHITECH",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Garware Hi-Tech Films Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GRWRHITECH_ROID_105440_KMP_Doc.zip"
+},
+{
 "symbol": "HDBFS",
 "date": "2026-11-30",
 "kind": "meeting",
@@ -2540,6 +2549,14 @@
 "title": "Director/KMP resigned",
 "detail": "HT Media Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/HTMEDIA_ROID_105366_KMP_Doc.zip"
+},
+{
+"symbol": "INDIACEM",
+"date": "2027-01-16",
+"kind": "meeting",
+"title": "Results",
+"detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
 },
 {
 "symbol": "INDIGOPNTS",
@@ -2719,6 +2736,15 @@
 "title": "Fund raising",
 "detail": "Melstar Information Technologies Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_170656029_WEB.html"
+},
+{
+"symbol": "MINDACORP",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Minda Corporation Limited has informed the Exchange about ESG Rating by NSE Sustainability Ratings and Analytics Ltd.",
+"link": "https://nsearchives.nseindia.in/corporate/MINDACORP_01122026144656_NSEBSEDec2026.pdf"
 },
 {
 "symbol": "MUFIN",
@@ -3004,6 +3030,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20524_20261125_173601633_WEB.html"
 },
 {
+"symbol": "SAPPHIRE",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_01122026144557_UpdateofGSTLitigation01122026.pdf"
+},
+{
 "symbol": "SATIN",
 "date": "2026-11-30",
 "kind": "news",
@@ -3011,6 +3046,15 @@
 "title": "Credit rating update",
 "detail": "Satin Creditcare Network Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/SATIN_30112026183748_SCNL_Intimation.pdf"
+},
+{
+"symbol": "SCHNEIDER",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Schneider Electric Infrastructure Limited has informed the Exchange about Credit Rating- Others",
+"link": "https://nsearchives.nseindia.in/corporate/SCHNEIDER_01122026143411_SE_Intimation_Letter_-_ESG_Rating_-_Dec_1_2026.pdf"
 },
 {
 "symbol": "SECURKLOUD",
@@ -3062,6 +3106,14 @@
 "title": "Board meeting",
 "detail": "Steamhouse India Limited has informed the Exchange about Board Meeting to be held on 05-Dec-2026 to consider and approve ESOP/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26443_20261125_140335869_WEB.html"
+},
+{
+"symbol": "STEELCITY",
+"date": "2026-12-09",
+"kind": "action",
+"title": "Ex-dividend",
+"detail": "Interim Dividend - Re 1 Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=STEELCITY"
 },
 {
 "symbol": "SUKHJITS",
@@ -3121,6 +3173,15 @@
 "title": "Merger",
 "detail": "Tech Mahindra Limited has informed the Exchange about Amalgamation/Merger",
 "link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_30112026215615_Signed_SE_intimation_MergerPPLPDSLF.pdf"
+},
+{
+"symbol": "TIINDIA",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Tube Investments of India Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TIINDIA_01122026141236_TIINSEBSEICRA.pdf"
 },
 {
 "symbol": "TRANSRAILL",
