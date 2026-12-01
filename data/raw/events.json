@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T04:31:43Z",
+"fetchedAt": "2026-12-01T05:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T04:31:38Z",
+"fetchedAt": "2026-12-01T05:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T04:31:40Z",
+"fetchedAt": "2026-12-01T05:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T04:31:43Z",
-"count": 101,
+"fetchedAt": "2026-12-01T05:31:44Z",
+"count": 102,
 "error": null
 }
 },
@@ -2492,8 +2492,8 @@
 "date": "2026-12-04",
 "kind": "meeting",
 "title": "Buyback",
-"detail": "To consider buyback for equity shares",
-"link": "https://nsearchives.nseindia.in/corporate/INDIGOPNTS_01122026070748_BM_Intimation_SD.pdf"
+"detail": "INDIGO PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to consider Buyback.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18919_20261201_101028001_WEB.html"
 },
 {
 "symbol": "INTERARCH",
@@ -2990,6 +2990,14 @@
 "title": "Buyback",
 "detail": "SUPRIYA LIFESCIENCE LIMITED has informed the Exchange about Board Meeting to be held on 02-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19482_20261126_193403310_WEB.html"
+},
+{
+"symbol": "TALWALKARS",
+"date": "2026-12-01",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Talwalkars Better Value Fitness Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ",
+"link": "-"
 },
 {
 "symbol": "TECHM",
