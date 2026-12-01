@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T10:32:00Z",
+"fetchedAt": "2026-12-01T11:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T10:31:53Z",
+"fetchedAt": "2026-12-01T11:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T10:31:55Z",
+"fetchedAt": "2026-12-01T11:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T10:32:00Z",
-"count": 126,
+"fetchedAt": "2026-12-01T11:31:47Z",
+"count": 133,
 "error": null
 }
 },
@@ -2227,12 +2227,29 @@
 "link": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_28112026160350_AKUMSSEINTIMATION.pdf"
 },
 {
+"symbol": "AMNPLST",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Amines & Plasticizers Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/OMKAR_01122026165848_APL_ICRA_Credit_Rating_01122026_SD.pdf"
+},
+{
 "symbol": "ANNAPURNA",
 "date": "2026-12-03",
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Annapurna Swadisht Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20914_20261130_192431540_WEB.html"
+},
+{
+"symbol": "AQYLON",
+"date": "2026-12-04",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "AQYLON NEXUS LIMITED has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23163_20261201_165627781_WEB.html"
 },
 {
 "symbol": "ASIANTILES",
@@ -2339,6 +2356,15 @@
 "title": "Results",
 "detail": "BRNL : 28-Nov-2026 : The Company has informed the Exchange that a Board meeting to be held on November 14, 2026 has been re-scheduled. Further, the Company has informed the Exchange that the meeting of the Board of Directors of the Company ",
 "link": "https://nsearchives.nseindia.in/corporate/BRNL_13112026204656_Postponement_of_meeting-Signed.pdf"
+},
+{
+"symbol": "CEMPRO",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Cemindia Projects Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/ITD_01122026160953_Draft_SE_Intimation_S34_DMRC_CC26R.pdf"
 },
 {
 "symbol": "CGPOWER",
@@ -2542,6 +2568,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SHIL_30112026142931_BMOutcome_HHIL_Scheme.pdf"
 },
 {
+"symbol": "HLEGLAS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "HLE Glascoat Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/HLEGLAS_ROID_105449_KMP_Doc.zip"
+},
+{
 "symbol": "HMT",
 "date": "2026-11-30",
 "kind": "news",
@@ -2599,6 +2634,15 @@
 "title": "Fund raising",
 "detail": "Indian Renewable Energy Development Agency Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_9019_20261129_210345674_WEB.html"
+},
+{
+"symbol": "ITI",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "ITI Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ITI_01122026162940_ICRA_Rating_01122026.pdf"
 },
 {
 "symbol": "JAGSNPHARM",
@@ -2989,6 +3033,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/REGENCERAM_28112026160150_Reg_3031.pdf"
 },
 {
+"symbol": "RELIANCE",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf"
+},
+{
 "symbol": "RIIT",
 "date": "2026-11-28",
 "kind": "meeting",
@@ -3218,6 +3271,15 @@
 "title": "Litigation",
 "detail": "Transrail Lighting Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s)",
 "link": "https://nsearchives.nseindia.in/corporate/TRANSRAIL_28112026152545_IntimationReg30LitigationGoodrich.pdf"
+},
+{
+"symbol": "TRIVENIPT",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Triveni Power Transmission Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TRIVENIPT_01122026163333_Intimation_Credit_Ratings01122026.pdf"
 },
 {
 "symbol": "TURTLEMINT",
