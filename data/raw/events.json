@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T05:31:44Z",
+"fetchedAt": "2026-12-01T06:31:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T05:31:38Z",
+"fetchedAt": "2026-12-01T06:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T05:31:40Z",
+"fetchedAt": "2026-12-01T06:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T05:31:44Z",
-"count": 102,
+"fetchedAt": "2026-12-01T06:31:42Z",
+"count": 110,
 "error": null
 }
 },
@@ -2384,6 +2384,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_28112026113630_28-11-2026-REG_30_DISC-SIGNED.pdf"
 },
 {
+"symbol": "DOLATALGO",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_01122026113027_01-12-2026-REg_30_disc-signed.pdf"
+},
+{
 "symbol": "DOLLEX",
 "date": "2026-12-01",
 "kind": "meeting",
@@ -2443,6 +2452,15 @@
 "title": "Fund raising",
 "detail": "GARUDA CONSTRUCTION AND ENGINEERING LIMITED has informed the Exchange about Board Meeting to be held on 28-Nov-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23196_20261125_192556244_WEB.html"
+},
+{
+"symbol": "GLOBAL",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Global Education Limited has informed the Exchange regarding closure of the Buy-back Offer of Equity Shares of Global Education Limited through the Tender Offer route on November 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/GLOBAL_01122026111928_clsoure.pdf"
 },
 {
 "symbol": "HDBFS",
@@ -2554,6 +2572,14 @@
 "title": "Regulatory/tax order",
 "detail": "JSW Dulux Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_28112026162310_JSWDuluxRegulation30Disclosure_28Nov2026.pdf"
+},
+{
+"symbol": "KAPSTON",
+"date": "2026-12-10",
+"kind": "action",
+"title": "Split",
+"detail": "Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=KAPSTON"
 },
 {
 "symbol": "KOKUYOCMLN",
@@ -2761,6 +2787,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5255_20261130_100332941_WEB.html"
 },
 {
+"symbol": "PATANJALI",
+"date": "2026-12-11",
+"kind": "action",
+"title": "Ex-dividend",
+"detail": "Interim Dividend - Rs 1.25 Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=PATANJALI"
+},
+{
 "symbol": "PATELENG",
 "date": "2026-12-02",
 "kind": "meeting",
@@ -2863,6 +2897,15 @@
 "title": "Fund raising",
 "detail": "To consider Fund Raising",
 "link": "https://nsearchives.nseindia.in/corporate/RIIT_25112026191649_SE_Intimation_Board_Meeting.pdf"
+},
+{
+"symbol": "RMC",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Rmc Switchgears Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/RMC_ROID_105428_KMP_Doc.zip"
 },
 {
 "symbol": "RNBDENIMS",
@@ -3000,6 +3043,15 @@
 "link": "-"
 },
 {
+"symbol": "TATACHEM",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Tata Chemicals Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TATACHEMYS_01122026113720_SE_IntimationCare_Ratings_Limited_NCD__Bank_facilities_signed.pdf"
+},
+{
 "symbol": "TECHM",
 "date": "2026-11-30",
 "kind": "action",
@@ -3035,12 +3087,29 @@
 "link": "https://nsearchives.nseindia.in/corporate/TURTLEMINT_28112026205436_Intimation_for_GST_Search_completion.pdf"
 },
 {
+"symbol": "ULTRACEMCO",
+"date": "2027-01-18",
+"kind": "meeting",
+"title": "Results",
+"detail": "UltraTech Cement Limited has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2210_20261201_115717788_WEB.html"
+},
+{
 "symbol": "UNITEDPOLY",
 "date": "2026-11-30",
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "United Polyfab Gujarat Limited has informed the Exchange about Board Meeting to be held on 30-Nov-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13877_20261126_183524810_WEB.html"
+},
+{
+"symbol": "VESUVIUS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Open offer",
+"detail": "Citigroup Global Markets India Private Limited (Manager to Open Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Vesuvius India Limited (Target Company) under Regulations 3(1",
+"link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_01122026112717_VESUVIUS.zip"
 },
 {
 "symbol": "VINNY",
