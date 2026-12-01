@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T01:31:47Z",
+"fetchedAt": "2026-12-01T02:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T01:31:41Z",
+"fetchedAt": "2026-12-01T02:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T01:31:43Z",
+"fetchedAt": "2026-12-01T02:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T01:31:47Z",
-"count": 99,
+"fetchedAt": "2026-12-01T02:31:44Z",
+"count": 100,
 "error": null
 }
 },
@@ -2477,6 +2477,14 @@
 "title": "Director/KMP resigned",
 "detail": "HT Media Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/HTMEDIA_ROID_105366_KMP_Doc.zip"
+},
+{
+"symbol": "INDIGOPNTS",
+"date": "2026-12-04",
+"kind": "meeting",
+"title": "Buyback",
+"detail": "To consider buyback for equity shares",
+"link": "https://nsearchives.nseindia.in/corporate/INDIGOPNTS_01122026070748_BM_Intimation_SD.pdf"
 },
 {
 "symbol": "INTERARCH",
