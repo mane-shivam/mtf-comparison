@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T14:31:40Z",
+"fetchedAt": "2026-12-01T15:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T14:31:35Z",
+"fetchedAt": "2026-12-01T15:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T14:31:37Z",
+"fetchedAt": "2026-12-01T15:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T14:31:40Z",
-"count": 155,
+"fetchedAt": "2026-12-01T15:31:45Z",
+"count": 158,
 "error": null
 }
 },
@@ -2819,6 +2819,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=KAPSTON"
 },
 {
+"symbol": "KIMS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Krishna Institute of Medical Sciences Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/KIMS_01122026204420_Disclosure_on_Associate_Merger_with_Subsidiary__1_.pdf"
+},
+{
 "symbol": "KOKUYOCMLN",
 "date": "2026-11-28",
 "kind": "news",
@@ -3304,6 +3313,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SECURKLOUD_ROID_105399_KMP_Doc.zip"
 },
 {
+"symbol": "SECURKLOUD",
+"date": "2026-12-01",
+"kind": "news",
+"level": "alert",
+"title": "Payment default",
+"detail": "Intimation on default in payment of interest",
+"link": "https://nsearchives.nseindia.in/corporate/SECURKLOUD_01122026205211_E42_IB_CC_Interest_default_Final_SD.pdf"
+},
+{
 "symbol": "SHUKRAMED",
 "date": "2026-12-02",
 "kind": "meeting",
@@ -3319,6 +3337,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Simbhaoli Sugars Limited is hereby informing the Exchange about the Number of Resolution Plans received by Interim Resolution Professional.",
 "link": "https://nsearchives.nseindia.in/corporate/SIMBHALS_01122026181735_Number_of_Resolution_Plan_Received_Signed.pdf"
+},
+{
+"symbol": "SMARTWORKS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Smartworks Coworking Spaces Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SMARTWORKS_01122026205717_Intimation_Litigation_Updates.pdf"
 },
 {
 "symbol": "SMLMAH",
