@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-11-30T23:33:08Z",
+"fetchedAt": "2026-12-01T01:31:41Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 445,
-"fetchedAt": "2026-11-30T23:33:08Z",
+"fetchedAt": "2026-12-01T01:31:41Z",
 "error": null
 }
 },
@@ -806,8 +806,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "RAYMOND",
@@ -1066,8 +1066,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "TFCILTD",
@@ -1296,8 +1296,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "DHARIWAL",
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "GREAVESCOT",
@@ -1336,8 +1336,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "HALDER",
@@ -1396,8 +1396,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "NECCLTD",
@@ -1456,8 +1456,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "RKFAL",
@@ -1466,8 +1466,8 @@
 "term": "short",
 "stage": "II",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "RMC",
@@ -1536,8 +1536,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "URBAN",
@@ -1556,8 +1556,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "VEEFIN",
@@ -2726,8 +2726,8 @@
 "term": null,
 "stage": "I",
 "desc": "ESM Stage I and GSM Stage 0",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "BALPHARMA",
@@ -2916,8 +2916,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-01",
-"exact": true
+"exact": true,
+"since": "2026-12-01"
 },
 {
 "symbol": "CPCAP",
