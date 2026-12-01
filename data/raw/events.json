@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T06:31:42Z",
+"fetchedAt": "2026-12-01T07:31:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T06:31:37Z",
+"fetchedAt": "2026-12-01T07:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T06:31:38Z",
+"fetchedAt": "2026-12-01T07:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T06:31:42Z",
-"count": 110,
+"fetchedAt": "2026-12-01T07:31:43Z",
+"count": 114,
 "error": null
 }
 },
@@ -2209,6 +2209,15 @@
 },
 "events": [
 {
+"symbol": "AEQUS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Intimation regarding filing of order of sanctioning the Scheme of Amalgamation between Aequs Limited (\"Transferee Company ) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Co",
+"link": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_01122026120452_Intimation_Filing_of_Order_with_ROC.pdf"
+},
+{
 "symbol": "AKUMS",
 "date": "2026-11-28",
 "kind": "news",
@@ -2286,6 +2295,15 @@
 "title": "Credit rating update",
 "detail": "Bank Of India has informed the Exchange about Credit Rating- New",
 "link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_30112026161939_issuer_infomerics.pdf"
+},
+{
+"symbol": "BANKINDIA",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bank Of India has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_01122026121726_pressrelease_infomerics.pdf"
 },
 {
 "symbol": "BEML",
@@ -2444,6 +2462,15 @@
 "title": "Director/KMP resigned",
 "detail": "Fino Payments Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/FINOPB_ROID_105403_KMP_Doc.zip"
+},
+{
+"symbol": "FOSECOIND",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Open offer",
+"detail": "Citigroup Global Markets India Private Limited (Manager to Open Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Foseco India Limited (Target Company) under Regulations 3(1),",
+"link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_01122026112326_Foseco.zip"
 },
 {
 "symbol": "GARUDA",
@@ -2862,6 +2889,15 @@
 "title": "Regulatory/tax order",
 "detail": "Railtel Corporation Of India Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/RAILTEL_30112026112045_Intimation_SE_Penalty-Q2.pdf"
+},
+{
+"symbol": "RAMCOCEM",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "The Ramco Cements Limited has informed the Exchange about Pronouncement of order by the Honourable National Company Law Tribunal, Chennai Bench in the matter of Scheme of Amalgamation of Ramco Windfarms Limited with The Ramco Cements Limite",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_01122026124255_secom.pdf"
 },
 {
 "symbol": "RAMCOIND",
