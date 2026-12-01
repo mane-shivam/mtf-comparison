@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T11:31:47Z",
+"fetchedAt": "2026-12-01T12:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T11:31:41Z",
+"fetchedAt": "2026-12-01T12:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T11:31:42Z",
+"fetchedAt": "2026-12-01T12:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T11:31:47Z",
-"count": 133,
+"fetchedAt": "2026-12-01T12:31:47Z",
+"count": 139,
 "error": null
 }
 },
@@ -287,6 +287,10 @@
 "series": "BE"
 },
 "BALAXI": {
+"band": 5,
+"series": "BE"
+},
+"BALKRISHNA": {
 "band": 5,
 "series": "BE"
 },
@@ -649,6 +653,10 @@
 "INDOTHAI": {
 "band": 5,
 "series": "EQ"
+},
+"INFINIUM": {
+"band": 5,
+"series": "BE"
 },
 "ISFT": {
 "band": 5,
@@ -1554,10 +1562,6 @@
 "band": 10,
 "series": "EQ"
 },
-"BALKRISHNA": {
-"band": 10,
-"series": "EQ"
-},
 "BHAGERIA": {
 "band": 10,
 "series": "EQ"
@@ -2202,6 +2206,10 @@
 "band": 10,
 "series": "EQ"
 },
+"BONLON-RE": {
+"band": 40,
+"series": "BE"
+},
 "SMLMAH-RE": {
 "band": 40,
 "series": "BE"
@@ -2294,6 +2302,15 @@
 "title": "Credit rating update",
 "detail": "AU Small Finance Bank Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/AUBANK_30112026211112_20261130_Care_Rating_SE_submission.pdf"
+},
+{
+"symbol": "AYMSYNTEX",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "AYM Syntex Limited has informed the Exchange about the Order passed by Hon'ble NCLT, Mumbai Bench sanctioning the Scheme of Amalgamation.",
+"link": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_01122026172811_IntimationonreceiptofNCLTOrderfinal.pdf"
 },
 {
 "symbol": "BALMLAWRIE",
@@ -2410,6 +2427,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DAVANGERESUGAR_25112026173812_DSCL_Regln_29_Prior_Intimation_of_Rescheduled_BM.pdf"
 },
 {
+"symbol": "DCM",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI Listing Regulation ) is enclosed.",
+"link": "https://nsearchives.nseindia.in/corporate/DCMCS_01122026173811_SE_Filling_01122026_sd.pdf"
+},
+{
 "symbol": "DEVX",
 "date": "2026-11-30",
 "kind": "news",
@@ -2516,6 +2542,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23196_20261125_192556244_WEB.html"
 },
 {
+"symbol": "GLAXO",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_01122026171511_Disclosure_under_Regulation_30.pdf"
+},
+{
 "symbol": "GLOBAL",
 "date": "2026-12-01",
 "kind": "news",
@@ -2560,6 +2595,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HERITGFOOD_ROID_105319_KMP_Doc.zip"
 },
 {
+"symbol": "HEROMOTOCO",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Pursuant to Regulation 30 of the SEBI Listing Regulations, please refer to the disclosure document regarding revision in ESG rating for FY 2025-26 by NSE Sustainability Ratings & Analytics Limited.",
+"link": "https://nsearchives.nseindia.in/corporate/HEROMOTO_01122026173359_STXIntimation2.pdf"
+},
+{
 "symbol": "HINDWAREAP",
 "date": "2026-11-30",
 "kind": "result",
@@ -2584,6 +2628,15 @@
 "title": "Default",
 "detail": "HMT Limited has informed the Exchange about Delay/default in the payment of fines/penalties/dues etc. to authority",
 "link": "https://nsearchives.nseindia.in/corporate/HMT_30112026115519_HMT.pdf"
+},
+{
+"symbol": "HPAL",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "HP Adhesives Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/HPAL_01122026174718_SEDisclosure301120263.pdf"
 },
 {
 "symbol": "HTMEDIA",
@@ -3099,6 +3152,15 @@
 "title": "Board meeting",
 "detail": "SADHANA NITROCHEM LIMITED has informed the Exchange about Board Meeting to be held on 30-Nov-2026 to consider Consolidation of shares.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20524_20261125_173601633_WEB.html"
+},
+{
+"symbol": "SAGCEM",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Sagar Cements Limited has informed the Exchange about Hyderabad II Bench of Hon'ble National Company Law Tribunal, vide it's order dated 30th November, 2026, has directed the Company to convene meetings of the Equity Shareholders and Unsecu",
+"link": "https://nsearchives.nseindia.in/corporate/SAGCEM_01122026173913_SclIntimationofNCLTorder30112026.pdf"
 },
 {
 "symbol": "SAPPHIRE",
