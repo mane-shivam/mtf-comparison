@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-01T02:31:38Z",
+"fetchedAt": "2026-12-01T03:31:42Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 445,
-"fetchedAt": "2026-12-01T02:31:38Z",
+"fetchedAt": "2026-12-01T03:31:42Z",
 "error": null
 }
 },
@@ -1615,7 +1615,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "ASM IBC Stage I and GSM Stage 0",
+"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
 "exact": true,
 "since": "2026-10-09"
 },
@@ -1625,7 +1625,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
+"desc": "Company with high promoter\ufffdas well as non-promoter Encumbrance and GSM Stage 0",
 "exact": true,
 "since": "2026-06-25"
 },
@@ -1665,7 +1665,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "LTASM Stage I and GSM Stage 0",
+"desc": "ESM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2026-06-25"
 },
