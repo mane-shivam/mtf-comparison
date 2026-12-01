@@ -238,6 +238,37 @@ const sync = { status: 'off' as SyncStatus, sha: null as string | null, at: 0, t
 
 const pinsUrl = () => `https://api.github.com/repos/${GH_REPO}/contents/${PINS_FILE}`;
 
+/* The GitHub token saved in this browser does every save from the site: Refresh, the Rupeezy sign-in, pins and
+   positions. Fine-grained tokens expire; when GitHub rejects it, the site says so at the top and offers a new one
+   (a token form pre-filled with the right permissions), instead of failing quietly feature by feature. */
+let tokenBad: '' | 'expired' | 'permission' = '';
+const NEW_TOKEN_URL = () => `https://github.com/settings/personal-access-tokens/new?${new URLSearchParams({
+  name: 'MTF Compare', description: 'Saves pins, positions and the Rupeezy sign-in, and starts refreshes, for the MTF Compare site.',
+  target_name: (GH_REPO ?? '').split('/')[0], expires_in: 'none', contents: 'write', actions: 'write',
+})}`;
+function markToken(status: number) {
+  const was = tokenBad;
+  if (status === 401) tokenBad = 'expired';
+  else if (status === 403 && tokenBad !== 'expired') tokenBad = 'permission';
+  else if (status >= 200 && status < 300 && tokenBad === 'expired') tokenBad = '';
+  if (tokenBad !== was) renderStatus();
+}
+// On load: is the saved token still accepted? (401 = expired or revoked.)
+async function checkToken(): Promise<void> {
+  if (!store<string>(GH_TOKEN_KEY) || !GH_REPO) return;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH_REPO}`, { headers: ghHeaders(), cache: 'no-store' });
+    markToken(r.status === 401 ? 401 : r.ok ? 200 : 0);
+  } catch { /* offline */ }
+}
+function tokenBannerHTML(): string {
+  if (!tokenBad || !store<string>(GH_TOKEN_KEY)) return '';
+  const why = tokenBad === 'expired'
+    ? 'Your GitHub token has expired or was revoked'
+    : 'Your GitHub token isn’t allowed to save to the repository';
+  return `<div class="tok-bad" role="alert"><span><b>${why}</b>Refresh, the Rupeezy sign-in and syncing your positions can’t save until it’s replaced. Make a new token for the mtf-comparison repository only, with Contents and Actions set to Read and write, then paste it here.</span><span class="tok-act"><a class="btn btn-primary btn-sm" href="${esc(NEW_TOKEN_URL())}" target="_blank" rel="noopener">Make a new token</a><button class="btn btn-sm" data-connect>Paste token</button></span></div>`;
+}
+
 function ghHeaders(): Record<string, string> {
   const token = store<string>(GH_TOKEN_KEY);
   return {
@@ -350,7 +381,8 @@ async function pushPins(retry = true): Promise<void> {
     }
     if (r.status === 401 || r.status === 403) {
       setSync('local');
-      toast('Your GitHub token can’t save pins. Add “Contents: Read and write” to it.');
+      markToken(r.status);
+      toast(r.status === 401 ? 'Your GitHub token has expired or was revoked. Make a new one (top of the page).' : 'Your GitHub token can’t save. It needs “Contents: Read and write”.');
       return;
     }
     if (!r.ok) throw new Error(String(r.status));
@@ -395,7 +427,10 @@ function connectGitHub() {
   if (!token) return;
   store(GH_TOKEN_KEY, token);
   store(DIRTY_KEY, true);
+  tokenBad = '';
+  renderStatus();
   pullPins();
+  checkToken().then(() => { if (!tokenBad) { toast('GitHub connected'); pullPositions(); loadBrokerSnapshot(); } });
 }
 
 function togglePin(sym: string) {
@@ -767,7 +802,7 @@ function renderStatus() {
     const dot = info.status !== 'ok' ? info.status : acct === 'attention' ? 'stale' : 'ok';
     return `<button class="dot-btn" data-broker="${b}" aria-label="${BROKER_NAME[b]}: ${dot}"><span class="dot ${dot}"></span>${BROKER_SHORT[b]}${age}</button>`;
   }).join('');
-  $('#status').innerHTML = `<span class="updated">Updated ${fmtTime(m.generatedAt)}</span>${runHTML()}<span class="dots">${dots}</span>`;
+  $('#status').innerHTML = `${tokenBannerHTML()}<span class="updated">Updated ${fmtTime(m.generatedAt)}</span>${runHTML()}<span class="dots">${dots}</span>`;
 }
 
 /* ---------- live refresh status ----------
@@ -2475,6 +2510,8 @@ function rupeezySignInHTML(): string {
 function connectRupeezy() {
   if (!store<string>(POS_PASS_KEY)) return toast('Turn on private sync first: the session is saved with your passphrase.');
   if (!store<string>(GH_TOKEN_KEY)) return toast('Connect GitHub first (Watchlist tab, below the list).');
+  // The sign-in is saved through the GitHub token: replace an expired one first, or the sign-in is lost.
+  if (tokenBad) return toast('Replace the GitHub token first (top of the page): the Rupeezy sign-in is saved with it.');
   let app = store<string>(RZ_APP_KEY);
   if (!app) {
     app = prompt('Rupeezy application ID (vortex.rupeezy.in → your application). Saved on this device; it is not secret.')?.trim() || null;
@@ -2503,7 +2540,8 @@ async function finishRupeezyLogin(auth: string) {
         committer: { name: 'mtf-bot', email: 'mtf-bot@users.noreply.github.com' },
       }),
     });
-    if (!put.ok) throw new Error(`save ${put.status}`);
+    markToken(put.status);
+    if (!put.ok) throw new Error(put.status === 401 ? 'your GitHub token has expired: make a new one (top of the page), then sign in again' : `save ${put.status}`);
     const run = await fetch(`https://api.github.com/repos/${GH_REPO}/actions/workflows/brokers.yml/dispatches`, {
       method: 'POST', headers: { ...ghHeaders(), 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: GH_REF }),
     });
@@ -2632,6 +2670,7 @@ async function pushPositions(retry = true): Promise<void> {
       await pullPositions();
       return;
     }
+    markToken(r.status);
     if (!r.ok) throw new Error(String(r.status));
     psync.sha = (await r.json()).content?.sha ?? null;
     setPsync('synced');
@@ -3754,6 +3793,7 @@ async function triggerViaGitHub(token: string): Promise<TriggerResult> {
   const base = `https://api.github.com/repos/${GH_REPO}/actions/workflows/${QUICK_WORKFLOW}`;
   const headers = { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`, 'X-GitHub-Api-Version': '2022-11-28' };
   const runs = await fetch(`${base}/runs?per_page=1`, { headers, cache: 'no-store' });
+  markToken(runs.status);
   if (runs.status === 401 || runs.status === 403 || runs.status === 404) return { status: 401, body: {} };
   if (!runs.ok) return { status: 502, body: { error: `GitHub: ${runs.status}` } };
   const last = (await runs.json()).workflow_runs?.[0];
@@ -3803,8 +3843,13 @@ async function refresh() {
     const { status, body } = github ? await triggerViaGitHub(pass) : await triggerViaApi(pass);
     const r = { status, ok: status >= 200 && status < 300 };
     if (r.status === 401) {
+      // GitHub: keep the token so the banner at the top can offer a replacement; a passcode is asked again.
+      if (github) {
+        markToken(401);
+        throw new Error('Your GitHub token has expired or was revoked. Make a new one (top of the page)');
+      }
       store(key, '');
-      throw new Error(github ? 'GitHub rejected that token' : 'Wrong passcode');
+      throw new Error('Wrong passcode');
     }
     if (!r.ok && r.status !== 429) throw new Error(body.error || `Refresh failed (${r.status})`);
     store(key, pass);
@@ -4260,6 +4305,7 @@ async function boot() {
   pullPins();
   pullPositions();
   loadBrokerSnapshot();
+  checkToken();
   const rzAuth = new URLSearchParams(location.search).get('auth');
   if (rzAuth) finishRupeezyLogin(rzAuth);
   // The morning "sign in to Rupeezy" notification opens the site with #rupeezy-login: go straight to Rupeezy.

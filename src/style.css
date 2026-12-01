@@ -5851,3 +5851,32 @@ span.run-failed a {
   font-size: 12.5px;
   line-height: 1.5;
 }
+
+/* GitHub token rejected: what stopped working and how to replace it */
+.tok-bad {
+  display: grid;
+  gap: 10px;
+  flex-basis: 100%;
+  margin-bottom: 6px;
+  padding: 12px 14px;
+  border: 1px solid rgba(228, 135, 139, 0.4);
+  border-radius: 14px;
+  background: rgba(228, 135, 139, 0.08);
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.tok-bad b {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tok-act {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

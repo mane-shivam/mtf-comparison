@@ -109,7 +109,7 @@ function snapshot({ kotak = [], rupeezy = [], kotakTrades = null, at = new Date(
 /* ---------- fake GitHub ---------- */
 
 class FakeGitHub {
-  constructor() { this.files = {}; this.sha = 0; this.runs = { 'brokers.yml': [], 'refresh.yml': [] }; this.dispatches = []; this.onQuickSync = null; this.syncMs = 2500; this.jobs = {}; this.annotations = {}; }
+  constructor() { this.files = {}; this.sha = 0; this.runs = { 'brokers.yml': [], 'refresh.yml': [] }; this.dispatches = []; this.onQuickSync = null; this.syncMs = 2500; this.jobs = {}; this.annotations = {}; this.badTokens = new Set(); }
   put(p, text) { this.files[p] = { text, sha: `s${++this.sha}` }; }
   async attach(ctx) {
     const H = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'GET,PUT,POST,DELETE' };
@@ -122,6 +122,9 @@ class FakeGitHub {
     await ctx.route('https://api.github.com/**', async (r) => {
       const q = r.request(); const u = new URL(q.url()); const m = q.method();
       if (m === 'OPTIONS') return r.fulfill({ status: 204, headers: H });
+      // An expired or revoked token: GitHub answers 401 to everything sent with it.
+      if (this.badTokens.has((q.headers().authorization || '').replace('Bearer ', ''))) return json(r, 401, { message: 'Bad credentials' });
+      if (/^\/repos\/[^/]+\/[^/]+$/.test(u.pathname)) return json(r, 200, { full_name: 'x/y' });
       const contents = u.pathname.match(/\/contents\/(.+)$/);
       if (contents) {
         const p = decodeURIComponent(contents[1]);
@@ -734,6 +737,33 @@ async function run() {
     await p.click('.dt [data-period="all"]');
     await p.waitForTimeout(200);
     assert.match(await text(p, '.kvc'), /Realised P&L, all time \+₹700 booked here, \+₹5,000 earlier edit, \d+ \w+ to \d+ \w+ \+₹5,700$/);
+    await p.context().close();
+  });
+
+  await scenario('an expired GitHub token is called out at the top, with a new-token link; pasting one fixes it', async () => {
+    const gh = new FakeGitHub();
+    const snap = snapshot({ kotak: [['CDSL', 300, 1302]], rupeezy: [['ENTERO', 100, 2000]] });
+    snap.brokers.rupeezy = { ...snap.brokers.rupeezy, ok: false, error: 'Rupeezy session expired. Tap Connect Rupeezy on the site' };
+    gh.put('data/broker.enc.json', await encrypt(snap));
+    gh.badTokens.add('tok');
+    const p = await page({ gh, storage: { 'mtf.positions': MANUAL, 'mtf.rupeezyApp': 'APP1' } });
+    await p.goto(url);
+    await p.waitForSelector('.tok-bad');
+    assert.match(await text(p, '.tok-bad'), /^Your GitHub token has expired or was revoked.*Refresh, the Rupeezy sign-in and syncing your positions can’t save.*Make a new token Paste token$/);
+    const href = await p.getAttribute('.tok-bad a', 'href');
+    assert.match(href, /^https:\/\/github\.com\/settings\/personal-access-tokens\/new\?.*contents=write.*actions=write/);
+    // Signing in to Rupeezy with a dead token would lose the sign-in: blocked with a reason.
+    await settle(p, 2500);
+    await p.click('.rz-signin [data-connect-rupeezy]');
+    await p.waitForTimeout(300);
+    assert.ok(!/flow\.rupeezy/.test(p.url()), 'stays on the site');
+    assert.match(await text(p, '#toast'), /Replace the GitHub token first/);
+    // A new token pasted: the banner goes.
+    p.nextPrompt = 'tok2';
+    await p.click('.tok-bad [data-connect]');
+    await p.waitForTimeout(1500);
+    assert.equal(await p.$('.tok-bad'), null);
+    assert.equal(await p.evaluate(() => JSON.parse(localStorage.getItem('mtf.ghToken'))), 'tok2');
     await p.context().close();
   });
 
