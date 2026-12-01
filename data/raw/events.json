@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T13:31:47Z",
+"fetchedAt": "2026-12-01T14:31:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T13:31:41Z",
+"fetchedAt": "2026-12-01T14:31:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T13:31:43Z",
+"fetchedAt": "2026-12-01T14:31:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T13:31:47Z",
-"count": 145,
+"fetchedAt": "2026-12-01T14:31:40Z",
+"count": 155,
 "error": null
 }
 },
@@ -2349,6 +2349,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BEML_30112026160111_Intimation_letter_of_fine.pdf"
 },
 {
+"symbol": "BLISSGVS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Bliss GVS Pharma Limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals for Eudra Good Manufacturing Practice (EU GMP) compliance for Company s Manufacturing Facil",
+"link": "https://nsearchives.nseindia.in/corporate/BLISSGVS_01122026191558_Intimation_Apporval_of_EUGMP_sd.pdf"
+},
+{
 "symbol": "BPCL",
 "date": "2026-11-28",
 "kind": "news",
@@ -2577,6 +2586,23 @@
 "link": "https://nsearchives.nseindia.in/corporate/GLOBAL_01122026111928_clsoure.pdf"
 },
 {
+"symbol": "GMDCLTD",
+"date": "2026-12-01",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Gujarat Mineral Development Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On b",
+"link": "-"
+},
+{
+"symbol": "GODREJAGRO",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Godrej Agrovet Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GODREJAGRO_ROID_105469_KMP_Doc.zip"
+},
+{
 "symbol": "GRWRHITECH",
 "date": "2026-12-01",
 "kind": "news",
@@ -2627,6 +2653,15 @@
 "title": "Fund raising",
 "detail": "HILTON METAL FORGING LIMITED has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2596_20261201_182521127_WEB.html"
+},
+{
+"symbol": "HINDCOMPOS",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Hindustan Composites Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_01122026195321_HCLReg30GSTSearchUpdate01122026.pdf"
 },
 {
 "symbol": "HINDWAREAP",
@@ -2756,6 +2791,24 @@
 "title": "Regulatory/tax order",
 "detail": "JSW Dulux Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_28112026162310_JSWDuluxRegulation30Disclosure_28Nov2026.pdf"
+},
+{
+"symbol": "JSWINFRA",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "JSW Infrastructure Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JSWINFRA_01122026192030_Intimation_SE.pdf"
+},
+{
+"symbol": "JUBLCPL",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Jubilant Agri and Consumer Products Limited has informed the Exchange about Drop of GST Demand.",
+"link": "https://nsearchives.nseindia.in/corporate/JACPL_01122026190611_JACPL_GST_Demand_Dropped_01122026.pdf"
 },
 {
 "symbol": "KAPSTON",
@@ -3224,6 +3277,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SATIN_30112026183748_SCNL_Intimation.pdf"
 },
 {
+"symbol": "SBFC",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Sbfc Finance Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SBFC_01122026190726_Credit_Rating_30NOV2026.pdf"
+},
+{
 "symbol": "SCHNEIDER",
 "date": "2026-12-01",
 "kind": "news",
@@ -3343,6 +3405,14 @@
 "link": "-"
 },
 {
+"symbol": "TARIL",
+"date": "2026-12-01",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
+"link": "-"
+},
+{
 "symbol": "TATACHEM",
 "date": "2026-12-01",
 "kind": "news",
@@ -3419,6 +3489,24 @@
 "title": "Fund raising",
 "detail": "United Polyfab Gujarat Limited has informed the Exchange about Board Meeting to be held on 30-Nov-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13877_20261126_183524810_WEB.html"
+},
+{
+"symbol": "UTKARSHBNK",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Utkarsh Small Finance Bank Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/UTKARSHBANK_01122026190923_Intimationofcreditrating01122026.pdf"
+},
+{
+"symbol": "VBL",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding Settlement Order passed by SEBI",
+"link": "https://nsearchives.nseindia.in/corporate/VBL_01122026194059_Disclosure_SettlementOrder.pdf"
 },
 {
 "symbol": "VESUVIUS",
