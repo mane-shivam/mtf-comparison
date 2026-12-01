@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-01T07:31:43Z",
+"fetchedAt": "2026-12-01T08:31:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-01T07:31:37Z",
+"fetchedAt": "2026-12-01T08:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-01T07:31:38Z",
+"fetchedAt": "2026-12-01T08:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-01T07:31:43Z",
-"count": 114,
+"fetchedAt": "2026-12-01T08:31:42Z",
+"count": 116,
 "error": null
 }
 },
@@ -2428,6 +2428,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DRREDDY_28112026171206_SEIntimation_FAC_Order_CTO-_Signed.pdf"
 },
 {
+"symbol": "EMKAY",
+"date": "2026-12-01",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Emkay Global Financial Services Limited has informed the Exchange about receipt of trading approval letters for listing of equity shares from stock exchanges",
+"link": "https://nsearchives.nseindia.in/corporate/jpshah_01122026132939_EMKAYINTIMATION.pdf"
+},
+{
 "symbol": "ESTER",
 "date": "2026-11-30",
 "kind": "news",
@@ -2760,6 +2769,15 @@
 "title": "Regulatory/tax order",
 "detail": "Nephrocare Health Services Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/NEPHROCARE_30112026230637_20261130UzbTaxUpdateDisclosuresigned.pdf"
+},
+{
+"symbol": "NETWORK18",
+"date": "2026-12-01",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly-owned subsidiary of the Company) with the Company (",
+"link": "https://nsearchives.nseindia.in/corporate/Shambhu_01122026130810_NW18_Scheme.pdf"
 },
 {
 "symbol": "NH",
