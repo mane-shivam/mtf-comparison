@@ -38,7 +38,33 @@ CALL_WARN = 3.0  # % above the top-up price that counts as close (same as the si
 SUMMARY_HOUR = 8
 LABEL = {"kotak": "Kotak Neo", "rupeezy": "Rupeezy"}
 SHORT = {"kotak": "Kotak", "rupeezy": "Rupeezy"}
-DEFAULT_INTEREST = {"kotak": 9.69, "rupeezy": 10.99}  # % a year; the site's defaults
+# MTF interest, % a year: RATE_BASE before the first change, then each change from its date (same as the
+# site). Kotak: 9.69% to 30 Nov 2026, 9.99% from 1 Dec 2026.
+RATE_BASE = {"kotak": 9.69, "rupeezy": 10.99}
+RATE_HISTORY = {"kotak": [("2026-12-01", 9.99)], "rupeezy": []}
+
+
+def rate_on(broker: str, day: date) -> float:
+    r = RATE_BASE.get(broker, 10.0)
+    for start, v in RATE_HISTORY.get(broker, []):
+        if day.isoformat() >= start:
+            r = v
+    return r
+
+
+def custom_rate(broker: str, rates: dict) -> float | None:
+    """A rate set in the site's calculator (the old default saved by an earlier version isn't one)."""
+    v = (rates.get(broker) or {}).get("interest")
+    return None if v is None or float(v) == RATE_BASE.get(broker) else float(v)
+
+
+def accrued_rate_days(broker: str, rates: dict, bought: date, today: date) -> float:
+    """Sum of each charged day's rate, from the day after buying to today: interest = funded x this / 36500."""
+    c = custom_rate(broker, rates)
+    days = max(0, (today - bought).days)
+    if c is not None:
+        return c * days
+    return sum(rate_on(broker, bought + timedelta(days=k)) for k in range(1, days + 1))
 
 
 def decrypt(passphrase: str, f: dict) -> dict:
@@ -63,9 +89,9 @@ def metrics(pos: dict, px: dict | None, rates: dict, today: date) -> dict:
     lev = max(1.0, float(pos["lev"]))
     buy = pos["qty"] * pos["price"]
     funded = buy - buy / lev
-    rate = float((rates.get(pos["broker"]) or {}).get("interest", DEFAULT_INTEREST.get(pos["broker"], 10)))
-    days = max(0, (today - date.fromisoformat(pos["date"])).days)
-    interest = funded * rate * days / 36500
+    bought = date.fromisoformat(pos["date"])
+    rate = custom_rate(pos["broker"], rates) or rate_on(pos["broker"], today)  # today's rate, for per day
+    interest = funded * accrued_rate_days(pos["broker"], rates, bought, today) / 36500
     # Cash actually put in: a lot bought with spare margin (e.g. unrealised gains) has less than its margin.
     cash = min(buy / lev, max(0.0, float(pos["cash"]))) if pos.get("cash") is not None else buy / lev
     m = {"buy": buy, "own": cash, "debt": buy - cash, "funded": funded, "interest": interest, "perDay": funded * rate / 36500,

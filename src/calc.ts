@@ -1,6 +1,6 @@
 // MTF trade cost calculator. All rates are percentages unless named *Flat / *Min (rupees).
 // Sources (checked Nov 2026):
-//   Kotak Neo Trade Free Pro: kotakneo.com/pricing/trade-free-pro (MTF 9.69% p.a., delivery brokerage 0.10%,
+//   Kotak Neo Trade Free Pro: kotakneo.com/pricing/trade-free-pro (MTF 9.99% p.a. from 1 Dec 2026, was 9.69%; delivery brokerage 0.10%,
 //     DP sell 0.04% min ₹20, pledge/unpledge for margin incl. MTF ₹20 per ISIN, NSE txn 0.0030699%).
 //   Rupeezy: rupeezy.in/pricing and support articles (pledge ₹25 on MTF buy, ₹25 on unpledge at sale,
 //     DP ₹25 per scrip on sale). Interest 10.99% p.a. with ₹20 flat brokerage is the owner's custom plan.

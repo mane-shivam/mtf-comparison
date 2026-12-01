@@ -1315,11 +1315,13 @@ function posMetrics(pos: Position): PosMetrics {
   const marginFrom = cur === undefined ? 'entry' : isFunded(cur) ? 'live' : 'dropped';
   const marginPct = marginFrom === 'live' ? (cur!.ownPct ?? 100 / cur!.lev) : marginFrom === 'dropped' ? 100 : 100 / lev;
   const days = Math.max(0, Math.floor((Date.parse(localISO()) - Date.parse(pos.date)) / 86_400_000));
-  const interest = (funded * r.interest * days) / 36500;
+  // Interest so far at each day's rate (a rate change counts from its date); per day at today's rate.
+  const ra = { ...r, interest: avgRate(pos.broker, pos.date, localISO()) };
+  const interest = (funded * ra.interest * days) / 36500;
   const perDay = (funded * r.interest) / 36500;
   const ltp = state.market?.prices[pos.sym]?.p ?? null;
   // Charges are known even without a price (sale assumed at the buy price until one arrives).
-  const costs = shareBuyFees(computeCosts(r, marginAtBuy, lev, days, ltp == null ? 0 : (ltp / pos.price - 1) * 100), r, pos.qty / (pos.orig ?? pos.qty));
+  const costs = shareBuyFees(computeCosts(ra, marginAtBuy, lev, days, ltp == null ? 0 : (ltp / pos.price - 1) * 100), r, pos.qty / (pos.orig ?? pos.qty));
   if (ltp == null) {
     return { marginAtBuy, debt, buyValue, invested, own, funded, days, interest, ltp, value: null, net: null, roi: null, callPrice: null, callDist: null, marginPct, marginFrom, spare: null, breakEven: null, costs, gross: null, day: null, dayBase: null, perDay };
   }
@@ -2713,7 +2715,8 @@ function saleResult(pos: Position, qty: number, price: number, date: string): Cl
   const lev = Math.max(1, pos.lev);
   const own = (lotCash(pos) * qty) / pos.qty; // the cash share of the part sold
   const days = Math.max(0, Math.floor((Date.parse(date) - Date.parse(pos.date)) / 86_400_000));
-  const c = shareBuyFees(computeCosts(r, own, lev, days, (price / pos.price - 1) * 100), r, qty / (pos.orig ?? pos.qty));
+  const ra = { ...r, interest: avgRate(pos.broker, pos.date, date) };
+  const c = shareBuyFees(computeCosts(ra, own, lev, days, (price / pos.price - 1) * 100), r, qty / (pos.orig ?? pos.qty));
   return {
     id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`,
     sym: pos.sym, broker: pos.broker, qty, buy: pos.price, sell: price, buyDate: pos.date, sellDate: date, lev,
@@ -3049,7 +3052,7 @@ async function importPositions(file: File) {
 // Defaults: Kotak Neo Trade Free Pro as published; Rupeezy on the owner's custom 10.99% + ₹20 plan.
 // Every rate can be edited in the sheet and is remembered on the device.
 const DEFAULT_RATES: Record<BrokerKey, BrokerRates> = {
-  kotak: { interest: 9.69, brokPct: 0.1, brokFlat: 0, dpPct: 0.04, dpMin: 20, pledge: 20, unpledge: 20 },
+  kotak: { interest: 9.99, brokPct: 0.1, brokFlat: 0, dpPct: 0.04, dpMin: 20, pledge: 20, unpledge: 20 },
   rupeezy: { interest: 10.99, brokPct: 0, brokFlat: 20, dpPct: 0, dpMin: 25, pledge: 25, unpledge: 25 },
 };
 const CALC_KEY = 'mtf.calc';
@@ -3068,11 +3071,38 @@ function calcInputs(): { funds: number; days: number; move: number } {
   return { funds: 100000, days: 30, move: 0, ...(store<{ funds: number; days: number; move: number }>(CALC_KEY) ?? {}) };
 }
 
+/* MTF interest rate changes: [from date, % a year], oldest first; before the first, RATE_BASE. Interest is
+   charged per night from the day after buying, each day at the rate in force that day, so a change applies
+   from its date and not to the days before. Kotak: 9.69% to 30 Nov 2026, 9.99% from 1 Dec 2026. */
+const RATE_BASE: Record<BrokerKey, number> = { kotak: 9.69, rupeezy: 10.99 };
+const RATE_HISTORY: Record<BrokerKey, [string, number][]> = { kotak: [['2026-12-01', 9.99]], rupeezy: [] };
+const rateOn = (b: BrokerKey, day: string) => RATE_HISTORY[b].reduce((r, [from, v]) => (day >= from ? v : r), RATE_BASE[b]);
+// A rate you set in the calculator; the old default saved by an earlier version doesn't count as one.
+function customRate(b: BrokerKey): number | null {
+  const v = (store<Partial<Record<BrokerKey, Partial<BrokerRates>>>>(RATES_KEY) ?? {})[b]?.interest;
+  return v == null || v === RATE_BASE[b] ? null : v;
+}
+// Average % a year over the nights from `from` (buy day) to `to`: what the day-by-day rates add up to.
+function avgRate(b: BrokerKey, from: string, to: string): number {
+  const custom = customRate(b);
+  if (custom != null) return custom;
+  const day = 86_400_000;
+  const first = Date.parse(from) + day; // first charged day
+  const stop = Date.parse(to) + day; // the day after the last charged day
+  if (!(stop > first)) return rateOn(b, to);
+  // Rate periods: [start, end) in ms, each with its rate. Days charged in each = its overlap with [first, stop).
+  const marks = RATE_HISTORY[b].map(([f, v]) => [Date.parse(f), v] as const);
+  const periods = [[-Infinity, RATE_BASE[b]] as const, ...marks].map(([t, v], i, all) => [t, i + 1 < all.length ? all[i + 1][0] : Infinity, v] as const);
+  const sum = periods.reduce((acc, [a, z, v]) => acc + Math.max(0, Math.min(stop, z) - Math.max(first, a)) / day * v, 0);
+  return sum / ((stop - first) / day);
+}
+
 function brokerRates(): Record<BrokerKey, BrokerRates> {
   const saved = store<Partial<Record<BrokerKey, Partial<BrokerRates>>>>(RATES_KEY) ?? {};
+  const cur = (b: BrokerKey) => ({ interest: customRate(b) ?? rateOn(b, localISO()) });
   return {
-    kotak: { ...DEFAULT_RATES.kotak, ...saved.kotak },
-    rupeezy: { ...DEFAULT_RATES.rupeezy, ...saved.rupeezy },
+    kotak: { ...DEFAULT_RATES.kotak, ...saved.kotak, ...cur('kotak') },
+    rupeezy: { ...DEFAULT_RATES.rupeezy, ...saved.rupeezy, ...cur('rupeezy') },
   };
 }
 

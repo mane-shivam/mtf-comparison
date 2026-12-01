@@ -31,6 +31,14 @@ const START = Date.now();
 const clock = () => NOW + (Date.now() - START); // the suite's time: pages and the fake GitHub share it
 const TODAY = new Date(NOW).toISOString().slice(0, 10);
 const daysAgo = (n) => new Date(NOW - n * 864e5).toISOString().slice(0, 10);
+// MTF rates as the site has them: Kotak 9.69% to 30 Nov 2026, 9.99% from 1 Dec; Rupeezy 10.99%.
+const rateOn = (b, day) => (b === 'kotak' ? (day >= '2026-12-01' ? 9.99 : 9.69) : 10.99);
+// Sum of each charged day's rate, from the day after buying to today: interest = funded x this / 36500.
+const rateDays = (b, buyDate) => {
+  let t = 0;
+  for (let d = Date.parse(buyDate) + 864e5; d <= Date.parse(TODAY); d += 864e5) t += rateOn(b, new Date(d).toISOString().slice(0, 10));
+  return t;
+};
 
 /* ---------- build and serve ---------- */
 
@@ -306,7 +314,7 @@ async function run() {
     // NUVAMA was bought with spare (no cash), so the spare falls by exactly its margin on 95,000.
     const spare = Number(acct.match(/₹([\d,]+) spare/)[1].replace(/,/g, ''));
     const nuvMargin = 50 * 1900 / lev('NUVAMA', 'kotak');
-    const interest = (390000 - 97500) * 9.69 * 20 / 36500; // on the broker's loan at purchase
+    const interest = (390000 - 97500) * rateDays('kotak', MANUAL[0].date) / 36500; // on the broker's loan at purchase
     const before = 97500 + 60000 - interest - 450000 / lev('CDSL', 'kotak');
     assert.ok(Math.abs(spare - (before - nuvMargin)) < 50, `spare ₹${spare}, expected ${Math.round(before - nuvMargin)} (${Math.round(before)} before, minus ${Math.round(nuvMargin)})`);
     // Rupeezy's own figure is the spare, whatever the lots imply.
@@ -535,19 +543,18 @@ async function run() {
     await settle(p, 4000);
     const list = await positions(p);
     // Interest = broker's money (value at purchase - initial margin) x rate / 365, per calendar day since buying.
-    const rate = { kotak: 9.69, rupeezy: 10.99 };
     const funded = (x) => x.qty * x.price - (x.qty * x.price) / x.lev;
-    const perDay = list.reduce((t, x) => t + (funded(x) * rate[x.broker]) / 36500, 0);
+    const perDay = list.reduce((t, x) => t + (funded(x) * rateOn(x.broker, TODAY)) / 36500, 0); // today's rate
     const hero = await text(p, '.hero');
     assert.match(hero, /^Net P&L if you sold everything now [+−]₹[\d,]+/);
     const shown = Number(hero.match(/Interest per day ₹([\d,.]+)/)[1].replace(/,/g, ''));
     assert.ok(Math.abs(shown - perDay) < 1, `per day ₹${shown} vs ₹${perDay.toFixed(2)}`);
     const cdsl = await text(p, '.dt-row[data-open-pos="CDSL"]');
-    const cdslSoFar = Math.round((funded(MANUAL[0]) * 9.69 * 20) / 36500);
-    assert.match(cdsl, /CDSL 20 days, Kotak 9.69%/);
+    const cdslSoFar = Math.round((funded(MANUAL[0]) * rateDays('kotak', MANUAL[0].date)) / 36500); // each day at its rate
+    assert.ok(cdsl.startsWith(`CDSL 20 days, Kotak ${rateOn('kotak', TODAY)}%`), cdsl);
     assert.ok(cdsl.endsWith(`₹${cdslSoFar.toLocaleString('en-IN')}`), `CDSL so far ₹${cdslSoFar}: "${cdsl}"`);
     assert.match(await text(p, '.dt-row[data-open-pos="NUVAMA"]'), /Starts tomorrow/);
-    assert.match(await text(p, '.dt'), /Interest by broker Kotak Neo 9.69% a year/);
+    assert.ok((await text(p, '.dt')).includes(`Interest by broker Kotak Neo ${rateOn('kotak', TODAY)}% a year`));
     // Charges and realised come first, as one compact card.
     const dt = await text(p, '.dt');
     assert.ok(dt.indexOf('Charges paid when buying') < dt.indexOf('Interest by broker'), 'charges before interest');
@@ -580,7 +587,7 @@ async function run() {
     assert.match(k, /Profit booked \+₹10,000/);
     assert.match(k, /Interest debited ₹200/);
     // Total gain = free cash + margin in positions + unrealised on open Kotak lots - interest accrued - money added.
-    const accrued = (390000 - 97500) * 9.69 * 20 / 36500;
+    const accrued = (390000 - 97500) * rateDays('kotak', MANUAL[0].date) / 36500;
     const gain = Math.round(10276.4 + 94500 + 60000 - accrued - 95000);
     assert.ok(k.includes(`Total gain since 1 Nov +₹${gain.toLocaleString('en-IN')}`), `gain ₹${gain}: "${k}"`);
     // Rupeezy statement starts mid-history: no lifetime gain, interest isn't in this ledger.

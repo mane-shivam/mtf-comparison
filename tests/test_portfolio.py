@@ -165,3 +165,14 @@ def test_broker_alert_counts_only_where_held():
     assert portfolio.is_mine(a("Kotak Neo leverage cut 4.1× → 4.0×: you need more margin"), held)
     assert portfolio.is_mine(a("At a 52-week high (₹9,649.00)"), held)
     assert not portfolio.is_mine({"symbol": "ENTERO", "text": "Down 5%"}, held)
+
+
+def test_kotak_rate_change_applies_from_its_date():
+    # Bought 21 Nov, today 6 Dec: nights charged 22 Nov-6 Dec = 9 days at 9.69% + 6 days at 9.99%.
+    pos = {**POS, "date": "2026-11-21"}
+    m = portfolio.metrics(pos, {"p": 400, "prev": 400, "date": "2026-12-06"}, {}, date(2026, 12, 6))
+    assert round(m["interest"], 4) == round(30000 * (9 * 9.69 + 6 * 9.99) / 36500, 4)
+    assert round(m["perDay"], 4) == round(30000 * 9.99 / 36500, 4)
+    # A rate set in the calculator wins; the old 9.69 default saved by an earlier version doesn't count.
+    assert round(portfolio.metrics(pos, None, {"kotak": {"interest": 9.5}}, date(2026, 12, 6))["interest"], 4) == round(30000 * 15 * 9.5 / 36500, 4)
+    assert portfolio.metrics(pos, None, {"kotak": {"interest": 9.69}}, date(2026, 12, 6))["interest"] == m["interest"]
