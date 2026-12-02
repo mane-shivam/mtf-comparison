@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T14:31:50Z",
+"fetchedAt": "2026-12-02T15:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T14:31:44Z",
+"fetchedAt": "2026-12-02T15:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T14:31:45Z",
+"fetchedAt": "2026-12-02T15:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T14:31:50Z",
-"count": 172,
+"fetchedAt": "2026-12-02T15:31:46Z",
+"count": 173,
 "error": null
 }
 },
@@ -2965,6 +2965,14 @@
 "title": "Merger",
 "detail": "Krishna Institute of Medical Sciences Limited has informed the Exchange about Amalgamation/Merger",
 "link": "https://nsearchives.nseindia.in/corporate/KIMS_01122026204420_Disclosure_on_Associate_Merger_with_Subsidiary__1_.pdf"
+},
+{
+"symbol": "KPIGREEN",
+"date": "2026-12-05",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "To consider Fund Raising and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/KPIGLOBAL_02122026204920_KPI_Intimation_of_Board_meeting_05122026.pdf"
 },
 {
 "symbol": "LATTEYS",
