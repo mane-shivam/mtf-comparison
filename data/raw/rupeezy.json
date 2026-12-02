@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-02T01:31:45Z",
+"fetchedAt": "2026-12-02T02:31:39Z",
 "count": 2257,
 "rows": [
 {
@@ -8014,15 +8014,6 @@
 "ownPct": 31.15
 },
 {
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.21,
-"ownPct": 31.15
-},
-{
 "symbol": "GLASSWALL",
 "name": "GLASS WALL SYSTEM (I) LTD",
 "isin": "INE644Q01039",
@@ -8089,6 +8080,15 @@
 "symbol": "CREST",
 "name": "CREST VENTURES LIMITED",
 "isin": "INE559D01011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.21,
+"ownPct": 31.15
+},
+{
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.21,
@@ -17176,15 +17176,6 @@
 "ownPct": 38.61
 },
 {
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.58,
-"ownPct": 38.76
-},
-{
 "symbol": "ASHAPURMIN",
 "name": "ASHAPURA MINECHEM LTD",
 "isin": "INE348A01023",
@@ -17314,6 +17305,15 @@
 "symbol": "HALEOSLABS",
 "name": "HALEOS LABS LIMITED",
 "isin": "INE320X01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.58,
+"ownPct": 38.76
+},
+{
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.58,
