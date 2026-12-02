@@ -155,10 +155,6 @@
 "exact": true,
 "since": "2026-09-10"
 },
-"APEXECO|ASM|short|I": {
-"exact": true,
-"since": "2026-11-23"
-},
 "APLAPOLLO|ASM|short|I": {
 "exact": true,
 "since": "2026-11-26"
@@ -343,9 +339,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"CADSYS|ASM|short|I": {
+"CADSYS|ASM|short|II": {
 "exact": true,
-"since": "2026-11-23"
+"since": "2026-12-02"
 },
 "CALSOFT|ESM|None|I": {
 "exact": false,
@@ -535,6 +531,10 @@
 "exact": true,
 "since": "2026-09-16"
 },
+"ETML|ASM|short|I": {
+"exact": true,
+"since": "2026-12-02"
+},
 "EUROTEXIND|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
@@ -635,6 +635,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"GOYALALUM|ASM|short|I": {
+"exact": true,
+"since": "2026-12-02"
+},
 "GRADIENTE|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -678,6 +682,10 @@
 "HALDER|ASM|short|I": {
 "exact": true,
 "since": "2026-11-18"
+},
+"HARDWYN|ESM|None|I": {
+"exact": true,
+"since": "2026-12-02"
 },
 "HCL-INSYS|GSM|None|0": {
 "exact": true,
@@ -1115,9 +1123,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"PASHUPATI|ASM|long|I": {
+"PASHUPATI|ASM|long|II": {
 "exact": true,
-"since": "2026-10-29"
+"since": "2026-12-02"
 },
 "PATILAUTOM|ESM|None|I": {
 "exact": false,
@@ -1194,10 +1202,6 @@
 "PVP|ASM|long|I": {
 "exact": true,
 "since": "2026-08-28"
-},
-"QLINE|ASM|short|I": {
-"exact": true,
-"since": "2026-11-23"
 },
 "QMSMEDI|ESM|None|I": {
 "exact": false,
@@ -1387,6 +1391,10 @@
 "exact": false,
 "since": "2026-11-04"
 },
+"SHUKRAMED|ASM|long|I": {
+"exact": true,
+"since": "2026-12-02"
+},
 "SHYAMTEL|GSM|None|0": {
 "exact": true,
 "since": "2022-09-13"
@@ -1406,6 +1414,10 @@
 "SIMCA|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"SKP|ASM|long|I": {
+"exact": true,
+"since": "2026-12-02"
 },
 "SKYGOLD|ASM|long|I": {
 "exact": true,
@@ -1427,6 +1439,10 @@
 "exact": true,
 "since": "2026-11-18"
 },
+"SONAL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-02"
+},
 "SOTAC|ESM|None|I": {
 "exact": true,
 "since": "2026-11-24"
@@ -1438,6 +1454,10 @@
 "SPECTRUM|ASM|long|I": {
 "exact": true,
 "since": "2026-11-10"
+},
+"SPORTKING|ASM|long|I": {
+"exact": true,
+"since": "2026-12-02"
 },
 "SPRL|ESM|None|I": {
 "exact": false,
@@ -1534,6 +1554,10 @@
 "TECILCHEM|GSM|None|0": {
 "exact": true,
 "since": "2025-07-14"
+},
+"TERAI|ESM|None|I": {
+"exact": true,
+"since": "2026-12-02"
 },
 "TERASOFT|ESM|None|I": {
 "exact": true,
@@ -1674,6 +1698,10 @@
 "VEEKAYEM|ESM|None|I": {
 "exact": true,
 "since": "2026-11-26"
+},
+"VELJAN|ASM|long|I": {
+"exact": true,
+"since": "2026-12-02"
 },
 "VENUSREM|ASM|long|II": {
 "exact": true,
