@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-02T16:31:40Z",
+"fetchedAt": "2026-12-02T23:02:24Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 452,
-"fetchedAt": "2026-12-02T16:31:40Z",
+"count": 457,
+"fetchedAt": "2026-12-02T23:02:24Z",
 "error": null
 }
 },
@@ -1310,14 +1310,14 @@
 "since": "2026-11-20"
 },
 {
-"symbol": "CADSYS",
+"symbol": "DHAMPURSUG",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
-"stage": "II",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"exact": true,
-"since": "2026-12-02"
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "DHARARAIL",
@@ -1400,14 +1400,24 @@
 "since": "2026-11-18"
 },
 {
-"symbol": "HINDADH",
+"symbol": "HALEOSLABS",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-11-24"
+"since": "2026-12-03",
+"exact": true
+},
+{
+"symbol": "HEGAM",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "HINDOILEXP",
@@ -1428,6 +1438,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-18"
+},
+{
+"symbol": "INTENTECH",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "KDL",
@@ -1558,6 +1578,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-26"
+},
+{
+"symbol": "SUVIDHAA",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "SYNOPTICS",
@@ -2734,10 +2764,10 @@
 "ex": "NSE",
 "list": "ESM",
 "term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": true,
-"since": "2026-11-23"
+"stage": "II",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage II",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "BALAJIPHOS",
@@ -2808,6 +2838,16 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": false,
 "since": "2026-11-08"
+},
+{
+"symbol": "BIOPOL",
+"ex": "NSE",
+"list": "ESM",
+"term": null,
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "BIRLAPREC",
@@ -2888,6 +2928,16 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": false,
 "since": "2026-11-08"
+},
+{
+"symbol": "CADSYS",
+"ex": "NSE",
+"list": "ESM",
+"term": null,
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-03",
+"exact": true
 },
 {
 "symbol": "CALSOFT",

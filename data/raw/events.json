@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T16:31:47Z",
+"fetchedAt": "2026-12-02T23:02:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T16:31:41Z",
+"fetchedAt": "2026-12-02T23:02:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T16:31:42Z",
+"fetchedAt": "2026-12-02T23:02:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T16:31:47Z",
-"count": 175,
+"fetchedAt": "2026-12-02T23:02:30Z",
+"count": 177,
 "error": null
 }
 },
@@ -2420,6 +2420,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BROOKS_02122026173626_SEI_Intimation_KNAV_Upload.pdf"
 },
 {
+"symbol": "BUTTERFLY",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Butterfly Gandhimathi Appliances Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_ROID_105528_KMP_Doc.zip"
+},
+{
 "symbol": "CAMLINFINE",
 "date": "2026-12-07",
 "kind": "meeting",
@@ -2497,6 +2506,15 @@
 "title": "Regulatory/tax order",
 "detail": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/Crompton123_01122026183156_LODR-GST-Order.pdf"
+},
+{
+"symbol": "CROMPTON",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/CROMPTON_ROID_105525_KMP_Doc.zip"
 },
 {
 "symbol": "DABUR",
@@ -2611,15 +2629,6 @@
 "title": "Director/KMP resigned",
 "detail": "Ester Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/ESTER_ROID_105342_KMP_Doc.zip"
-},
-{
-"symbol": "FCONSUMER",
-"date": "2026-11-29",
-"kind": "news",
-"level": "alert",
-"title": "Insolvency (CIRP)",
-"detail": "Future Consumer Limited has informed the Exchange about meeting of committee of creditors",
-"link": "https://nsearchives.nseindia.in/corporate/FCEL1_29112026124847_Intimation_for_4th_meeting_of_CoC_of_Future_Consumer_Limited.pdf"
 },
 {
 "symbol": "FCONSUMER",
@@ -2846,6 +2855,15 @@
 "title": "Regulatory/tax order",
 "detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/ICICIGI_02122026151254_SE_Intimation_Uttarakhand_FY_2022-23.pdf"
+},
+{
+"symbol": "IDEA",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Vodafone Idea Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_02122026221849_SEIntimationICRA02122026Signed.pdf"
 },
 {
 "symbol": "IDFCFIRSTB",
@@ -3090,8 +3108,8 @@
 "date": "2026-12-07",
 "kind": "meeting",
 "title": "Fund raising",
-"detail": "To consider Fund Raising by issuance of listed, secured/unsecured, non-convertible debentures on private placement basis or any other eligible instruments through private placement basis or such other permissible mode or combination thereof",
-"link": "https://nsearchives.nseindia.in/corporate/MUFIN_02122026185945_Prior_Intimation_Meeting.pdf"
+"detail": "Mufin Green Finance Limited has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22219_20261202_224152726_WEB.html"
 },
 {
 "symbol": "MUTHOOTCAP",
@@ -3290,15 +3308,6 @@
 "title": "Auditor change",
 "detail": "Popular Vehicles and Services Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/9072530155_30112026173424_Intimation_AuditorPMPL_Sd.pdf"
-},
-{
-"symbol": "RACE",
-"date": "2026-11-29",
-"kind": "news",
-"level": "watch",
-"title": "Material issue",
-"detail": "Race Eco Chain Limited has informed regarding Disclosure of material issue on further Investment in Subsidiary Company",
-"link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_29112026142001_Intimation_Subsidiary.pdf"
 },
 {
 "symbol": "RAILTEL",
@@ -3610,6 +3619,15 @@
 "title": "Credit rating update",
 "detail": "Tata Chemicals Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/TATACHEMYS_01122026113720_SE_IntimationCare_Ratings_Limited_NCD__Bank_facilities_signed.pdf"
+},
+{
+"symbol": "TATASTEEL",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Tata Steel Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/TATASTEEL_ROID_105526_KMP_Doc.zip"
 },
 {
 "symbol": "TECHM",

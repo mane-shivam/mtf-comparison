@@ -235,9 +235,9 @@
 "exact": false,
 "since": "2026-11-04"
 },
-"BAFNAPH|ESM|None|I": {
+"BAFNAPH|ESM|None|II": {
 "exact": true,
-"since": "2026-11-23"
+"since": "2026-12-03"
 },
 "BALAJIPHOS|ESM|None|I": {
 "exact": true,
@@ -274,6 +274,10 @@
 "BILVYAPAR|GSM|None|0": {
 "exact": true,
 "since": "2025-09-19"
+},
+"BIOPOL|ESM|None|I": {
+"exact": true,
+"since": "2026-12-03"
 },
 "BIRLACABLE|ASM|long|I": {
 "exact": true,
@@ -339,9 +343,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"CADSYS|ASM|short|II": {
+"CADSYS|ESM|None|I": {
 "exact": true,
-"since": "2026-12-02"
+"since": "2026-12-03"
 },
 "CALSOFT|ESM|None|I": {
 "exact": false,
@@ -466,6 +470,10 @@
 "DEVX|ASM|long|I": {
 "exact": true,
 "since": "2026-10-13"
+},
+"DHAMPURSUG|ASM|short|I": {
+"exact": true,
+"since": "2026-12-03"
 },
 "DHANSA|ESM|None|I": {
 "exact": false,
@@ -683,6 +691,10 @@
 "exact": true,
 "since": "2026-11-18"
 },
+"HALEOSLABS|ASM|short|I": {
+"exact": true,
+"since": "2026-12-03"
+},
 "HARDWYN|ESM|None|I": {
 "exact": true,
 "since": "2026-12-02"
@@ -690,6 +702,10 @@
 "HCL-INSYS|GSM|None|0": {
 "exact": true,
 "since": "2024-04-05"
+},
+"HEGAM|ASM|short|I": {
+"exact": true,
+"since": "2026-12-03"
 },
 "HFCL|ASM|long|IV": {
 "exact": true,
@@ -702,10 +718,6 @@
 "HILINFRA|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
-},
-"HINDADH|ASM|short|I": {
-"exact": true,
-"since": "2026-11-24"
 },
 "HINDCON|ESM|None|I": {
 "exact": false,
@@ -778,6 +790,10 @@
 "INNOVISION|ASM|short|I": {
 "exact": true,
 "since": "2026-11-18"
+},
+"INTENTECH|ASM|short|I": {
+"exact": true,
+"since": "2026-12-03"
 },
 "IPRINGLTD|ASM|long|I": {
 "exact": true,
@@ -1510,6 +1526,10 @@
 "SURANI|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"SUVIDHAA|ASM|short|I": {
+"exact": true,
+"since": "2026-12-03"
 },
 "SVGLOBAL|ASM|long|I": {
 "exact": true,
