@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T10:31:45Z",
+"fetchedAt": "2026-12-02T11:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T10:31:39Z",
+"fetchedAt": "2026-12-02T11:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T10:31:40Z",
+"fetchedAt": "2026-12-02T11:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T10:31:45Z",
-"count": 149,
+"fetchedAt": "2026-12-02T11:31:46Z",
+"count": 155,
 "error": null
 }
 },
@@ -2358,6 +2358,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ITD_01122026160953_Draft_SE_Intimation_S34_DMRC_CC26R.pdf"
 },
 {
+"symbol": "CENTURYPLY",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Century Plyboards (India) Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CENTURYPLY_02122026162235_ESG_Rating.pdf"
+},
+{
 "symbol": "CGPOWER",
 "date": "2026-11-30",
 "kind": "news",
@@ -2532,6 +2541,14 @@
 "title": "Director/KMP resigned",
 "detail": "Fino Payments Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/FINOPB_ROID_105403_KMP_Doc.zip"
+},
+{
+"symbol": "FORTIS",
+"date": "2026-12-07",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "FORTIS HEALTHCARE LIMITED has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2587_20261202_165637048_WEB.html"
 },
 {
 "symbol": "FOSECOIND",
@@ -3066,6 +3083,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2660_20261126_192925557_WEB.html"
 },
 {
+"symbol": "PROZONER",
+"date": "2026-12-05",
+"kind": "meeting",
+"title": "Buyback",
+"detail": "To consider buyback for equity shares",
+"link": "https://nsearchives.nseindia.in/corporate/PROZONINTU_02122026165841_pi.pdf"
+},
+{
 "symbol": "PVSL",
 "date": "2026-11-30",
 "kind": "news",
@@ -3412,6 +3437,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_30112026215615_Signed_SE_intimation_MergerPPLPDSLF.pdf"
 },
 {
+"symbol": "THOMASCOTT",
+"date": "2026-12-05",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Thomas Scott (India) Limited has informed the Exchange about Board Meeting to be held on 05-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5530_20261202_164228622_WEB.html"
+},
+{
 "symbol": "TIINDIA",
 "date": "2026-12-01",
 "kind": "news",
@@ -3419,6 +3452,14 @@
 "title": "Credit rating update",
 "detail": "Tube Investments of India Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/TIINDIA_01122026141236_TIINSEBSEICRA.pdf"
+},
+{
+"symbol": "TIPSFILMS",
+"date": "2026-12-07",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "TIPS FILMS LIMITED has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Voluntary delisting.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20744_20261202_163401199_WEB.html"
 },
 {
 "symbol": "TRIVENIPT",
@@ -3462,6 +3503,15 @@
 "title": "Regulatory/tax order",
 "detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding Settlement Order passed by SEBI",
 "link": "https://nsearchives.nseindia.in/corporate/VBL_01122026194059_Disclosure_SettlementOrder.pdf"
+},
+{
+"symbol": "VEEGALAND",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Veegaland Developers Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/VEEGALAND_02122026164727_Intimation_under_30_of_SEBI_LODR_SD.pdf"
 },
 {
 "symbol": "VESUVIUS",
