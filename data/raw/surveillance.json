@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-02T02:31:43Z",
+"fetchedAt": "2026-12-02T03:31:39Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 452,
-"fetchedAt": "2026-12-02T02:31:43Z",
+"fetchedAt": "2026-12-02T03:31:39Z",
 "error": null
 }
 },
@@ -1764,10 +1764,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
-"exact": true,
-"since": "2026-11-08"
+"stage": "I",
+"desc": "Graded Surveillance Measure - Stage I",
+"since": "2026-12-02",
+"exact": true
 },
 {
 "symbol": "CELEBRITY",
