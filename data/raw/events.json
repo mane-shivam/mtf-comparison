@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T12:31:42Z",
+"fetchedAt": "2026-12-02T13:31:58Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T12:31:36Z",
+"fetchedAt": "2026-12-02T13:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T12:31:37Z",
+"fetchedAt": "2026-12-02T13:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T12:31:42Z",
-"count": 163,
+"fetchedAt": "2026-12-02T13:31:58Z",
+"count": 169,
 "error": null
 }
 },
@@ -38,6 +38,10 @@
 "ANSALAPI": {
 "band": 2,
 "series": "BZ"
+},
+"BAFNAPH": {
+"band": 2,
+"series": "BE"
 },
 "BHAGYANGR": {
 "band": 2,
@@ -282,10 +286,6 @@
 "AVROIND": {
 "band": 5,
 "series": "EQ"
-},
-"BAFNAPH": {
-"band": 5,
-"series": "BE"
 },
 "BALAXI": {
 "band": 5,
@@ -591,6 +591,10 @@
 "band": 5,
 "series": "BZ"
 },
+"HARDWYN": {
+"band": 5,
+"series": "BE"
+},
 "HDFCLIQUID": {
 "band": 5,
 "series": "EQ"
@@ -664,10 +668,6 @@
 "series": "BE"
 },
 "JHS": {
-"band": 5,
-"series": "BE"
-},
-"JKSHAH": {
 "band": 5,
 "series": "BE"
 },
@@ -1317,7 +1317,7 @@
 },
 "TERAI": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "TERASOFT": {
 "band": 5,
@@ -1727,11 +1727,19 @@
 "band": 10,
 "series": "EQ"
 },
+"HALEOSLABS": {
+"band": 10,
+"series": "EQ"
+},
 "HAPPYFORGE": {
 "band": 10,
 "series": "EQ"
 },
 "HDFIRE": {
+"band": 10,
+"series": "EQ"
+},
+"HEGAM": {
 "band": 10,
 "series": "EQ"
 },
@@ -1780,6 +1788,10 @@
 "series": "EQ"
 },
 "INSPIRISYS": {
+"band": 10,
+"series": "EQ"
+},
+"INTENTECH": {
 "band": 10,
 "series": "EQ"
 },
@@ -2115,6 +2127,10 @@
 "band": 10,
 "series": "EQ"
 },
+"SUVIDHAA": {
+"band": 10,
+"series": "EQ"
+},
 "SVPGLOB": {
 "band": 10,
 "series": "EQ"
@@ -2386,6 +2402,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BROOKS_02122026173626_SEI_Intimation_KNAV_Upload.pdf"
 },
 {
+"symbol": "CAMLINFINE",
+"date": "2026-12-07",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Camlin Fine Sciences Limited has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261202_183921399_WEB.html"
+},
+{
 "symbol": "CEMPRO",
 "date": "2026-12-01",
 "kind": "news",
@@ -2411,6 +2435,15 @@
 "title": "Director/KMP resigned",
 "detail": "CG Power and Industrial Solutions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/CGPOWER_ROID_105395_KMP_Doc.zip"
+},
+{
+"symbol": "CHALET",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Chalet Hotels Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CHALET_02122026184601_Reg30IntimationofCreditRating02122026.pdf"
 },
 {
 "symbol": "CMPDI",
@@ -2709,6 +2742,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HEROMOTO_01122026173359_STXIntimation2.pdf"
 },
 {
+"symbol": "HEXT",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "voluntaryliquidation of a Step-down Subsidiary Company",
+"link": "https://nsearchives.nseindia.in/corporate/HEXAWARETECH_02122026182939_MBQ_Netherlands_Intimation_Final.pdf"
+},
+{
 "symbol": "HILTON",
 "date": "2026-12-07",
 "kind": "meeting",
@@ -2793,6 +2835,15 @@
 "title": "Results",
 "detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
+},
+{
+"symbol": "INDIGO",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf"
 },
 {
 "symbol": "INDIGOPNTS",
@@ -2947,6 +2998,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MASTEK12_30112026235612_Fines30112026signed.pdf"
 },
 {
+"symbol": "MAXESTATES",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Max Estates Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company about \"Droping the demand of &#8377;5,90,00,108/- by the GST authority\".",
+"link": "https://nsearchives.nseindia.in/corporate/MEL_02122026182501_20261202OrderPCL.pdf"
+},
+{
 "symbol": "MEESHO",
 "date": "2026-11-30",
 "kind": "news",
@@ -2980,6 +3040,14 @@
 "title": "Credit rating update",
 "detail": "Samvardhana Motherson International Limited has informed the Exchange about update on Credit Rating.",
 "link": "https://nsearchives.nseindia.in/corporate/MOTHERSON_01122026210604_Stock_Exchange_Disclosure_Credit_Rating_01122026.pdf"
+},
+{
+"symbol": "MUFIN",
+"date": "2026-12-07",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "To consider Fund Raising by issuance of listed, secured/unsecured, non-convertible debentures on private placement basis or any other eligible instruments through private placement basis or such other permissible mode or combination thereof",
+"link": "https://nsearchives.nseindia.in/corporate/MUFIN_02122026185945_Prior_Intimation_Meeting.pdf"
 },
 {
 "symbol": "MUTHOOTCAP",
