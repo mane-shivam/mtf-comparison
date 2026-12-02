@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T13:31:58Z",
+"fetchedAt": "2026-12-02T14:31:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T13:31:37Z",
+"fetchedAt": "2026-12-02T14:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T13:31:38Z",
+"fetchedAt": "2026-12-02T14:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T13:31:58Z",
-"count": 169,
+"fetchedAt": "2026-12-02T14:31:50Z",
+"count": 172,
 "error": null
 }
 },
@@ -2287,6 +2287,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20914_20261130_192431540_WEB.html"
 },
 {
+"symbol": "ANSALAPI",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Ansal Properties & Infrastructure Limited has informed the Exchange regarding Demand Notice u/s 156 of Income Tax Act, 1961",
+"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_02122026191655_INCOME_TAX__1_.pdf"
+},
+{
 "symbol": "AQYLON",
 "date": "2026-12-04",
 "kind": "meeting",
@@ -2393,6 +2402,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BLISSGVS_01122026191558_Intimation_Apporval_of_EUGMP_sd.pdf"
 },
 {
+"symbol": "BRNL",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Bharat Road Network Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/BRNL_ROID_105517_KMP_Doc.zip"
+},
+{
 "symbol": "BROOKS",
 "date": "2026-12-02",
 "kind": "news",
@@ -2408,6 +2426,15 @@
 "title": "Fund raising",
 "detail": "Camlin Fine Sciences Limited has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261202_183921399_WEB.html"
+},
+{
+"symbol": "CCL",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform that India Ratings & Research has upgraded the rating assigned to CCL Products (India) Limited (CCL) and its bank l",
+"link": "https://nsearchives.nseindia.in/corporate/CCL_02122026194019_Credit_Rating_December_2026.pdf"
 },
 {
 "symbol": "CEMPRO",
