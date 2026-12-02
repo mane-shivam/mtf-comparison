@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T09:31:46Z",
+"fetchedAt": "2026-12-02T10:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T09:31:41Z",
+"fetchedAt": "2026-12-02T10:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T09:31:42Z",
+"fetchedAt": "2026-12-02T10:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T09:31:46Z",
-"count": 145,
+"fetchedAt": "2026-12-02T10:31:45Z",
+"count": 149,
 "error": null
 }
 },
@@ -2700,6 +2700,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HTMEDIA_ROID_105366_KMP_Doc.zip"
 },
 {
+"symbol": "ICICIGI",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_02122026151254_SE_Intimation_Uttarakhand_FY_2022-23.pdf"
+},
+{
 "symbol": "IDFCFIRSTB",
 "date": "2026-12-04",
 "kind": "meeting",
@@ -2908,6 +2917,15 @@
 "title": "Results out",
 "detail": "Nagarjuna Fertilizers and Chemicals Limited has informed the Exchange about reasons for Delayed/Non-submission of Financial Results for the quarter / half year ended September 30,2026",
 "link": "https://nsearchives.nseindia.in/corporate/NAGAFERT_30112026192523_Disclosure.pdf"
+},
+{
+"symbol": "NCC",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "NCC Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/NCC_ROID_105494_KMP_Doc.zip"
 },
 {
 "symbol": "NDRINVIT",
@@ -3344,6 +3362,14 @@
 "link": "-"
 },
 {
+"symbol": "SWASTIKAIN",
+"date": "2026-12-02",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Swastika Infra Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "-"
+},
+{
 "symbol": "TALWALKARS",
 "date": "2026-12-01",
 "kind": "result",
@@ -3462,6 +3488,15 @@
 "title": "Fund raising",
 "detail": "VIP INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_314_20261130_220701704_WEB.html"
+},
+{
+"symbol": "VRAJ",
+"date": "2026-12-02",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Vraj Iron and Steel Limited has informed the Exchange about Receipt Of \"Consent To Operate\" For A 4 MW Coal Base Power Generation At Bilaspur Chhattisgarh Unit.",
+"link": "https://nsearchives.nseindia.in/corporate/VISL_02122026151945_Intimation_4MW.pdf"
 },
 {
 "symbol": "WELCORP",
