@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T15:31:46Z",
+"fetchedAt": "2026-12-02T16:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T15:31:41Z",
+"fetchedAt": "2026-12-02T16:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T15:31:42Z",
+"fetchedAt": "2026-12-02T16:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T15:31:46Z",
-"count": 173,
+"fetchedAt": "2026-12-02T16:31:47Z",
+"count": 175,
 "error": null
 }
 },
@@ -2864,6 +2864,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
 },
 {
+"symbol": "INDIANB",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Indian Bank has informed the Exchange about Assignment of fresh rating to Bank s proposed additional AT 1 Perpetual Bonds of Rs.1500 Crore over and above Rs.1000 Crore proposed AT1 Perpetual Bonds already rated by CARE and CRISIL Ratings",
+"link": "https://nsearchives.nseindia.in/corporate/INDIANB_02122026213237_SE_Credit_Rating0212026.pdf"
+},
+{
 "symbol": "INDIGO",
 "date": "2026-12-02",
 "kind": "news",
@@ -2971,8 +2980,8 @@
 "date": "2026-12-05",
 "kind": "meeting",
 "title": "Fund raising",
-"detail": "To consider Fund Raising and other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/KPIGLOBAL_02122026204920_KPI_Intimation_of_Board_meeting_05122026.pdf"
+"detail": "KPI GREEN ENERGY LIMITED has informed the Exchange about Board Meeting to be held on 05-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19804_20261202_210258088_WEB.html"
 },
 {
 "symbol": "LATTEYS",
@@ -3188,6 +3197,15 @@
 "title": "Licence suspended",
 "detail": "Omaxe Limited has informed the Exchange about Granting of Regulatory Approvals",
 "link": "https://nsearchives.nseindia.in/corporate/OMAXE_30112026140918_Intimation_RERA_ONCDPL_301126.pdf"
+},
+{
+"symbol": "PAKKA",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "PAKKA LIMITED has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/yashpakka_02122026210810_2612_Credit_Rating_Pakka.pdf"
 },
 {
 "symbol": "PANAMAPET",
