@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T05:31:46Z",
+"fetchedAt": "2026-12-02T06:31:51Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T05:31:39Z",
+"fetchedAt": "2026-12-02T06:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T05:31:40Z",
+"fetchedAt": "2026-12-02T06:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T05:31:46Z",
-"count": 135,
+"fetchedAt": "2026-12-02T06:31:51Z",
+"count": 138,
 "error": null
 }
 },
@@ -2436,12 +2436,30 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21085_20261126_180700276_WEB.html"
 },
 {
+"symbol": "DPSCLTD",
+"date": "2026-12-02",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Notice of 10th (Tenth) Meeting of the Committee of Creditors (CoC) of India Power Corporation Limited (IPCL)",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_02122026112927_Intimationof10thCoCMeeting_01122026.pdf"
+},
+{
 "symbol": "DSSL",
 "date": "2026-12-04",
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "Dynacons Systems & Solutions Limited has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to consider ESOP.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5378_20261201_185453234_WEB.html"
+},
+{
+"symbol": "EDELWEISS",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Edelweiss Financial Services Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/EDELWEISS_02122026113739_Exchange_Intimation_-_EFSL.pdf"
 },
 {
 "symbol": "EMKAY",
@@ -2540,6 +2558,15 @@
 "title": "Director/KMP resigned",
 "detail": "Garware Hi-Tech Films Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/GRWRHITECH_ROID_105440_KMP_Doc.zip"
+},
+{
+"symbol": "GTPL",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "GTPL Hathway Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/GTPLHL_02122026114827_SE_Credit_Rating.pdf"
 },
 {
 "symbol": "GVT&D",
