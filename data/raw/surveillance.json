@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-02T03:31:39Z",
+"fetchedAt": "2026-12-02T04:31:51Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 452,
-"fetchedAt": "2026-12-02T03:31:39Z",
+"fetchedAt": "2026-12-02T04:31:51Z",
 "error": null
 }
 },
@@ -1766,8 +1766,8 @@
 "term": null,
 "stage": "I",
 "desc": "Graded Surveillance Measure - Stage I",
-"since": "2026-12-02",
-"exact": true
+"exact": true,
+"since": "2026-12-02"
 },
 {
 "symbol": "CELEBRITY",
