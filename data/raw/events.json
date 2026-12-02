@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-02T07:31:46Z",
+"fetchedAt": "2026-12-02T08:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-02T07:31:41Z",
+"fetchedAt": "2026-12-02T08:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-02T07:31:42Z",
+"fetchedAt": "2026-12-02T08:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-02T07:31:46Z",
-"count": 140,
+"fetchedAt": "2026-12-02T08:31:46Z",
+"count": 144,
 "error": null
 }
 },
@@ -2428,6 +2428,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_01122026113027_01-12-2026-REg_30_disc-signed.pdf"
 },
 {
+"symbol": "DOLATALGO",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_02122026130458_02-12-26-Reg_30_disc-signed.pdf"
+},
+{
 "symbol": "DOLLEX",
 "date": "2026-12-01",
 "kind": "meeting",
@@ -2469,6 +2478,15 @@
 "title": "Licence suspended",
 "detail": "Emkay Global Financial Services Limited has informed the Exchange about receipt of trading approval letters for listing of equity shares from stock exchanges",
 "link": "https://nsearchives.nseindia.in/corporate/jpshah_01122026132939_EMKAYINTIMATION.pdf"
+},
+{
+"symbol": "EQUITASBNK",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Equitas Small Finance Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_ROID_105491_KMP_Doc.zip"
 },
 {
 "symbol": "ESTER",
@@ -2531,6 +2549,15 @@
 "title": "Regulatory/tax order",
 "detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_01122026171511_Disclosure_under_Regulation_30.pdf"
+},
+{
+"symbol": "GLENMARK",
+"date": "2026-12-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Crisil Ratings has upgraded its rating on the long-term bank facilities of the Company to 'Crisil AA+/Stable from Crisil AA/Positive'.",
+"link": "https://nsearchives.nseindia.in/corporate/GLENMARK_02122026133019_NSE_BSE_Credit_Rating_Signed.pdf"
 },
 {
 "symbol": "GLOBAL",
@@ -3196,6 +3223,15 @@
 "title": "Payment default",
 "detail": "Intimation on default in payment of interest",
 "link": "https://nsearchives.nseindia.in/corporate/SECURKLOUD_01122026205211_E42_IB_CC_Interest_default_Final_SD.pdf"
+},
+{
+"symbol": "SHRENIK",
+"date": "2026-12-02",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Outcome of the 4th (Fourth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP) held on Wednesday, November 25, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/SHRENIK_02122026134551_4th_COC_Outcome.pdf"
 },
 {
 "symbol": "SHUKRAMED",
