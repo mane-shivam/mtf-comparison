@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-03T02:31:45Z",
+"fetchedAt": "2026-12-03T03:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-03T02:31:40Z",
+"fetchedAt": "2026-12-03T03:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-03T02:31:41Z",
+"fetchedAt": "2026-12-03T03:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-03T02:31:45Z",
-"count": 177,
+"fetchedAt": "2026-12-03T03:31:46Z",
+"count": 178,
 "error": null
 }
 },
@@ -3695,6 +3695,14 @@
 "title": "Fund raising",
 "detail": "United Polyfab Gujarat Limited has informed the Exchange about Board Meeting to be held on 30-Nov-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13877_20261126_183524810_WEB.html"
+},
+{
+"symbol": "UPL",
+"date": "2026-12-08",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "UPL Limited has informed the Exchange about Board Meeting to be held on 08-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2170_20261203_085952422_WEB.html"
 },
 {
 "symbol": "UTKARSHBNK",
