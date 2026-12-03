@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-03T06:31:49Z",
+"fetchedAt": "2026-12-03T07:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-03T06:31:43Z",
+"fetchedAt": "2026-12-03T07:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-03T06:31:44Z",
+"fetchedAt": "2026-12-03T07:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-03T06:31:49Z",
-"count": 185,
+"fetchedAt": "2026-12-03T07:31:46Z",
+"count": 187,
 "error": null
 }
 },
@@ -2409,6 +2409,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BEML_30112026160111_Intimation_letter_of_fine.pdf"
 },
 {
+"symbol": "BHARTIARTL",
+"date": "2026-12-03",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf"
+},
+{
 "symbol": "BLISSGVS",
 "date": "2026-12-01",
 "kind": "news",
@@ -2460,6 +2469,15 @@
 "title": "Fund raising",
 "detail": "Camlin Fine Sciences Limited has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261202_183921399_WEB.html"
+},
+{
+"symbol": "CANHLIFE",
+"date": "2026-12-03",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Canara HSBC Life Insurance Company Limited has informed the Exchange about Credit Ratings received from CRISIL Ratings Limited",
+"link": "https://nsearchives.nseindia.in/corporate/CANARAHSBCLIFE_03122026123346_Credit_Rating_intimation_-_3rd_Dec_2026_F.pdf"
 },
 {
 "symbol": "CCL",
