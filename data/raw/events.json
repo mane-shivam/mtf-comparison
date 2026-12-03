@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-03T10:31:44Z",
+"fetchedAt": "2026-12-03T11:31:40Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-03T09:31:38Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-03T11:31:38Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-03T09:31:39Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-03T11:31:39Z",
+"error": null
 },
 "events": {
 "status": "stale",
 "fetchedAt": "2026-12-03T09:31:44Z",
 "count": 192,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"error": "403 Client Error: Forbidden for url: https://www.nseindia.in/companies-listing/corporate-filings-event-calendar"
 }
 },
 "ban": {
