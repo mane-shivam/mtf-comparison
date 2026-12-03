@@ -1,14 +1,14 @@
 {
-"fetchedAt": "2026-12-03T12:31:40Z",
+"fetchedAt": "2026-12-03T13:31:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-03T12:31:38Z",
+"fetchedAt": "2026-12-03T13:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-03T12:31:39Z",
+"fetchedAt": "2026-12-03T13:31:40Z",
 "error": null
 },
 "events": {
@@ -19,11 +19,10 @@
 }
 },
 "ban": {
-"date": "2026-12-03",
+"date": "2026-12-04",
 "symbols": [
 "AMBUJACEM",
-"APLAPOLLO",
-"MANAPPURAM"
+"APLAPOLLO"
 ]
 },
 "bands": {
@@ -78,6 +77,10 @@
 "MEP": {
 "band": 2,
 "series": "BZ"
+},
+"NATCAPSUQ": {
+"band": 2,
+"series": "BE"
 },
 "OSIAHYPER": {
 "band": 2,
@@ -907,10 +910,6 @@
 "band": 5,
 "series": "EQ"
 },
-"NATCAPSUQ": {
-"band": 5,
-"series": "BE"
-},
 "NATIONSTD": {
 "band": 5,
 "series": "BE"
@@ -1346,6 +1345,10 @@
 "TNTELE": {
 "band": 5,
 "series": "BE"
+},
+"TOKYOPLAST": {
+"band": 5,
+"series": "EQ"
 },
 "TOTAL": {
 "band": 5,
@@ -1851,6 +1854,10 @@
 "band": 10,
 "series": "EQ"
 },
+"KITEX": {
+"band": 10,
+"series": "EQ"
+},
 "KOTARISUG": {
 "band": 10,
 "series": "EQ"
@@ -2152,10 +2159,6 @@
 "series": "EQ"
 },
 "TIRUPATIFL": {
-"band": 10,
-"series": "EQ"
-},
-"TOKYOPLAST": {
 "band": 10,
 "series": "EQ"
 },
