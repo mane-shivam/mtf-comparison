@@ -2,10 +2,10 @@
 "fetchedAt": "2026-12-03T09:31:37Z",
 "sources": {
 "NSE": {
-"status": "ok",
+"status": "stale",
 "count": 457,
 "fetchedAt": "2026-12-03T09:31:37Z",
-"error": null
+"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/reports/asm"
 }
 },
 "entries": [
