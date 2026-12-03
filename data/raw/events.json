@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-03T04:31:52Z",
+"fetchedAt": "2026-12-03T05:31:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-03T04:31:47Z",
+"fetchedAt": "2026-12-03T05:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-03T04:31:48Z",
+"fetchedAt": "2026-12-03T05:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-03T04:31:52Z",
-"count": 178,
+"fetchedAt": "2026-12-03T05:31:43Z",
+"count": 181,
 "error": null
 }
 },
@@ -2261,6 +2261,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/AGIINFRA_02122026141921_IntimationofWithdrawlofCreditRating.pdf"
 },
 {
+"symbol": "AGRITECH",
+"date": "2026-12-03",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Agri-Tech (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
+},
+{
 "symbol": "AIAENG",
 "date": "2026-12-02",
 "kind": "news",
@@ -2787,6 +2795,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/HEXAWARETECH_02122026182939_MBQ_Netherlands_Intimation_Final.pdf"
 },
 {
+"symbol": "HFCL",
+"date": "2026-12-03",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from HFCL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requi",
+"link": "https://nsearchives.nseindia.in/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf"
+},
+{
 "symbol": "HILTON",
 "date": "2026-12-07",
 "kind": "meeting",
@@ -3084,6 +3100,14 @@
 "title": "Fund raising",
 "detail": "Melstar Information Technologies Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_170656029_WEB.html"
+},
+{
+"symbol": "MELSTAR",
+"date": "2026-12-03",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Melstar Information Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of",
+"link": "-"
 },
 {
 "symbol": "MINDACORP",
