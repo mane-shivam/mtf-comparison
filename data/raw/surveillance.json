@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-02T23:02:24Z",
+"fetchedAt": "2026-12-03T01:31:51Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 457,
-"fetchedAt": "2026-12-02T23:02:24Z",
+"fetchedAt": "2026-12-03T01:31:51Z",
 "error": null
 }
 },
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "DHARARAIL",
@@ -1406,8 +1406,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "HEGAM",
@@ -1416,8 +1416,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "HINDOILEXP",
@@ -1446,8 +1446,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "KDL",
@@ -1586,8 +1586,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "SYNOPTICS",
@@ -2766,8 +2766,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "BALAJIPHOS",
@@ -2846,8 +2846,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "BIRLAPREC",
@@ -2936,8 +2936,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-03",
-"exact": true
+"exact": true,
+"since": "2026-12-03"
 },
 {
 "symbol": "CALSOFT",
