@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-03T05:31:43Z",
+"fetchedAt": "2026-12-03T06:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-03T05:31:38Z",
+"fetchedAt": "2026-12-03T06:31:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-03T05:31:39Z",
+"fetchedAt": "2026-12-03T06:31:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-03T05:31:43Z",
-"count": 181,
+"fetchedAt": "2026-12-03T06:31:49Z",
+"count": 185,
 "error": null
 }
 },
@@ -2278,6 +2278,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/AIAENG_02122026175102_IntimationtoSE.pdf"
 },
 {
+"symbol": "ALKALI",
+"date": "2026-12-03",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Alkali Metals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "-"
+},
+{
 "symbol": "AMNPLST",
 "date": "2026-12-01",
 "kind": "news",
@@ -2408,6 +2416,15 @@
 "title": "Licence suspended",
 "detail": "Bliss GVS Pharma Limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals for Eudra Good Manufacturing Practice (EU GMP) compliance for Company s Manufacturing Facil",
 "link": "https://nsearchives.nseindia.in/corporate/BLISSGVS_01122026191558_Intimation_Apporval_of_EUGMP_sd.pdf"
+},
+{
+"symbol": "BRFL",
+"date": "2026-12-03",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bombay Rayon Fashions Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BRFL_03122026112438_certified_copy_of_order_8_Sept_2026.pdf"
 },
 {
 "symbol": "BRNL",
@@ -2576,6 +2593,15 @@
 "title": "Regulatory/tax order",
 "detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_02122026130458_02-12-26-Reg_30_disc-signed.pdf"
+},
+{
+"symbol": "DOLATALGO",
+"date": "2026-12-03",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_03122026111802_03-12-26-Reg_30_Disc-signed.pdf"
 },
 {
 "symbol": "DOLLEX",
@@ -3016,6 +3042,15 @@
 "title": "Fund raising",
 "detail": "KPI GREEN ENERGY LIMITED has informed the Exchange about Board Meeting to be held on 05-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19804_20261202_210258088_WEB.html"
+},
+{
+"symbol": "KRONOX",
+"date": "2026-12-03",
+"kind": "news",
+"level": "watch",
+"title": "Open offer",
+"detail": "Kronox Lab Sciences Limited has informed the Exchange about public Announcement-Open Offer",
+"link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_03122026112051_KRONOX.zip"
 },
 {
 "symbol": "LATTEYS",
