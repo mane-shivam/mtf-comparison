@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-03T07:31:46Z",
+"fetchedAt": "2026-12-03T08:31:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-03T07:31:40Z",
+"fetchedAt": "2026-12-03T08:31:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-03T07:31:41Z",
+"fetchedAt": "2026-12-03T08:31:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-03T07:31:46Z",
-"count": 187,
+"fetchedAt": "2026-12-03T08:31:53Z",
+"count": 189,
 "error": null
 }
 },
@@ -2560,6 +2560,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/CROMPTON_ROID_105525_KMP_Doc.zip"
 },
 {
+"symbol": "CRYSTALCP",
+"date": "2026-12-08",
+"kind": "meeting",
+"title": "Results",
+"detail": "Crystal Crop Protection Limited has informed the stock exchange that the meeting of the Board of Directors of the Company is scheduled to be held on 08/12/2026, to inter&#8208;alia consider the Unaudited Financial Results of the Company for",
+"link": "https://nsearchives.nseindia.in/corporate/crystalcrop_03122026134931_Board_meeting_Intimation.pdf"
+},
+{
 "symbol": "DABUR",
 "date": "2026-12-01",
 "kind": "news",
@@ -3385,6 +3393,15 @@
 "title": "Auditor change",
 "detail": "Popular Vehicles and Services Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/9072530155_30112026173424_Intimation_AuditorPMPL_Sd.pdf"
+},
+{
+"symbol": "RADIOCITY",
+"date": "2026-12-03",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Music Broadcast Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/RADIOCITY_ROID_105533_KMP_Doc.zip"
 },
 {
 "symbol": "RAILTEL",
