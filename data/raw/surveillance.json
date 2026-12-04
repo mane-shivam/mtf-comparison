@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-04T12:31:47Z",
+"fetchedAt": "2026-12-04T13:31:43Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 464,
-"fetchedAt": "2026-12-04T12:31:47Z",
+"fetchedAt": "2026-12-04T13:31:43Z",
 "error": null
 }
 },
@@ -426,8 +426,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "HFCL",
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "DHAMPURSUG",
@@ -1366,8 +1366,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "ETML",
@@ -1386,8 +1386,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "GREAVESCOT",
@@ -1466,8 +1466,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "MARINETRAN",
@@ -1536,8 +1536,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "SACHEEROME",
@@ -1546,8 +1546,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "SGFIN",
@@ -1646,8 +1646,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "VPFL",
@@ -1666,8 +1666,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "YCCL",
@@ -3256,8 +3256,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "GRADIENTE",
@@ -3316,8 +3316,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "HARDWYN",
@@ -3766,8 +3766,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "NATIONSTD",
@@ -3786,8 +3786,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "NIRAJISPAT",
@@ -4006,8 +4006,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "QUINT",
@@ -4286,8 +4286,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "SUPREMEENG",
@@ -4326,8 +4326,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "TANKUP",
@@ -4386,8 +4386,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-04",
-"exact": true
+"exact": true,
+"since": "2026-12-04"
 },
 {
 "symbol": "TIJARIA",

@@ -1,28 +1,29 @@
 {
-"fetchedAt": "2026-12-04T12:31:53Z",
+"fetchedAt": "2026-12-04T13:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-04T12:31:47Z",
+"fetchedAt": "2026-12-04T13:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-04T12:31:48Z",
+"fetchedAt": "2026-12-04T13:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-04T12:31:53Z",
-"count": 208,
+"fetchedAt": "2026-12-04T13:31:49Z",
+"count": 211,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-04",
+"date": "2026-12-07",
 "symbols": [
 "AMBUJACEM",
-"APLAPOLLO"
+"APLAPOLLO",
+"KAYNES"
 ]
 },
 "bands": {
@@ -2677,6 +2678,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21085_20261126_180700276_WEB.html"
 },
 {
+"symbol": "DOLLEX",
+"date": "2026-12-04",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Dollex Agrotech Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/DOLLEX_04122026182418_Annoucementfinalsigned.pdf"
+},
+{
 "symbol": "DPSCLTD",
 "date": "2026-12-02",
 "kind": "news",
@@ -2727,7 +2737,7 @@
 "level": "watch",
 "title": "Credit rating update",
 "detail": "Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Revision and withdrawal of credit ratings by CRISIL Ratings Limited",
-"link": "https://nsearchives.nseindia.in/corporate/EMCURE_04122026163853_EPLCreditsRatingWithdrawalCRISIL.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/EMCURE_04122026182255_EPLCreditsRatingWithdrawalCRISILEncl.pdf"
 },
 {
 "symbol": "EMKAY",
@@ -3198,6 +3208,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_03122026112051_KRONOX.zip"
 },
 {
+"symbol": "KUNDANMM",
+"date": "2026-12-04",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Kundan Minerals and Metals Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/EASTSUGIND_04122026185128_REG_30.pdf"
+},
+{
 "symbol": "LATTEYS",
 "date": "2026-12-05",
 "kind": "meeting",
@@ -3460,6 +3479,15 @@
 "title": "Fund raising",
 "detail": "PATEL ENGINEERING LIMITED has informed the Exchange about Board Meeting to be held on 02-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2262_20261127_174809268_WEB.html"
+},
+{
+"symbol": "PENINLAND",
+"date": "2026-12-04",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Peninsula Land Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/PENINLAND_ROID_105583_KMP_Doc.zip"
 },
 {
 "symbol": "PICCADIL",
