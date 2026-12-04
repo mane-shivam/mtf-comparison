@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-04T13:31:49Z",
+"fetchedAt": "2026-12-04T13:44:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-04T13:31:44Z",
+"fetchedAt": "2026-12-04T13:44:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-04T13:31:46Z",
+"fetchedAt": "2026-12-04T13:44:35Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-04T13:31:49Z",
-"count": 211,
+"fetchedAt": "2026-12-04T13:44:39Z",
+"count": 212,
 "error": null
 }
 },
@@ -2280,6 +2280,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Agri-Tech (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "-"
+},
+{
+"symbol": "AHCL",
+"date": "2026-12-04",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Anlon Healthcare Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/ANLON2013_04122026191152_AHLIntimationExtensionofSwapAgreement04122026Signed.pdf"
 },
 {
 "symbol": "AIAENG",
