@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-04T13:44:39Z",
+"fetchedAt": "2026-12-04T14:31:54Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-04T13:44:33Z",
+"fetchedAt": "2026-12-04T14:31:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-04T13:44:35Z",
+"fetchedAt": "2026-12-04T14:31:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-04T13:44:39Z",
-"count": 212,
+"fetchedAt": "2026-12-04T14:31:54Z",
+"count": 214,
 "error": null
 }
 },
@@ -2357,7 +2357,7 @@
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "AQYLON NEXUS LIMITED has informed the Exchange about Board Meeting to be held on 04-Dec-2026 to consider Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23163_20261201_165627781_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23163_20261201_162411522_WEB.html"
 },
 {
 "symbol": "ARSSINFRA",
@@ -2429,6 +2429,14 @@
 "title": "Regulatory/tax order",
 "detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf"
+},
+{
+"symbol": "BKMINDST",
+"date": "2026-12-04",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "-"
 },
 {
 "symbol": "BLISSGVS",
@@ -3290,7 +3298,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Melstar Information Technologies Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_170656029_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_170432527_WEB.html"
 },
 {
 "symbol": "MELSTAR",
@@ -3844,6 +3852,15 @@
 "title": "Buyback",
 "detail": "SUPRIYA LIFESCIENCE LIMITED has informed the Exchange about Board Meeting to be held on 02-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19482_20261126_193403310_WEB.html"
+},
+{
+"symbol": "SUPRIYA",
+"date": "2026-12-04",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Supriya Lifescience Limited has informed the Exchange about Board Resolution and public Announcement - Buyback of Shares",
+"link": "https://nsearchives.nseindia.in/corporate/SUPRIYA_04122026192000_PublicAnnouncement041226.pdf"
 },
 {
 "symbol": "SWARAJ",
