@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:32:02Z",
+  "generatedAt": "2026-12-04T04:31:56Z",
   "surveillance": {
     "fetchedAt": "2026-12-03T09:31:37Z",
     "sources": {
@@ -12,16 +12,16 @@
     }
   },
   "events": {
-    "fetchedAt": "2026-12-04T03:31:41Z",
+    "fetchedAt": "2026-12-04T04:31:36Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:31:39Z",
+        "fetchedAt": "2026-12-04T04:31:34Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:31:40Z",
+        "fetchedAt": "2026-12-04T04:31:35Z",
         "error": null
       },
       "events": {
@@ -33,31 +33,31 @@
     }
   },
   "market": {
-    "fetchedAt": "2026-12-04T03:32:02Z",
+    "fetchedAt": "2026-12-04T04:31:56Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:31:57Z",
+        "fetchedAt": "2026-12-04T04:31:52Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:32:00Z",
+        "fetchedAt": "2026-12-04T04:31:54Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:32:00Z",
+        "fetchedAt": "2026-12-04T04:31:54Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:32:01Z",
+        "fetchedAt": "2026-12-04T04:31:55Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-04T03:32:02Z",
+        "fetchedAt": "2026-12-04T04:31:56Z",
         "error": null
       },
       "pledge": {
@@ -76,7 +76,7 @@
       "matched": 1714
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-04T03:31:38Z",
+      "fetchedAt": "2026-12-04T04:31:33Z",
       "count": 2256,
       "status": "ok",
       "error": null,
