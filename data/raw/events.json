@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-04T15:31:47Z",
+"fetchedAt": "2026-12-04T16:32:02Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-04T15:31:40Z",
+"fetchedAt": "2026-12-04T16:31:56Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-04T15:31:41Z",
+"fetchedAt": "2026-12-04T16:31:57Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-04T15:31:47Z",
-"count": 215,
+"fetchedAt": "2026-12-04T16:32:02Z",
+"count": 216,
 "error": null
 }
 },
@@ -2584,6 +2584,15 @@
 "title": "Credit rating update",
 "detail": "GE Vernova T&D India Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/GETDIL1_01122026154102_GETDIntimationofchangeinCreditRatingNovember2026.pdf"
+},
+{
+"symbol": "HCL-INSYS",
+"date": "2026-12-04",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "HCL Infosystems Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) under sub-para 8 of Para B of Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/HCL-INSYS1_04122026215417_HCLI.pdf"
 },
 {
 "symbol": "HEADSUP",
