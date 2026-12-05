@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T12:31:49Z",
+"fetchedAt": "2026-12-05T13:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T12:31:44Z",
+"fetchedAt": "2026-12-05T13:31:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T12:31:45Z",
+"fetchedAt": "2026-12-05T13:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T12:31:49Z",
-"count": 172,
+"fetchedAt": "2026-12-05T13:31:52Z",
+"count": 175,
 "error": null
 }
 },
@@ -2260,6 +2260,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/DBR_03122026191018_SE_Intimation_Income_Tax_Order__MIG_Bandra.pdf"
 },
 {
+"symbol": "DCBBANK",
+"date": "2026-12-09",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "DCB BANK LIMITED has informed the Exchange about Board Meeting to be held on 09-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2453_20261205_185740139_WEB.html"
+},
+{
 "symbol": "DNAMEDIA",
 "date": "2026-12-03",
 "kind": "news",
@@ -2443,6 +2451,15 @@
 "title": "Material issue",
 "detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
 "link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_03122026173943_GD_HUF_FORM_C.PDF"
+},
+{
+"symbol": "GEEKAYWIRE",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_05122026181332_FORM_C.PDF"
 },
 {
 "symbol": "GICL",
@@ -3308,6 +3325,15 @@
 "title": "Director/KMP resigned",
 "detail": "Vesuvius India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/VESUVIUS_ROID_105565_KMP_Doc.zip"
+},
+{
+"symbol": "VGL",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "VARVEE GLOBAL LIMITED has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/AARVEEDEN_05122026182611_BM_outcome_signed.pdf"
 },
 {
 "symbol": "VIPIND",
