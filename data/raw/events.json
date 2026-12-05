@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T09:30:32Z",
+"fetchedAt": "2026-12-05T10:32:17Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T09:30:26Z",
+"fetchedAt": "2026-12-05T10:32:12Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T09:30:27Z",
+"fetchedAt": "2026-12-05T10:32:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T09:30:32Z",
-"count": 166,
+"fetchedAt": "2026-12-05T10:32:17Z",
+"count": 168,
 "error": null
 }
 },
@@ -2305,6 +2305,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_04122026150337_IntimationofPostponmentof10thCoCMeeting_04122026.pdf"
 },
 {
+"symbol": "DPSCLTD",
+"date": "2026-12-05",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Newspaper Advertisement of Notice of 106th Annual General Meeting, Record Date and e-voting information",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_05122026152812_NewspaperAdvertisementofNoticeof106thAGM05122026.pdf"
+},
+{
 "symbol": "DSSL",
 "date": "2026-12-04",
 "kind": "meeting",
@@ -2664,6 +2673,15 @@
 "title": "Credit rating update",
 "detail": "Karamtara Engineering Limited has informed the Exchange about Credit Rating- New",
 "link": "https://nsearchives.nseindia.in/corporate/9833315135_03122026220814_Intimation_-_Credit_Rating_sd.pdf"
+},
+{
+"symbol": "KAYNES",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Kaynes Technology India Limited has informed the Exchange about Credit Rating- Affirmation and Withdrawal",
+"link": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_05122026151605_CreditRating.pdf"
 },
 {
 "symbol": "KMEW",
