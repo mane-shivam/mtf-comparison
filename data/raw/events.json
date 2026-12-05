@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T11:31:53Z",
+"fetchedAt": "2026-12-05T12:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T11:31:48Z",
+"fetchedAt": "2026-12-05T12:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T11:31:49Z",
+"fetchedAt": "2026-12-05T12:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T11:31:53Z",
-"count": 170,
+"fetchedAt": "2026-12-05T12:31:49Z",
+"count": 172,
 "error": null
 }
 },
@@ -2022,6 +2022,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17690_20261127_171305362_WEB.html"
 },
 {
+"symbol": "AWFIS",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Awfis Space Solutions Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/AWFIS2014_05122026170932_Disclosure_Tax_Litigation_Signed.pdf"
+},
+{
 "symbol": "AZAD",
 "date": "2026-12-03",
 "kind": "news",
@@ -2170,6 +2179,15 @@
 "title": "Results",
 "detail": "COFORGE LIMITED has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2213_20261205_103609865_WEB.html"
+},
+{
+"symbol": "COMPINFO",
+"date": "2026-12-05",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Compuage Infocom Limited has informed the Exchange regarding the NCLT Order received with respect to the replacement of Liquidator",
+"link": "https://nsearchives.nseindia.in/corporate/COMPINFO_05122026172229_Intimation_letter-_Liquidation_signed.pdf"
 },
 {
 "symbol": "CROMPTON",
