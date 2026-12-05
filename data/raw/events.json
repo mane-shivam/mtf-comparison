@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T15:31:50Z",
+"fetchedAt": "2026-12-05T16:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T15:31:45Z",
+"fetchedAt": "2026-12-05T16:31:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T15:31:46Z",
+"fetchedAt": "2026-12-05T16:31:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T15:31:50Z",
-"count": 178,
+"fetchedAt": "2026-12-05T16:31:52Z",
+"count": 179,
 "error": null
 }
 },
@@ -1959,6 +1959,14 @@
 "title": "Regulatory/tax order",
 "detail": "Ansal Properties & Infrastructure Limited has informed the Exchange regarding Demand Notice u/s 156 of Income Tax Act, 1961",
 "link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_02122026191655_INCOME_TAX__1_.pdf"
+},
+{
+"symbol": "ANSALAPI",
+"date": "2026-12-09",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "To consider Fund Raising",
+"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_05122026215518_intimation_of_board_meeting.pdf"
 },
 {
 "symbol": "ANTGRAPHIC",
