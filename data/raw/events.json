@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T14:31:52Z",
+"fetchedAt": "2026-12-05T15:31:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T14:31:46Z",
+"fetchedAt": "2026-12-05T15:31:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T14:31:46Z",
+"fetchedAt": "2026-12-05T15:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T14:31:52Z",
-"count": 177,
+"fetchedAt": "2026-12-05T15:31:50Z",
+"count": 178,
 "error": null
 }
 },
@@ -3113,6 +3113,14 @@
 "title": "Litigation",
 "detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_04122026164337_UpdateofGSTLitigation04122026.pdf"
+},
+{
+"symbol": "SHAH",
+"date": "2026-12-14",
+"kind": "meeting",
+"title": "Split",
+"detail": "To consider Consolidation of equity shares and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/GAL_05122026203940_Intimation_BM_05122026.pdf"
 },
 {
 "symbol": "SHAREINDIA",
