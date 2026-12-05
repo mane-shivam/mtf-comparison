@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T10:32:17Z",
+"fetchedAt": "2026-12-05T11:31:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T10:32:12Z",
+"fetchedAt": "2026-12-05T11:31:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T10:32:13Z",
+"fetchedAt": "2026-12-05T11:31:49Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T10:32:17Z",
-"count": 168,
+"fetchedAt": "2026-12-05T11:31:53Z",
+"count": 170,
 "error": null
 }
 },
@@ -2128,6 +2128,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CANARAHSBCLIFE_03122026123346_Credit_Rating_intimation_-_3rd_Dec_2026_F.pdf"
 },
 {
+"symbol": "CANTABIL",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Cantabil Retail India Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CANTABIL_05122026164309_DisclosureofeventsReg30SEBILODR.pdf"
+},
+{
 "symbol": "CCL",
 "date": "2026-12-02",
 "kind": "news",
@@ -2818,6 +2827,15 @@
 "title": "Director/KMP resigned",
 "detail": "NCC Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/NCC_ROID_105494_KMP_Doc.zip"
+},
+{
+"symbol": "NELCO",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "NELCO Limited has informed the Exchange about DemandNotice received by the Company's wholly owned subsidiary, from theAccess Services Wing under Department of Telecommunications.",
+"link": "https://nsearchives.nseindia.in/corporate/NELCO_05122026164336_draftletterStockexchange.pdf"
 },
 {
 "symbol": "NH",
