@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-05T08:31:40Z",
+"fetchedAt": "2026-12-05T09:30:22Z",
 "count": 2255,
 "rows": [
 {
@@ -6889,15 +6889,6 @@
 "ownPct": 29.94
 },
 {
-"symbol": "PATANJALI",
-"name": "PATANJALI FOODS LIMITED",
-"isin": "INE619A01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.34,
-"ownPct": 29.94
-},
-{
 "symbol": "JYOTHYLAB",
 "name": "JYOTHY LABS LIMITED",
 "isin": "INE668F01031",
@@ -7063,6 +7054,15 @@
 "symbol": "IRB",
 "name": "IRB INFRA DEV LTD.",
 "isin": "INE821I01022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.33,
+"ownPct": 30.03
+},
+{
+"symbol": "PATANJALI",
+"name": "PATANJALI FOODS LIMITED",
+"isin": "INE619A01035",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.33,
@@ -7969,6 +7969,15 @@
 "ownPct": 30.96
 },
 {
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.22,
+"ownPct": 31.06
+},
+{
 "symbol": "ACEVECTOR",
 "name": "ACEVECTOR LIMITED",
 "isin": "INE580P01029",
@@ -8026,15 +8035,6 @@
 "symbol": "CREST",
 "name": "CREST VENTURES LIMITED",
 "isin": "INE559D01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.22,
-"ownPct": 31.06
-},
-{
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.22,
@@ -10120,15 +10120,6 @@
 "ownPct": 32.79
 },
 {
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.04,
-"ownPct": 32.89
-},
-{
 "symbol": "NSLNISP",
 "name": "NMDC STEEL LIMITED",
 "isin": "INE0NNS01018",
@@ -10249,6 +10240,15 @@
 "symbol": "ICEMAKE",
 "name": "ICE MAKE REFRIGERAT LTD",
 "isin": "INE520Y01019",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.04,
+"ownPct": 32.89
+},
+{
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.04,
@@ -17266,6 +17266,15 @@
 "ownPct": 38.76
 },
 {
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.58,
+"ownPct": 38.76
+},
+{
 "symbol": "SPARC",
 "name": "SUN PHARMA ADV.RES.CO.LTD",
 "isin": "INE232I01014",
@@ -17323,15 +17332,6 @@
 "symbol": "TIPSFILMS",
 "name": "TIPS FILMS LIMITED",
 "isin": "INE0LQS01015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.58,
-"ownPct": 38.76
-},
-{
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.58,
@@ -19354,15 +19354,6 @@
 "ownPct": 50.0
 },
 {
-"symbol": "INDOTHAI",
-"name": "INDO THAI SEC LTD",
-"isin": "INE337M01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.0,
-"ownPct": 50.0
-},
-{
 "symbol": "SDBL",
 "name": "SOM DIST & BREW LTD",
 "isin": "INE480C01038",
@@ -19879,6 +19870,15 @@
 "symbol": "SBCL",
 "name": "SHIVALIK BIMETAL CON. LTD",
 "isin": "INE386D01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.0,
+"ownPct": 100.0
+},
+{
+"symbol": "INDOTHAI",
+"name": "INDO THAI SEC LTD",
+"isin": "INE337M01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,

@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T08:31:49Z",
+"fetchedAt": "2026-12-05T09:30:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T08:31:44Z",
+"fetchedAt": "2026-12-05T09:30:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T08:31:45Z",
+"fetchedAt": "2026-12-05T09:30:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T08:31:49Z",
-"count": 165,
+"fetchedAt": "2026-12-05T09:30:32Z",
+"count": 166,
 "error": null
 }
 },
@@ -1959,6 +1959,15 @@
 "title": "Regulatory/tax order",
 "detail": "Ansal Properties & Infrastructure Limited has informed the Exchange regarding Demand Notice u/s 156 of Income Tax Act, 1961",
 "link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_02122026191655_INCOME_TAX__1_.pdf"
+},
+{
+"symbol": "ANTGRAPHIC",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Antarctica Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ANTGRAPHIC_ROID_105605_KMP_Doc.zip"
 },
 {
 "symbol": "ANUHPHR",
