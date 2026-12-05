@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T13:31:52Z",
+"fetchedAt": "2026-12-05T14:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T13:31:45Z",
+"fetchedAt": "2026-12-05T14:31:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T13:31:46Z",
+"fetchedAt": "2026-12-05T14:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T13:31:52Z",
-"count": 175,
+"fetchedAt": "2026-12-05T14:31:52Z",
+"count": 177,
 "error": null
 }
 },
@@ -2005,6 +2005,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ARSSINFRA_ROID_105549_KMP_Doc.zip"
 },
 {
+"symbol": "ASIANPAINT",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Asian Paints Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_05122026191456_Intimation_of_effective_date_Harind_Nova.pdf"
+},
+{
 "symbol": "ASIANTILES",
 "date": "2026-12-05",
 "kind": "news",
@@ -2171,6 +2180,15 @@
 "title": "Credit rating update",
 "detail": "Chalet Hotels Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/CHALET_02122026184601_Reg30IntimationofCreditRating02122026.pdf"
+},
+{
+"symbol": "CHOLAHLDNG",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Cholamandalam Financial Holdings Limited has informed the Exchange about Action(s) taken or orders passed against the material subsidiary",
+"link": "https://nsearchives.nseindia.in/corporate/9500179438_05122026191539_SEIntimation.pdf"
 },
 {
 "symbol": "COFORGE",
