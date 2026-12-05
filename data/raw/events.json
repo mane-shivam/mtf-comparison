@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T16:31:52Z",
+"fetchedAt": "2026-12-05T18:22:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T16:31:46Z",
+"fetchedAt": "2026-12-05T18:22:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T16:31:47Z",
+"fetchedAt": "2026-12-05T18:22:34Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T16:31:52Z",
-"count": 179,
+"fetchedAt": "2026-12-05T18:22:39Z",
+"count": 180,
 "error": null
 }
 },
@@ -1965,8 +1965,8 @@
 "date": "2026-12-09",
 "kind": "meeting",
 "title": "Fund raising",
-"detail": "To consider Fund Raising",
-"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_05122026215518_intimation_of_board_meeting.pdf"
+"detail": "ANSAL PROPERTIES & INFRASTRUCTURE LIMITED has informed the Exchange about Board Meeting to be held on 09-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261205_221826442_WEB.html"
 },
 {
 "symbol": "ANTGRAPHIC",
@@ -2399,6 +2399,15 @@
 "title": "Regulatory/tax order",
 "detail": "Enviro Infra Engineers Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/ENVIRO_04122026123527_Intimation.pdf"
+},
+{
+"symbol": "ELEVATE",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Intimation under Regulation 30 of SEBI (LODR), 2015 - Intimation of material litigations filed by wholly owned subsidiaries of the Company",
+"link": "https://nsearchives.nseindia.in/corporate/ELEVATE_05122026231352_SE_Intimation_-_Intimation_of_material_litigation_signed.pdf"
 },
 {
 "symbol": "EMCURE",
