@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-05T06:31:48Z",
+"fetchedAt": "2026-12-05T07:31:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-05T06:31:42Z",
+"fetchedAt": "2026-12-05T07:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-05T06:31:43Z",
+"fetchedAt": "2026-12-05T07:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-05T06:31:48Z",
-"count": 160,
+"fetchedAt": "2026-12-05T07:31:50Z",
+"count": 163,
 "error": null
 }
 },
@@ -1996,6 +1996,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ARSSINFRA_ROID_105549_KMP_Doc.zip"
 },
 {
+"symbol": "ASIANTILES",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Asian Granito India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANTILES_ROID_105598_KMP_Doc.zip"
+},
+{
 "symbol": "ATALREAL",
 "date": "2026-12-03",
 "kind": "meeting",
@@ -2137,6 +2146,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/CHALET_02122026184601_Reg30IntimationofCreditRating02122026.pdf"
 },
 {
+"symbol": "COFORGE",
+"date": "2027-01-22",
+"kind": "meeting",
+"title": "Results",
+"detail": "COFORGE LIMITED has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2213_20261205_103609865_WEB.html"
+},
+{
 "symbol": "CROMPTON",
 "date": "2026-12-02",
 "kind": "news",
@@ -2241,6 +2258,15 @@
 "title": "Regulatory/tax order",
 "detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_04122026124036_04-12-2026-Reg_30_Disc-signed.pdf"
+},
+{
+"symbol": "DOLATALGO",
+"date": "2026-12-05",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_05122026125929_05-12-26-REg_30_Disc-signed.pdf"
 },
 {
 "symbol": "DOLLEX",
