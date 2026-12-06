@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-06T05:31:42Z",
+"fetchedAt": "2026-12-06T06:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-06T05:31:36Z",
+"fetchedAt": "2026-12-06T06:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-06T05:31:38Z",
+"fetchedAt": "2026-12-06T06:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-06T05:31:42Z",
-"count": 138,
+"fetchedAt": "2026-12-06T06:31:45Z",
+"count": 139,
 "error": null
 }
 },
@@ -2530,6 +2530,15 @@
 "title": "Fund raising",
 "detail": "KPI GREEN ENERGY LIMITED has informed the Exchange about Board Meeting to be held on 05-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19804_20261202_210258088_WEB.html"
+},
+{
+"symbol": "KRISHNADEF",
+"date": "2026-12-06",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Krishna Defence And Allied Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/KRISHNADEF_ROID_105630_KMP_Doc.zip"
 },
 {
 "symbol": "KRONOX",
