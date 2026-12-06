@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-06T16:31:45Z",
+"fetchedAt": "2026-12-06T18:05:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-06T16:31:40Z",
+"fetchedAt": "2026-12-06T18:05:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-06T16:31:41Z",
+"fetchedAt": "2026-12-06T18:05:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-06T16:31:45Z",
-"count": 140,
+"fetchedAt": "2026-12-06T18:05:33Z",
+"count": 141,
 "error": null
 }
 },
@@ -2388,6 +2388,14 @@
 "title": "Stake/pledge disclosure",
 "detail": "HEG Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_03122026175016_Dis1.pdf"
+},
+{
+"symbol": "HEGRAPHITE",
+"date": "2026-12-11",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "HEG LIMITED (FORMERLY KNOWN AS HEG GRAPHITE LIMITED) has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider ESOP.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_29462_20261206_221156301_WEB.html"
 },
 {
 "symbol": "HFCL",
