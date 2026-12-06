@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-06T07:31:41Z",
+"fetchedAt": "2026-12-06T08:31:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-06T07:31:36Z",
+"fetchedAt": "2026-12-06T08:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-06T07:31:37Z",
+"fetchedAt": "2026-12-06T08:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-06T07:31:41Z",
-"count": 139,
+"fetchedAt": "2026-12-06T08:31:42Z",
+"count": 140,
 "error": null
 }
 },
@@ -2803,6 +2803,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Anumeet Kaur has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_04122026160743_QUADFUTURE10.pdf"
+},
+{
+"symbol": "RACE",
+"date": "2026-12-06",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Race Eco Chain Limited has informed regarding Disclosure of Further Investment in Subsidiary",
+"link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_06122026131542_Intimation_Subsidiary.pdf"
 },
 {
 "symbol": "RADIOCITY",
