@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-07T08:31:42Z",
+"fetchedAt": "2026-12-07T09:31:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T08:31:36Z",
+"fetchedAt": "2026-12-07T09:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T08:31:37Z",
+"fetchedAt": "2026-12-07T09:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T08:31:42Z",
-"count": 120,
+"fetchedAt": "2026-12-07T09:31:42Z",
+"count": 123,
 "error": null
 }
 },
@@ -1952,6 +1952,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ASIANTILES_ROID_105598_KMP_Doc.zip"
 },
 {
+"symbol": "ASTRON",
+"date": "2026-12-07",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Astron Paper & Board Mill Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/ASTRON_07122026145500_8th_CoC_signed.pdf"
+},
+{
 "symbol": "AWFIS",
 "date": "2026-12-05",
 "kind": "news",
@@ -2250,6 +2259,15 @@
 "title": "Material issue",
 "detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
 "link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_05122026181332_FORM_C.PDF"
+},
+{
+"symbol": "GILLETTE",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Gillette India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GILLETTE_ROID_105643_KMP_Doc.zip"
 },
 {
 "symbol": "GNA",
@@ -2604,6 +2622,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from PTC India Financial Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
 "link": "-"
+},
+{
+"symbol": "PGHH",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Procter & Gamble Hygiene and Health Care Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/PGHH_ROID_105641_KMP_Doc.zip"
 },
 {
 "symbol": "PICCADIL",
