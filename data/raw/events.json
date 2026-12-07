@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-07T15:31:48Z",
+"fetchedAt": "2026-12-07T16:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T15:31:41Z",
+"fetchedAt": "2026-12-07T16:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T15:31:42Z",
+"fetchedAt": "2026-12-07T16:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T15:31:48Z",
-"count": 145,
+"fetchedAt": "2026-12-07T16:31:46Z",
+"count": 146,
 "error": null
 }
 },
@@ -1935,6 +1935,14 @@
 "title": "Director/KMP resigned",
 "detail": "Asian Granito India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/ASIANTILES_ROID_105598_KMP_Doc.zip"
+},
+{
+"symbol": "ASMS",
+"date": "2026-12-07",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Avio Smart Market Stack Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "-"
 },
 {
 "symbol": "ASTRON",
