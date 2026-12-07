@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-07T12:31:45Z",
+"fetchedAt": "2026-12-07T13:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T12:31:38Z",
+"fetchedAt": "2026-12-07T13:31:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T12:31:39Z",
+"fetchedAt": "2026-12-07T13:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T12:31:45Z",
-"count": 133,
+"fetchedAt": "2026-12-07T13:31:49Z",
+"count": 141,
 "error": null
 }
 },
@@ -287,10 +287,6 @@
 "band": 5,
 "series": "BE"
 },
-"BGLOBAL": {
-"band": 5,
-"series": "BZ"
-},
 "BGRENERGY": {
 "band": 5,
 "series": "BE"
@@ -347,10 +343,6 @@
 "band": 5,
 "series": "EQ"
 },
-"CEREBRAINT": {
-"band": 5,
-"series": "BZ"
-},
 "CFEL": {
 "band": 5,
 "series": "BE"
@@ -358,10 +350,6 @@
 "CLCIND": {
 "band": 5,
 "series": "BE"
-},
-"CMICABLES": {
-"band": 5,
-"series": "BZ"
 },
 "COMFINTE": {
 "band": 5,
@@ -442,10 +430,6 @@
 "EASTSILK": {
 "band": 5,
 "series": "BE"
-},
-"EDUCOMP": {
-"band": 5,
-"series": "BZ"
 },
 "ELCIDIN": {
 "band": 5,
@@ -667,10 +651,6 @@
 "band": 5,
 "series": "BE"
 },
-"LASA": {
-"band": 5,
-"series": "BE"
-},
 "LCCINFOTEC": {
 "band": 5,
 "series": "EQ"
@@ -751,6 +731,10 @@
 "band": 5,
 "series": "BE"
 },
+"MATANGI": {
+"band": 5,
+"series": "BE"
+},
 "MAWANASUG": {
 "band": 5,
 "series": "BE"
@@ -810,10 +794,6 @@
 "MUKKA": {
 "band": 5,
 "series": "BE"
-},
-"NAGAFERT": {
-"band": 5,
-"series": "BZ"
 },
 "NATIONSTD": {
 "band": 5,
@@ -927,10 +907,6 @@
 "band": 5,
 "series": "BZ"
 },
-"RAJVIR": {
-"band": 5,
-"series": "BZ"
-},
 "RAMBHAJO": {
 "band": 5,
 "series": "BE"
@@ -979,6 +955,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SALASAR": {
+"band": 5,
+"series": "BE"
+},
 "SAMBANDAM": {
 "band": 5,
 "series": "EQ"
@@ -986,10 +966,6 @@
 "SBILIQETF": {
 "band": 5,
 "series": "EQ"
-},
-"SELMC": {
-"band": 5,
-"series": "BE"
 },
 "SETUINFRA": {
 "band": 5,
@@ -1031,13 +1007,13 @@
 "band": 5,
 "series": "EQ"
 },
-"SKIL": {
-"band": 5,
-"series": "BZ"
-},
 "SMLT": {
 "band": 5,
 "series": "BE"
+},
+"SOMATEX": {
+"band": 5,
+"series": "EQ"
 },
 "SONAL": {
 "band": 5,
@@ -1164,10 +1140,6 @@
 "series": "EQ"
 },
 "UGARSUGAR": {
-"band": 5,
-"series": "BE"
-},
-"UNIVAFOODS": {
 "band": 5,
 "series": "BE"
 },
@@ -1727,10 +1699,6 @@
 "band": 10,
 "series": "EQ"
 },
-"SOMATEX": {
-"band": 10,
-"series": "EQ"
-},
 "SONAMLTD": {
 "band": 10,
 "series": "EQ"
@@ -1892,6 +1860,15 @@
 },
 {
 "symbol": "ANSALAPI",
+"date": "2026-12-07",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Ansal Properties & Infrastructure Limited has informed the Exchange regarding intimation of Order dated the 04th December, 2026 passed by the Hon ble National Company Law Appellate Tribunal (NCLAT), Principal Bench, New Delhi.",
+"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_07122026180251_NCLAT_Order.pdf"
+},
+{
+"symbol": "ANSALAPI",
 "date": "2026-12-09",
 "kind": "meeting",
 "title": "Fund raising",
@@ -2010,6 +1987,15 @@
 "title": "Credit rating update",
 "detail": "Canara Bank has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/CANBK_04122026112114_lettertonsebse041226.pdf"
+},
+{
+"symbol": "CANHLIFE",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Canara HSBC Life Insurance Company Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/CANARAHSBCLIFE_07122026181539_Credit_Rating_Intimation.pdf"
 },
 {
 "symbol": "CANTABIL",
@@ -2340,6 +2326,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/HCL-INSYS1_04122026215417_HCLI.pdf"
 },
 {
+"symbol": "HDBFS",
+"date": "2026-12-10",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "HDB FINANCIAL SERVICES LTD has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24797_20261207_183255811_WEB.html"
+},
+{
 "symbol": "HEGRAPHITE",
 "date": "2026-12-11",
 "kind": "meeting",
@@ -2533,6 +2527,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20438_20261201_211851847_WEB.html"
 },
 {
+"symbol": "M&MFIN",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Mahindra & Mahindra Financial Services Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/M_MFIN_07122026180428_MMFSLCreditRating_07_Dec_2026signed.pdf"
+},
+{
 "symbol": "MAFATIND",
 "date": "2026-12-05",
 "kind": "news",
@@ -2633,6 +2636,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Paramount Communications Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "https://nsearchives.nseindia.in/corporate/PARACABLES_19112026132943_NSEREPLY.pdf"
+},
+{
+"symbol": "PARIN",
+"date": "2026-12-10",
+"kind": "meeting",
+"title": "Bonus",
+"detail": "Parin Enterprises Limited has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Bonus.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16784_20261207_183857671_WEB.html"
 },
 {
 "symbol": "PATANJALI",
@@ -2797,6 +2808,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SISL_07122026164249_Reg30Penalty_07122026signed.pdf"
 },
 {
+"symbol": "SIGMAADV",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "SIGMA ADVANCED SYSTEMS LIMITED has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MEGASOFT_07122026185442_Disclosure_under_Regulation_30_Credit_Rating_SAS.pdf"
+},
+{
 "symbol": "SKIL",
 "date": "2026-12-04",
 "kind": "news",
@@ -2924,6 +2944,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20744_20261202_163401199_WEB.html"
 },
 {
+"symbol": "TIPSFILMS",
+"date": "2026-12-07",
+"kind": "news",
+"level": "alert",
+"title": "Delisting",
+"detail": "Tips Films Limited has informed the Exchange about Voluntary Delisting",
+"link": "https://nsearchives.nseindia.in/corporate/TIPSFILMSLTD_07122026182838_TFL_BM_Outcome_final.pdf"
+},
+{
 "symbol": "ULTRACEMCO",
 "date": "2027-01-18",
 "kind": "meeting",
@@ -2991,6 +3020,14 @@
 "title": "Auditor change",
 "detail": "VARVEE GLOBAL LIMITED has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/AARVEEDEN_05122026182611_BM_outcome_signed.pdf"
+},
+{
+"symbol": "VIKASLIFE",
+"date": "2026-12-10",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended Jun 30, 2026 and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_07122026184702_IntimationVLLBM_10122026sd.pdf"
 },
 {
 "symbol": "VIVIDHA",
