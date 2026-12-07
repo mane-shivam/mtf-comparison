@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-07T07:31:46Z",
+"fetchedAt": "2026-12-07T08:31:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T07:31:41Z",
+"fetchedAt": "2026-12-07T08:31:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T07:31:41Z",
+"fetchedAt": "2026-12-07T08:31:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T07:31:46Z",
-"count": 119,
+"fetchedAt": "2026-12-07T08:31:42Z",
+"count": 120,
 "error": null
 }
 },
@@ -1961,6 +1961,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/AWFIS2014_05122026170932_Disclosure_Tax_Litigation_Signed.pdf"
 },
 {
+"symbol": "BANKINDIA",
+"date": "2026-12-11",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "BANK OF INDIA has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1600_20261207_134218666_WEB.html"
+},
+{
 "symbol": "BKMINDST",
 "date": "2026-12-04",
 "kind": "result",
@@ -2562,7 +2570,7 @@
 "level": "watch",
 "title": "Buyback",
 "detail": "Panama Petrochem Limited has informed the Exchange about Buyback",
-"link": "https://nsearchives.nseindia.in/corporate/PANAMAPET_07122026113935_nse_doc.zip"
+"link": "https://nsearchives.nseindia.in/corporate/PANAMAPET_07122026140036_PANAMA_PETROCHEM_LTD_NSE_REVISED.pdf"
 },
 {
 "symbol": "PARACABLES",
