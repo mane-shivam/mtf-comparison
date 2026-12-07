@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-06T18:05:33Z",
+"fetchedAt": "2026-12-07T01:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-06T18:05:28Z",
+"fetchedAt": "2026-12-07T01:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-06T18:05:29Z",
+"fetchedAt": "2026-12-07T01:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-06T18:05:33Z",
-"count": 141,
+"fetchedAt": "2026-12-07T01:31:49Z",
+"count": 98,
 "error": null
 }
 },
@@ -1874,23 +1874,6 @@
 },
 "events": [
 {
-"symbol": "AGARWALEYE",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Merger",
-"detail": "Receipt of Listing and Trading Approval for 1,51,90,373 fully paid-up Equity Shares of Dr. Agarwal s Health Care Limited allotted pursuant to the Scheme of Amalgamation between Dr. Agarwal s Eye Hospital Limited and Dr. Agarwal s Health Car",
-"link": "https://nsearchives.nseindia.in/corporate/DRAGARWALS_03122026181236_AHCL_Listing_Trading_03122026.pdf"
-},
-{
-"symbol": "AGRITECH",
-"date": "2026-12-03",
-"kind": "result",
-"title": "Results out",
-"detail": "The Exchange has sought clarification from Agri-Tech (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
-"link": "-"
-},
-{
 "symbol": "AHCL",
 "date": "2026-12-04",
 "kind": "news",
@@ -1898,31 +1881,6 @@
 "title": "Material issue",
 "detail": "Anlon Healthcare Limited has informed regarding Disclosure of material issue",
 "link": "https://nsearchives.nseindia.in/corporate/ANLON2013_04122026191152_AHLIntimationExtensionofSwapAgreement04122026Signed.pdf"
-},
-{
-"symbol": "ALKALI",
-"date": "2026-12-03",
-"kind": "result",
-"title": "Results out",
-"detail": "The Exchange has sought clarification from Alkali Metals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
-"link": "-"
-},
-{
-"symbol": "ALPHAGEO",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Litigation",
-"detail": "Alphageo (India) Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/ALPHAGEO_03122026161814_Reg_30-Intimation03122026.pdf"
-},
-{
-"symbol": "ANNAPURNA",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Fund raising",
-"detail": "Annapurna Swadisht Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20914_20261130_192431540_WEB.html"
 },
 {
 "symbol": "ANSALAPI",
@@ -1968,15 +1926,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23163_20261201_165627781_WEB.html"
 },
 {
-"symbol": "ARSSINFRA",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "ARSS Infrastructure Projects Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/ARSSINFRA_ROID_105549_KMP_Doc.zip"
-},
-{
 "symbol": "ASIANPAINT",
 "date": "2026-12-05",
 "kind": "news",
@@ -1995,14 +1944,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ASIANTILES_ROID_105598_KMP_Doc.zip"
 },
 {
-"symbol": "ATALREAL",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Fund raising",
-"detail": "ATAL REALTECH LIMITED has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17690_20261127_171305362_WEB.html"
-},
-{
 "symbol": "AWFIS",
 "date": "2026-12-05",
 "kind": "news",
@@ -2012,48 +1953,12 @@
 "link": "https://nsearchives.nseindia.in/corporate/AWFIS2014_05122026170932_Disclosure_Tax_Litigation_Signed.pdf"
 },
 {
-"symbol": "AZAD",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "Azad Engineering Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/AZAD_ROID_105553_KMP_Doc.zip"
-},
-{
-"symbol": "BANKINDIA",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Bank Of India has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/BANKINDIA2_03122026182006_Press_Release_care.pdf"
-},
-{
-"symbol": "BHARTIARTL",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf"
-},
-{
 "symbol": "BKMINDST",
 "date": "2026-12-04",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
 "link": "-"
-},
-{
-"symbol": "BRFL",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Bombay Rayon Fashions Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/BRFL_03122026112438_certified_copy_of_order_8_Sept_2026.pdf"
 },
 {
 "symbol": "CAMLINFINE",
@@ -2071,15 +1976,6 @@
 "title": "Credit rating update",
 "detail": "Canara Bank has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/CANBK_04122026112114_lettertonsebse041226.pdf"
-},
-{
-"symbol": "CANHLIFE",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Canara HSBC Life Insurance Company Limited has informed the Exchange about Credit Ratings received from CRISIL Ratings Limited",
-"link": "https://nsearchives.nseindia.in/corporate/CANARAHSBCLIFE_03122026123346_Credit_Rating_intimation_-_3rd_Dec_2026_F.pdf"
 },
 {
 "symbol": "CANTABIL",
@@ -2118,15 +2014,6 @@
 },
 {
 "symbol": "CRYSTALCP",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Litigation",
-"detail": "Crystal Crop Protection Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/crystalcrop_03122026142240_Intimation_to_stock_exchange_Insurance_Matter.pdf"
-},
-{
-"symbol": "CRYSTALCP",
 "date": "2026-12-04",
 "kind": "news",
 "level": "watch",
@@ -2161,39 +2048,12 @@
 "link": "https://nsearchives.nseindia.in/corporate/CYBERMEDIA_04122026154303_cmilReg30mhcorder.pdf"
 },
 {
-"symbol": "DBREALTY",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 - Order passed under Income-Tax Act, 1961",
-"link": "https://nsearchives.nseindia.in/corporate/DBR_03122026191018_SE_Intimation_Income_Tax_Order__MIG_Bandra.pdf"
-},
-{
 "symbol": "DCBBANK",
 "date": "2026-12-09",
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "DCB BANK LIMITED has informed the Exchange about Board Meeting to be held on 09-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2453_20261205_185740139_WEB.html"
-},
-{
-"symbol": "DNAMEDIA",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Litigation",
-"detail": "Diligent Media Corporation Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/DNAMEDIA_03122026201421_DMCLReg30materiallitigationsandy.pdf"
-},
-{
-"symbol": "DOLATALGO",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_03122026111802_03-12-26-Reg_30_Disc-signed.pdf"
 },
 {
 "symbol": "DOLATALGO",
@@ -2328,15 +2188,6 @@
 },
 {
 "symbol": "GEEKAYWIRE",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Material issue",
-"detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
-"link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_03122026173943_GD_HUF_FORM_C.PDF"
-},
-{
-"symbol": "GEEKAYWIRE",
 "date": "2026-12-05",
 "kind": "news",
 "level": "watch",
@@ -2382,28 +2233,11 @@
 },
 {
 "symbol": "HEGRAPHITE",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Stake/pledge disclosure",
-"detail": "HEG Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
-"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_03122026175016_Dis1.pdf"
-},
-{
-"symbol": "HEGRAPHITE",
 "date": "2026-12-11",
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "HEG LIMITED (FORMERLY KNOWN AS HEG GRAPHITE LIMITED) has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider ESOP.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_29462_20261206_221156301_WEB.html"
-},
-{
-"symbol": "HFCL",
-"date": "2026-12-03",
-"kind": "result",
-"title": "Results out",
-"detail": "The Exchange had sought clarification from HFCL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requi",
-"link": "https://nsearchives.nseindia.in/corporate/AHMED_27112026185943_HFCL_NSE_Reply_27112026.pdf"
 },
 {
 "symbol": "HILTON",
@@ -2463,22 +2297,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19871_20261203_204224647_WEB.html"
 },
 {
-"symbol": "JKSHAH",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Results",
-"detail": "J.K.Shah Commerce Education Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_29540_20261126_183259340_WEB.html"
-},
-{
-"symbol": "JKSHAH",
-"date": "2026-12-03",
-"kind": "result",
-"title": "Results out",
-"detail": "J.K.Shah Commerce Education Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf"
-},
-{
 "symbol": "JNPR",
 "date": "2026-12-04",
 "kind": "news",
@@ -2505,15 +2323,6 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=KAPSTON"
 },
 {
-"symbol": "KARAMTARA",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Karamtara Engineering Limited has informed the Exchange about Credit Rating- New",
-"link": "https://nsearchives.nseindia.in/corporate/9833315135_03122026220814_Intimation_-_Credit_Rating_sd.pdf"
-},
-{
 "symbol": "KAYNES",
 "date": "2026-12-05",
 "kind": "news",
@@ -2521,15 +2330,6 @@
 "title": "Credit rating update",
 "detail": "Kaynes Technology India Limited has informed the Exchange about Credit Rating- Affirmation and Withdrawal",
 "link": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_05122026151605_CreditRating.pdf"
-},
-{
-"symbol": "KMEW",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Merger",
-"detail": "Knowledge Marine & Engineering Works Limited has informed the Exchange about Receipt of First Motion Order in the Scheme of Amalgamation",
-"link": "https://nsearchives.nseindia.in/corporate/KMEW_03122026155442_Intimation_First_Motion_Application.pdf"
 },
 {
 "symbol": "KPIGREEN",
@@ -2547,15 +2347,6 @@
 "title": "Director/KMP resigned",
 "detail": "Krishna Defence And Allied Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/KRISHNADEF_ROID_105630_KMP_Doc.zip"
-},
-{
-"symbol": "KRONOX",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Open offer",
-"detail": "Kronox Lab Sciences Limited has informed the Exchange about public Announcement-Open Offer",
-"link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_03122026112051_KRONOX.zip"
 },
 {
 "symbol": "KUNDANMM",
@@ -2601,45 +2392,12 @@
 "link": "https://nsearchives.nseindia.in/corporate/MAFATLAL_05122026130949_Assigned_and_Reaffirmed_of_Credit_Rating_05122026.pdf"
 },
 {
-"symbol": "MARATHON",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Marathon Nextgen Realty Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/MARATHON_03122026190444_CREDITRATING.pdf"
-},
-{
-"symbol": "MELSTAR",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Fund raising",
-"detail": "Melstar Information Technologies Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1838_20261130_170656029_WEB.html"
-},
-{
-"symbol": "MELSTAR",
-"date": "2026-12-03",
-"kind": "result",
-"title": "Results out",
-"detail": "The Exchange has sought clarification from Melstar Information Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of",
-"link": "-"
-},
-{
 "symbol": "MUFIN",
 "date": "2026-12-07",
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Mufin Green Finance Limited has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22219_20261202_224152726_WEB.html"
-},
-{
-"symbol": "MUTHOOTCAP",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Fund raising",
-"detail": "Muthoot Capital Services Limited has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13008_20261130_192847486_WEB.html"
 },
 {
 "symbol": "NAVKARURB",
@@ -2668,23 +2426,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/NIACL_04122026121142_Credit_Rating.pdf"
 },
 {
-"symbol": "NILKAMAL",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Nilkamal Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/NILKAMAL_03122026165042_SE_Letter.pdf"
-},
-{
-"symbol": "NITYAS",
-"date": "2026-12-03",
-"kind": "result",
-"title": "Results out",
-"detail": "Nityas Gems and Jewellery Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf"
-},
-{
 "symbol": "NURECA",
 "date": "2026-12-04",
 "kind": "news",
@@ -2694,38 +2435,12 @@
 "link": "https://nsearchives.nseindia.in/corporate/NURECA_04122026175603_StockExchnageIntimationDisclosureunder30GST04122026Signed.pdf"
 },
 {
-"symbol": "OMAXE",
-"date": "2026-12-03",
-"kind": "news",
-"level": "alert",
-"title": "Licence suspended",
-"detail": "Omaxe Limited has informed the Exchange about Granting Regulatory Approval.",
-"link": "https://nsearchives.nseindia.in/corporate/OMAXE_03122026172910_Intimation_RERA_031226_sd.pdf"
-},
-{
 "symbol": "ORICONENT",
 "date": "2026-12-10",
 "kind": "meeting",
 "title": "Buyback",
 "detail": "ORICON ENTERPRISES LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_12904_20261204_175640723_WEB.html"
-},
-{
-"symbol": "ORIENTPPR",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Orient Paper & Industries Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/ORIENTPPR_03122026171506_CreditRating_03122026.pdf"
-},
-{
-"symbol": "PANAMAPET",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Buyback",
-"detail": "PANAMA PETROCHEM LIMITED has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Buyback.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5255_20261130_100332941_WEB.html"
 },
 {
 "symbol": "PARACABLES",
@@ -2779,15 +2494,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/PNBGILTSSB_04122026104802_credit_rating.pdf"
 },
 {
-"symbol": "PRITI",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Priti International Limited has informed the Exchange about Action(s) initiated for Imposition of fine",
-"link": "https://nsearchives.nseindia.in/corporate/PRITI_03122026191420_Intimation_1_signed.pdf"
-},
-{
 "symbol": "PROZONER",
 "date": "2026-12-05",
 "kind": "meeting",
@@ -2823,30 +2529,12 @@
 },
 {
 "symbol": "RADIOCITY",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "Music Broadcast Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/RADIOCITY_ROID_105533_KMP_Doc.zip"
-},
-{
-"symbol": "RADIOCITY",
 "date": "2026-12-04",
 "kind": "news",
 "level": "watch",
 "title": "Director/KMP resigned",
 "detail": "Music Broadcast Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/RADIOCITY_ROID_105561_KMP_Doc.zip"
-},
-{
-"symbol": "RAMCOIND",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Ramco Industries Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/RAMCOIND_03122026172027_CRintICRA_03122026.pdf"
 },
 {
 "symbol": "RNBDENIMS",
@@ -2872,24 +2560,6 @@
 "title": "Split",
 "detail": "To consider Consolidation of equity shares and other business matters",
 "link": "https://nsearchives.nseindia.in/corporate/GAL_05122026203940_Intimation_BM_05122026.pdf"
-},
-{
-"symbol": "SHAREINDIA",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed.",
-"link": "https://nsearchives.nseindia.in/corporate/SISL_03122026160534_Reg30Penalty_03122026signed.pdf"
-},
-{
-"symbol": "SKIL",
-"date": "2026-12-03",
-"kind": "news",
-"level": "alert",
-"title": "Insolvency (CIRP)",
-"detail": "SKIL Infrastructure Limited has informed the Exchange about the adjournment of the Sixteen (16th) Committee of Creditors meeting",
-"link": "https://nsearchives.nseindia.in/corporate/Skilinfra_03122026144318_SKIL_Letter_Adjournment_16th_COC.pdf"
 },
 {
 "symbol": "SKIL",
@@ -2951,15 +2621,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/SUPRIYA_04122026192000_PublicAnnouncement041226.pdf"
 },
 {
-"symbol": "TATACHEM",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Tata Chemicals Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/TATACHEMYS_03122026175617_SE_Intimation_CRISIL_03122026__signed.pdf"
-},
-{
 "symbol": "TEAMLEASE",
 "date": "2026-12-04",
 "kind": "news",
@@ -3019,15 +2680,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2170_20261203_085952422_WEB.html"
 },
 {
-"symbol": "VARROC",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Material issue",
-"detail": "Varroc Engineering Limited has informed regarding Disclosure of material issue-amendment to Agreement-Acquisition Forsee",
-"link": "https://nsearchives.nseindia.in/corporate/VARROC_03122026215219_Intimation__Forsee_SSPA_Amendment_Agreement.pdf"
-},
-{
 "symbol": "VESUVIUS",
 "date": "2026-12-04",
 "kind": "news",
@@ -3046,23 +2698,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/AARVEEDEN_05122026182611_BM_outcome_signed.pdf"
 },
 {
-"symbol": "VIPIND",
-"date": "2026-12-03",
-"kind": "meeting",
-"title": "Fund raising",
-"detail": "VIP INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 03-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_314_20261130_220701704_WEB.html"
-},
-{
-"symbol": "VIPIND",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "VIP Industries Limited has informed the Exchange about Action(s) initiated or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_03122026203024_SEUploadsigned.pdf"
-},
-{
 "symbol": "VIVIDHA",
 "date": "2026-12-04",
 "kind": "news",
@@ -3070,15 +2705,6 @@
 "title": "Auditor change",
 "detail": "Visagar Polytex Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/VIVIDHA_04122026124038_Intimation_of_Resignation_of_Auditor.pdf"
-},
-{
-"symbol": "VOLTAS",
-"date": "2026-12-03",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Voltas Limited has informed the Exchange about Action(s) initiated or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/VOLTAS_RB_03122026154040_SE03122026signed.pdf"
 },
 {
 "symbol": "ZUARI",
