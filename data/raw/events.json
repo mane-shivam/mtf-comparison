@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-07T05:31:46Z",
+"fetchedAt": "2026-12-07T06:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T05:31:41Z",
+"fetchedAt": "2026-12-07T06:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T05:31:41Z",
+"fetchedAt": "2026-12-07T06:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T05:31:46Z",
-"count": 110,
+"fetchedAt": "2026-12-07T06:31:45Z",
+"count": 114,
 "error": null
 }
 },
@@ -1874,6 +1874,14 @@
 },
 "events": [
 {
+"symbol": "AFIL",
+"date": "2026-12-07",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Akme Fintrade (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+"link": "-"
+},
+{
 "symbol": "AHCL",
 "date": "2026-12-04",
 "kind": "news",
@@ -2362,6 +2370,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/JGEL2025_04122026221758_2026_12_04-_Reg_30-_Credit_Rating-Sigma_Eight.pdf"
 },
 {
+"symbol": "JUBLFOOD",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Jubilant Foodworks Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_ROID_105635_KMP_Doc.zip"
+},
+{
 "symbol": "KALPATARU",
 "date": "2026-12-04",
 "kind": "news",
@@ -2513,6 +2530,15 @@
 "title": "Buyback",
 "detail": "ORICON ENTERPRISES LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_12904_20261204_175640723_WEB.html"
+},
+{
+"symbol": "PANAMAPET",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Panama Petrochem Limited has informed the Exchange about Buyback",
+"link": "https://nsearchives.nseindia.in/corporate/PANAMAPET_07122026113935_nse_doc.zip"
 },
 {
 "symbol": "PARACABLES",
@@ -2774,6 +2800,15 @@
 "title": "Fund raising",
 "detail": "UPL Limited has informed the Exchange about Board Meeting to be held on 08-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2170_20261203_085952422_WEB.html"
+},
+{
+"symbol": "UTLSOLAR",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Fujiyama Power Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_07122026111336_Dis10.pdf"
 },
 {
 "symbol": "VESUVIUS",
