@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-07T11:31:49Z",
+"fetchedAt": "2026-12-07T12:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T11:31:44Z",
+"fetchedAt": "2026-12-07T12:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T11:31:45Z",
+"fetchedAt": "2026-12-07T12:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T11:31:49Z",
-"count": 130,
+"fetchedAt": "2026-12-07T12:31:45Z",
+"count": 133,
 "error": null
 }
 },
@@ -2456,6 +2456,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ravi_sah_04122026152608_Reg_30_-_Outcome_of_Litigation_KL-_Income_Tax_Order.pdf"
 },
 {
+"symbol": "KANSAINER",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+"link": "https://nsearchives.nseindia.in/corporate/KANSAINER_07122026171110_SignedSEReg-30DisclosureGST.pdf"
+},
+{
 "symbol": "KAPSTON",
 "date": "2026-12-10",
 "kind": "action",
@@ -2694,6 +2703,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_6130_20261202_170254722_WEB.html"
 },
 {
+"symbol": "PROZONER",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Prozone Realty Limited has informed the Exchange about public Announcement - Buyback of Shares",
+"link": "https://nsearchives.nseindia.in/corporate/PROZONINTU_07122026170344_newspaper.pdf"
+},
+{
 "symbol": "PVP",
 "date": "2026-12-04",
 "kind": "result",
@@ -2727,6 +2745,14 @@
 "title": "Director/KMP resigned",
 "detail": "Music Broadcast Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/RADIOCITY_ROID_105561_KMP_Doc.zip"
+},
+{
+"symbol": "RMC",
+"date": "2026-12-11",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "RMC SWITCHGEARS LIMITED has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27859_20261207_172937541_WEB.html"
 },
 {
 "symbol": "RNBDENIMS",
