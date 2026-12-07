@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-07T06:31:36Z",
+"fetchedAt": "2026-12-07T07:31:37Z",
 "count": 2255,
 "rows": [
 {
@@ -10111,15 +10111,6 @@
 "ownPct": 32.79
 },
 {
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.04,
-"ownPct": 32.89
-},
-{
 "symbol": "NSLNISP",
 "name": "NMDC STEEL LIMITED",
 "isin": "INE0NNS01018",
@@ -10222,6 +10213,15 @@
 "symbol": "ICEMAKE",
 "name": "ICE MAKE REFRIGERAT LTD",
 "isin": "INE520Y01019",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.04,
+"ownPct": 32.89
+},
+{
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.04,
@@ -18013,15 +18013,6 @@
 "ownPct": 39.84
 },
 {
-"symbol": "SALASAR",
-"name": "SALASAR TECHNO ENGG. LTD.",
-"isin": "INE170V01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
 "symbol": "JTLIND",
 "name": "JTL INDUSTRIES LIMITED",
 "isin": "INE391J01032",
@@ -19744,6 +19735,15 @@
 "symbol": "EMPOWER",
 "name": "EMPOWER INDIA LTD.",
 "isin": "INE507F01023",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.0,
+"ownPct": 100.0
+},
+{
+"symbol": "SALASAR",
+"name": "SALASAR TECHNO ENGG. LTD.",
+"isin": "INE170V01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
