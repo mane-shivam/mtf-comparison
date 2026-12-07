@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-07T01:31:43Z",
+"fetchedAt": "2026-12-07T02:31:40Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 443,
-"fetchedAt": "2026-12-07T01:31:43Z",
+"fetchedAt": "2026-12-07T02:31:40Z",
 "error": null
 }
 },
@@ -236,8 +236,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "BODALCHEM",
@@ -406,8 +406,8 @@
 "term": "long",
 "stage": "III",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage III",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "HIGREEN",
@@ -436,8 +436,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "INDORAMA",
@@ -596,8 +596,8 @@
 "term": "long",
 "stage": "II",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "MODISONLTD",
@@ -1096,8 +1096,8 @@
 "term": "long",
 "stage": "III",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage III",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "VELJAN",
@@ -1516,8 +1516,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "UNITECH",
@@ -1546,8 +1546,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "VIJAYPD",
@@ -1566,8 +1566,8 @@
 "term": "short",
 "stage": "II",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "WOMANCART",
@@ -2376,8 +2376,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "ACCORD",
@@ -3936,8 +3936,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "SHEKHAWATI",
@@ -4406,8 +4406,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-07",
-"exact": true
+"exact": true,
+"since": "2026-12-07"
 },
 {
 "symbol": "VTMLTD",
