@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-07T13:31:49Z",
+"fetchedAt": "2026-12-07T14:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-07T13:31:43Z",
+"fetchedAt": "2026-12-07T14:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-07T13:31:43Z",
+"fetchedAt": "2026-12-07T14:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-07T13:31:49Z",
-"count": 141,
+"fetchedAt": "2026-12-07T14:31:48Z",
+"count": 144,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-07",
+"date": "2026-12-08",
 "symbols": [
 "AMBUJACEM",
 "APLAPOLLO",
@@ -2083,6 +2083,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27746_20261203_140336212_WEB.html"
 },
 {
+"symbol": "CUBEINVIT",
+"date": "2026-12-14",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "CUBE HIGHWAYS TRUST has informed the Exchange about Board Meeting to be held on 14-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21901_20261207_193454806_WEB.html"
+},
+{
 "symbol": "CUMMINSIND",
 "date": "2026-12-04",
 "kind": "news",
@@ -2211,6 +2219,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Essen Speciality Films Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "https://nsearchives.nseindia.in/corporate/ESSEN_06112026144050_Clarification.pdf"
+},
+{
+"symbol": "EXPLEOSOL",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Expleo Solutions Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SQS_07122026193609_IntimationunderRegulation30readwithClause2007122026.pdf"
 },
 {
 "symbol": "FDC",
@@ -2985,6 +3002,15 @@
 "title": "Credit rating update",
 "detail": "Union Bank of India has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/UNIONBANK_07122026162419_Disclosure_07122026.pdf"
+},
+{
+"symbol": "UNITDSPR",
+"date": "2026-12-07",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "United Spirits Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/UNITDSPR_ROID_105681_KMP_Doc.zip"
 },
 {
 "symbol": "UPL",
