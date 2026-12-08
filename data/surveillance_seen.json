@@ -191,10 +191,6 @@
 "exact": true,
 "since": "2026-11-10"
 },
-"ASIANTNE|GSM|None|0": {
-"exact": true,
-"since": "2026-09-11"
-},
 "ASIL|GSM|None|VI": {
 "exact": true,
 "since": "2019-06-06"
@@ -270,10 +266,6 @@
 "BIKEWO|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
-},
-"BILVYAPAR|GSM|None|0": {
-"exact": true,
-"since": "2025-09-19"
 },
 "BIOPOL|ESM|None|I": {
 "exact": true,
@@ -379,10 +371,6 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"CLCIND|GSM|None|IV": {
-"exact": true,
-"since": "2026-11-18"
-},
 "CLSL|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -394,10 +382,6 @@
 "COMFINTE|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
-},
-"COMPINFO|GSM|None|0": {
-"exact": true,
-"since": "2024-12-13"
 },
 "CORDSCABLE|ESM|None|I": {
 "exact": false,
@@ -603,10 +587,6 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"GAYAHWS|GSM|None|0": {
-"exact": true,
-"since": "2026-06-25"
-},
 "GCSL|ASM|long|I": {
 "exact": true,
 "since": "2026-09-23"
@@ -762,10 +742,6 @@
 "IL&FSTRANS|GSM|None|0": {
 "exact": true,
 "since": "2022-03-15"
-},
-"INDIFRA|GSM|None|0": {
-"exact": false,
-"since": "2026-11-04"
 },
 "INDORAMA|ASM|long|I": {
 "exact": true,
@@ -1027,10 +1003,6 @@
 "exact": true,
 "since": "2026-11-18"
 },
-"MTEDUCARE|GSM|None|0": {
-"exact": true,
-"since": "2026-08-07"
-},
 "MUKKA|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -1166,10 +1138,6 @@
 "PRAENG|ASM|long|I": {
 "exact": true,
 "since": "2026-09-04"
-},
-"PRAKASHSTL|GSM|None|0": {
-"exact": true,
-"since": "2025-06-27"
 },
 "PRAXIS|ASM|long|I": {
 "exact": true,

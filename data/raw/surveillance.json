@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-08T02:31:37Z",
+"fetchedAt": "2026-12-08T03:31:41Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 454,
-"fetchedAt": "2026-12-08T02:31:37Z",
+"count": 446,
+"fetchedAt": "2026-12-08T03:31:41Z",
 "error": null
 }
 },
@@ -1705,19 +1705,9 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "Company with high promoter\ufffdas well as non-promoter Encumbrance and GSM Stage 0",
+"desc": "LTASM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2026-06-25"
-},
-{
-"symbol": "ASIANTNE",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
-"exact": true,
-"since": "2026-09-11"
 },
 {
 "symbol": "ASIL",
@@ -1748,16 +1738,6 @@
 "desc": "ESM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2026-06-25"
-},
-{
-"symbol": "BILVYAPAR",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
-"exact": true,
-"since": "2025-09-19"
 },
 {
 "symbol": "BLAL",
@@ -1810,16 +1790,6 @@
 "since": "2025-12-12"
 },
 {
-"symbol": "CLCIND",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "IV",
-"desc": "GSM stage IV and Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip",
-"exact": true,
-"since": "2026-11-18"
-},
-{
 "symbol": "CMICABLES",
 "ex": "NSE",
 "list": "GSM",
@@ -1828,16 +1798,6 @@
 "desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
 "exact": true,
 "since": "2023-06-23"
-},
-{
-"symbol": "COMPINFO",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
-"exact": true,
-"since": "2024-12-13"
 },
 {
 "symbol": "CURAA",
@@ -1960,16 +1920,6 @@
 "since": "2024-06-28"
 },
 {
-"symbol": "GAYAHWS",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
-"exact": true,
-"since": "2026-06-25"
-},
-{
 "symbol": "GENSOL",
 "ex": "NSE",
 "list": "GSM",
@@ -2060,16 +2010,6 @@
 "since": "2022-03-15"
 },
 {
-"symbol": "INDIFRA",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
-"exact": false,
-"since": "2026-11-04"
-},
-{
 "symbol": "INFOMEDIA",
 "ex": "NSE",
 "list": "GSM",
@@ -2140,16 +2080,6 @@
 "since": "2026-11-08"
 },
 {
-"symbol": "MTEDUCARE",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
-"exact": true,
-"since": "2026-08-07"
-},
-{
 "symbol": "NAGAFERT",
 "ex": "NSE",
 "list": "GSM",
@@ -2198,16 +2128,6 @@
 "desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
 "exact": false,
 "since": "2026-11-04"
-},
-{
-"symbol": "PRAKASHSTL",
-"ex": "NSE",
-"list": "GSM",
-"term": null,
-"stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
-"exact": true,
-"since": "2025-06-27"
 },
 {
 "symbol": "PREMIER",
