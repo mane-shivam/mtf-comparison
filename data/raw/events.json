@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-08T13:31:45Z",
+"fetchedAt": "2026-12-08T14:31:55Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T13:31:38Z",
+"fetchedAt": "2026-12-08T14:31:49Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T13:31:40Z",
+"fetchedAt": "2026-12-08T14:31:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T13:31:45Z",
-"count": 138,
+"fetchedAt": "2026-12-08T14:31:55Z",
+"count": 141,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-08",
+"date": "2026-12-09",
 "symbols": [
 "AMBUJACEM",
 "APLAPOLLO",
@@ -2554,6 +2554,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1487_20261208_113811153_WEB.html"
 },
 {
+"symbol": "MOTHERSON",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Samvardhana Motherson International Limited has informed the Exchange about Credit Rating update.",
+"link": "https://nsearchives.nseindia.in/corporate/MOTHERSON_08122026193707_Stock_Exchange_Disclosure_Crisil.pdf"
+},
+{
 "symbol": "MUFIN",
 "date": "2026-12-07",
 "kind": "meeting",
@@ -2943,6 +2952,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/TVSSRICHAK_08122026121013_TSLIntimationDemandNotice08122026.pdf"
 },
 {
+"symbol": "UGROCAP",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ugro Capital Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/UGROCAP_08122026193705_IndianCreditRating08122026.pdf"
+},
+{
 "symbol": "ULTRACEMCO",
 "date": "2027-01-18",
 "kind": "meeting",
@@ -3018,6 +3036,15 @@
 "title": "Results",
 "detail": "VIKAS LIFECARE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended June 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
+},
+{
+"symbol": "WAAREEENER",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Waaree Energies Limited has informed the Exchange about ESG Rating.",
+"link": "https://nsearchives.nseindia.in/corporate/WAAREE_08122026193708_ESGRating_signed.pdf"
 },
 {
 "symbol": "ZFCVINDIA",
