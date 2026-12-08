@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-08T06:31:46Z",
+"fetchedAt": "2026-12-08T07:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T06:31:41Z",
+"fetchedAt": "2026-12-08T07:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T06:31:42Z",
+"fetchedAt": "2026-12-08T07:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T06:31:46Z",
-"count": 103,
+"fetchedAt": "2026-12-08T07:31:46Z",
+"count": 107,
 "error": null
 }
 },
@@ -2088,6 +2088,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_05122026125929_05-12-26-REg_30_Disc-signed.pdf"
 },
 {
+"symbol": "DOLATALGO",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_08122026120919_08-12-2026-REg_30_Disc-signed.pdf"
+},
+{
 "symbol": "DPSCLTD",
 "date": "2026-12-05",
 "kind": "news",
@@ -2492,6 +2501,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_06122026131542_Intimation_Subsidiary.pdf"
 },
 {
+"symbol": "RAMCOCEM",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "The Ramco Cements Limited has informed the Exchange about the receipt of certified true copy of the order from the Honourable National Company Law Tribunal, Chennai Bench in the matter of the Scheme of Amalgamation of Ramco Windfarms Limite",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_08122026121053_sesctcrwf.pdf"
+},
+{
 "symbol": "RMC",
 "date": "2026-12-11",
 "kind": "meeting",
@@ -2522,6 +2540,15 @@
 "title": "Split",
 "detail": "To consider Consolidation of equity shares and other business matters",
 "link": "https://nsearchives.nseindia.in/corporate/GAL_05122026203940_Intimation_BM_05122026.pdf"
+},
+{
+"symbol": "SHANTIGOLD",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Shanti Gold International Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SHANTIGOLD_08122026123811_Credit_Rating_CARE_Ratings.pdf"
 },
 {
 "symbol": "SHAREINDIA",
@@ -2639,6 +2666,15 @@
 "title": "Delisting",
 "detail": "Tips Films Limited has informed the Exchange about Voluntary Delisting",
 "link": "https://nsearchives.nseindia.in/corporate/TIPSFILMSLTD_07122026182838_TFL_BM_Outcome_final.pdf"
+},
+{
+"symbol": "TVSSRICHAK",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "TVS Srichakra Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/TVSSRICHAK_08122026121013_TSLIntimationDemandNotice08122026.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
