@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-08T10:31:41Z",
+"fetchedAt": "2026-12-08T11:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T10:31:36Z",
+"fetchedAt": "2026-12-08T11:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T10:31:37Z",
+"fetchedAt": "2026-12-08T11:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T10:31:41Z",
-"count": 117,
+"fetchedAt": "2026-12-08T11:31:45Z",
+"count": 123,
 "error": null
 }
 },
@@ -1842,6 +1842,14 @@
 },
 "events": [
 {
+"symbol": "ABAN",
+"date": "2026-12-08",
+"kind": "result",
+"title": "Results out",
+"detail": "Aban Offshore Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf"
+},
+{
 "symbol": "AFIL",
 "date": "2026-12-07",
 "kind": "result",
@@ -1969,6 +1977,15 @@
 "title": "Fund raising",
 "detail": "BANK OF INDIA has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1600_20261207_134218666_WEB.html"
+},
+{
+"symbol": "BOSCH-HCIL",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "BOSCH HOME COMFORT INDIA LIMITED has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/BOSCH-HCIL_ROID_105703_KMP_Doc.zip"
 },
 {
 "symbol": "CAMLINFINE",
@@ -2478,6 +2495,14 @@
 "link": "-"
 },
 {
+"symbol": "NIITMTS",
+"date": "2026-12-11",
+"kind": "meeting",
+"title": "Buyback",
+"detail": "NIIT Learning Systems Limited has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Buyback.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22067_20261208_160942145_WEB.html"
+},
+{
 "symbol": "ORICONENT",
 "date": "2026-12-10",
 "kind": "meeting",
@@ -2571,6 +2596,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PROZONINTU_07122026170344_newspaper.pdf"
 },
 {
+"symbol": "PUNJABCHEM",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Punjab Chemicals & Crop Protection Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/PUNJAB_08122026164456_Disclosure_SE.pdf"
+},
+{
 "symbol": "RACE",
 "date": "2026-12-06",
 "kind": "news",
@@ -2589,6 +2623,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_08122026121053_sesctcrwf.pdf"
 },
 {
+"symbol": "RHETAN",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Rhetan TMT Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/RHETAN_ROID_105708_KMP_Doc.zip"
+},
+{
 "symbol": "RMC",
 "date": "2026-12-11",
 "kind": "meeting",
@@ -2603,6 +2646,15 @@
 "title": "Results",
 "detail": "To consider and approve the financial results for the period ended September 30, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/RBDENIMS_27102026182444_Intimation_of_Board_Meeting.pdf"
+},
+{
+"symbol": "RPTECH",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Rashi Peripherals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RASHI2024_08122026160224_BSE_NSE_intimation_Customs_order_08-12-2026.pdf"
 },
 {
 "symbol": "SARVESHWAR",
