@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-08T00:01:40Z",
+  "generatedAt": "2026-12-08T01:32:17Z",
   "surveillance": {
-    "fetchedAt": "2026-12-07T23:57:42Z",
+    "fetchedAt": "2026-12-08T01:31:45Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 454,
-        "fetchedAt": "2026-12-07T23:57:42Z",
+        "fetchedAt": "2026-12-08T01:31:45Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-07T23:57:48Z",
+    "fetchedAt": "2026-12-08T01:31:53Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-07T23:57:43Z",
+        "fetchedAt": "2026-12-08T01:31:46Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-07T23:57:43Z",
+        "fetchedAt": "2026-12-08T01:31:47Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-07T23:57:48Z",
+        "fetchedAt": "2026-12-08T01:31:53Z",
         "count": 98,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-08T00:01:40Z",
+    "fetchedAt": "2026-12-08T01:32:16Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-07T23:58:04Z",
+        "fetchedAt": "2026-12-08T01:32:10Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-08T00:00:37Z",
+        "fetchedAt": "2026-12-08T01:32:13Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-08T00:01:07Z",
+        "fetchedAt": "2026-12-08T01:32:13Z",
         "error": null
       },
       "deliv": {
-        "status": "stale",
-        "fetchedAt": "2026-12-07T16:32:04Z",
-        "error": "HTTPSConnectionPool(host='nsearchives.nseindia.com', port=443): Read timed out. (read timeout=30)"
+        "status": "ok",
+        "fetchedAt": "2026-12-08T01:32:14Z",
+        "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-08T00:01:38Z",
+        "fetchedAt": "2026-12-08T01:32:15Z",
         "error": null
       },
       "pledge": {
@@ -76,13 +76,13 @@
       "matched": 1714
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-07T23:57:38Z",
-      "count": 2255,
+      "fetchedAt": "2026-12-08T01:31:41Z",
+      "count": 2253,
       "status": "ok",
       "error": null,
-      "matched": 2255
+      "matched": 2253
     }
   },
-  "total": 2260,
+  "total": 2259,
   "unmatched": 0
 }

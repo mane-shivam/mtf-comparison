@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-07T23:57:42Z",
+"fetchedAt": "2026-12-08T01:31:45Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 454,
-"fetchedAt": "2026-12-07T23:57:42Z",
+"fetchedAt": "2026-12-08T01:31:45Z",
 "error": null
 }
 },
@@ -66,8 +66,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "AEPL",
@@ -1066,8 +1066,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "TOYAMSL",
@@ -1096,8 +1096,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "TURTLEMINT",
@@ -1226,8 +1226,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "AGIIL",
@@ -1276,8 +1276,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "BPLPHARMA",
@@ -1326,8 +1326,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "DUGLOBAL",
@@ -1346,8 +1346,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "ENNATURE",
@@ -1446,8 +1446,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "KDL",
@@ -1486,8 +1486,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "NDLVENTURE",
@@ -1496,8 +1496,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "OCCLLTD",
@@ -1516,8 +1516,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "RBMINFRA",
@@ -1526,8 +1526,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "RITEZONE",
@@ -1596,8 +1596,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "SYNOPTICS",
@@ -2896,8 +2896,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "BOSS",
@@ -3976,8 +3976,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-08",
-"exact": true
+"exact": true,
+"since": "2026-12-08"
 },
 {
 "symbol": "REFRACTORY",
