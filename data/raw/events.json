@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-08T09:31:46Z",
+"fetchedAt": "2026-12-08T10:31:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T09:31:41Z",
+"fetchedAt": "2026-12-08T10:31:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T09:31:42Z",
+"fetchedAt": "2026-12-08T10:31:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T09:31:46Z",
-"count": 115,
+"fetchedAt": "2026-12-08T10:31:41Z",
+"count": 117,
 "error": null
 }
 },
@@ -2445,6 +2445,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22219_20261202_224152726_WEB.html"
 },
 {
+"symbol": "NAVINFLUOR",
+"date": "2026-12-11",
+"kind": "meeting",
+"title": "Split",
+"detail": "Navin Fluorine International Limited has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Stock split.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2606_20261208_155952369_WEB.html"
+},
+{
 "symbol": "NAVKARURB",
 "date": "2026-12-10",
 "kind": "meeting",
@@ -2595,6 +2603,15 @@
 "title": "Results",
 "detail": "To consider and approve the financial results for the period ended September 30, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/RBDENIMS_27102026182444_Intimation_of_Board_Meeting.pdf"
+},
+{
+"symbol": "SARVESHWAR",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Sarveshwar Foods Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/SARVESHWAR_08122026151029_Credit_Rating_pdf-1.pdf"
 },
 {
 "symbol": "SECMARK",
@@ -2812,8 +2829,8 @@
 "date": "2026-12-10",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended Jun 30, 2026 and other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_07122026184702_IntimationVLLBM_10122026sd.pdf"
+"detail": "VIKAS LIFECARE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended June 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
 }
 ]
 }
