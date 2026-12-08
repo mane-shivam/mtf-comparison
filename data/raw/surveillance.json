@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-07T16:31:40Z",
+"fetchedAt": "2026-12-07T23:57:42Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 443,
-"fetchedAt": "2026-12-07T16:31:40Z",
+"count": 454,
+"fetchedAt": "2026-12-07T23:57:42Z",
 "error": null
 }
 },
@@ -58,6 +58,16 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-11-19"
+},
+{
+"symbol": "ABHAPOWER",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
 },
 {
 "symbol": "AEPL",
@@ -228,16 +238,6 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-11-30"
-},
-{
-"symbol": "BNALTD",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-12-07"
 },
 {
 "symbol": "BODALCHEM",
@@ -1060,6 +1060,16 @@
 "since": "2026-11-26"
 },
 {
+"symbol": "TOKYOPLAST",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "TOYAMSL",
 "ex": "NSE",
 "list": "ASM",
@@ -1078,6 +1088,16 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-11-18"
+},
+{
+"symbol": "TRU",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
 },
 {
 "symbol": "TURTLEMINT",
@@ -1200,6 +1220,16 @@
 "since": "2026-11-04"
 },
 {
+"symbol": "A2ZINFRA",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "AGIIL",
 "ex": "NSE",
 "list": "ASM",
@@ -1238,6 +1268,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-20"
+},
+{
+"symbol": "BI",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
 },
 {
 "symbol": "BPLPHARMA",
@@ -1280,6 +1320,16 @@
 "since": "2026-11-19"
 },
 {
+"symbol": "DIGIKORE",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "DUGLOBAL",
 "ex": "NSE",
 "list": "ASM",
@@ -1288,6 +1338,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-01"
+},
+{
+"symbol": "EMUDHRA",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
 },
 {
 "symbol": "ENNATURE",
@@ -1380,6 +1440,16 @@
 "since": "2026-12-03"
 },
 {
+"symbol": "ITALIANE",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "KDL",
 "ex": "NSE",
 "list": "ASM",
@@ -1410,6 +1480,26 @@
 "since": "2026-12-01"
 },
 {
+"symbol": "MAXENGS",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
+"symbol": "NDLVENTURE",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "OCCLLTD",
 "ex": "NSE",
 "list": "ASM",
@@ -1418,6 +1508,26 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-30"
+},
+{
+"symbol": "ORCHASP",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
+"symbol": "RBMINFRA",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
 },
 {
 "symbol": "RITEZONE",
@@ -1440,16 +1550,6 @@
 "since": "2026-12-01"
 },
 {
-"symbol": "RMC",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-11-30"
-},
-{
 "symbol": "RPPL",
 "ex": "NSE",
 "list": "ASM",
@@ -1468,16 +1568,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-04"
-},
-{
-"symbol": "SGFIN",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-11-30"
 },
 {
 "symbol": "SONAL",
@@ -1500,6 +1590,16 @@
 "since": "2026-12-03"
 },
 {
+"symbol": "SYNCOMF",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "SYNOPTICS",
 "ex": "NSE",
 "list": "ASM",
@@ -1508,16 +1608,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-11-06"
-},
-{
-"symbol": "TOKYOPLAST",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-07"
 },
 {
 "symbol": "UNITECH",
@@ -2800,6 +2890,16 @@
 "since": "2026-11-08"
 },
 {
+"symbol": "BNALTD",
+"ex": "NSE",
+"list": "ESM",
+"term": null,
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-08",
+"exact": true
+},
+{
 "symbol": "BOSS",
 "ex": "NSE",
 "list": "ESM",
@@ -3868,6 +3968,16 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": false,
 "since": "2026-11-08"
+},
+{
+"symbol": "RCDL",
+"ex": "NSE",
+"list": "ESM",
+"term": null,
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-08",
+"exact": true
 },
 {
 "symbol": "REFRACTORY",

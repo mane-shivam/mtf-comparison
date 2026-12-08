@@ -3,6 +3,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"A2ZINFRA|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "AAATECH|ASM|long|I": {
 "exact": true,
 "since": "2026-10-16"
@@ -22,6 +26,10 @@
 "AATMAJ|ASM|long|I": {
 "exact": true,
 "since": "2026-11-19"
+},
+"ABHAPOWER|ASM|long|I": {
+"exact": true,
+"since": "2026-12-08"
 },
 "ABMINTLLTD|ESM|None|I": {
 "exact": true,
@@ -279,6 +287,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"BI|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "BLAL|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
@@ -315,9 +327,9 @@
 "exact": true,
 "since": "2026-11-30"
 },
-"BNALTD|ASM|long|I": {
+"BNALTD|ESM|None|I": {
 "exact": true,
-"since": "2026-12-07"
+"since": "2026-12-08"
 },
 "BODALCHEM|ASM|long|IV": {
 "exact": true,
@@ -479,6 +491,10 @@
 "exact": false,
 "since": "2026-11-04"
 },
+"DIGIKORE|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "DIGJAMLMTD|GSM|None|II": {
 "exact": true,
 "since": "2026-11-18"
@@ -514,6 +530,10 @@
 "EMPOWER|ASM|long|I": {
 "exact": true,
 "since": "2026-11-24"
+},
+"EMUDHRA|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
 },
 "ENNATURE|ASM|short|I": {
 "exact": true,
@@ -783,6 +803,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"ITALIANE|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "IVC|ASM|long|I": {
 "exact": true,
 "since": "2026-09-08"
@@ -943,6 +967,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"MAXENGS|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "MCCHRLS-B|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
@@ -1027,6 +1055,10 @@
 "exact": true,
 "since": "2026-11-27"
 },
+"NDLVENTURE|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "NECCLTD|ESM|None|I": {
 "exact": true,
 "since": "2026-12-04"
@@ -1078,6 +1110,10 @@
 "OPTIVALUE|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"ORCHASP|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
 },
 "ORTEL|GSM|None|II": {
 "exact": true,
@@ -1211,9 +1247,17 @@
 "exact": true,
 "since": "2026-09-23"
 },
+"RBMINFRA|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "RBZJEWEL|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"RCDL|ESM|None|I": {
+"exact": true,
+"since": "2026-12-08"
 },
 "REFRACTORY|ESM|None|I": {
 "exact": false,
@@ -1242,10 +1286,6 @@
 "RKFAL|ASM|short|II": {
 "exact": true,
 "since": "2026-12-01"
-},
-"RMC|ASM|short|I": {
-"exact": true,
-"since": "2026-11-30"
 },
 "ROLLT|ESM|None|II": {
 "exact": false,
@@ -1306,10 +1346,6 @@
 "SECURKLOUD|GSM|None|0": {
 "exact": true,
 "since": "2025-12-12"
-},
-"SGFIN|ASM|short|I": {
-"exact": true,
-"since": "2026-11-30"
 },
 "SGMART|ASM|long|I": {
 "exact": true,
@@ -1479,6 +1515,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"SYNCOMF|ASM|short|I": {
+"exact": true,
+"since": "2026-12-08"
+},
 "SYNOPTICS|ASM|short|I": {
 "exact": true,
 "since": "2026-11-06"
@@ -1555,9 +1595,9 @@
 "exact": true,
 "since": "2025-12-09"
 },
-"TOKYOPLAST|ASM|short|I": {
+"TOKYOPLAST|ASM|long|I": {
 "exact": true,
-"since": "2026-12-07"
+"since": "2026-12-08"
 },
 "TOTAL|ESM|None|I": {
 "exact": false,
@@ -1574,6 +1614,10 @@
 "TREEHOUSE|ASM|long|I": {
 "exact": true,
 "since": "2026-11-18"
+},
+"TRU|ASM|long|I": {
+"exact": true,
+"since": "2026-12-08"
 },
 "TURTLEMINT|ASM|long|I": {
 "exact": true,
