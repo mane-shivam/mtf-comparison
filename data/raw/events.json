@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-08T03:31:47Z",
+"fetchedAt": "2026-12-08T04:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T03:31:42Z",
+"fetchedAt": "2026-12-08T04:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T03:31:43Z",
+"fetchedAt": "2026-12-08T04:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T03:31:47Z",
-"count": 98,
+"fetchedAt": "2026-12-08T04:31:44Z",
+"count": 99,
 "error": null
 }
 },
@@ -2095,6 +2095,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "-"
+},
+{
+"symbol": "EICHERMOT",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Eicher Motors Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/EICHERMOT_08122026090546_EMLStockExchangeDisclosureAppointmentofAuditors08122026Signed.pdf"
 },
 {
 "symbol": "ELEVATE",
