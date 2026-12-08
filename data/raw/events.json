@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-08T14:31:55Z",
+"fetchedAt": "2026-12-08T15:31:55Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T14:31:49Z",
+"fetchedAt": "2026-12-08T15:31:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T14:31:50Z",
+"fetchedAt": "2026-12-08T15:31:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T14:31:55Z",
-"count": 141,
+"fetchedAt": "2026-12-08T15:31:55Z",
+"count": 143,
 "error": null
 }
 },
@@ -2409,6 +2409,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19871_20261203_204224647_WEB.html"
 },
 {
+"symbol": "IXIGO",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Le Travenues Technology Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/IXIGO_ROID_105727_KMP_Doc.zip"
+},
+{
 "symbol": "JBFIND",
 "date": "2026-12-07",
 "kind": "result",
@@ -2907,6 +2916,14 @@
 "title": "Buyback",
 "detail": "Buy Back",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=SUKHJITS"
+},
+{
+"symbol": "SVPGLOB",
+"date": "2026-12-08",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from SVP GLOBAL TEXTILES LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "-"
 },
 {
 "symbol": "TCC",
