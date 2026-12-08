@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-08T12:32:17Z",
+"fetchedAt": "2026-12-08T13:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-08T12:32:11Z",
+"fetchedAt": "2026-12-08T13:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-08T12:32:13Z",
+"fetchedAt": "2026-12-08T13:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-08T12:32:17Z",
-"count": 130,
+"fetchedAt": "2026-12-08T13:31:45Z",
+"count": 138,
 "error": null
 }
 },
@@ -103,6 +103,10 @@
 "band": 2,
 "series": "BE"
 },
+"RELINFRA": {
+"band": 2,
+"series": "BE"
+},
 "RETAIL": {
 "band": 2,
 "series": "BE"
@@ -138,6 +142,10 @@
 "UNIVPHOTO": {
 "band": 2,
 "series": "BE"
+},
+"VIVIMEDLAB": {
+"band": 2,
+"series": "BZ"
 },
 "21STCENMGM": {
 "band": 5,
@@ -317,7 +325,7 @@
 },
 "BNALTD": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "BODALCHEM": {
 "band": 5,
@@ -767,6 +775,10 @@
 "band": 5,
 "series": "BE"
 },
+"MONOMARK": {
+"band": 5,
+"series": "BE"
+},
 "MONTEIL": {
 "band": 5,
 "series": "BE"
@@ -916,10 +928,6 @@
 "series": "BE"
 },
 "RCOM": {
-"band": 5,
-"series": "BE"
-},
-"RELINFRA": {
 "band": 5,
 "series": "BE"
 },
@@ -1190,10 +1198,6 @@
 "VISL": {
 "band": 5,
 "series": "EQ"
-},
-"VIVIMEDLAB": {
-"band": 5,
-"series": "BZ"
 },
 "VTMLTD": {
 "band": 5,
@@ -1468,6 +1472,10 @@
 "series": "EQ"
 },
 "KALYANIFRG": {
+"band": 10,
+"series": "EQ"
+},
+"KAPSTON": {
 "band": 10,
 "series": "EQ"
 },
@@ -1759,6 +1767,10 @@
 "band": 10,
 "series": "EQ"
 },
+"SWARA": {
+"band": 10,
+"series": "EQ"
+},
 "SWISSMLTRY": {
 "band": 10,
 "series": "EQ"
@@ -1836,7 +1848,7 @@
 "series": "EQ"
 },
 "BONLON-RE": {
-"band": 40,
+"band": 20,
 "series": "BE"
 }
 },
@@ -1875,6 +1887,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20054_20261207_202710061_WEB.html"
 },
 {
+"symbol": "AIFL",
+"date": "2026-12-08",
+"kind": "news",
+"level": "alert",
+"title": "Auditor resigned",
+"detail": "Ashapura Intimates Fashion Limited has informed the Exchange about Resignation of Statutory Auditor",
+"link": "https://nsearchives.nseindia.in/corporate/AIFL_ROSA_105723_KMP_Doc.zip"
+},
+{
 "symbol": "ALLDIGI",
 "date": "2026-12-10",
 "kind": "action",
@@ -1890,6 +1911,14 @@
 "title": "Insolvency (CIRP)",
 "detail": "Ansal Properties & Infrastructure Limited has informed the Exchange regarding intimation of Order dated the 04th December, 2026 passed by the Hon ble National Company Law Appellate Tribunal (NCLAT), Principal Bench, New Delhi.",
 "link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_07122026180251_NCLAT_Order.pdf"
+},
+{
+"symbol": "ANSALAPI",
+"date": "2026-12-08",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Ansal Properties & Infrastructure Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis o",
+"link": "-"
 },
 {
 "symbol": "ANSALAPI",
@@ -1986,6 +2015,15 @@
 "title": "Director/KMP resigned",
 "detail": "BOSCH HOME COMFORT INDIA LIMITED has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/BOSCH-HCIL_ROID_105703_KMP_Doc.zip"
+},
+{
+"symbol": "BRIGHOTEL",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Brigade Hotel Ventures Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BRIGADE2_08122026182311_6IntimationforICRACreditRatingBHVL.pdf"
 },
 {
 "symbol": "CAMLINFINE",
@@ -2090,6 +2128,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27746_20261203_140336212_WEB.html"
 },
 {
+"symbol": "CRYSTALCP",
+"date": "2026-12-08",
+"kind": "result",
+"title": "Results out",
+"detail": "Crystal Crop Protection Limited has informed the Exchange regarding Unaudited Standalone and Consolidated Financial Results ended September 30, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/crystalcrop_08122026184932_Outcome_of_Board_Meeting.pdf"
+},
+{
 "symbol": "CUBEINVIT",
 "date": "2026-12-14",
 "kind": "meeting",
@@ -2176,6 +2222,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ELEVATE_05122026231352_SE_Intimation_-_Intimation_of_material_litigation_signed.pdf"
 },
 {
+"symbol": "ELEVATE",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Intimation under Regulation 30 of SEBI (LODR), 2015 Update on material litigations filed by the wholly owned subsidiaries of the Company",
+"link": "https://nsearchives.nseindia.in/corporate/ELEVATE_08122026175817_SE_Intimation_Interim_Order_on_Material_Litigation_signed.pdf"
+},
+{
 "symbol": "EMSLIMITED",
 "date": "2026-12-08",
 "kind": "news",
@@ -2251,6 +2306,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from GNA Axles Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is r",
 "link": "-"
+},
+{
+"symbol": "GODREJCP",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Godrej Consumer Products Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GODREJCP_ROID_105721_KMP_Doc.zip"
 },
 {
 "symbol": "GRAVITA",
@@ -2334,7 +2398,7 @@
 "level": "watch",
 "title": "Director/KMP resigned",
 "detail": "IRIS RegTech Solutions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/IRIS_ROID_105715_KMP_Doc.zip"
+"link": "https://nsearchives.nseindia.in/corporate/IRIS_ROID_105716_KMP_Doc.zip"
 },
 {
 "symbol": "IXIGO",
@@ -2820,6 +2884,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/STLNETWORK_ROID_105646_KMP_Doc.zip"
 },
 {
+"symbol": "SUDARSHAN",
+"date": "2026-12-11",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "SUDARSHAN PHARMA INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17298_20261208_182134550_WEB.html"
+},
+{
 "symbol": "SUKHJITS",
 "date": "2026-12-08",
 "kind": "action",
@@ -2902,7 +2974,7 @@
 "level": "watch",
 "title": "Credit rating update",
 "detail": "Union Bank of India has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/UNIONBANK_08122026170356_Disclosure_Rating_08122026.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/UNIONBANK_08122026182630_RatingDisclosure_08122026.pdf"
 },
 {
 "symbol": "UNITDSPR",
@@ -2946,6 +3018,15 @@
 "title": "Results",
 "detail": "VIKAS LIFECARE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended June 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
+},
+{
+"symbol": "ZFCVINDIA",
+"date": "2026-12-08",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ZF Commercial Vehicle Control Systems India Limited has informed the Exchange about Action(s) initiated or orders passed by EPFO",
+"link": "https://nsearchives.nseindia.in/corporate/WABCOINDIA_08122026185919_sdFinalSEIntimationorder-edit.pdf"
 }
 ]
 }
