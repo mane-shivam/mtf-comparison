@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T11:31:44Z",
+"fetchedAt": "2026-12-09T12:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T11:31:38Z",
+"fetchedAt": "2026-12-09T12:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T11:31:39Z",
+"fetchedAt": "2026-12-09T12:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T11:31:44Z",
-"count": 177,
+"fetchedAt": "2026-12-09T12:31:46Z",
+"count": 186,
 "error": null
 }
 },
@@ -1854,6 +1854,14 @@
 },
 "events": [
 {
+"symbol": "883GS2041",
+"date": "2026-12-11",
+"kind": "action",
+"title": "Interest payment",
+"detail": "Interest Payment",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=883GS2041"
+},
+{
 "symbol": "AAREYDRUGS",
 "date": "2026-12-09",
 "kind": "result",
@@ -2443,6 +2451,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_29462_20261206_221156301_WEB.html"
 },
 {
+"symbol": "HFCL",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Demerger",
+"detail": "HFCL Limited has informed the Exchange about Demerger",
+"link": "https://nsearchives.nseindia.in/corporate/AHMED_09122026174309_HFCL_STX_Outcome_BM_09122026.pdf"
+},
+{
 "symbol": "HILTON",
 "date": "2026-12-07",
 "kind": "meeting",
@@ -2716,6 +2733,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1487_20261208_113811153_WEB.html"
 },
 {
+"symbol": "MLKFOOD",
+"date": "2026-12-11",
+"kind": "action",
+"title": "Ex-dividend",
+"detail": "Interim Dividend - Rs 1.25 Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=MLKFOOD"
+},
+{
 "symbol": "MOBIKWIK",
 "date": "2026-12-09",
 "kind": "result",
@@ -2857,6 +2882,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23298_20261204_131016364_WEB.html"
 },
 {
+"symbol": "PODDARMENT",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Poddar Pigments Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/PODDARMENT_09122026175757_Intimation_to_Stock_Exchanges_09122026.pdf"
+},
+{
 "symbol": "PREMIERENE",
 "date": "2026-12-08",
 "kind": "news",
@@ -2953,6 +2987,14 @@
 "link": "-"
 },
 {
+"symbol": "SANWARIA",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Sanwaria Consumer Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
+},
+{
 "symbol": "SARVESHWAR",
 "date": "2026-12-08",
 "kind": "news",
@@ -2960,6 +3002,15 @@
 "title": "Credit rating update",
 "detail": "Sarveshwar Foods Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/SARVESHWAR_08122026151029_Credit_Rating_pdf-1.pdf"
+},
+{
+"symbol": "SAURASHCEM",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Further to our intimation letter no. B/SCL/SE/SS/274/2026-27 dated 8th November 2026, wherein the Company had intimated receipt of Show Cause Notice received from the Office of the State Tax Officer, Jurisdiction : Ghatak 86 (Porbandar), Ra",
+"link": "https://nsearchives.nseindia.in/corporate/Saurashtra_09122026173442_Disclosure_under_Reg_30.pdf"
 },
 {
 "symbol": "SECMARK",
@@ -3070,6 +3121,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "-"
+},
+{
+"symbol": "SKIL",
+"date": "2026-12-09",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "SKIL Infrastructure Limited has informed the Exchange about the the audited Financial Results on standalone and consolidated basis for the quarter and year ended on March 31, 2026,",
+"link": "https://nsearchives.nseindia.in/corporate/Skilinfra_09122026175835_SKIL_March2026_Results_Merged.pdf"
 },
 {
 "symbol": "SONAMLTD",
@@ -3224,6 +3284,15 @@
 },
 {
 "symbol": "ULTRACEMCO",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "UltraTech Cement Limited has informed the Exchange about order passed by Deputy Commissioner of Commercial Taxes, (Audit)-2, DGSTO, Kalaburagi, Karnataka",
+"link": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_09122026171818_SE_Letter.pdf"
+},
+{
+"symbol": "ULTRACEMCO",
 "date": "2027-01-18",
 "kind": "meeting",
 "title": "Results",
@@ -3290,6 +3359,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Fujiyama Power Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_07122026111336_Dis10.pdf"
+},
+{
+"symbol": "UTLSOLAR",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Fujiyama Power Systems Limited has informed the Exchange about ESG Rating",
+"link": "https://nsearchives.nseindia.in/corporate/UTLSOLAR2024_09122026170942_BSE_NSE_FPSL_ESG_Rating.pdf"
 },
 {
 "symbol": "V2RETAIL",
