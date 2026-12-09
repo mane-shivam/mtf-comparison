@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T05:31:45Z",
+"fetchedAt": "2026-12-09T06:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T05:31:40Z",
+"fetchedAt": "2026-12-09T06:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T05:31:41Z",
+"fetchedAt": "2026-12-09T06:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T05:31:45Z",
-"count": 135,
+"fetchedAt": "2026-12-09T06:31:47Z",
+"count": 138,
 "error": null
 }
 },
@@ -1929,6 +1929,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261205_221826442_WEB.html"
 },
 {
+"symbol": "ANUHPHR",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Anuh Pharma Limited has informed the Exchange about revision/upgradation of Credit Rating by ICRA Credit Rating Limited",
+"link": "https://nsearchives.nseindia.in/corporate/ANUHNSE_09122026110731_Disclosure_under_Regulation_30_ICRA_APL.pdf"
+},
+{
 "symbol": "APLAPOLLO",
 "date": "2026-12-08",
 "kind": "news",
@@ -2231,6 +2240,15 @@
 "title": "Director/KMP resigned",
 "detail": "Gillette India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/GILLETTE_ROID_105643_KMP_Doc.zip"
+},
+{
+"symbol": "GLOBAL",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Global Education Limited has informed the Exchange about post Buyback Public Announcement",
+"link": "https://nsearchives.nseindia.in/corporate/GLOBAL_09122026115018_GELPublicAnnouncement_09122026.pdf"
 },
 {
 "symbol": "GLOBAL",
@@ -2781,6 +2799,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Steel Strips Wheels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "STCINDIA",
+"date": "2026-12-17",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/STCINDIA_09122026114206_Intimation_17122026.pdf"
 },
 {
 "symbol": "STEELCITY",
