@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T14:31:51Z",
+"fetchedAt": "2026-12-09T15:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T14:31:43Z",
+"fetchedAt": "2026-12-09T15:31:47Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T14:31:44Z",
+"fetchedAt": "2026-12-09T15:31:48Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T14:31:51Z",
-"count": 197,
+"fetchedAt": "2026-12-09T15:31:52Z",
+"count": 199,
 "error": null
 }
 },
@@ -2554,6 +2554,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=HINDWAREAP"
 },
 {
+"symbol": "ICICIGI",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_09122026201617_StockExchangeintimationAMBest.pdf"
+},
+{
 "symbol": "IDEA",
 "date": "2026-12-09",
 "kind": "news",
@@ -2902,6 +2911,14 @@
 "title": "Board meeting",
 "detail": "NAVKAR URBANSTRUCTURE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23630_20261203_170930555_WEB.html"
+},
+{
+"symbol": "NDRINVIT",
+"date": "2026-12-10",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/NDRINVIT_09122026202213_IntimationofBM.pdf"
 },
 {
 "symbol": "NESCO",
