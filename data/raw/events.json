@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T10:31:46Z",
+"fetchedAt": "2026-12-09T11:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T10:31:41Z",
+"fetchedAt": "2026-12-09T11:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T10:31:42Z",
+"fetchedAt": "2026-12-09T11:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T10:31:46Z",
-"count": 170,
+"fetchedAt": "2026-12-09T11:31:44Z",
+"count": 177,
 "error": null
 }
 },
@@ -2038,6 +2038,15 @@
 "link": "-"
 },
 {
+"symbol": "BHARTIARTL",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf"
+},
+{
 "symbol": "BILVYAPAR",
 "date": "2026-12-09",
 "kind": "result",
@@ -2131,6 +2140,14 @@
 "title": "Credit rating update",
 "detail": "Centum Electronics Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/CENTUME_07122026151819_Intimation.pdf"
+},
+{
+"symbol": "CINEVISTA",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Cinevista Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is r",
+"link": "-"
 },
 {
 "symbol": "CLEAN",
@@ -2258,6 +2275,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/EICHERMOT_08122026090546_EMLStockExchangeDisclosureAppointmentofAuditors08122026Signed.pdf"
 },
 {
+"symbol": "EIEL",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Enviro Infra Engineers Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ENVIRO_09122026164622_Intimation.pdf"
+},
+{
 "symbol": "ELEVATE",
 "date": "2026-12-08",
 "kind": "news",
@@ -2265,6 +2291,15 @@
 "title": "Litigation",
 "detail": "Intimation under Regulation 30 of SEBI (LODR), 2015 Update on material litigations filed by the wholly owned subsidiaries of the Company",
 "link": "https://nsearchives.nseindia.in/corporate/ELEVATE_08122026175817_SE_Intimation_Interim_Order_on_Material_Litigation_signed.pdf"
+},
+{
+"symbol": "EMCURE",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Regulatory Order(s)",
+"link": "https://nsearchives.nseindia.in/corporate/EMCURE_09122026163151_EPLIntimationRDOrder_sd.pdf"
 },
 {
 "symbol": "EMSLIMITED",
@@ -2566,6 +2601,15 @@
 "title": "Split",
 "detail": "Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=KAPSTON"
+},
+{
+"symbol": "KFINTECH",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "KFINTECH: KFin Technologies Limited has informed the Exchange about an update on Composite Scheme of Amalgamation.",
+"link": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf"
 },
 {
 "symbol": "KRISHANA",
@@ -2994,6 +3038,15 @@
 "link": "-"
 },
 {
+"symbol": "SHIRPUR-G",
+"date": "2026-12-09",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shirpur Gold Refinery Limited has informed the Exchange about Approval of Resolution plan by Tribunal",
+"link": "https://nsearchives.nseindia.in/corporate/SHIRPUR-G_09122026160916_Approval_of_Resolution_Plan_-_SGRL.pdf"
+},
+{
 "symbol": "SHK",
 "date": "2026-12-09",
 "kind": "result",
@@ -3133,6 +3186,14 @@
 "title": "Delisting",
 "detail": "Tips Films Limited has informed the Exchange about Voluntary Delisting",
 "link": "https://nsearchives.nseindia.in/corporate/TIPSFILMSLTD_07122026182838_TFL_BM_Outcome_final.pdf"
+},
+{
+"symbol": "TRU",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from TruCap Finance Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "-"
 },
 {
 "symbol": "TTML",
