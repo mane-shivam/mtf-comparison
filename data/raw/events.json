@@ -1,29 +1,30 @@
 {
-"fetchedAt": "2026-12-09T12:31:46Z",
+"fetchedAt": "2026-12-09T13:13:17Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T12:31:40Z",
+"fetchedAt": "2026-12-09T13:13:11Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T12:31:42Z",
+"fetchedAt": "2026-12-09T13:13:12Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T12:31:46Z",
-"count": 186,
+"fetchedAt": "2026-12-09T13:13:17Z",
+"count": 192,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-09",
+"date": "2026-12-10",
 "symbols": [
 "AMBUJACEM",
 "APLAPOLLO",
-"KAYNES"
+"KAYNES",
+"MANAPPURAM"
 ]
 },
 "bands": {
@@ -153,7 +154,7 @@
 },
 "A2ZINFRA": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "AAREYDRUGS": {
 "band": 5,
@@ -245,7 +246,7 @@
 },
 "AQYLON": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "ARENTERP": {
 "band": 5,
@@ -373,7 +374,7 @@
 },
 "CRESTO": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "CRSL": {
 "band": 5,
@@ -416,6 +417,10 @@
 "series": "BZ"
 },
 "DIGJAMLMTD": {
+"band": 5,
+"series": "BE"
+},
+"DOLLEX": {
 "band": 5,
 "series": "BE"
 },
@@ -535,6 +540,10 @@
 "band": 5,
 "series": "BE"
 },
+"HALDER": {
+"band": 5,
+"series": "BE"
+},
 "HALEOSLABS": {
 "band": 5,
 "series": "BE"
@@ -628,6 +637,10 @@
 "series": "BE"
 },
 "KAVDEFENCE": {
+"band": 5,
+"series": "BE"
+},
+"KMSUGAR": {
 "band": 5,
 "series": "BE"
 },
@@ -873,7 +886,7 @@
 },
 "ORTINGLOBE": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "PASHUPATI": {
 "band": 5,
@@ -1117,7 +1130,7 @@
 },
 "TOKYOPLAST": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "TOTAL": {
 "band": 5,
@@ -1128,6 +1141,10 @@
 "series": "EQ"
 },
 "TRANSWORLD": {
+"band": 5,
+"series": "BE"
+},
+"TRU": {
 "band": 5,
 "series": "BE"
 },
@@ -1379,6 +1396,10 @@
 "band": 10,
 "series": "EQ"
 },
+"GOLDTECH": {
+"band": 10,
+"series": "EQ"
+},
 "GOPAL": {
 "band": 10,
 "series": "EQ"
@@ -1591,6 +1612,10 @@
 "band": 10,
 "series": "EQ"
 },
+"ORCHASP": {
+"band": 10,
+"series": "EQ"
+},
 "ORIENTCABL": {
 "band": 10,
 "series": "EQ"
@@ -1631,6 +1656,10 @@
 "band": 10,
 "series": "EQ"
 },
+"QUICKHEAL": {
+"band": 10,
+"series": "EQ"
+},
 "RAJTV": {
 "band": 10,
 "series": "EQ"
@@ -1652,6 +1681,10 @@
 "series": "EQ"
 },
 "SADHNANIQ": {
+"band": 10,
+"series": "EQ"
+},
+"SAKSOFT": {
 "band": 10,
 "series": "EQ"
 },
@@ -1680,6 +1713,10 @@
 "series": "EQ"
 },
 "SETL": {
+"band": 10,
+"series": "EQ"
+},
+"SGLRES": {
 "band": 10,
 "series": "EQ"
 },
@@ -1807,10 +1844,6 @@
 "band": 10,
 "series": "EQ"
 },
-"TRU": {
-"band": 10,
-"series": "EQ"
-},
 "UNIMECH": {
 "band": 10,
 "series": "EQ"
@@ -1926,6 +1959,15 @@
 "title": "Auditor resigned",
 "detail": "Ashapura Intimates Fashion Limited has informed the Exchange about Resignation of Statutory Auditor",
 "link": "https://nsearchives.nseindia.in/corporate/AIFL_ROSA_105723_KMP_Doc.zip"
+},
+{
+"symbol": "AKSHAR",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Akshar Spintex Limited has informed the Exchange about Action(s) taken or orders passed under Regulation 17(1) Relating to non-compliance with the prescribed composition of the Board of Directors of the Company and Regulation 19(1) and Regu",
+"link": "https://nsearchives.nseindia.in/corporate/AKSHAR_09122026183815_DISCLOSURE_UNDER_REGULATIONSIGNED.pdf"
 },
 {
 "symbol": "ALLDIGI",
@@ -2427,6 +2469,15 @@
 "link": "-"
 },
 {
+"symbol": "GUJENERGY",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "GUJARAT ENERGY LIMITED has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/GUJGASLTD_09122026180610_1647PressReleaseCreditRatingsigned.pdf"
+},
+{
 "symbol": "HALDER",
 "date": "2026-12-09",
 "kind": "result",
@@ -2474,6 +2525,15 @@
 "title": "Demerger",
 "detail": "Merger / Demerger",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=HINDWAREAP"
+},
+{
+"symbol": "IDEA",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vodafone Idea Limited has informed the Exchange about announcement under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_09122026181821_SEIntimationGSTPenalty09122026signed.pdf"
 },
 {
 "symbol": "IDFCFIRSTB",
@@ -2629,6 +2689,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf"
 },
 {
+"symbol": "KNACK",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Knack Packaging Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/KNACK_ROID_105742_KMP_Doc.zip"
+},
+{
 "symbol": "KRISHANA",
 "date": "2026-12-08",
 "kind": "news",
@@ -2747,6 +2816,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from One Mobikwik Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "-"
+},
+{
+"symbol": "MOSCHIP",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Moschip Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/MOSCHIP_ROID_105746_KMP_Doc.zip"
 },
 {
 "symbol": "MOTHERSON",
@@ -3272,6 +3350,15 @@
 "title": "Regulatory/tax order",
 "detail": "TVS Srichakra Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/TVSSRICHAK_08122026121013_TSLIntimationDemandNotice08122026.pdf"
+},
+{
+"symbol": "TVVISION",
+"date": "2026-12-09",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "TV Vision Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/TVVISION_09122026183224_Outcome_of_4th_COC_Meeting_signed.pdf"
 },
 {
 "symbol": "UGROCAP",
