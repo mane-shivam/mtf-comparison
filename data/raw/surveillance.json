@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-08T23:42:48Z",
+"fetchedAt": "2026-12-09T01:31:36Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 451,
-"fetchedAt": "2026-12-08T23:42:48Z",
+"fetchedAt": "2026-12-09T01:31:36Z",
 "error": null
 }
 },
@@ -256,8 +256,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "CUPID",
@@ -516,8 +516,8 @@
 "term": "long",
 "stage": "II",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "KREBSBIO",
@@ -656,8 +656,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "NIMBSPROJ",
@@ -676,8 +676,8 @@
 "term": "long",
 "stage": "IV",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage IV",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "NRL",
@@ -706,8 +706,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "PAISALO",
@@ -796,8 +796,8 @@
 "term": "long",
 "stage": "IV",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage IV",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "RHETAN",
@@ -936,8 +936,8 @@
 "term": "long",
 "stage": "IV",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage IV",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "SKP",
@@ -1156,8 +1156,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "VELJAN",
@@ -1336,8 +1336,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "DHAMPURSUG",
@@ -1426,8 +1426,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "HINDOILEXP",
@@ -1586,8 +1586,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "SOMATEX",
@@ -1596,8 +1596,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "SONAL",
@@ -3066,8 +3066,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "DOLLEX",
@@ -3076,8 +3076,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "ESCONET",
@@ -3246,8 +3246,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "HALEOSLABS",
@@ -3466,8 +3466,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-09",
-"exact": true
+"exact": true,
+"since": "2026-12-09"
 },
 {
 "symbol": "KORE",
