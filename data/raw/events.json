@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T13:13:17Z",
+"fetchedAt": "2026-12-09T14:31:51Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T13:13:11Z",
+"fetchedAt": "2026-12-09T14:31:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T13:13:12Z",
+"fetchedAt": "2026-12-09T14:31:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T13:13:17Z",
-"count": 192,
+"fetchedAt": "2026-12-09T14:31:51Z",
+"count": 197,
 "error": null
 }
 },
@@ -1952,6 +1952,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20054_20261207_202710061_WEB.html"
 },
 {
+"symbol": "AGARWALEYE",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Material Update Receipt of Assessment Order for FY 2022-23 from the State Tax Officer, Nungambakkam Assessment Circle, Chennai",
+"link": "https://nsearchives.nseindia.in/corporate/DRAGARWALS_09122026191834_C061_Settlement_Demand_Notice_sd.pdf"
+},
+{
 "symbol": "AIFL",
 "date": "2026-12-08",
 "kind": "news",
@@ -2045,6 +2054,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Astron Paper & Board Mill Limited has informed the Exchange about Corporate Insolvency Resolution Process",
 "link": "https://nsearchives.nseindia.in/corporate/ASTRON_07122026145500_8th_CoC_signed.pdf"
+},
+{
+"symbol": "ASTRON",
+"date": "2026-12-09",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Reply/Clarification to Notice regarding non-payment of outstanding Annual Listing Fees ( ALF ) for the Financial Year 2026-27",
+"link": "https://nsearchives.nseindia.in/corporate/ASTRON_09122026190055_Non-Payment.pdf"
 },
 {
 "symbol": "AVROIND",
@@ -2254,6 +2272,15 @@
 "title": "Fund raising",
 "detail": "CUBE HIGHWAYS TRUST has informed the Exchange about Board Meeting to be held on 14-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21901_20261207_193454806_WEB.html"
+},
+{
+"symbol": "CUMMINSIND",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Cummins India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/CUMMINSIND_09122026190817_SEIntimationLitigation09122026.pdf"
 },
 {
 "symbol": "DCBBANK",
@@ -2654,6 +2681,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/JMA_09122026144637_JMA_PostBuybackPublicAnnouncement.pdf"
 },
 {
+"symbol": "JSWCEMENT",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+"link": "https://nsearchives.nseindia.in/corporate/JSWCL_09122026190802_SEIntimation.pdf"
+},
+{
 "symbol": "JUBLFOOD",
 "date": "2026-12-07",
 "kind": "news",
@@ -2740,6 +2776,14 @@
 "title": "Credit rating update",
 "detail": "Mahindra & Mahindra Financial Services Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/M_MFIN_07122026180428_MMFSLCreditRating_07_Dec_2026signed.pdf"
+},
+{
+"symbol": "MADHUCON",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Madhucon Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
 },
 {
 "symbol": "MANAPPURAM",
