@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T08:31:45Z",
+"fetchedAt": "2026-12-09T09:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T08:31:40Z",
+"fetchedAt": "2026-12-09T09:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T08:31:42Z",
+"fetchedAt": "2026-12-09T09:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T08:31:45Z",
-"count": 157,
+"fetchedAt": "2026-12-09T09:31:47Z",
+"count": 162,
 "error": null
 }
 },
@@ -1854,12 +1854,28 @@
 },
 "events": [
 {
+"symbol": "AAREYDRUGS",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Aarey Drugs & Pharmaceuticals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ab",
+"link": "-"
+},
+{
 "symbol": "ABAN",
 "date": "2026-12-08",
 "kind": "result",
 "title": "Results out",
 "detail": "Aban Offshore Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/ABAN_08122026165334_Uplodfys.pdf"
+},
+{
+"symbol": "ABCIND",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from ABC Industries India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "-"
 },
 {
 "symbol": "AEROPLANE",
@@ -2491,6 +2507,15 @@
 "link": "-"
 },
 {
+"symbol": "JMA",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Jullundur Motor Agency (Delhi) Limited has informed the Exchange about post Buyback Public Announcement",
+"link": "https://nsearchives.nseindia.in/corporate/JMA_09122026144637_JMA_PostBuybackPublicAnnouncement.pdf"
+},
+{
 "symbol": "JUBLFOOD",
 "date": "2026-12-07",
 "kind": "news",
@@ -2567,6 +2592,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Manba Finance Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "-"
+},
+{
+"symbol": "MANBA",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Manba Finance Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/MANBA_ROID_105737_KMP_Doc.zip"
 },
 {
 "symbol": "MBAPL",
@@ -2649,6 +2683,15 @@
 "title": "Buyback",
 "detail": "NIIT Learning Systems Limited has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22067_20261208_160942145_WEB.html"
+},
+{
+"symbol": "NILKAMAL",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Nilkamal Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/NILKAMAL_09122026145645_SE_Letter.pdf"
 },
 {
 "symbol": "ORICONENT",

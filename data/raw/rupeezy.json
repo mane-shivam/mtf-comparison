@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-09T08:31:36Z",
+"fetchedAt": "2026-12-09T09:31:38Z",
 "count": 2253,
 "rows": [
 {
@@ -7855,15 +7855,6 @@
 "symbol": "DLINKINDIA",
 "name": "D-LINK INDIA LTD",
 "isin": "INE250K01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.24,
-"ownPct": 30.86
-},
-{
-"symbol": "VMSTMT",
-"name": "VMS TMT LIMITED",
-"isin": "INE0SJA01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.24,
@@ -19375,6 +19366,15 @@
 "symbol": "INDOFARM",
 "name": "INDO FARM EQUIPMENT LTD",
 "isin": "INE622H01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.0,
+"ownPct": 50.0
+},
+{
+"symbol": "VMSTMT",
+"name": "VMS TMT LIMITED",
+"isin": "INE0SJA01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.0,
