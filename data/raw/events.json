@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-09T06:31:47Z",
+"fetchedAt": "2026-12-09T07:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T06:31:42Z",
+"fetchedAt": "2026-12-09T07:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T06:31:43Z",
+"fetchedAt": "2026-12-09T07:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T06:31:47Z",
-"count": 138,
+"fetchedAt": "2026-12-09T07:31:45Z",
+"count": 151,
 "error": null
 }
 },
@@ -2049,6 +2049,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CAMS_ROID_105649_KMP_Doc.zip"
 },
 {
+"symbol": "CANFINHOME",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Can Fin Homes Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CANFINHOME_09122026121932_SE_Intimation__Credit_rating_09_12_2026.pdf"
+},
+{
 "symbol": "CANHLIFE",
 "date": "2026-12-07",
 "kind": "news",
@@ -2375,6 +2384,14 @@
 "link": "-"
 },
 {
+"symbol": "INVENTURE",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Inventure Growth & Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ab",
+"link": "-"
+},
+{
 "symbol": "IRIS",
 "date": "2026-12-08",
 "kind": "news",
@@ -2399,6 +2416,14 @@
 "title": "Director/KMP resigned",
 "detail": "Le Travenues Technology Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/IXIGO_ROID_105727_KMP_Doc.zip"
+},
+{
+"symbol": "JAINREC",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Jain Resource Recycling Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "-"
 },
 {
 "symbol": "JBFIND",
@@ -2504,12 +2529,28 @@
 "link": "https://nsearchives.nseindia.in/corporate/MBAPL_08122026132847_MBAPL.pdf"
 },
 {
+"symbol": "MERCURYEV",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Mercury Ev-Tech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "-"
+},
+{
 "symbol": "MIRZAINT",
 "date": "2026-12-11",
 "kind": "meeting",
 "title": "Scheme",
 "detail": "Mirza International Limited has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Scheme of arrangement.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1487_20261208_113811153_WEB.html"
+},
+{
+"symbol": "MOBIKWIK",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from One Mobikwik Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "-"
 },
 {
 "symbol": "MOTHERSON",
@@ -2567,6 +2608,14 @@
 "title": "Buyback",
 "detail": "ORICON ENTERPRISES LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_12904_20261204_175640723_WEB.html"
+},
+{
+"symbol": "ORKLAINDIA",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Orkla India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is",
+"link": "-"
 },
 {
 "symbol": "PANAMAPET",
@@ -2708,6 +2757,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/RASHI2024_08122026160224_BSE_NSE_intimation_Customs_order_08-12-2026.pdf"
 },
 {
+"symbol": "RUSTOMJEE",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Keystone Realtors Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
+},
+{
 "symbol": "SARVESHWAR",
 "date": "2026-12-08",
 "kind": "news",
@@ -2731,6 +2788,22 @@
 "title": "Split",
 "detail": "To consider Consolidation of equity shares and other business matters",
 "link": "https://nsearchives.nseindia.in/corporate/GAL_05122026203940_Intimation_BM_05122026.pdf"
+},
+{
+"symbol": "SHAILY",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Shaily Engineering Plastics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abov",
+"link": "-"
+},
+{
+"symbol": "SHANKARA",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Shankara Building Products Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above",
+"link": "-"
 },
 {
 "symbol": "SHANTIGOLD",
@@ -2758,6 +2831,22 @@
 "title": "Regulatory/tax order",
 "detail": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/SISL_08122026171221_Reg30Penalty_08122026.pdf"
+},
+{
+"symbol": "SHAREINDIA",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Share India Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "-"
+},
+{
+"symbol": "SHK",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from S H Kelkar and Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "-"
 },
 {
 "symbol": "SIGMAADV",
@@ -2805,8 +2894,8 @@
 "date": "2026-12-17",
 "kind": "meeting",
 "title": "Board meeting",
-"detail": "To consider other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/STCINDIA_09122026114206_Intimation_17122026.pdf"
+"detail": "THE STATE TRADING CORPORATION OF INDIA LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1754_20261209_120856981_WEB.html"
 },
 {
 "symbol": "STEELCITY",
@@ -2996,6 +3085,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
 },
 {
+"symbol": "VRLLOG",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from VRL Logistics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "-"
+},
+{
 "symbol": "WAAREEENER",
 "date": "2026-12-08",
 "kind": "news",
@@ -3003,6 +3100,14 @@
 "title": "Credit rating update",
 "detail": "Waaree Energies Limited has informed the Exchange about ESG Rating.",
 "link": "https://nsearchives.nseindia.in/corporate/WAAREE_08122026193708_ESGRating_signed.pdf"
+},
+{
+"symbol": "ZEELEARN",
+"date": "2026-12-09",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Zee Learn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is r",
+"link": "-"
 },
 {
 "symbol": "ZFCVINDIA",
