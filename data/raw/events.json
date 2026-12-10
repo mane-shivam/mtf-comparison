@@ -1,30 +1,31 @@
 {
-"fetchedAt": "2026-12-10T12:31:44Z",
+"fetchedAt": "2026-12-10T13:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T12:31:38Z",
+"fetchedAt": "2026-12-10T13:31:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T12:31:39Z",
+"fetchedAt": "2026-12-10T13:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T12:31:44Z",
-"count": 231,
+"fetchedAt": "2026-12-10T13:31:52Z",
+"count": 236,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-10",
+"date": "2026-12-11",
 "symbols": [
 "AMBUJACEM",
 "APLAPOLLO",
 "KAYNES",
-"MANAPPURAM"
+"MANAPPURAM",
+"SAIL"
 ]
 },
 "bands": {
@@ -59,6 +60,10 @@
 "GVKPIL": {
 "band": 2,
 "series": "BE"
+},
+"HDIL": {
+"band": 2,
+"series": "BZ"
 },
 "IMPEXFERRO": {
 "band": 2,
@@ -444,6 +449,10 @@
 "band": 5,
 "series": "BE"
 },
+"EBIX": {
+"band": 5,
+"series": "EQ"
+},
 "ELCIDIN": {
 "band": 5,
 "series": "BE"
@@ -559,14 +568,6 @@
 "HDFCLIQUID": {
 "band": 5,
 "series": "EQ"
-},
-"HDIL": {
-"band": 5,
-"series": "BZ"
-},
-"HEGRAPHITE": {
-"band": 5,
-"series": "BE"
 },
 "HFCL": {
 "band": 5,
@@ -780,6 +781,10 @@
 "band": 5,
 "series": "EQ"
 },
+"MLKFOOD": {
+"band": 5,
+"series": "BE"
+},
 "MMWL": {
 "band": 5,
 "series": "BE"
@@ -846,7 +851,7 @@
 },
 "NINSYS": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "NURECA": {
 "band": 5,
@@ -936,6 +941,10 @@
 "band": 5,
 "series": "BE"
 },
+"RAYMOND": {
+"band": 5,
+"series": "BE"
+},
 "RBZJEWEL": {
 "band": 5,
 "series": "BE"
@@ -1014,7 +1023,7 @@
 },
 "SIGMAADV": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "SIKKO": {
 "band": 5,
@@ -1113,6 +1122,10 @@
 "series": "EQ"
 },
 "THOMASCOTT": {
+"band": 5,
+"series": "BE"
+},
+"TIERAMET": {
 "band": 5,
 "series": "BE"
 },
@@ -1353,10 +1366,6 @@
 "series": "EQ"
 },
 "DUCON": {
-"band": 10,
-"series": "EQ"
-},
-"EBIX": {
 "band": 10,
 "series": "EQ"
 },
@@ -1664,10 +1673,6 @@
 "band": 10,
 "series": "EQ"
 },
-"RAYMOND": {
-"band": 10,
-"series": "EQ"
-},
 "RKEC": {
 "band": 10,
 "series": "EQ"
@@ -1836,6 +1841,10 @@
 "band": 10,
 "series": "EQ"
 },
+"TMCINDIA": {
+"band": 10,
+"series": "EQ"
+},
 "TPHQ": {
 "band": 10,
 "series": "EQ"
@@ -1879,10 +1888,6 @@
 "ZENITHEXPO": {
 "band": 10,
 "series": "EQ"
-},
-"BONLON-RE": {
-"band": 20,
-"series": "BE"
 }
 },
 "events": [
@@ -2604,6 +2609,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/GUJGASLTD_09122026180610_1647PressReleaseCreditRatingsigned.pdf"
 },
 {
+"symbol": "GULFPETRO",
+"date": "2026-12-15",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "GP Petroleums Limited has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2235_20261210_183307119_WEB.html"
+},
+{
 "symbol": "HALDER",
 "date": "2026-12-09",
 "kind": "result",
@@ -2695,6 +2708,15 @@
 "title": "Results",
 "detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
+},
+{
+"symbol": "INDIAGLYCO",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "India Glycols Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/INDIAGLYCO_10122026181518_Dis_Reg_30__Insurance_claim_.pdf"
 },
 {
 "symbol": "INDIASHLTR",
@@ -3013,6 +3035,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22219_20261202_224152726_WEB.html"
 },
 {
+"symbol": "NAGAFERT",
+"date": "2026-12-10",
+"kind": "result",
+"title": "Results out",
+"detail": "Nagarjuna Fertilizers and Chemicals Limited has informed the Exchange about reasons for Delayed/Non-submission of Financial Results for September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/NAGAFERT_10122026182718_Disclosure.pdf"
+},
+{
 "symbol": "NAVINFLUOR",
 "date": "2026-12-11",
 "kind": "meeting",
@@ -3068,6 +3098,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Omnitech Engineering Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "-"
+},
+{
+"symbol": "ONGC",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Oil & Natural Gas Corporation Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ONGC_10122026182134_101226filingsd.pdf"
 },
 {
 "symbol": "ORICONENT",
@@ -3335,6 +3374,14 @@
 "title": "Litigation",
 "detail": "Further to our intimation letter no. B/SCL/SE/SS/274/2026-27 dated 8th November 2026, wherein the Company had intimated receipt of Show Cause Notice received from the Office of the State Tax Officer, Jurisdiction : Ghatak 86 (Porbandar), Ra",
 "link": "https://nsearchives.nseindia.in/corporate/Saurashtra_09122026173442_Disclosure_under_Reg_30.pdf"
+},
+{
+"symbol": "SBC",
+"date": "2026-12-16",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "SBC Exports Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20202_20261210_181434802_WEB.html"
 },
 {
 "symbol": "SECMARK",
