@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T14:31:50Z",
+"fetchedAt": "2026-12-10T15:31:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T14:31:45Z",
+"fetchedAt": "2026-12-10T15:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T14:31:46Z",
+"fetchedAt": "2026-12-10T15:31:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T14:31:50Z",
-"count": 240,
+"fetchedAt": "2026-12-10T15:31:50Z",
+"count": 241,
 "error": null
 }
 },
@@ -2828,6 +2828,15 @@
 "title": "Buyback",
 "detail": "Jullundur Motor Agency (Delhi) Limited has informed the Exchange about post Buyback Public Announcement",
 "link": "https://nsearchives.nseindia.in/corporate/JMA_09122026144637_JMA_PostBuybackPublicAnnouncement.pdf"
+},
+{
+"symbol": "JNPR",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JGEL2025_10122026204722_2026_12_10-_Reg_30-_Credit_Rating-Ray_Two.pdf"
 },
 {
 "symbol": "JSWCEMENT",
