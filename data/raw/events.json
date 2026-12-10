@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T10:31:47Z",
+"fetchedAt": "2026-12-10T11:31:56Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T10:31:40Z",
+"fetchedAt": "2026-12-10T11:31:51Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T10:31:41Z",
+"fetchedAt": "2026-12-10T11:31:52Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T10:31:47Z",
-"count": 223,
+"fetchedAt": "2026-12-10T11:31:56Z",
+"count": 228,
 "error": null
 }
 },
@@ -1919,6 +1919,15 @@
 "link": "-"
 },
 {
+"symbol": "ABSLAMC",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Aditya Birla Sun Life AMC Limited has informed the Exchange about ESG Rating.",
+"link": "https://nsearchives.nseindia.in/corporate/ABSLAMC_10122026161205_ABSLAMC_-_ESG_Rating.pdf"
+},
+{
 "symbol": "AEROPLANE",
 "date": "2026-12-09",
 "kind": "result",
@@ -2817,6 +2826,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/KNACK_ROID_105742_KMP_Doc.zip"
 },
 {
+"symbol": "KPIL",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Kalpataru Projects International Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_10122026161224_SEIntimation_10122026.pdf"
+},
+{
 "symbol": "KRISHANA",
 "date": "2026-12-08",
 "kind": "news",
@@ -2831,6 +2849,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Krishival Foods Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "-"
+},
+{
+"symbol": "KSERASERA",
+"date": "2026-12-10",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from KSS Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is require",
 "link": "-"
 },
 {
@@ -3197,6 +3223,15 @@
 "title": "Litigation",
 "detail": "Punjab Chemicals & Crop Protection Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/PUNJAB_09122026095244_Additional_Disclosure.pdf"
+},
+{
+"symbol": "RAIN",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Rain Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/RAIN_10122026161313_Letter_to_Stock_exchange_10122026.pdf"
 },
 {
 "symbol": "RAMCOCEM",
@@ -3709,6 +3744,14 @@
 "title": "Results",
 "detail": "VIKAS LIFECARE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended June 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
+},
+{
+"symbol": "VIKASLIFE",
+"date": "2026-12-10",
+"kind": "result",
+"title": "Results out",
+"detail": "Vikas Lifecare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_10122026165727_VLLBMoutcome10122026sd.pdf"
 },
 {
 "symbol": "VRLLOG",
