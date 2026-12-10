@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T09:31:52Z",
+"fetchedAt": "2026-12-10T10:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T09:31:45Z",
+"fetchedAt": "2026-12-10T10:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T09:31:46Z",
+"fetchedAt": "2026-12-10T10:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T09:31:52Z",
-"count": 218,
+"fetchedAt": "2026-12-10T10:31:47Z",
+"count": 223,
 "error": null
 }
 },
@@ -2469,6 +2469,15 @@
 "link": "-"
 },
 {
+"symbol": "FINCABLES",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Finolex Cables Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CSChandan_10122026152727_GST_REG_30_Intimation_signed.pdf"
+},
+{
 "symbol": "FLAIR",
 "date": "2026-12-09",
 "kind": "result",
@@ -3026,6 +3035,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_12904_20261204_175640723_WEB.html"
 },
 {
+"symbol": "ORIENTHOT",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Oriental Hotels Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TAJORIENTAL_10122026155242_SECreditRatingCARE.pdf"
+},
+{
 "symbol": "ORKLAINDIA",
 "date": "2026-12-09",
 "kind": "result",
@@ -3190,6 +3208,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_08122026121053_sesctcrwf.pdf"
 },
 {
+"symbol": "RAMCOCEM",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "The Ramco Cements Limited has informed the Exchange about Effective date of Scheme of Amalgamation",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_10122026153932_rwfmergeffectdate.pdf"
+},
+{
 "symbol": "RHETAN",
 "date": "2026-12-08",
 "kind": "news",
@@ -3332,6 +3359,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Share India Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "-"
+},
+{
+"symbol": "SHAREINDIA",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SISL_10122026151903_Reg30Penalty_10122026signed.pdf"
 },
 {
 "symbol": "SHIRPUR-G",
@@ -3724,6 +3760,15 @@
 "title": "Regulatory/tax order",
 "detail": "ZF Commercial Vehicle Control Systems India Limited has informed the Exchange about Action(s) initiated or orders passed by EPFO",
 "link": "https://nsearchives.nseindia.in/corporate/WABCOINDIA_08122026185919_sdFinalSEIntimationorder-edit.pdf"
+},
+{
+"symbol": "ZFCVINDIA",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ZF Commercial Vehicle Control Systems India Limited has informed the Exchange about Action(s) initiated or orders passed by GST Authority",
+"link": "https://nsearchives.nseindia.in/corporate/WABCOINDIA_10122026155344_sdSEIntimationorder_edit.pdf"
 },
 {
 "symbol": "ZYDUSLIFE",
