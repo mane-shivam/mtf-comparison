@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T15:31:50Z",
+"fetchedAt": "2026-12-10T16:31:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T15:31:44Z",
+"fetchedAt": "2026-12-10T16:31:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T15:31:45Z",
+"fetchedAt": "2026-12-10T16:31:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T15:31:50Z",
-"count": 241,
+"fetchedAt": "2026-12-10T16:31:53Z",
+"count": 243,
 "error": null
 }
 },
@@ -2943,6 +2943,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/LSIL_09122026155619_Covering_Letter_-_India_Ratings_signed.pdf"
 },
 {
+"symbol": "LUPIN",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Lupin Limited has informed the Exchange about Settlement of Litigation.",
+"link": "https://nsearchives.nseindia.in/corporate/Lupin2_10122026215449_SE_Intimation_10122026.pdf"
+},
+{
 "symbol": "M&MFIN",
 "date": "2026-12-07",
 "kind": "news",
@@ -3210,6 +3219,15 @@
 "title": "Ex-dividend",
 "detail": "Interim Dividend - Rs 1.25 Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=PATANJALI"
+},
+{
+"symbol": "PATELRMART",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Patel Retail Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/PATEL_10122026211449_Reg_30-_Revision_of_rating_Revised.pdf"
 },
 {
 "symbol": "PCJEWELLER",
