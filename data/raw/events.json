@@ -1,19 +1,19 @@
 {
-"fetchedAt": "2026-12-09T16:31:45Z",
+"fetchedAt": "2026-12-10T01:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-09T16:31:40Z",
+"fetchedAt": "2026-12-10T01:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-09T16:31:41Z",
+"fetchedAt": "2026-12-10T01:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-09T16:31:45Z",
+"fetchedAt": "2026-12-10T01:31:47Z",
 "count": 206,
 "error": null
 }
@@ -2800,15 +2800,6 @@
 "link": "-"
 },
 {
-"symbol": "KRISHNADEF",
-"date": "2026-12-06",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "Krishna Defence And Allied Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/KRISHNADEF_ROID_105630_KMP_Doc.zip"
-},
-{
 "symbol": "LEMERITE",
 "date": "2026-12-09",
 "kind": "meeting",
@@ -3052,6 +3043,23 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=PATANJALI"
 },
 {
+"symbol": "PCJEWELLER",
+"date": "2026-12-09",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "PC Jeweller Limited has informed regarding outcome of the meeting of QIP Committee",
+"link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_09122026234631_QIPCommitteeOutcome.pdf"
+},
+{
+"symbol": "PFOCUS",
+"date": "2026-12-12",
+"kind": "meeting",
+"title": "Bonus",
+"detail": "PRIME FOCUS LIMITED has informed the Exchange about Board Meeting to be held on 12-Dec-2026 to consider and approve Increase in authorised capital/Bonus.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2413_20261209_222100178_WEB.html"
+},
+{
 "symbol": "PFS",
 "date": "2026-12-07",
 "kind": "result",
@@ -3120,15 +3128,6 @@
 "title": "Litigation",
 "detail": "Punjab Chemicals & Crop Protection Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/PUNJAB_09122026095244_Additional_Disclosure.pdf"
-},
-{
-"symbol": "RACE",
-"date": "2026-12-06",
-"kind": "news",
-"level": "watch",
-"title": "Material issue",
-"detail": "Race Eco Chain Limited has informed regarding Disclosure of Further Investment in Subsidiary",
-"link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_06122026131542_Intimation_Subsidiary.pdf"
 },
 {
 "symbol": "RAMCOCEM",
@@ -3587,7 +3586,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "VIKAS LIFECARE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended June 2026 and Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155655465_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
 },
 {
 "symbol": "VRLLOG",

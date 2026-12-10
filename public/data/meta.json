@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-09T16:32:05Z",
+  "generatedAt": "2026-12-10T01:32:10Z",
   "surveillance": {
-    "fetchedAt": "2026-12-09T16:31:40Z",
+    "fetchedAt": "2026-12-10T01:31:40Z",
     "sources": {
       "NSE": {
         "status": "ok",
-        "count": 451,
-        "fetchedAt": "2026-12-09T16:31:40Z",
+        "count": 456,
+        "fetchedAt": "2026-12-10T01:31:40Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-09T16:31:45Z",
+    "fetchedAt": "2026-12-10T01:31:47Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:31:40Z",
+        "fetchedAt": "2026-12-10T01:31:41Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:31:41Z",
+        "fetchedAt": "2026-12-10T01:31:42Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:31:45Z",
+        "fetchedAt": "2026-12-10T01:31:47Z",
         "count": 206,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-09T16:32:05Z",
+    "fetchedAt": "2026-12-10T01:32:10Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:32:01Z",
+        "fetchedAt": "2026-12-10T01:32:03Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:32:02Z",
+        "fetchedAt": "2026-12-10T01:32:05Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:32:02Z",
+        "fetchedAt": "2026-12-10T01:32:06Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:32:02Z",
+        "fetchedAt": "2026-12-10T01:32:06Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:32:03Z",
+        "fetchedAt": "2026-12-10T01:32:07Z",
         "error": null
       },
       "pledge": {
         "status": "ok",
-        "fetchedAt": "2026-12-09T16:32:05Z",
+        "fetchedAt": "2026-12-10T01:32:10Z",
         "error": null
       }
     }
@@ -78,8 +78,8 @@
     "rupeezy": {
       "fetchedAt": "2026-12-09T16:31:36Z",
       "count": 2253,
-      "status": "ok",
-      "error": null,
+      "status": "stale",
+      "error": "502 for https://rupeezy.in/api/mtf-stocks?page=8&pageSize=100&search=",
       "matched": 2253
     }
   },
