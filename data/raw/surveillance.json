@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-10T01:31:40Z",
+"fetchedAt": "2026-12-10T02:31:41Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 456,
-"fetchedAt": "2026-12-10T01:31:40Z",
+"fetchedAt": "2026-12-10T02:31:41Z",
 "error": null
 }
 },
@@ -516,8 +516,8 @@
 "term": "long",
 "stage": "IV",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage IV",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "KREBSBIO",
@@ -876,8 +876,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "SGMART",
@@ -1376,8 +1376,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "GMMPFAUDLR",
@@ -1486,8 +1486,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "MAXENGS",
@@ -1526,8 +1526,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "PSRAJ",
@@ -1536,8 +1536,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "QUICKHEAL",
@@ -1546,8 +1546,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "RBMINFRA",
@@ -1646,8 +1646,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "VEEFIN",
@@ -2976,8 +2976,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "CUBEXTUB",
@@ -3566,8 +3566,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "MAKERSL",
@@ -3686,8 +3686,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "MMEL",
@@ -4356,8 +4356,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-10",
-"exact": true
+"exact": true,
+"since": "2026-12-10"
 },
 {
 "symbol": "UCAL",
