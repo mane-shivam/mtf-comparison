@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T11:31:56Z",
+"fetchedAt": "2026-12-10T12:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T11:31:51Z",
+"fetchedAt": "2026-12-10T12:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T11:31:52Z",
+"fetchedAt": "2026-12-10T12:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T11:31:56Z",
-"count": 228,
+"fetchedAt": "2026-12-10T12:31:44Z",
+"count": 231,
 "error": null
 }
 },
@@ -2207,6 +2207,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261202_183921399_WEB.html"
 },
 {
+"symbol": "CAMLINFINE",
+"date": "2026-12-15",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Camlin Fine Sciences Limited has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261210_175039262_WEB.html"
+},
+{
 "symbol": "CAMS",
 "date": "2026-12-07",
 "kind": "news",
@@ -2746,6 +2754,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Jain Resource Recycling Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
 "link": "-"
+},
+{
+"symbol": "JAYSREETEA",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Jayshree Tea & Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JAYSREETEA_10122026170334_10122026160514.pdf"
 },
 {
 "symbol": "JBFIND",
@@ -3752,6 +3769,15 @@
 "title": "Results out",
 "detail": "Vikas Lifecare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_10122026165727_VLLBMoutcome10122026sd.pdf"
+},
+{
+"symbol": "VPRPL",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Vishnu Prakash R Punglia Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/VPRPL_ROID_105777_KMP_Doc.zip"
 },
 {
 "symbol": "VRLLOG",
