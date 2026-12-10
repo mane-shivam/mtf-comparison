@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T03:31:46Z",
+"fetchedAt": "2026-12-10T04:25:11Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T03:31:39Z",
+"fetchedAt": "2026-12-10T04:25:06Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T03:31:39Z",
+"fetchedAt": "2026-12-10T04:25:07Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T03:31:46Z",
-"count": 206,
+"fetchedAt": "2026-12-10T04:25:11Z",
+"count": 208,
 "error": null
 }
 },
@@ -3052,6 +3052,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_09122026234631_QIPCommitteeOutcome.pdf"
 },
 {
+"symbol": "PCJEWELLER",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "PC Jeweller Limited has informed regarding intimation of allotment of 38,11,72,152 equity shares & consequential changes in the paid-up equity share capital",
+"link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_10122026093454_AllotmentIntimation.pdf"
+},
+{
 "symbol": "PFOCUS",
 "date": "2026-12-12",
 "kind": "meeting",
@@ -3290,6 +3299,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Shirpur Gold Refinery Limited has informed the Exchange about Approval of Resolution plan by Tribunal",
 "link": "https://nsearchives.nseindia.in/corporate/SHIRPUR-G_09122026160916_Approval_of_Resolution_Plan_-_SGRL.pdf"
+},
+{
+"symbol": "SHIRPUR-G",
+"date": "2026-12-10",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shirpur Gold Refinery Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/SHIRPUR-G_10122026094532_Plan_Approval_Order_-_Shirpur.pdf"
 },
 {
 "symbol": "SHK",
