@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-10T08:31:40Z",
+"fetchedAt": "2026-12-10T09:31:41Z",
 "count": 2250,
 "rows": [
 {
@@ -6934,15 +6934,6 @@
 "ownPct": 29.94
 },
 {
-"symbol": "PATANJALI",
-"name": "PATANJALI FOODS LIMITED",
-"isin": "INE619A01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.34,
-"ownPct": 29.94
-},
-{
 "symbol": "ADANIGREEN",
 "name": "ADANI GREEN ENERGY LTD",
 "isin": "INE364U01010",
@@ -7067,6 +7058,15 @@
 "type": "equity",
 "lev": 3.34,
 "ownPct": 29.94
+},
+{
+"symbol": "PATANJALI",
+"name": "PATANJALI FOODS LIMITED",
+"isin": "INE619A01035",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.33,
+"ownPct": 30.03
 },
 {
 "symbol": "ASTERDM",
@@ -7780,15 +7780,6 @@
 "ownPct": 30.86
 },
 {
-"symbol": "SJVN",
-"name": "SJVN LTD",
-"isin": "INE002L01015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.24,
-"ownPct": 30.86
-},
-{
 "symbol": "CMPDI",
 "name": "CENTRAL MINE P N D INST L",
 "isin": "INE05HV01027",
@@ -7960,6 +7951,15 @@
 "ownPct": 30.96
 },
 {
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.22,
+"ownPct": 31.06
+},
+{
 "symbol": "ACEVECTOR",
 "name": "ACEVECTOR LIMITED",
 "isin": "INE580P01029",
@@ -8026,15 +8026,6 @@
 "symbol": "CREST",
 "name": "CREST VENTURES LIMITED",
 "isin": "INE559D01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.22,
-"ownPct": 31.06
-},
-{
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.22,
@@ -8224,15 +8215,6 @@
 "symbol": "EVEREADY",
 "name": "EVEREADY INDS. IND.  LTD.",
 "isin": "INE128A01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.19,
-"ownPct": 31.35
-},
-{
-"symbol": "RCF",
-"name": "RASHTRIYA CHEMICALS & FER",
-"isin": "INE027A01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.19,
@@ -10309,6 +10291,15 @@
 "ownPct": 32.89
 },
 {
+"symbol": "SJVN",
+"name": "SJVN LTD",
+"isin": "INE002L01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.03,
+"ownPct": 33.0
+},
+{
 "symbol": "IGIL",
 "name": "INTL GEMOLOGICAL INST LTD",
 "isin": "INE0Q9301021",
@@ -11437,15 +11428,6 @@
 "symbol": "FIVESTAR",
 "name": "FIVE-STAR BUS FIN LTD",
 "isin": "INE128S01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.97,
-"ownPct": 33.67
-},
-{
-"symbol": "UNIECOM",
-"name": "UNICOMMERCE ESOLUTIONS L",
-"isin": "INE00U401027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.97,
@@ -13651,15 +13633,6 @@
 "symbol": "IGARASHI",
 "name": "IGARASHI MOTORS INDIA LTD",
 "isin": "INE188B01013",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.83,
-"ownPct": 35.34
-},
-{
-"symbol": "HPAL",
-"name": "HP ADHESIVES LIMITED",
-"isin": "INE0GSL01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.83,
@@ -17140,15 +17113,6 @@
 "ownPct": 38.61
 },
 {
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.59,
-"ownPct": 38.61
-},
-{
 "symbol": "SPARC",
 "name": "SUN PHARMA ADV.RES.CO.LTD",
 "isin": "INE232I01014",
@@ -17224,6 +17188,15 @@
 "symbol": "TIPSFILMS",
 "name": "TIPS FILMS LIMITED",
 "isin": "INE0LQS01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.59,
+"ownPct": 38.61
+},
+{
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.59,
@@ -17986,15 +17959,6 @@
 "ownPct": 39.84
 },
 {
-"symbol": "UTKARSHBNK",
-"name": "UTKARSH SMALL FIN BANK L",
-"isin": "INE735W01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
 "symbol": "TRIGYN",
 "name": "TRIGYN TECHNOLOGIES LTD",
 "isin": "INE948A01012",
@@ -18034,6 +17998,15 @@
 "symbol": "ESSARSHPNG",
 "name": "ESSAR SHIPPING LTD",
 "isin": "INE122M01019",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.51,
+"ownPct": 39.84
+},
+{
+"symbol": "RPPINFRA",
+"name": "R.P.P INFRA PROJECTS LTD",
+"isin": "INE324L01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.51,
@@ -18106,6 +18079,24 @@
 "symbol": "CENTRUM",
 "name": "CENTRUM CAPITAL LIMITED",
 "isin": "INE660C01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "RCF",
+"name": "RASHTRIYA CHEMICALS & FER",
+"isin": "INE027A01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "UNIECOM",
+"name": "UNICOMMERCE ESOLUTIONS L",
+"isin": "INE00U401027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.5,
@@ -18211,6 +18202,15 @@
 "ownPct": 40.0
 },
 {
+"symbol": "HPAL",
+"name": "HP ADHESIVES LIMITED",
+"isin": "INE0GSL01024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
 "symbol": "BPL",
 "name": "BPL LTD",
 "isin": "INE110A01019",
@@ -18277,15 +18277,6 @@
 "symbol": "KESORAMIND",
 "name": "KESORAM INDUSTRIES LTD",
 "isin": "INE087A01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.49,
-"ownPct": 40.16
-},
-{
-"symbol": "RPPINFRA",
-"name": "R.P.P INFRA PROJECTS LTD",
-"isin": "INE324L01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.49,
@@ -19264,13 +19255,13 @@
 "ownPct": 49.02
 },
 {
-"symbol": "SDBL",
-"name": "SOM DIST & BREW LTD",
-"isin": "INE480C01038",
+"symbol": "UTKARSHBNK",
+"name": "UTKARSH SMALL FIN BANK L",
+"isin": "INE735W01017",
 "exchange": "NSE",
 "type": "equity",
-"lev": 2.01,
-"ownPct": 49.75
+"lev": 2.0,
+"ownPct": 50.0
 },
 {
 "symbol": "JISLJALEQS",
@@ -19339,6 +19330,15 @@
 "symbol": "FEDDERSHOL",
 "name": "FEDDERS HOLDING LTD.",
 "isin": "INE417D01020",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.0,
+"ownPct": 50.0
+},
+{
+"symbol": "SDBL",
+"name": "SOM DIST & BREW LTD",
+"isin": "INE480C01038",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.0,
@@ -19588,6 +19588,15 @@
 "ownPct": 64.94
 },
 {
+"symbol": "QUADFUTURE",
+"name": "QUADRANT FUTURE TEK LTD",
+"isin": "INE0LRY01011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.33,
+"ownPct": 75.19
+},
+{
 "symbol": "SBC",
 "name": "SBC EXPORTS LIMITED",
 "isin": "INE04AK01028",
@@ -19595,15 +19604,6 @@
 "type": "equity",
 "lev": 1.33,
 "ownPct": 75.19
-},
-{
-"symbol": "QUADFUTURE",
-"name": "QUADRANT FUTURE TEK LTD",
-"isin": "INE0LRY01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.31,
-"ownPct": 76.34
 },
 {
 "symbol": "SHALPAINTS",

@@ -1,19 +1,19 @@
 {
-"fetchedAt": "2026-12-10T08:31:51Z",
+"fetchedAt": "2026-12-10T09:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T08:31:44Z",
+"fetchedAt": "2026-12-10T09:31:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T08:31:45Z",
+"fetchedAt": "2026-12-10T09:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T08:31:51Z",
+"fetchedAt": "2026-12-10T09:31:52Z",
 "count": 218,
 "error": null
 }
@@ -2509,6 +2509,15 @@
 "link": "-"
 },
 {
+"symbol": "GEEKAYWIRE",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_10122026140251_Form_C.pdf"
+},
+{
 "symbol": "GILLETTE",
 "date": "2026-12-07",
 "kind": "news",
@@ -2608,14 +2617,6 @@
 "title": "Fund raising",
 "detail": "HILTON METAL FORGING LIMITED has informed the Exchange about Board Meeting to be held on 07-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2596_20261201_182521127_WEB.html"
-},
-{
-"symbol": "HINDWAREAP",
-"date": "2026-12-11",
-"kind": "action",
-"title": "Demerger",
-"detail": "Merger / Demerger",
-"link": "https://www.nseindia.com/get-quotes/equity?symbol=HINDWAREAP"
 },
 {
 "symbol": "ICICIGI",
@@ -2918,14 +2919,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1487_20261208_113811153_WEB.html"
 },
 {
-"symbol": "MITTAL",
-"date": "2026-12-15",
-"kind": "action",
-"title": "Corporate action",
-"detail": "Consolidation Of Equity Shares From Re 1 Per Share To Rs 10 Per Share",
-"link": "https://www.nseindia.com/get-quotes/equity?symbol=MITTAL"
-},
-{
 "symbol": "MLKFOOD",
 "date": "2026-12-11",
 "kind": "action",
@@ -3039,6 +3032,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Orkla India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is",
 "link": "-"
+},
+{
+"symbol": "OSIAHYPER",
+"date": "2026-12-10",
+"kind": "meeting",
+"title": "Results",
+"detail": "Osia Hyper Retail Limited is presently undergoing the Corporate Insolvency Resolution Process (CIRP) pursuant to the order dated 28.04.2026 passed by the Hon ble National Company Law Tribunal, Ahmedabad Bench. The present status of the Comp",
+"link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_10122026143836_BM_IntimationMarch26.pdf"
 },
 {
 "symbol": "PANAMAPET",
