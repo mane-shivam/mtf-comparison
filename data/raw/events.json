@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-10T06:31:45Z",
+"fetchedAt": "2026-12-10T07:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-10T06:31:40Z",
+"fetchedAt": "2026-12-10T07:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-10T06:31:41Z",
+"fetchedAt": "2026-12-10T07:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-10T06:31:45Z",
-"count": 215,
+"fetchedAt": "2026-12-10T07:31:46Z",
+"count": 216,
 "error": null
 }
 },
@@ -3124,6 +3124,15 @@
 "title": "Board meeting",
 "detail": "Piccadily Agro Industries Limited has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider ESOP.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23298_20261204_131016364_WEB.html"
+},
+{
+"symbol": "PIDILITIND",
+"date": "2026-12-10",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pidilite Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Nisha_10122026121301_SEintimationOrderGujarat10Dec2026signed.pdf"
 },
 {
 "symbol": "PODDARMENT",
