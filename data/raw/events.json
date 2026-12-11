@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-11T12:31:48Z",
+"fetchedAt": "2026-12-11T13:32:02Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T12:31:42Z",
+"fetchedAt": "2026-12-11T13:31:56Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T12:31:43Z",
+"fetchedAt": "2026-12-11T13:31:57Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T12:31:48Z",
-"count": 243,
+"fetchedAt": "2026-12-11T13:32:02Z",
+"count": 258,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-11",
+"date": "2026-12-14",
 "symbols": [
 "AMBUJACEM",
 "APLAPOLLO",
@@ -47,7 +47,7 @@
 },
 "BLUECHIP": {
 "band": 2,
-"series": "BE"
+"series": "EQ"
 },
 "DSKULKARNI": {
 "band": 2,
@@ -113,10 +113,6 @@
 "band": 2,
 "series": "BE"
 },
-"RETAIL": {
-"band": 2,
-"series": "BE"
-},
 "ROLLT": {
 "band": 2,
 "series": "BE"
@@ -136,18 +132,6 @@
 "SUPREMEENG": {
 "band": 2,
 "series": "BZ"
-},
-"TIJARIA": {
-"band": 2,
-"series": "BE"
-},
-"UCAL": {
-"band": 2,
-"series": "BE"
-},
-"UNIVPHOTO": {
-"band": 2,
-"series": "BE"
 },
 "VIVIMEDLAB": {
 "band": 2,
@@ -181,10 +165,6 @@
 "band": 5,
 "series": "EQ"
 },
-"ACSTECH": {
-"band": 5,
-"series": "BE"
-},
 "ADROITINFO": {
 "band": 5,
 "series": "BE"
@@ -206,10 +186,6 @@
 "series": "EQ"
 },
 "AHLWEST": {
-"band": 5,
-"series": "BE"
-},
-"AKI": {
 "band": 5,
 "series": "BE"
 },
@@ -257,10 +233,6 @@
 "band": 5,
 "series": "BE"
 },
-"ARIES": {
-"band": 5,
-"series": "BE"
-},
 "ARSHIYA": {
 "band": 5,
 "series": "BZ"
@@ -301,6 +273,10 @@
 "band": 5,
 "series": "BE"
 },
+"BGLOBAL": {
+"band": 5,
+"series": "BZ"
+},
 "BGRENERGY": {
 "band": 5,
 "series": "BE"
@@ -316,10 +292,6 @@
 "BIRLACABLE": {
 "band": 5,
 "series": "EQ"
-},
-"BIRLAPREC": {
-"band": 5,
-"series": "BE"
 },
 "BLISSGVS": {
 "band": 5,
@@ -343,7 +315,7 @@
 },
 "BURNPUR": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "CALSOFT": {
 "band": 5,
@@ -357,6 +329,10 @@
 "band": 5,
 "series": "EQ"
 },
+"CEREBRAINT": {
+"band": 5,
+"series": "BZ"
+},
 "CFEL": {
 "band": 5,
 "series": "BE"
@@ -364,6 +340,10 @@
 "CLCIND": {
 "band": 5,
 "series": "BE"
+},
+"CMICABLES": {
+"band": 5,
+"series": "BZ"
 },
 "COMFINTE": {
 "band": 5,
@@ -386,10 +366,6 @@
 "series": "BZ"
 },
 "CUBEXTUB": {
-"band": 5,
-"series": "BE"
-},
-"CYBERMEDIA": {
 "band": 5,
 "series": "BE"
 },
@@ -423,7 +399,7 @@
 },
 "DIGJAMLMTD": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "DOLLEX": {
 "band": 5,
@@ -453,6 +429,10 @@
 "band": 5,
 "series": "EQ"
 },
+"EDUCOMP": {
+"band": 5,
+"series": "BZ"
+},
 "ELCIDIN": {
 "band": 5,
 "series": "BE"
@@ -472,6 +452,10 @@
 "EMUDHRA": {
 "band": 5,
 "series": "EQ"
+},
+"ENNATURE": {
+"band": 5,
+"series": "BE"
 },
 "EQUIPPP": {
 "band": 5,
@@ -511,7 +495,7 @@
 },
 "GICL": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "GLOBAL": {
 "band": 5,
@@ -593,10 +577,6 @@
 "band": 5,
 "series": "BZ"
 },
-"ICDSLTD": {
-"band": 5,
-"series": "BE"
-},
 "IL&FSENGG": {
 "band": 5,
 "series": "BZ"
@@ -633,7 +613,7 @@
 "band": 5,
 "series": "BE"
 },
-"KANORICHEM": {
+"KAPSTON": {
 "band": 5,
 "series": "BE"
 },
@@ -665,11 +645,11 @@
 "band": 5,
 "series": "BZ"
 },
-"LANCORHOL": {
+"LANDSMILL": {
 "band": 5,
 "series": "BE"
 },
-"LANDSMILL": {
+"LASA": {
 "band": 5,
 "series": "BE"
 },
@@ -747,7 +727,7 @@
 },
 "MANAKSTEEL": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "MANUGRAPH": {
 "band": 5,
@@ -769,10 +749,6 @@
 "band": 5,
 "series": "BE"
 },
-"MENNPIS": {
-"band": 5,
-"series": "BE"
-},
 "MIDWESTLTD": {
 "band": 5,
 "series": "BE"
@@ -791,7 +767,7 @@
 },
 "MODISONLTD": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "MONOMARK": {
 "band": 5,
@@ -824,6 +800,10 @@
 "MUKKA": {
 "band": 5,
 "series": "BE"
+},
+"NAGAFERT": {
+"band": 5,
+"series": "BZ"
 },
 "NATIONSTD": {
 "band": 5,
@@ -885,6 +865,10 @@
 "band": 5,
 "series": "BE"
 },
+"ORCHASP": {
+"band": 5,
+"series": "BE"
+},
 "ORTEL": {
 "band": 5,
 "series": "BZ"
@@ -937,6 +921,10 @@
 "band": 5,
 "series": "BZ"
 },
+"RAJVIR": {
+"band": 5,
+"series": "BZ"
+},
 "RAMBHAJO": {
 "band": 5,
 "series": "BE"
@@ -945,15 +933,15 @@
 "band": 5,
 "series": "BE"
 },
-"RBZJEWEL": {
-"band": 5,
-"series": "BE"
-},
 "RCOM": {
 "band": 5,
 "series": "BE"
 },
 "REPL": {
+"band": 5,
+"series": "BE"
+},
+"RETAIL": {
 "band": 5,
 "series": "BE"
 },
@@ -997,9 +985,17 @@
 "band": 5,
 "series": "EQ"
 },
+"SELMC": {
+"band": 5,
+"series": "BE"
+},
 "SETUINFRA": {
 "band": 5,
 "series": "BZ"
+},
+"SGLRES": {
+"band": 5,
+"series": "BE"
 },
 "SHEKHAWATI": {
 "band": 5,
@@ -1037,6 +1033,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SKIL": {
+"band": 5,
+"series": "BZ"
+},
 "SMLT": {
 "band": 5,
 "series": "BE"
@@ -1057,17 +1057,9 @@
 "band": 5,
 "series": "EQ"
 },
-"SREEL": {
-"band": 5,
-"series": "BE"
-},
 "SRGHFL": {
 "band": 5,
 "series": "EQ"
-},
-"SRIKPRIND": {
-"band": 5,
-"series": "BE"
 },
 "STLNETWORK": {
 "band": 5,
@@ -1129,6 +1121,10 @@
 "band": 5,
 "series": "BE"
 },
+"TIJARIA": {
+"band": 5,
+"series": "BE"
+},
 "TIKONA": {
 "band": 5,
 "series": "BE"
@@ -1142,10 +1138,6 @@
 "series": "BE"
 },
 "TOKYOPLAST": {
-"band": 5,
-"series": "BE"
-},
-"TOTAL": {
 "band": 5,
 "series": "BE"
 },
@@ -1169,6 +1161,10 @@
 "band": 5,
 "series": "BE"
 },
+"UCAL": {
+"band": 5,
+"series": "BE"
+},
 "UDAYJEW": {
 "band": 5,
 "series": "BE"
@@ -1178,6 +1174,14 @@
 "series": "EQ"
 },
 "UGARSUGAR": {
+"band": 5,
+"series": "BE"
+},
+"UNIVAFOODS": {
+"band": 5,
+"series": "BE"
+},
+"UNIVPHOTO": {
 "band": 5,
 "series": "BE"
 },
@@ -1195,7 +1199,7 @@
 },
 "VALIANTLAB": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "VASUPRADA": {
 "band": 5,
@@ -1233,6 +1237,10 @@
 "band": 5,
 "series": "BE"
 },
+"WARDINMOBI": {
+"band": 5,
+"series": "BZ"
+},
 "WEL": {
 "band": 5,
 "series": "EQ"
@@ -1257,6 +1265,10 @@
 "band": 10,
 "series": "EQ"
 },
+"ACSTECH": {
+"band": 10,
+"series": "EQ"
+},
 "AEGISVOPAK": {
 "band": 10,
 "series": "EQ"
@@ -1266,6 +1278,10 @@
 "series": "EQ"
 },
 "AJAXENGG": {
+"band": 10,
+"series": "EQ"
+},
+"AKI": {
 "band": 10,
 "series": "EQ"
 },
@@ -1313,6 +1329,10 @@
 "band": 10,
 "series": "EQ"
 },
+"BIRLAPREC": {
+"band": 10,
+"series": "EQ"
+},
 "BOHRAIND": {
 "band": 10,
 "series": "EQ"
@@ -1350,6 +1370,10 @@
 "series": "EQ"
 },
 "CURAA": {
+"band": 10,
+"series": "EQ"
+},
+"CYBERMEDIA": {
 "band": 10,
 "series": "EQ"
 },
@@ -1457,6 +1481,10 @@
 "band": 10,
 "series": "EQ"
 },
+"ICDSLTD": {
+"band": 10,
+"series": "EQ"
+},
 "ICICIAMC": {
 "band": 10,
 "series": "EQ"
@@ -1502,10 +1530,6 @@
 "series": "EQ"
 },
 "KALYANIFRG": {
-"band": 10,
-"series": "EQ"
-},
-"KAPSTON": {
 "band": 10,
 "series": "EQ"
 },
@@ -1621,10 +1645,6 @@
 "band": 10,
 "series": "EQ"
 },
-"ORCHASP": {
-"band": 10,
-"series": "EQ"
-},
 "ORIENTCABL": {
 "band": 10,
 "series": "EQ"
@@ -1713,15 +1733,15 @@
 "band": 10,
 "series": "EQ"
 },
+"SECURKLOUD": {
+"band": 10,
+"series": "EQ"
+},
 "SETCO": {
 "band": 10,
 "series": "EQ"
 },
 "SETL": {
-"band": 10,
-"series": "EQ"
-},
-"SGLRES": {
 "band": 10,
 "series": "EQ"
 },
@@ -1762,6 +1782,14 @@
 "series": "EQ"
 },
 "SPENCERS": {
+"band": 10,
+"series": "EQ"
+},
+"SREEL": {
+"band": 10,
+"series": "EQ"
+},
+"SRIKPRIND": {
 "band": 10,
 "series": "EQ"
 },
@@ -1842,6 +1870,10 @@
 "series": "EQ"
 },
 "TMCINDIA": {
+"band": 10,
+"series": "EQ"
+},
+"TOTAL": {
 "band": 10,
 "series": "EQ"
 },
@@ -2053,6 +2085,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_10122026195000_Intimation_Credit_Rating_10122026.pdf"
 },
 {
+"symbol": "ASMS",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Avio Smart Market Stack Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_11122026104040_NSE_reply_on_financial_result.pdf"
+},
+{
 "symbol": "ASTRON",
 "date": "2026-12-09",
 "kind": "news",
@@ -2077,6 +2117,15 @@
 "title": "Director/KMP resigned",
 "detail": "AVRO INDIA LIMITED has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/AVROIND_ROID_105728_KMP_Doc.zip"
+},
+{
+"symbol": "BANDHANBNK",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Bandhan Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_ROID_105843_KMP_Doc.zip"
 },
 {
 "symbol": "BANKINDIA",
@@ -2214,6 +2263,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BRIGADE2_08122026182311_6IntimationforICRACreditRatingBHVL.pdf"
 },
 {
+"symbol": "CALSOFT",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from California Software Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abov",
+"link": "-"
+},
+{
 "symbol": "CAMLINFINE",
 "date": "2026-12-15",
 "kind": "meeting",
@@ -2337,6 +2394,14 @@
 "title": "Credit rating update",
 "detail": "D P Wires Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/DPWIRES_08122026175515_CREDITRATING_FF.pdf"
+},
+{
+"symbol": "DSSL",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Dynacons Systems & Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "-"
 },
 {
 "symbol": "E2E",
@@ -2528,6 +2593,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14599_20261208_145816456_WEB.html"
 },
 {
+"symbol": "GODIGIT",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Go Digit General Insurance Limited has informed the Exchange about Dispute leading to invocation of arbitration proceedings",
+"link": "https://nsearchives.nseindia.in/corporate/GODIGITGI_11122026185313_Intimation_Reg_30_Arbitration_signed.pdf"
+},
+{
 "symbol": "GODREJCP",
 "date": "2026-12-08",
 "kind": "news",
@@ -2537,6 +2611,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GODREJCP_ROID_105721_KMP_Doc.zip"
 },
 {
+"symbol": "GREAVESCOT",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Greaves Cotton Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GREAVESCOT_ROID_105837_KMP_Doc.zip"
+},
+{
 "symbol": "GUJENERGY",
 "date": "2026-12-09",
 "kind": "news",
@@ -2544,6 +2627,15 @@
 "title": "Credit rating update",
 "detail": "GUJARAT ENERGY LIMITED has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/GUJGASLTD_09122026180610_1647PressReleaseCreditRatingsigned.pdf"
+},
+{
+"symbol": "GULFPETRO",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "GP Petroleums Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GULFPETRO_ROID_105840_KMP_Doc.zip"
 },
 {
 "symbol": "GULFPETRO",
@@ -2586,6 +2678,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_29462_20261206_221156301_WEB.html"
 },
 {
+"symbol": "HEROMOTORS",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Hero Motors Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is",
+"link": "-"
+},
+{
 "symbol": "HFCL",
 "date": "2026-12-09",
 "kind": "news",
@@ -2593,6 +2693,14 @@
 "title": "Demerger",
 "detail": "HFCL Limited has informed the Exchange about Demerger",
 "link": "https://nsearchives.nseindia.in/corporate/AHMED_09122026174309_HFCL_STX_Outcome_BM_09122026.pdf"
+},
+{
+"symbol": "HINDWAREAP",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Hindware Home Innovation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "-"
 },
 {
 "symbol": "HITECH",
@@ -2943,6 +3051,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1487_20261208_113811153_WEB.html"
 },
 {
+"symbol": "MIRZAINT",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Mirza International Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "-"
+},
+{
 "symbol": "MLKFOOD",
 "date": "2026-12-11",
 "kind": "action",
@@ -3288,6 +3404,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PVSL_ROID_105824_KMP_Doc.zip"
 },
 {
+"symbol": "QUESS",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Quess Corp Limited has informed the Exchange about order passed by the GST Authority",
+"link": "https://nsearchives.nseindia.in/corporate/Quesscorp_11122026182852_SE_Intimation_GST_Order.pdf"
+},
+{
 "symbol": "RAIN",
 "date": "2026-12-10",
 "kind": "news",
@@ -3389,6 +3514,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Sai Parenterals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "-"
+},
+{
+"symbol": "SAIPARENT",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Sai Parenterals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_10122026114202_ClarificationFR.pdf"
 },
 {
 "symbol": "SANDHAR",
@@ -3733,6 +3866,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/TENNECO_11122026171402_Reg_30_Intimation_of_GST_Order_sd.pdf"
 },
 {
+"symbol": "TICL",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Twamev Construction and Infrastructure Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On ba",
+"link": "-"
+},
+{
 "symbol": "TIRUPATIFL",
 "date": "2026-12-11",
 "kind": "result",
@@ -3790,7 +3931,7 @@
 "level": "alert",
 "title": "Insolvency (CIRP)",
 "detail": "TV Vision Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-"link": "https://nsearchives.nseindia.in/corporate/TVVISION_11122026131506_Intimation_of_5th_CoC_Meeting_sd.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/TVVISION_11122026185557_Outcome_of_5th_CoC_Meeting_sd.pdf"
 },
 {
 "symbol": "UGROCAP",
@@ -3834,6 +3975,14 @@
 "title": "Credit rating update",
 "detail": "Union Bank of India has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/UNIONBANK_08122026182630_RatingDisclosure_08122026.pdf"
+},
+{
+"symbol": "UNIVPHOTO",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Universus Photo Imagings Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "-"
 },
 {
 "symbol": "UPL",
@@ -3892,6 +4041,15 @@
 "title": "Results out",
 "detail": "Vikas Lifecare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf"
+},
+{
+"symbol": "VOGL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Vedanta Oil and Gas Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/VOGL1_11122026180906_Litigation.pdf"
 },
 {
 "symbol": "VPRPL",
