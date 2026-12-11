@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-11T09:31:39Z",
+"fetchedAt": "2026-12-11T10:31:48Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-11T08:31:45Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-11T10:31:43Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-11T08:31:46Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-11T10:31:44Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-11T08:31:50Z",
-"count": 215,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-11T10:31:48Z",
+"count": 225,
+"error": null
 }
 },
 "ban": {
@@ -2127,6 +2127,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf"
 },
 {
+"symbol": "BHEL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Bharat Heavy Electricals Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/BHEL_11122026154225_jindal11122026.pdf"
+},
+{
 "symbol": "BILVYAPAR",
 "date": "2026-12-09",
 "kind": "result",
@@ -2347,6 +2356,15 @@
 "title": "Director/KMP resigned",
 "detail": "Ems Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/EMSLIMITED_ROID_105713_KMP_Doc.zip"
+},
+{
+"symbol": "ENDURANCE",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Endurance Technologies Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_11122026145402_rjk.zip"
 },
 {
 "symbol": "ESDS",
@@ -2812,6 +2830,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MBAPL_08122026132847_MBAPL.pdf"
 },
 {
+"symbol": "MEDIASSIST",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Medi Assist Healthcare Services Limited has informed the Exchange about post Buyback Public Announcement",
+"link": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_11122026145634_MAHSPostbuybackPAsd.pdf"
+},
+{
 "symbol": "MERCURYEV",
 "date": "2026-12-09",
 "kind": "result",
@@ -2871,6 +2898,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MOTHERSON_08122026193707_Stock_Exchange_Disclosure_Crisil.pdf"
 },
 {
+"symbol": "MTNL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Mahanagar Telephone Nigam Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MTNL_11122026145407_SD_SE_11122026.pdf"
+},
+{
 "symbol": "NAGAFERT",
 "date": "2026-12-10",
 "kind": "result",
@@ -2885,6 +2921,15 @@
 "title": "Split",
 "detail": "Navin Fluorine International Limited has informed the Exchange about Board Meeting to be held on 11-Dec-2026 to consider Stock split.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2606_20261208_155952369_WEB.html"
+},
+{
+"symbol": "NAVINFLUOR",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Navin Fluorine International Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/NAVINFLUOR_11122026141102_NFILOutcomeofBoardMeeting.pdf"
 },
 {
 "symbol": "NAVKARURB",
@@ -2963,6 +3008,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_12904_20261204_175640723_WEB.html"
 },
 {
+"symbol": "ORICONENT",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Oricon Enterprises Limited has informed the Exchange Board Resolution of Buyback",
+"link": "https://nsearchives.nseindia.in/corporate/ORICON_11122026140947_Boardresoultionfinaloriconenterpriseslimitedfinaldheeraj.pdf"
+},
+{
 "symbol": "ORIENTHOT",
 "date": "2026-12-10",
 "kind": "news",
@@ -2986,6 +3040,15 @@
 "title": "Results",
 "detail": "Osia Hyper Retail Limited is presently undergoing the Corporate Insolvency Resolution Process (CIRP) pursuant to the order dated 28.04.2026 passed by the Hon ble National Company Law Tribunal, Ahmedabad Bench. The present status of the Comp",
 "link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_10122026143836_BM_IntimationMarch26.pdf"
+},
+{
+"symbol": "PACEDIGITK",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Pace Digitek Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/PACEDIGITK_ROID_105812_KMP_Doc.zip"
 },
 {
 "symbol": "PAGEIND",
@@ -3324,6 +3387,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SISL_10122026151903_Reg30Penalty_10122026signed.pdf"
 },
 {
+"symbol": "SHAREINDIA",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SISL_11122026145532_Reg30Penalty_11122026.pdf"
+},
+{
 "symbol": "SHIRPUR-G",
 "date": "2026-12-09",
 "kind": "news",
@@ -3364,6 +3436,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "-"
+},
+{
+"symbol": "SIGNATURE",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Signatureglobal (India) Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_11122026151754_covratingfinalsigned.pdf"
 },
 {
 "symbol": "SKIL",
@@ -3414,6 +3495,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from STEEL EXCHANGE INDIA LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "-"
+},
+{
+"symbol": "SUDARSCHEM",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Sudarshan Chemical Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_11122026142732_CreditRatingIntimationCP11122026Signed.pdf"
 },
 {
 "symbol": "SUDARSHAN",
