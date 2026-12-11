@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T14:32:14Z",
+"fetchedAt": "2026-12-11T15:32:07Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T14:32:08Z",
+"fetchedAt": "2026-12-11T15:31:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T14:32:09Z",
+"fetchedAt": "2026-12-11T15:32:02Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T14:32:14Z",
-"count": 271,
+"fetchedAt": "2026-12-11T15:32:07Z",
+"count": 275,
 "error": null
 }
 },
@@ -3124,6 +3124,15 @@
 "link": "-"
 },
 {
+"symbol": "MOMSBELIEF",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Rays of Belief Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/MOMSBELIEF_ROID_105859_KMP_Doc.zip"
+},
+{
 "symbol": "MOSCHIP",
 "date": "2026-12-09",
 "kind": "news",
@@ -3253,6 +3262,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ONGC_10122026182134_101226filingsd.pdf"
 },
 {
+"symbol": "ORCHPHARMA",
+"date": "2026-12-16",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "ORCHID PHARMA LIMITED has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18871_20261211_200614907_WEB.html"
+},
+{
 "symbol": "ORICONENT",
 "date": "2026-12-10",
 "kind": "meeting",
@@ -3293,6 +3310,15 @@
 "title": "Results",
 "detail": "Osia Hyper Retail Limited is presently undergoing the Corporate Insolvency Resolution Process (CIRP) pursuant to the order dated 28.04.2026 passed by the Hon ble National Company Law Tribunal, Ahmedabad Bench. The present status of the Comp",
 "link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_10122026143836_BM_IntimationMarch26.pdf"
+},
+{
+"symbol": "OSIAHYPER",
+"date": "2026-12-11",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Osia Hyper Retail Limited (Undergoing Corporate Insolvency Resolution Process) Intimation to the Stock Exchanges regarding Delay in Submission of Financial Results for the Quarter and Financial Year Ended March 31, 2026, and the Present Sta",
+"link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_11122026203324_Outcome_of_BM_and_Newspaper_Publication.pdf"
 },
 {
 "symbol": "PACEDIGITK",
@@ -3777,6 +3803,15 @@
 "title": "Split",
 "detail": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=SPAL"
+},
+{
+"symbol": "SRF",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "SRF Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ekta_maheshwari_11122026203204_PenaltyIntimationDecember2026.pdf"
 },
 {
 "symbol": "SRF",
