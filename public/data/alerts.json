@@ -3,22 +3,6 @@
 "symbol": "ACUTAAS",
 "name": "Acutaas Chemicals Limited",
 "level": "good",
-"text": "Exchange margin 50% → 23%",
-"link": null,
-"at": "2026-11-10T20:34:29Z"
-},
-{
-"symbol": "ATHERENERG",
-"name": "Ather Energy Limited",
-"level": "good",
-"text": "Exchange margin 50% → 22%",
-"link": null,
-"at": "2026-11-10T20:34:29Z"
-},
-{
-"symbol": "ACUTAAS",
-"name": "Acutaas Chemicals Limited",
-"level": "good",
 "text": "Rupeezy leverage up 1.6× → 2.7×: you need less margin",
 "link": null,
 "at": "2026-11-11T03:32:55Z"
@@ -3726,5 +3710,45 @@
 "text": "Exchange margin 24% → 100%: a broker leverage cut may follow",
 "link": null,
 "at": "2026-12-10T20:01:05Z"
+},
+{
+"symbol": "ACUTAAS",
+"name": "Acutaas Chemicals Limited",
+"level": "good",
+"text": "Rupeezy leverage up 3.2× → 3.3×: you need less margin",
+"link": null,
+"at": "2026-12-11T01:32:08Z"
+},
+{
+"symbol": "CLEANMAX",
+"name": "Clean Max Enviro Energy Solutions Limited",
+"level": "good",
+"text": "Rupeezy leverage up 3.0× → 3.1×: you need less margin",
+"link": null,
+"at": "2026-12-11T01:32:08Z"
+},
+{
+"symbol": "NEOGEN",
+"name": "Neogen Chemicals Limited",
+"level": "alert",
+"text": "Dropped from Rupeezy MTF (was 2.6×). Convert or close an existing position.",
+"link": null,
+"at": "2026-12-11T01:32:08Z"
+},
+{
+"symbol": "SONACOMS",
+"name": "Sona BLW Precision Forgings Limited",
+"level": "good",
+"text": "Rupeezy leverage up 3.8× → 3.9×: you need less margin",
+"link": null,
+"at": "2026-12-11T01:32:08Z"
+},
+{
+"symbol": "SUDEEPPHRM",
+"name": "Sudeep Pharma Limited",
+"level": "watch",
+"text": "Entered LT-ASM I",
+"link": null,
+"at": "2026-12-11T01:32:08Z"
 }
 ]

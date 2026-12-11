@@ -2400,12 +2400,6 @@
 "type": "equity"
 },
 {
-"symbol": "BONLON-RE",
-"name": "Bonlon Industries Limited-RE",
-"isin": "INE0B9A20018",
-"type": "equity"
-},
-{
 "symbol": "BORANA",
 "name": "Borana Weaves Limited",
 "isin": "INE16SF01016",
@@ -5910,12 +5904,6 @@
 "type": "equity"
 },
 {
-"symbol": "HINDWAREAP",
-"name": "Hindware Home Innovation Limited",
-"isin": "INE05AN01011",
-"type": "equity"
-},
-{
 "symbol": "HINDZINC",
 "name": "Hindustan Zinc Limited",
 "isin": "INE267A01025",
@@ -6591,6 +6579,12 @@
 "symbol": "INSPIRISYS",
 "name": "Inspirisys Solutions Limited",
 "isin": "INE020G01017",
+"type": "equity"
+},
+{
+"symbol": "INTEGRIS",
+"name": "Integris Medtech Limited",
+"isin": "INE05GT01023",
 "type": "equity"
 },
 {
@@ -14274,6 +14268,12 @@
 "type": "equity"
 },
 {
+"symbol": "TIERAMET",
+"name": "Tieramet Limited",
+"isin": "INE2S5801018",
+"type": "equity"
+},
+{
 "symbol": "TIGERLOGS",
 "name": "Tiger Logistics (India) Limited",
 "isin": "INE906O01029",
@@ -14373,6 +14373,12 @@
 "symbol": "TMB",
 "name": "Tamilnad Mercantile Bank Limited",
 "isin": "INE668A01016",
+"type": "equity"
+},
+{
+"symbol": "TMCINDIA",
+"name": "TMC Transformers (India) Limited",
+"isin": "INE1EKW01013",
 "type": "equity"
 },
 {
@@ -14499,6 +14505,12 @@
 "symbol": "TRAVELFOOD",
 "name": "Travel Food Services Limited",
 "isin": "INE103V01028",
+"type": "equity"
+},
+{
+"symbol": "TRAVELPLUS",
+"name": "Travelstack Tech Limited",
+"isin": "INE077301021",
 "type": "equity"
 },
 {
