@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T15:32:07Z",
+"fetchedAt": "2026-12-11T16:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T15:31:59Z",
+"fetchedAt": "2026-12-11T16:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T15:32:02Z",
+"fetchedAt": "2026-12-11T16:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T15:32:07Z",
-"count": 275,
+"fetchedAt": "2026-12-11T16:31:48Z",
+"count": 277,
 "error": null
 }
 },
@@ -2017,6 +2017,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/AKSHAR_09122026183815_DISCLOSURE_UNDER_REGULATIONSIGNED.pdf"
 },
 {
+"symbol": "ALKEM",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Alkem Laboratories Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI LODR Regulations ).",
+"link": "https://nsearchives.nseindia.in/corporate/ALKEM_11122026212511_IntimationGSTorder_Signed.pdf"
+},
+{
 "symbol": "ALLDIGI",
 "date": "2026-12-10",
 "kind": "action",
@@ -3057,6 +3066,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MANBA_ROID_105737_KMP_Doc.zip"
 },
 {
+"symbol": "MASFIN",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "MAS Financial Services Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MASFIN_11122026213004_rating_disclosure_for_stock_exchange.pdf"
+},
+{
 "symbol": "MBAPL",
 "date": "2026-12-08",
 "kind": "news",
@@ -3810,8 +3828,8 @@
 "kind": "news",
 "level": "watch",
 "title": "Regulatory/tax order",
-"detail": "SRF Limited has informed the Exchange about Action(s) initiated or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/ekta_maheshwari_11122026203204_PenaltyIntimationDecember2026.pdf"
+"detail": "SRF Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ekta_maheshwari_11122026210438_NewPDFPenalty.pdf"
 },
 {
 "symbol": "SRF",
