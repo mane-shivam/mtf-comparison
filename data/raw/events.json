@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T16:31:48Z",
+"fetchedAt": "2026-12-11T16:51:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T16:31:40Z",
+"fetchedAt": "2026-12-11T16:51:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T16:31:41Z",
+"fetchedAt": "2026-12-11T16:51:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T16:31:48Z",
-"count": 277,
+"fetchedAt": "2026-12-11T16:51:50Z",
+"count": 279,
 "error": null
 }
 },
@@ -2988,6 +2988,14 @@
 "link": "-"
 },
 {
+"symbol": "KRISHIVAL",
+"date": "2026-12-15",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "KRISHIVAL FOODS LIMITED has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20442_20261211_211755711_WEB.html"
+},
+{
 "symbol": "KSERASERA",
 "date": "2026-12-10",
 "kind": "result",
@@ -3813,6 +3821,15 @@
 "title": "Credit rating update",
 "detail": "Skipper Limited has informed the Exchange about Credit Rating- New",
 "link": "https://nsearchives.nseindia.in/corporate/skipper_11122026160358_CREDITRATINGLETTER.pdf"
+},
+{
+"symbol": "SOUTHBANK",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "The South Indian Bank Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SOUTHBANK_ROID_105862_KMP_Doc.zip"
 },
 {
 "symbol": "SPAL",
