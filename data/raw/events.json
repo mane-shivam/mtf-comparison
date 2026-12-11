@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T04:31:49Z",
+"fetchedAt": "2026-12-11T05:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T04:31:44Z",
+"fetchedAt": "2026-12-11T05:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T04:31:45Z",
+"fetchedAt": "2026-12-11T05:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T04:31:49Z",
-"count": 197,
+"fetchedAt": "2026-12-11T05:31:47Z",
+"count": 204,
 "error": null
 }
 },
@@ -2724,6 +2724,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20438_20261201_211851847_WEB.html"
 },
 {
+"symbol": "LFIC",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Lakshmi Finance & Industrial Corporation Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/LFIC_ROID_105796_KMP_Doc.zip"
+},
+{
 "symbol": "LLOYDSENGG",
 "date": "2026-12-09",
 "kind": "news",
@@ -3075,6 +3084,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/RAIN_10122026161313_Letter_to_Stock_exchange_10122026.pdf"
 },
 {
+"symbol": "RAJESHEXPO",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Rajesh Exports Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "-"
+},
+{
 "symbol": "RAMCOCEM",
 "date": "2026-12-08",
 "kind": "news",
@@ -3091,6 +3108,14 @@
 "title": "Merger",
 "detail": "The Ramco Cements Limited has informed the Exchange about Effective date of Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_10122026153932_rwfmergeffectdate.pdf"
+},
+{
+"symbol": "REPL",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Rudrabhishek Enterprises Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "-"
 },
 {
 "symbol": "RHETAN",
@@ -3371,6 +3396,30 @@
 "link": "https://nsearchives.nseindia.in/corporate/TCCLTD_08122026171614_Intimation_for_NCLT_order.pdf"
 },
 {
+"symbol": "TEMBO",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Tembo Global Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "-"
+},
+{
+"symbol": "TIRUPATIFL",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Tirupati Forge Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "-"
+},
+{
+"symbol": "TNTELE",
+"date": "2026-12-16",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/TNTELE_11122026103853_nse.pdf"
+},
+{
 "symbol": "TRU",
 "date": "2026-12-09",
 "kind": "result",
@@ -3430,6 +3479,14 @@
 "title": "Results",
 "detail": "UltraTech Cement Limited has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2210_20261201_115717788_WEB.html"
+},
+{
+"symbol": "UNIINFO",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Uniinfo Telecom Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "-"
 },
 {
 "symbol": "UNIONBANK",
