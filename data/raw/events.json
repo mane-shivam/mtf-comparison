@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T11:31:42Z",
+"fetchedAt": "2026-12-11T12:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T11:31:36Z",
+"fetchedAt": "2026-12-11T12:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T11:31:37Z",
+"fetchedAt": "2026-12-11T12:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T11:31:42Z",
-"count": 232,
+"fetchedAt": "2026-12-11T12:31:48Z",
+"count": 243,
 "error": null
 }
 },
@@ -1941,6 +1941,15 @@
 "link": "-"
 },
 {
+"symbol": "AFIL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Akme Fintrade (India) Limited has informed the Exchange about Credit rating reaffirmed and partial withdrawal of credit rating, by Infomerics Valuation and Rating Limited.",
+"link": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_11122026175627_Intimation.pdf"
+},
+{
 "symbol": "AFSL",
 "date": "2026-12-10",
 "kind": "meeting",
@@ -2168,6 +2177,32 @@
 "title": "Director/KMP resigned",
 "detail": "BOSCH HOME COMFORT INDIA LIMITED has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/BOSCH-HCIL_ROID_105703_KMP_Doc.zip"
+},
+{
+"symbol": "BOSCH-HCIL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "BOSCH HOME COMFORT INDIA LIMITED has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/JCHAC_11122026173654_ParaB.pdf"
+},
+{
+"symbol": "BOSCH-HCIL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "BOSCH HOME COMFORT INDIA LIMITED has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/JCHAC_11122026173453_20261211ParaA.pdf"
+},
+{
+"symbol": "BOSCHLTD",
+"date": "2026-12-23",
+"kind": "action",
+"title": "Split",
+"detail": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD"
 },
 {
 "symbol": "BRIGHOTEL",
@@ -2400,6 +2435,15 @@
 "link": "-"
 },
 {
+"symbol": "FDC",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "FDC Limited has informed the Exchange regarding completion of Buy Back with effect from December 03, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/FDC_11122026174434_SE_Intimation_signed_11122026_Upload.pdf"
+},
+{
 "symbol": "FINCABLES",
 "date": "2026-12-10",
 "kind": "news",
@@ -2456,6 +2500,15 @@
 "title": "Material issue",
 "detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
 "link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_10122026140251_Form_C.pdf"
+},
+{
+"symbol": "GESHIP",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "The Great Eastern Shipping Company Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/GESHIP_11122026170843_closureletter.pdf"
 },
 {
 "symbol": "GLOBAL",
@@ -2697,6 +2750,15 @@
 "title": "Regulatory/tax order",
 "detail": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
 "link": "https://nsearchives.nseindia.in/corporate/JSWCL_09122026190802_SEIntimation.pdf"
+},
+{
+"symbol": "KANPRPLA",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Kanpur Plastipack Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/KANPRPLA_11122026171547_Intimation_Credit_Rating11-12-2026.pdf"
 },
 {
 "symbol": "KAPSTON",
@@ -3190,6 +3252,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PEL2024_08122026130652_SE_Intimation_Final.pdf"
 },
 {
+"symbol": "PRIVISCL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Privi Speciality Chemicals Limited has informed the Exchange about the Notice pursuant to the Order dated November 6,2026 passed by the Hon ble NCLT, Mumbai Bench in the matter of Scheme of Amalgamation",
+"link": "https://nsearchives.nseindia.in/corporate/FAIRCHEMDP_11122026171906_NoticetoNSEPSCLbyCompanysigned.pdf"
+},
+{
 "symbol": "PUNJABCHEM",
 "date": "2026-12-08",
 "kind": "news",
@@ -3206,6 +3277,15 @@
 "title": "Litigation",
 "detail": "Punjab Chemicals & Crop Protection Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/PUNJAB_09122026095244_Additional_Disclosure.pdf"
+},
+{
+"symbol": "PVSL",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Popular Vehicles and Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/PVSL_ROID_105824_KMP_Doc.zip"
 },
 {
 "symbol": "RAIN",
@@ -3508,6 +3588,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=SPAL"
 },
 {
+"symbol": "SRF",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "SRF Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SRF_ROID_105822_KMP_Doc.zip"
+},
+{
 "symbol": "STCINDIA",
 "date": "2026-12-17",
 "kind": "meeting",
@@ -3633,6 +3722,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Tembo Global Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
 "link": "-"
+},
+{
+"symbol": "TENNIND",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Tenneco Clean Air India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/TENNECO_11122026171402_Reg_30_Intimation_of_GST_Order_sd.pdf"
 },
 {
 "symbol": "TIRUPATIFL",
