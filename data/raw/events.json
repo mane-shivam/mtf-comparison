@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T05:31:47Z",
+"fetchedAt": "2026-12-11T06:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T05:31:42Z",
+"fetchedAt": "2026-12-11T06:31:47Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T05:31:43Z",
+"fetchedAt": "2026-12-11T06:31:48Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T05:31:47Z",
-"count": 204,
+"fetchedAt": "2026-12-11T06:31:52Z",
+"count": 207,
 "error": null
 }
 },
@@ -2716,6 +2716,15 @@
 "link": "-"
 },
 {
+"symbol": "LCCPROJECT",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "LCC Projects Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/LCCPROJECTS_11122026112110_Credit_Rating_Intimation.pdf"
+},
+{
 "symbol": "LEMERITE",
 "date": "2026-12-09",
 "kind": "meeting",
@@ -3280,6 +3289,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/SHIRPUR-G_10122026094532_Plan_Approval_Order_-_Shirpur.pdf"
 },
 {
+"symbol": "SHIVAUM",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Shiv Aum Steels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "-"
+},
+{
 "symbol": "SHK",
 "date": "2026-12-09",
 "kind": "result",
@@ -3546,6 +3563,14 @@
 "title": "Results out",
 "detail": "Vikas Lifecare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_10122026165727_VLLBMoutcome10122026sd.pdf"
+},
+{
+"symbol": "VIKASLIFE",
+"date": "2026-12-11",
+"kind": "result",
+"title": "Results out",
+"detail": "Vikas Lifecare Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/VIKASLIFE_11122026115518_VLL_BMoutcome1012626sd.pdf"
 },
 {
 "symbol": "VPRPL",
