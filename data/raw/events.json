@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-11T10:31:48Z",
+"fetchedAt": "2026-12-11T11:31:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-11T10:31:43Z",
+"fetchedAt": "2026-12-11T11:31:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-11T10:31:44Z",
+"fetchedAt": "2026-12-11T11:31:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-11T10:31:48Z",
-"count": 225,
+"fetchedAt": "2026-12-11T11:31:42Z",
+"count": 232,
 "error": null
 }
 },
@@ -2367,6 +2367,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_11122026145402_rjk.zip"
 },
 {
+"symbol": "ESCORTS",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Escorts Kubota Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/ESCORTS2_11122026164445_EKL_2026_12_11_IDT_Update_Signed.pdf"
+},
+{
 "symbol": "ESDS",
 "date": "2026-12-09",
 "kind": "result",
@@ -2414,6 +2423,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Gabriel India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "-"
+},
+{
+"symbol": "GAIL",
+"date": "2026-12-16",
+"kind": "meeting",
+"title": "Dividend",
+"detail": "GAIL (India) Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1594_20261211_165015807_WEB.html"
 },
 {
 "symbol": "GALAXYSURF",
@@ -3268,6 +3285,24 @@
 "link": "-"
 },
 {
+"symbol": "SAILIFE",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sai Life Sciences Limited has informed the Exchange about Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+"link": "https://nsearchives.nseindia.in/corporate/SAILIFE_11122026160839_Stx_GST_Order_Penalty_11122026_Signed.pdf"
+},
+{
+"symbol": "SAILIFE",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Sai Life Sciences Limited has informed regarding Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+"link": "https://nsearchives.nseindia.in/corporate/SAILIFE_11122026160622_Stx_GST_Order_Penalty_11122026_Signed.pdf"
+},
+{
 "symbol": "SAIPARENT",
 "date": "2026-12-09",
 "kind": "result",
@@ -3456,6 +3491,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/Skilinfra_09122026175835_SKIL_March2026_Results_Merged.pdf"
 },
 {
+"symbol": "SKIPPER",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Skipper Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/skipper_11122026160358_CREDITRATINGLETTER.pdf"
+},
+{
 "symbol": "SPAL",
 "date": "2026-12-10",
 "kind": "action",
@@ -3563,6 +3607,24 @@
 "title": "Merger",
 "detail": "TCC Concept Limited has informed the Exchange about Order in respect of Scheme of Amalgamation (Merger by Absorption).",
 "link": "https://nsearchives.nseindia.in/corporate/TCCLTD_08122026171614_Intimation_for_NCLT_order.pdf"
+},
+{
+"symbol": "TEMBO",
+"date": "2026-12-11",
+"kind": "news",
+"level": "alert",
+"title": "Auditor resigned",
+"detail": "Tembo Global Industries Limited has informed the Exchange about Resignation of Statutory Auditor",
+"link": "https://nsearchives.nseindia.in/corporate/TEMBO_ROSA_105816_KMP_Doc.zip"
+},
+{
+"symbol": "TEMBO",
+"date": "2026-12-11",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Tembo Global Industries Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/TEMBO_11122026162754_Outcome_of_Board_Meeting_11-12-2026_Final_SD.pdf"
 },
 {
 "symbol": "TEMBO",

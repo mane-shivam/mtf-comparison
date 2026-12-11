@@ -1,21 +1,5 @@
 [
 {
-"symbol": "ANANDRATHI",
-"name": "Anand Rathi Wealth Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,385.00)",
-"link": null,
-"at": "2026-11-11T10:35:44Z"
-},
-{
-"symbol": "BANKBEES",
-"name": "Nippon India ETF Nifty Bank BeES",
-"level": "info",
-"text": "Volume 3.0× the 20-day average",
-"link": null,
-"at": "2026-11-11T10:35:44Z"
-},
-{
 "symbol": "ENTERO",
 "name": "Entero Healthcare Solutions Limited",
 "level": "alert",
@@ -3574,5 +3558,29 @@
 "text": "Auditor change (11 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/NAVINFLUOR_11122026141102_NFILOutcomeofBoardMeeting.pdf",
 "at": "2026-12-11T10:32:12Z"
+},
+{
+"symbol": "SAILIFE",
+"name": "Sai Life Sciences Limited",
+"level": "watch",
+"text": "Litigation (11 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/SAILIFE_11122026160839_Stx_GST_Order_Penalty_11122026_Signed.pdf",
+"at": "2026-12-11T11:32:05Z"
+},
+{
+"symbol": "SAILIFE",
+"name": "Sai Life Sciences Limited",
+"level": "watch",
+"text": "Material issue (11 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/SAILIFE_11122026160622_Stx_GST_Order_Penalty_11122026_Signed.pdf",
+"at": "2026-12-11T11:32:05Z"
+},
+{
+"symbol": "SKIPPER",
+"name": "Skipper Limited",
+"level": "watch",
+"text": "Credit rating update (11 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/skipper_11122026160358_CREDITRATINGLETTER.pdf",
+"at": "2026-12-11T11:32:05Z"
 }
 ]
