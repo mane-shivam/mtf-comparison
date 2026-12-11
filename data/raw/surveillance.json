@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-11T01:31:40Z",
+"fetchedAt": "2026-12-11T02:31:40Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 461,
-"fetchedAt": "2026-12-11T01:31:40Z",
+"fetchedAt": "2026-12-11T02:31:40Z",
 "error": null
 }
 },
@@ -406,8 +406,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "GSTL",
@@ -676,8 +676,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "NIMBSPROJ",
@@ -1056,8 +1056,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "SVGLOBAL",
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "BI",
@@ -1436,8 +1436,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "KDL",
@@ -1506,8 +1506,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "OCCLLTD",
@@ -1656,8 +1656,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "VIJAYPD",
@@ -1676,8 +1676,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "VPFL",
@@ -3116,8 +3116,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "ESCONET",
@@ -3836,8 +3836,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "PANACHE",
@@ -4046,8 +4046,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "ROLLT",
@@ -4106,8 +4106,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "SHEKHAWATI",
@@ -4186,8 +4186,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-11",
-"exact": true
+"exact": true,
+"since": "2026-12-11"
 },
 {
 "symbol": "SMARTEN",
