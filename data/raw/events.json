@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-12T13:31:46Z",
+"fetchedAt": "2026-12-12T14:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-12T13:31:39Z",
+"fetchedAt": "2026-12-12T14:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-12T13:31:40Z",
+"fetchedAt": "2026-12-12T14:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-12T13:31:46Z",
-"count": 238,
+"fetchedAt": "2026-12-12T14:31:45Z",
+"count": 239,
 "error": null
 }
 },
@@ -2973,6 +2973,15 @@
 "title": "Director/KMP resigned",
 "detail": "Rays of Belief Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/MOMSBELIEF_ROID_105859_KMP_Doc.zip"
+},
+{
+"symbol": "MONEYBOXX",
+"date": "2026-12-12",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Moneyboxx Finance Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/MONEYBOXX_12122026192539_Appointment_of_SA.pdf"
 },
 {
 "symbol": "MOSCHIP",
