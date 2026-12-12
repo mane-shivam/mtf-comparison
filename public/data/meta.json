@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-12T15:32:07Z",
+  "generatedAt": "2026-12-12T15:52:50Z",
   "surveillance": {
-    "fetchedAt": "2026-12-12T15:31:37Z",
+    "fetchedAt": "2026-12-12T15:52:20Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 461,
-        "fetchedAt": "2026-12-12T15:31:37Z",
+        "fetchedAt": "2026-12-12T15:52:20Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-12T15:31:43Z",
+    "fetchedAt": "2026-12-12T15:52:28Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:31:37Z",
+        "fetchedAt": "2026-12-12T15:52:21Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:31:38Z",
+        "fetchedAt": "2026-12-12T15:52:21Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:31:43Z",
+        "fetchedAt": "2026-12-12T15:52:28Z",
         "count": 242,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-12T15:32:07Z",
+    "fetchedAt": "2026-12-12T15:52:50Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:31:59Z",
+        "fetchedAt": "2026-12-12T15:52:44Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:32:03Z",
+        "fetchedAt": "2026-12-12T15:52:46Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:32:04Z",
+        "fetchedAt": "2026-12-12T15:52:47Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:32:04Z",
+        "fetchedAt": "2026-12-12T15:52:47Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T15:32:05Z",
+        "fetchedAt": "2026-12-12T15:52:48Z",
         "error": null
       },
       "pledge": {
@@ -76,7 +76,7 @@
       "matched": 1714
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-12T15:31:33Z",
+      "fetchedAt": "2026-12-12T15:52:17Z",
       "count": 2251,
       "status": "ok",
       "error": null,
