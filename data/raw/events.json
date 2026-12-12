@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-12T14:31:45Z",
+"fetchedAt": "2026-12-12T15:31:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-12T14:31:40Z",
+"fetchedAt": "2026-12-12T15:31:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-12T14:31:41Z",
+"fetchedAt": "2026-12-12T15:31:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-12T14:31:45Z",
-"count": 239,
+"fetchedAt": "2026-12-12T15:31:43Z",
+"count": 242,
 "error": null
 }
 },
@@ -2284,6 +2284,15 @@
 "link": "-"
 },
 {
+"symbol": "CLEDUCATE",
+"date": "2026-12-12",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "CL Educate Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/CLEDUCATE_ROID_105879_KMP_Doc.zip"
+},
+{
 "symbol": "COFORGE",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -3181,6 +3190,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PAGEIND_11122026124000_CREDITRATING2026.pdf"
 },
 {
+"symbol": "PAR",
+"date": "2026-12-12",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Par Drugs And Chemicals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/PAR_12122026200945_SignedUpdate.pdf"
+},
+{
 "symbol": "PARIN",
 "date": "2026-12-10",
 "kind": "meeting",
@@ -3735,6 +3753,15 @@
 "title": "Board meeting",
 "detail": "To consider other business matters",
 "link": "https://nsearchives.nseindia.in/corporate/TNTELE_11122026103853_nse.pdf"
+},
+{
+"symbol": "TRAVELFOOD",
+"date": "2026-12-12",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Travel Food Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/TRAVELFOOD_ROID_105877_KMP_Doc.zip"
 },
 {
 "symbol": "TREL",
