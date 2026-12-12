@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-12T06:31:45Z",
+"fetchedAt": "2026-12-12T07:31:57Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-12T06:31:42Z",
+"fetchedAt": "2026-12-12T07:31:50Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-12T06:31:43Z",
+"fetchedAt": "2026-12-12T07:31:52Z",
 "error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-12T02:31:45Z",
-"count": 234,
-"error": "Expecting value: line 2 column 1 (char 1)"
+"status": "ok",
+"fetchedAt": "2026-12-12T07:31:57Z",
+"count": 235,
+"error": null
 }
 },
 "ban": {
@@ -2768,6 +2768,14 @@
 "title": "Director/KMP resigned",
 "detail": "Knack Packaging Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/KNACK_ROID_105742_KMP_Doc.zip"
+},
+{
+"symbol": "KOTAKBANK",
+"date": "2026-12-19",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Kotak Mahindra Bank Limited has informed the Exchange about Board Meeting to be held on 19-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1118_20261212_125429183_WEB.html"
 },
 {
 "symbol": "KPIL",
