@@ -1,69 +1,69 @@
 {
-  "generatedAt": "2026-12-12T05:32:05Z",
+  "generatedAt": "2026-12-12T06:32:11Z",
   "surveillance": {
-    "fetchedAt": "2026-12-12T04:31:37Z",
+    "fetchedAt": "2026-12-12T06:31:41Z",
     "sources": {
       "NSE": {
-        "status": "stale",
+        "status": "ok",
         "count": 461,
-        "fetchedAt": "2026-12-12T04:31:37Z",
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/reports/asm"
+        "fetchedAt": "2026-12-12T06:31:41Z",
+        "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-12T05:31:45Z",
+    "fetchedAt": "2026-12-12T06:31:45Z",
     "sources": {
       "ban": {
-        "status": "stale",
-        "fetchedAt": "2026-12-12T04:31:38Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-12T06:31:42Z",
+        "error": null
       },
       "bands": {
-        "status": "stale",
-        "fetchedAt": "2026-12-12T04:31:39Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-12T06:31:43Z",
+        "error": null
       },
       "events": {
         "status": "stale",
         "fetchedAt": "2026-12-12T02:31:45Z",
         "count": 234,
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+        "error": "Expecting value: line 2 column 1 (char 1)"
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-12T05:32:05Z",
+    "fetchedAt": "2026-12-12T06:32:10Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T05:32:01Z",
+        "fetchedAt": "2026-12-12T06:32:02Z",
         "error": null
       },
       "var": {
-        "status": "stale",
-        "fetchedAt": "2026-12-12T04:32:02Z",
-        "error": "no file in the last 6 days"
+        "status": "ok",
+        "fetchedAt": "2026-12-12T06:32:05Z",
+        "error": null
       },
       "mwpl": {
-        "status": "stale",
-        "fetchedAt": "2026-12-12T04:32:03Z",
-        "error": "no file in the last 6 days"
+        "status": "ok",
+        "fetchedAt": "2026-12-12T06:32:06Z",
+        "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-12T05:32:04Z",
+        "fetchedAt": "2026-12-12T06:32:06Z",
         "error": null
       },
       "deals": {
-        "status": "stale",
-        "fetchedAt": "2026-12-12T04:32:04Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/bulk.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-12T06:32:08Z",
+        "error": null
       },
       "pledge": {
-        "status": "stale",
-        "fetchedAt": "2026-12-12T04:32:05Z",
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-pledged-data"
+        "status": "ok",
+        "fetchedAt": "2026-12-12T06:32:10Z",
+        "error": null
       }
     }
   },
@@ -76,7 +76,7 @@
       "matched": 1714
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-12T05:31:42Z",
+      "fetchedAt": "2026-12-12T06:31:37Z",
       "count": 2251,
       "status": "ok",
       "error": null,
