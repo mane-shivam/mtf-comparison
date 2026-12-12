@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-12T08:31:46Z",
+"fetchedAt": "2026-12-12T09:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-12T08:31:40Z",
+"fetchedAt": "2026-12-12T09:31:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-12T08:31:41Z",
+"fetchedAt": "2026-12-12T09:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-12T08:31:46Z",
-"count": 234,
+"fetchedAt": "2026-12-12T09:31:44Z",
+"count": 236,
 "error": null
 }
 },
@@ -2770,6 +2770,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/KNACK_ROID_105742_KMP_Doc.zip"
 },
 {
+"symbol": "KOTAKBANK",
+"date": "2026-12-19",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Kotak Mahindra Bank Limited has informed the Exchange about Board Meeting to be held on 19-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1118_20261212_125429183_WEB.html"
+},
+{
 "symbol": "KPIL",
 "date": "2026-12-10",
 "kind": "news",
@@ -3609,6 +3617,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_10122026131426_SUKHJIT_LETTER_OF_OFFER_BUYBACK_OF_SHARES.pdf"
 },
 {
+"symbol": "SUKHJITS",
+"date": "2026-12-12",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sukhjit Starch & Chemicals Limited has updated the Exchange (in furtherance to its earlier communication dated 28/11/2026), regarding deposit of amount under Regulations 17, 19 & 20 of SEBI (LODR) Regulations.",
+"link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_12122026145432_REG_30_LODR_NSE_LIMITED.pdf"
+},
+{
 "symbol": "SUNDARAM",
 "date": "2026-12-11",
 "kind": "result",
@@ -3818,7 +3835,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "VIKAS LIFECARE LIMITED has informed the Exchange about Board Meeting to be held on 10-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended June 2026 and Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155655465_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17442_20261208_155318861_WEB.html"
 },
 {
 "symbol": "VIKASLIFE",
