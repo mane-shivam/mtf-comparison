@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-13T23:00:55Z",
+"fetchedAt": "2026-12-14T01:31:39Z",
 "count": 2251,
 "rows": [
 {
@@ -1561,6 +1561,15 @@
 "ownPct": 22.57
 },
 {
+"symbol": "PIDILITIND",
+"name": "PIDILITE INDUSTRIES LTD",
+"isin": "INE318A01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.43,
+"ownPct": 22.57
+},
+{
 "symbol": "HINDUNILVR",
 "name": "HINDUSTAN UNILEVER LTD.",
 "isin": "INE030A01027",
@@ -1642,18 +1651,18 @@
 "ownPct": 22.62
 },
 {
-"symbol": "PIDILITIND",
-"name": "PIDILITE INDUSTRIES LTD",
-"isin": "INE318A01026",
+"symbol": "ANANDRATHI",
+"name": "ANAND RATHI WEALTH LTD",
+"isin": "INE463V01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 4.42,
 "ownPct": 22.62
 },
 {
-"symbol": "ANANDRATHI",
-"name": "ANAND RATHI WEALTH LTD",
-"isin": "INE463V01026",
+"symbol": "SHREECEM",
+"name": "SHREE CEMENT LIMITED",
+"isin": "INE070A01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 4.42,
@@ -1678,15 +1687,6 @@
 "ownPct": 22.68
 },
 {
-"symbol": "SHREECEM",
-"name": "SHREE CEMENT LIMITED",
-"isin": "INE070A01015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.41,
-"ownPct": 22.68
-},
-{
 "symbol": "SBIN",
 "name": "STATE BANK OF INDIA",
 "isin": "INE062A01020",
@@ -1701,6 +1701,15 @@
 "isin": "INE089A01031",
 "exchange": "NSE",
 "type": "equity",
+"lev": 4.4,
+"ownPct": 22.73
+},
+{
+"symbol": "TATAPOWER",
+"name": "TATA POWER CO LTD",
+"isin": "INE245A01021",
+"exchange": "NSE",
+"type": "equity",
 "lev": 4.39,
 "ownPct": 22.78
 },
@@ -1712,15 +1721,6 @@
 "type": "equity",
 "lev": 4.39,
 "ownPct": 22.78
-},
-{
-"symbol": "TATAPOWER",
-"name": "TATA POWER CO LTD",
-"isin": "INE245A01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.38,
-"ownPct": 22.83
 },
 {
 "symbol": "NESTLEIND",
@@ -1741,18 +1741,18 @@
 "ownPct": 22.94
 },
 {
-"symbol": "TITAN",
-"name": "TITAN COMPANY LIMITED",
-"isin": "INE280A01028",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.36,
-"ownPct": 22.94
-},
-{
 "symbol": "RELIANCE",
 "name": "RELIANCE INDUSTRIES LTD",
 "isin": "INE002A01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.35,
+"ownPct": 22.99
+},
+{
+"symbol": "TITAN",
+"name": "TITAN COMPANY LIMITED",
+"isin": "INE280A01028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 4.35,
@@ -1766,6 +1766,15 @@
 "type": "equity",
 "lev": 4.33,
 "ownPct": 23.09
+},
+{
+"symbol": "AXISBANK",
+"name": "AXIS BANK LIMITED",
+"isin": "INE238A01034",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.3,
+"ownPct": 23.26
 },
 {
 "symbol": "JSWSTEEL",
@@ -1784,15 +1793,6 @@
 "type": "equity",
 "lev": 4.3,
 "ownPct": 23.26
-},
-{
-"symbol": "AXISBANK",
-"name": "AXIS BANK LIMITED",
-"isin": "INE238A01034",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.29,
-"ownPct": 23.31
 },
 {
 "symbol": "TATACONSUM",
@@ -1831,6 +1831,15 @@
 "ownPct": 23.36
 },
 {
+"symbol": "HDFCLIFE",
+"name": "HDFC LIFE INS CO LTD",
+"isin": "INE795G01014",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.27,
+"ownPct": 23.42
+},
+{
 "symbol": "UNITDSPR",
 "name": "UNITED SPIRITS LIMITED",
 "isin": "INE854D01024",
@@ -1838,15 +1847,6 @@
 "type": "equity",
 "lev": 4.27,
 "ownPct": 23.42
-},
-{
-"symbol": "HDFCLIFE",
-"name": "HDFC LIFE INS CO LTD",
-"isin": "INE795G01014",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.26,
-"ownPct": 23.47
 },
 {
 "symbol": "ICICIGI",
@@ -2025,8 +2025,8 @@
 "isin": "INE494B01023",
 "exchange": "NSE",
 "type": "equity",
-"lev": 4.12,
-"ownPct": 24.27
+"lev": 4.13,
+"ownPct": 24.21
 },
 {
 "symbol": "BIOCON",
@@ -2083,6 +2083,15 @@
 "ownPct": 24.39
 },
 {
+"symbol": "M&M",
+"name": "MAHINDRA & MAHINDRA LTD",
+"isin": "INE101A01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.1,
+"ownPct": 24.39
+},
+{
 "symbol": "CONCOR",
 "name": "CONTAINER CORP OF IND LTD",
 "isin": "INE111A01025",
@@ -2099,15 +2108,6 @@
 "type": "equity",
 "lev": 4.1,
 "ownPct": 24.39
-},
-{
-"symbol": "M&M",
-"name": "MAHINDRA & MAHINDRA LTD",
-"isin": "INE101A01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.09,
-"ownPct": 24.45
 },
 {
 "symbol": "SBICARD",
@@ -2155,6 +2155,24 @@
 "ownPct": 24.57
 },
 {
+"symbol": "BPCL",
+"name": "BHARAT PETROLEUM CORP  LT",
+"isin": "INE029A01011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.06,
+"ownPct": 24.63
+},
+{
+"symbol": "NYKAA",
+"name": "FSN E COMMERCE VENTURES",
+"isin": "INE388Y01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 4.06,
+"ownPct": 24.63
+},
+{
 "symbol": "HAL",
 "name": "HINDUSTAN AERONAUTICS LTD",
 "isin": "INE066F01020",
@@ -2164,27 +2182,9 @@
 "ownPct": 24.63
 },
 {
-"symbol": "BPCL",
-"name": "BHARAT PETROLEUM CORP  LT",
-"isin": "INE029A01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.05,
-"ownPct": 24.69
-},
-{
 "symbol": "BANKBARODA",
 "name": "BANK OF BARODA",
 "isin": "INE028A01039",
-"exchange": "NSE",
-"type": "equity",
-"lev": 4.05,
-"ownPct": 24.69
-},
-{
-"symbol": "NYKAA",
-"name": "FSN E COMMERCE VENTURES",
-"isin": "INE388Y01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 4.05,
@@ -2353,6 +2353,15 @@
 "ownPct": 25.25
 },
 {
+"symbol": "INFY",
+"name": "INFOSYS LIMITED",
+"isin": "INE009A01021",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.95,
+"ownPct": 25.32
+},
+{
 "symbol": "BAJFINANCE",
 "name": "BAJAJ FINANCE LIMITED",
 "isin": "INE296A01032",
@@ -2378,15 +2387,6 @@
 "type": "equity",
 "lev": 3.95,
 "ownPct": 25.32
-},
-{
-"symbol": "INFY",
-"name": "INFOSYS LIMITED",
-"isin": "INE009A01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.94,
-"ownPct": 25.38
 },
 {
 "symbol": "IRFC",
@@ -2488,6 +2488,15 @@
 "ownPct": 25.51
 },
 {
+"symbol": "INDIGO",
+"name": "INTERGLOBE AVIATION LTD",
+"isin": "INE646L01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.9,
+"ownPct": 25.64
+},
+{
 "symbol": "POLYCAB",
 "name": "POLYCAB INDIA LIMITED",
 "isin": "INE455K01017",
@@ -2509,15 +2518,6 @@
 "symbol": "VMM",
 "name": "VISHAL MEGA MART LIMITED",
 "isin": "INE01EA01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.89,
-"ownPct": 25.71
-},
-{
-"symbol": "INDIGO",
-"name": "INTERGLOBE AVIATION LTD",
-"isin": "INE646L01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.89,
@@ -2641,36 +2641,27 @@
 "ownPct": 26.04
 },
 {
-"symbol": "CROMPTON",
-"name": "CROMPT GREA CON ELEC LTD",
-"isin": "INE299U01018",
+"symbol": "CHOLAFIN",
+"name": "CHOLAMANDALAM IN & FIN CO",
+"isin": "INE121A01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.83,
 "ownPct": 26.11
 },
 {
+"symbol": "CROMPTON",
+"name": "CROMPT GREA CON ELEC LTD",
+"isin": "INE299U01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.82,
+"ownPct": 26.18
+},
+{
 "symbol": "UNIONBANK",
 "name": "UNION BANK OF INDIA",
 "isin": "INE692A01016",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.82,
-"ownPct": 26.18
-},
-{
-"symbol": "JSWENERGY",
-"name": "JSW ENERGY LIMITED",
-"isin": "INE121E01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.82,
-"ownPct": 26.18
-},
-{
-"symbol": "CHOLAFIN",
-"name": "CHOLAMANDALAM IN & FIN CO",
-"isin": "INE121A01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.82,
@@ -2689,6 +2680,15 @@
 "symbol": "OFSS",
 "name": "ORACLE FIN SERV SOFT LTD.",
 "isin": "INE881D01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.82,
+"ownPct": 26.18
+},
+{
+"symbol": "JSWENERGY",
+"name": "JSW ENERGY LIMITED",
+"isin": "INE121E01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.81,
@@ -4477,6 +4477,15 @@
 "ownPct": 27.03
 },
 {
+"symbol": "MOTHERSON",
+"name": "SAMVRDHNA MTHRSN INTL LTD",
+"isin": "INE775A01035",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.69,
+"ownPct": 27.1
+},
+{
 "symbol": "GOLDETF",
 "name": "Mirae Asset Gold ETF",
 "isin": "INF769K01JP9",
@@ -4504,24 +4513,6 @@
 "ownPct": 27.1
 },
 {
-"symbol": "MOGOLD",
-"name": "Motilal Oswal Gold ETF",
-"isin": "INF247L01FY4",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.69,
-"ownPct": 27.1
-},
-{
-"symbol": "MOTHERSON",
-"name": "SAMVRDHNA MTHRSN INTL LTD",
-"isin": "INE775A01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.68,
-"ownPct": 27.17
-},
-{
 "symbol": "SHRIRAMFIN",
 "name": "SHRIRAM FINANCE LIMITED",
 "isin": "INE721A01047",
@@ -4538,6 +4529,24 @@
 "type": "equity",
 "lev": 3.68,
 "ownPct": 27.17
+},
+{
+"symbol": "MOGOLD",
+"name": "Motilal Oswal Gold ETF",
+"isin": "INF247L01FY4",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.68,
+"ownPct": 27.17
+},
+{
+"symbol": "JSWCEMENT",
+"name": "JSW CEMENT LIMITED",
+"isin": "INE718I01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.67,
+"ownPct": 27.25
 },
 {
 "symbol": "KNACK",
@@ -4558,27 +4567,9 @@
 "ownPct": 27.25
 },
 {
-"symbol": "KARURVYSYA",
-"name": "KARUR VYSYA BANK LTD",
-"isin": "INE036D01028",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.66,
-"ownPct": 27.32
-},
-{
-"symbol": "GOLDBETA",
-"name": "UTI Gold Exchange Traded Fund",
-"isin": "INF789F1AUX7",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.66,
-"ownPct": 27.32
-},
-{
-"symbol": "JSWCEMENT",
-"name": "JSW CEMENT LIMITED",
-"isin": "INE718I01012",
+"symbol": "MPIMANIPAL",
+"name": "MANIPAL PAYMENT & IDE S L",
+"isin": "INE241U01028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.66,
@@ -4603,6 +4594,24 @@
 "ownPct": 27.4
 },
 {
+"symbol": "MAHABANK",
+"name": "BANK OF MAHARASHTRA",
+"isin": "INE457A01014",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.65,
+"ownPct": 27.4
+},
+{
+"symbol": "KARURVYSYA",
+"name": "KARUR VYSYA BANK LTD",
+"isin": "INE036D01028",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.65,
+"ownPct": 27.4
+},
+{
 "symbol": "ITBEES",
 "name": "Nippon India ETF Nifty IT",
 "isin": "INF204KB15V2",
@@ -4612,9 +4621,9 @@
 "ownPct": 27.4
 },
 {
-"symbol": "MPIMANIPAL",
-"name": "MANIPAL PAYMENT & IDE S L",
-"isin": "INE241U01028",
+"symbol": "GOLDBETA",
+"name": "UTI Gold Exchange Traded Fund",
+"isin": "INF789F1AUX7",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.65,
@@ -4673,15 +4682,6 @@
 "type": "equity",
 "lev": 3.65,
 "ownPct": 27.4
-},
-{
-"symbol": "MAHABANK",
-"name": "BANK OF MAHARASHTRA",
-"isin": "INE457A01014",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.64,
-"ownPct": 27.47
 },
 {
 "symbol": "NBCC",
@@ -4745,6 +4745,15 @@
 "type": "equity",
 "lev": 3.64,
 "ownPct": 27.47
+},
+{
+"symbol": "RENTOMOJO",
+"name": "RENTOMOJO LIMITED",
+"isin": "INE08T701025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.63,
+"ownPct": 27.55
 },
 {
 "symbol": "ITETF",
@@ -4882,15 +4891,6 @@
 "ownPct": 27.7
 },
 {
-"symbol": "RENTOMOJO",
-"name": "RENTOMOJO LIMITED",
-"isin": "INE08T701025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.61,
-"ownPct": 27.7
-},
-{
 "symbol": "IT",
 "name": "Kotak Nifty IT ETF",
 "isin": "INF174KA1GC5",
@@ -4903,6 +4903,15 @@
 "symbol": "RAINBOW",
 "name": "RAINBOW CHILDRENS MED LTD",
 "isin": "INE961O01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.61,
+"ownPct": 27.7
+},
+{
+"symbol": "ACCELYA",
+"name": "ACCELYA SOLN INDIA LTD",
+"isin": "INE793A01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.61,
@@ -4981,24 +4990,6 @@
 "ownPct": 27.78
 },
 {
-"symbol": "ACCELYA",
-"name": "ACCELYA SOLN INDIA LTD",
-"isin": "INE793A01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.6,
-"ownPct": 27.78
-},
-{
-"symbol": "GOLD1",
-"name": "Kotak Gold ETF",
-"isin": "INF174KA1HJ8",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.59,
-"ownPct": 27.86
-},
-{
 "symbol": "COFORGE",
 "name": "COFORGE LIMITED",
 "isin": "INE591G01025",
@@ -5053,9 +5044,9 @@
 "ownPct": 27.86
 },
 {
-"symbol": "GROWWGOLD",
-"name": "Groww Gold ETF",
-"isin": "INF666M01OE7",
+"symbol": "GOLD1",
+"name": "Kotak Gold ETF",
+"isin": "INF174KA1HJ8",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.58,
@@ -5107,6 +5098,15 @@
 "ownPct": 27.93
 },
 {
+"symbol": "GROWWGOLD",
+"name": "Groww Gold ETF",
+"isin": "INF666M01OE7",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.57,
+"ownPct": 28.01
+},
+{
 "symbol": "LUMINO",
 "name": "LUMINO INDUSTRIES LIMITED",
 "isin": "INE185Q01025",
@@ -5125,18 +5125,18 @@
 "ownPct": 28.01
 },
 {
-"symbol": "VGUARD",
-"name": "V-GUARD IND LTD.",
-"isin": "INE951I01027",
+"symbol": "SUNDRMFAST",
+"name": "SUNDRAM FASTENERS LTD",
+"isin": "INE387A01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.57,
 "ownPct": 28.01
 },
 {
-"symbol": "LICMFGOLD",
-"name": "LIC MF Gold Exchange Traded Fund",
-"isin": "INF767K01SM1",
+"symbol": "VGUARD",
+"name": "V-GUARD IND LTD.",
+"isin": "INE951I01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.57,
@@ -5218,6 +5218,15 @@
 "symbol": "CENTURYPLY",
 "name": "CENTURY PLYBOARDS (I) LTD",
 "isin": "INE348B01021",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.56,
+"ownPct": 28.09
+},
+{
+"symbol": "LICMFGOLD",
+"name": "LIC MF Gold Exchange Traded Fund",
+"isin": "INF767K01SM1",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.56,
@@ -5359,15 +5368,6 @@
 "ownPct": 28.33
 },
 {
-"symbol": "SUNDRMFAST",
-"name": "SUNDRAM FASTENERS LTD",
-"isin": "INE387A01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.53,
-"ownPct": 28.33
-},
-{
 "symbol": "STARCEMENT",
 "name": "STAR CEMENT LIMITED",
 "isin": "INE460H01021",
@@ -5386,15 +5386,6 @@
 "ownPct": 28.33
 },
 {
-"symbol": "CRISIL",
-"name": "CRISIL LTD",
-"isin": "INE007A01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.53,
-"ownPct": 28.33
-},
-{
 "symbol": "LALPATHLAB",
 "name": "DR. LAL PATH LABS LTD.",
 "isin": "INE600L01024",
@@ -5407,6 +5398,15 @@
 "symbol": "AADHARHFC",
 "name": "AADHAR HOUSING FINANCE L",
 "isin": "INE883F01010",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.52,
+"ownPct": 28.41
+},
+{
+"symbol": "CRISIL",
+"name": "CRISIL LTD",
+"isin": "INE007A01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.52,
@@ -5434,24 +5434,6 @@
 "symbol": "SSRETAIL",
 "name": "SS RETAIL LIMITED",
 "isin": "INE1EQW01028",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.51,
-"ownPct": 28.49
-},
-{
-"symbol": "SWARAJ",
-"name": "SWARAJ SUITING LIMITED",
-"isin": "INE0GMR01016",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.51,
-"ownPct": 28.49
-},
-{
-"symbol": "STUDDS",
-"name": "STUDDS ACCESSORIES LTD",
-"isin": "INE00Q601028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.51,
@@ -5503,9 +5485,45 @@
 "ownPct": 28.49
 },
 {
+"symbol": "APOLLOTYRE",
+"name": "APOLLO TYRES LTD",
+"isin": "INE438A01022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.5,
+"ownPct": 28.57
+},
+{
 "symbol": "LEAPIND",
 "name": "LEAP INDIA LIMITED",
 "isin": "INE00GO01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.5,
+"ownPct": 28.57
+},
+{
+"symbol": "KAJARIACER",
+"name": "KAJARIA CERAMICS LTD",
+"isin": "INE217B01036",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.5,
+"ownPct": 28.57
+},
+{
+"symbol": "SWARAJ",
+"name": "SWARAJ SUITING LIMITED",
+"isin": "INE0GMR01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.5,
+"ownPct": 28.57
+},
+{
+"symbol": "STUDDS",
+"name": "STUDDS ACCESSORIES LTD",
+"isin": "INE00Q601028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.5,
@@ -5533,6 +5551,15 @@
 "symbol": "UTIAMC",
 "name": "UTI ASSET MNGMT CO LTD",
 "isin": "INE094J01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.5,
+"ownPct": 28.57
+},
+{
+"symbol": "KOVAI",
+"name": "KOVAI MEDICAL CENTER & HO",
+"isin": "INE177F01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.5,
@@ -5611,24 +5638,6 @@
 "ownPct": 28.65
 },
 {
-"symbol": "KAJARIACER",
-"name": "KAJARIA CERAMICS LTD",
-"isin": "INE217B01036",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.49,
-"ownPct": 28.65
-},
-{
-"symbol": "KOVAI",
-"name": "KOVAI MEDICAL CENTER & HO",
-"isin": "INE177F01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.49,
-"ownPct": 28.65
-},
-{
 "symbol": "HONAUT",
 "name": "HONEYWELL AUTOMATION IND",
 "isin": "INE671A01010",
@@ -5647,9 +5656,9 @@
 "ownPct": 28.65
 },
 {
-"symbol": "APOLLOTYRE",
-"name": "APOLLO TYRES LTD",
-"isin": "INE438A01022",
+"symbol": "PIIND",
+"name": "PI INDUSTRIES LTD",
+"isin": "INE603J01030",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.48,
@@ -5717,15 +5726,6 @@
 "type": "equity",
 "lev": 3.48,
 "ownPct": 28.74
-},
-{
-"symbol": "AONESILVER",
-"name": "Angel One Silver ETF",
-"isin": "INF1J2R01171",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.47,
-"ownPct": 28.82
 },
 {
 "symbol": "LALITHAA",
@@ -5821,6 +5821,15 @@
 "symbol": "NATIONALUM",
 "name": "NATIONAL ALUMINIUM CO LTD",
 "isin": "INE139A01034",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.46,
+"ownPct": 28.9
+},
+{
+"symbol": "AONESILVER",
+"name": "Angel One Silver ETF",
+"isin": "INF1J2R01171",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.46,
@@ -6043,15 +6052,6 @@
 "ownPct": 29.15
 },
 {
-"symbol": "LCL",
-"name": "LOHIA CORP LIMITED",
-"isin": "INE0QJW01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.43,
-"ownPct": 29.15
-},
-{
 "symbol": "METROPOLIS",
 "name": "METROPOLIS HEALTHCARE LTD",
 "isin": "INE112L01020",
@@ -6097,9 +6097,18 @@
 "ownPct": 29.15
 },
 {
-"symbol": "PIIND",
-"name": "PI INDUSTRIES LTD",
-"isin": "INE603J01030",
+"symbol": "ZETWERK",
+"name": "ZETWERK MANUFACTURING B L",
+"isin": "INE09PO01019",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.42,
+"ownPct": 29.24
+},
+{
+"symbol": "CMSINFO",
+"name": "CMS INFO SYSTEMS LIMITED",
+"isin": "INE925R01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.42,
@@ -6142,6 +6151,15 @@
 "ownPct": 29.24
 },
 {
+"symbol": "LCL",
+"name": "LOHIA CORP LIMITED",
+"isin": "INE0QJW01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.42,
+"ownPct": 29.24
+},
+{
 "symbol": "MHRIL",
 "name": "MAHINDRA HOLIDAYS LTD",
 "isin": "INE998I01010",
@@ -6163,6 +6181,15 @@
 "symbol": "CIEINDIA",
 "name": "CIE AUTOMOTIVE INDIA LTD",
 "isin": "INE536H01010",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.42,
+"ownPct": 29.24
+},
+{
+"symbol": "ERIS",
+"name": "ERIS LIFESCIENCES LIMITED",
+"isin": "INE406M01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.42,
@@ -6205,18 +6232,18 @@
 "ownPct": 29.33
 },
 {
-"symbol": "CMSINFO",
-"name": "CMS INFO SYSTEMS LIMITED",
-"isin": "INE925R01014",
+"symbol": "ADANIENSOL",
+"name": "ADANI ENERGY SOLUTION LTD",
+"isin": "INE931S01010",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.41,
 "ownPct": 29.33
 },
 {
-"symbol": "ADANIENSOL",
-"name": "ADANI ENERGY SOLUTION LTD",
-"isin": "INE931S01010",
+"symbol": "CMLL",
+"name": "CALIBER MINING AND LOG L",
+"isin": "INE11XY01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.41,
@@ -6241,9 +6268,9 @@
 "ownPct": 29.33
 },
 {
-"symbol": "ERIS",
-"name": "ERIS LIFESCIENCES LIMITED",
-"isin": "INE406M01024",
+"symbol": "ADVANIHOTR",
+"name": "ADVANI HOT.& RES.(I) LTD",
+"isin": "INE199C01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.41,
@@ -6266,15 +6293,6 @@
 "type": "equity",
 "lev": 3.41,
 "ownPct": 29.33
-},
-{
-"symbol": "ZETWERK",
-"name": "ZETWERK MANUFACTURING B L",
-"isin": "INE09PO01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.4,
-"ownPct": 29.41
 },
 {
 "symbol": "MSUMI",
@@ -6331,15 +6349,6 @@
 "ownPct": 29.41
 },
 {
-"symbol": "CMLL",
-"name": "CALIBER MINING AND LOG L",
-"isin": "INE11XY01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.4,
-"ownPct": 29.41
-},
-{
 "symbol": "GPPL",
 "name": "GUJARAT PIPAVAV PORT LTD",
 "isin": "INE517F01014",
@@ -6358,9 +6367,9 @@
 "ownPct": 29.41
 },
 {
-"symbol": "ADROITIND",
-"name": "ADROIT INDUSTRIES (I) LTD",
-"isin": "INE505M01015",
+"symbol": "CEIGALL",
+"name": "CEIGALL INDIA LIMITED",
+"isin": "INE0AG901020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.4,
@@ -6421,15 +6430,6 @@
 "ownPct": 29.41
 },
 {
-"symbol": "ADVANIHOTR",
-"name": "ADVANI HOT.& RES.(I) LTD",
-"isin": "INE199C01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.4,
-"ownPct": 29.41
-},
-{
 "symbol": "SKFINDUS",
 "name": "SKF IND (INDUSTRIAL) LTD",
 "isin": "INE2J8701016",
@@ -6475,9 +6475,9 @@
 "ownPct": 29.5
 },
 {
-"symbol": "CEIGALL",
-"name": "CEIGALL INDIA LIMITED",
-"isin": "INE0AG901020",
+"symbol": "ADROITIND",
+"name": "ADROIT INDUSTRIES (I) LTD",
+"isin": "INE505M01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.39,
@@ -6541,15 +6541,6 @@
 "symbol": "INDGN",
 "name": "INDEGENE LIMITED",
 "isin": "INE065X01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.38,
-"ownPct": 29.59
-},
-{
-"symbol": "CSM",
-"name": "CSM TECHNOLOGIES LIMITED",
-"isin": "INE0ZK601013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.38,
@@ -6628,6 +6619,15 @@
 "ownPct": 29.67
 },
 {
+"symbol": "CSM",
+"name": "CSM TECHNOLOGIES LIMITED",
+"isin": "INE0ZK601013",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.37,
+"ownPct": 29.67
+},
+{
 "symbol": "IVZINGOLD",
 "name": "Invesco India Gold Exchange Traded Fund",
 "isin": "INF205KA1BP1",
@@ -6640,6 +6640,15 @@
 "symbol": "NAVNETEDUL",
 "name": "NAVNEET EDUCATION LTD",
 "isin": "INE060A01024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.37,
+"ownPct": 29.67
+},
+{
+"symbol": "ARE&M",
+"name": "AMARA RAJA ENERGY MOB LTD",
+"isin": "INE885A01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.37,
@@ -6736,15 +6745,6 @@
 "ownPct": 29.76
 },
 {
-"symbol": "ARE&M",
-"name": "AMARA RAJA ENERGY MOB LTD",
-"isin": "INE885A01032",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.36,
-"ownPct": 29.76
-},
-{
 "symbol": "JYOTHYLAB",
 "name": "JYOTHY LABS LIMITED",
 "isin": "INE668F01031",
@@ -6766,6 +6766,15 @@
 "symbol": "MAHLIFE",
 "name": "MAHINDRA LIFESPACE DEVLTD",
 "isin": "INE813A01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.36,
+"ownPct": 29.76
+},
+{
+"symbol": "KKCL",
+"name": "KEWAL KIRAN CLOTHING LTD",
+"isin": "INE401H01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.36,
@@ -6835,6 +6844,15 @@
 "ownPct": 29.85
 },
 {
+"symbol": "GKSL",
+"name": "GUJARAT KIDNEY N SUP SP L",
+"isin": "INE0V0W01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.35,
+"ownPct": 29.85
+},
+{
 "symbol": "TORNTPOWER",
 "name": "TORRENT POWER LTD",
 "isin": "INE813H01021",
@@ -6880,18 +6898,18 @@
 "ownPct": 29.85
 },
 {
-"symbol": "JKCEMENT",
-"name": "JK CEMENT LIMITED",
-"isin": "INE823G01014",
+"symbol": "BAJAJHLDNG",
+"name": "BAJAJ HOLDINGS & INVS LTD",
+"isin": "INE118A01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.35,
 "ownPct": 29.85
 },
 {
-"symbol": "KKCL",
-"name": "KEWAL KIRAN CLOTHING LTD",
-"isin": "INE401H01017",
+"symbol": "JKCEMENT",
+"name": "JK CEMENT LIMITED",
+"isin": "INE823G01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.35,
@@ -6928,6 +6946,15 @@
 "symbol": "MONTECARLO",
 "name": "MONTE CARLO FASHIONS LTD.",
 "isin": "INE950M01013",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.35,
+"ownPct": 29.85
+},
+{
+"symbol": "LMW",
+"name": "LMW LIMITED",
+"isin": "INE269B01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.35,
@@ -7006,27 +7033,9 @@
 "ownPct": 29.94
 },
 {
-"symbol": "GKSL",
-"name": "GUJARAT KIDNEY N SUP SP L",
-"isin": "INE0V0W01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.34,
-"ownPct": 29.94
-},
-{
 "symbol": "INDIASHLTR",
 "name": "INDIA SHELTER FIN CORP L",
 "isin": "INE922K01024",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.34,
-"ownPct": 29.94
-},
-{
-"symbol": "BAJAJHLDNG",
-"name": "BAJAJ HOLDINGS & INVS LTD",
-"isin": "INE118A01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.34,
@@ -7042,15 +7051,6 @@
 "ownPct": 29.94
 },
 {
-"symbol": "LMW",
-"name": "LMW LIMITED",
-"isin": "INE269B01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.34,
-"ownPct": 29.94
-},
-{
 "symbol": "TVSHLTD",
 "name": "TVS HOLDINGS LIMITED",
 "isin": "INE105A01035",
@@ -7058,6 +7058,15 @@
 "type": "equity",
 "lev": 3.34,
 "ownPct": 29.94
+},
+{
+"symbol": "STEAMHOUSE",
+"name": "STEAMHOUSE INDIA LIMITED",
+"isin": "INE0FRO01022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.33,
+"ownPct": 30.03
 },
 {
 "symbol": "RALLIS",
@@ -7132,9 +7141,9 @@
 "ownPct": 30.03
 },
 {
-"symbol": "STEAMHOUSE",
-"name": "STEAMHOUSE INDIA LIMITED",
-"isin": "INE0FRO01022",
+"symbol": "TMCV",
+"name": "TATA MOTORS LIMITED",
+"isin": "INE1TAE01010",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.32,
@@ -7195,6 +7204,15 @@
 "ownPct": 30.12
 },
 {
+"symbol": "BIRLACORPN",
+"name": "BIRLA CORPORATION LTD",
+"isin": "INE340A01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.32,
+"ownPct": 30.12
+},
+{
 "symbol": "LINDEINDIA",
 "name": "LINDE INDIA LIMITED",
 "isin": "INE473A01011",
@@ -7213,9 +7231,9 @@
 "ownPct": 30.21
 },
 {
-"symbol": "TMCV",
-"name": "TATA MOTORS LIMITED",
-"isin": "INE1TAE01010",
+"symbol": "PATANJALI",
+"name": "PATANJALI FOODS LIMITED",
+"isin": "INE619A01035",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.31,
@@ -7225,6 +7243,15 @@
 "symbol": "TENNIND",
 "name": "TENNECO CLEAN AIR INDIA L",
 "isin": "INE19RI01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.31,
+"ownPct": 30.21
+},
+{
+"symbol": "SHINDL",
+"name": "SHARAT INDUSTRIES LTD.",
+"isin": "INE220Z01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.31,
@@ -7243,15 +7270,6 @@
 "symbol": "JUNIPER",
 "name": "JUNIPER HOTELS LIMITED",
 "isin": "INE696F01016",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.31,
-"ownPct": 30.21
-},
-{
-"symbol": "BIRLACORPN",
-"name": "BIRLA CORPORATION LTD",
-"isin": "INE340A01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.31,
@@ -7292,15 +7310,6 @@
 "type": "equity",
 "lev": 3.31,
 "ownPct": 30.21
-},
-{
-"symbol": "SHINDL",
-"name": "SHARAT INDUSTRIES LTD.",
-"isin": "INE220Z01013",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.3,
-"ownPct": 30.3
 },
 {
 "symbol": "ANDHRAPAP",
@@ -7366,15 +7375,6 @@
 "ownPct": 30.4
 },
 {
-"symbol": "SYMBIOTEC",
-"name": "SYMBIOTEC PHARMALAB LTD",
-"isin": "INE899I01028",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.29,
-"ownPct": 30.4
-},
-{
 "symbol": "TEMPSENS",
 "name": "TEMPSENS INST (INDIA) LTD",
 "isin": "INE1KZI01025",
@@ -7405,6 +7405,15 @@
 "symbol": "MWL",
 "name": "MANGALAM WORLDWIDE LTD",
 "isin": "INE0JYY01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.29,
+"ownPct": 30.4
+},
+{
+"symbol": "TATATECH",
+"name": "TATA TECHNOLOGIES LIMITED",
+"isin": "INE142M01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.29,
@@ -7501,6 +7510,15 @@
 "ownPct": 30.49
 },
 {
+"symbol": "SYMBIOTEC",
+"name": "SYMBIOTEC PHARMALAB LTD",
+"isin": "INE899I01028",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.28,
+"ownPct": 30.49
+},
+{
 "symbol": "EIHOTEL",
 "name": "EIH LIMITED",
 "isin": "INE230A01023",
@@ -7513,15 +7531,6 @@
 "symbol": "APLLTD",
 "name": "ALEMBIC PHARMA LTD",
 "isin": "INE901L01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.28,
-"ownPct": 30.49
-},
-{
-"symbol": "TATATECH",
-"name": "TATA TECHNOLOGIES LIMITED",
-"isin": "INE142M01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.28,
@@ -7582,6 +7591,15 @@
 "ownPct": 30.49
 },
 {
+"symbol": "GERMAN",
+"name": "GERMAN GREEN STEEL N PW L",
+"isin": "INE0D4501011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.27,
+"ownPct": 30.58
+},
+{
 "symbol": "FORCEMOT",
 "name": "FORCE MOTORS LIMITED",
 "isin": "INE451A01017",
@@ -7627,9 +7645,9 @@
 "ownPct": 30.67
 },
 {
-"symbol": "GERMAN",
-"name": "GERMAN GREEN STEEL N PW L",
-"isin": "INE0D4501011",
+"symbol": "MINDACORP",
+"name": "MINDA CORPORATION LTD",
+"isin": "INE842C01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.26,
@@ -7708,15 +7726,6 @@
 "ownPct": 30.77
 },
 {
-"symbol": "MINDACORP",
-"name": "MINDA CORPORATION LTD",
-"isin": "INE842C01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.25,
-"ownPct": 30.77
-},
-{
 "symbol": "VTL",
 "name": "VARDHMAN TEXTILES LIMITED",
 "isin": "INE825A01020",
@@ -7738,6 +7747,15 @@
 "symbol": "POWERINDIA",
 "name": "HITACHI ENERGY INDIA LTD",
 "isin": "INE07Y701011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.25,
+"ownPct": 30.77
+},
+{
+"symbol": "PNGJL",
+"name": "P N GADGIL JEWELLERS LTD",
+"isin": "INE953R01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.25,
@@ -7789,6 +7807,15 @@
 "ownPct": 30.77
 },
 {
+"symbol": "CMPDI",
+"name": "CENTRAL MINE P N D INST L",
+"isin": "INE05HV01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.24,
+"ownPct": 30.86
+},
+{
 "symbol": "SBFC",
 "name": "SBFC FINANCE LIMITED",
 "isin": "INE423Y01016",
@@ -7810,15 +7837,6 @@
 "symbol": "CORDELIA",
 "name": "WATERWAYS LEISURE TOUR L",
 "isin": "INE0LZF01039",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.24,
-"ownPct": 30.86
-},
-{
-"symbol": "PNGJL",
-"name": "P N GADGIL JEWELLERS LTD",
-"isin": "INE953R01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.24,
@@ -7882,15 +7900,6 @@
 "symbol": "ACEVECTOR",
 "name": "ACEVECTOR LIMITED",
 "isin": "INE580P01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.23,
-"ownPct": 30.96
-},
-{
-"symbol": "CMPDI",
-"name": "CENTRAL MINE P N D INST L",
-"isin": "INE05HV01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.23,
@@ -8023,6 +8032,15 @@
 "ownPct": 31.06
 },
 {
+"symbol": "HARSHA",
+"name": "HARSHA ENGINEERS INT LTD",
+"isin": "INE0JUS01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.22,
+"ownPct": 31.06
+},
+{
 "symbol": "NATHBIOGEN",
 "name": "NATH BIO-GENES (I) LTD",
 "isin": "INE448G01010",
@@ -8053,6 +8071,15 @@
 "symbol": "EPL",
 "name": "EPL LIMITED",
 "isin": "INE255A01020",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.21,
+"ownPct": 31.15
+},
+{
+"symbol": "SYNGENE",
+"name": "SYNGENE INTERNATIONAL LTD",
+"isin": "INE398R01022",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.21,
@@ -8104,27 +8131,9 @@
 "ownPct": 31.15
 },
 {
-"symbol": "HARSHA",
-"name": "HARSHA ENGINEERS INT LTD",
-"isin": "INE0JUS01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.21,
-"ownPct": 31.15
-},
-{
 "symbol": "VEDPOWER",
 "name": "VEDANTA POWER LIMITED",
 "isin": "INE694L01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.2,
-"ownPct": 31.25
-},
-{
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.2,
@@ -8149,9 +8158,9 @@
 "ownPct": 31.25
 },
 {
-"symbol": "SYNGENE",
-"name": "SYNGENE INTERNATIONAL LTD",
-"isin": "INE398R01022",
+"symbol": "SIGNATURE",
+"name": "SIGNATUREGLOBAL INDIA LTD",
+"isin": "INE903U01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.2,
@@ -8170,6 +8179,15 @@
 "symbol": "EVEREADY",
 "name": "EVEREADY INDS. IND.  LTD.",
 "isin": "INE128A01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.2,
+"ownPct": 31.25
+},
+{
+"symbol": "APARINDS",
+"name": "APAR INDUSTRIES LTD.",
+"isin": "INE372A01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.2,
@@ -8221,18 +8239,18 @@
 "ownPct": 31.25
 },
 {
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.2,
+"ownPct": 31.25
+},
+{
 "symbol": "MEDIASSIST",
 "name": "MEDI ASSIST HEALTH SER L",
 "isin": "INE456Z01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.19,
-"ownPct": 31.35
-},
-{
-"symbol": "SIGNATURE",
-"name": "SIGNATUREGLOBAL INDIA LTD",
-"isin": "INE903U01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.19,
@@ -8278,15 +8296,6 @@
 "symbol": "PARKHOSPS",
 "name": "PARK MEDI WORLD LIMITED",
 "isin": "INE119201023",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.19,
-"ownPct": 31.35
-},
-{
-"symbol": "APARINDS",
-"name": "APAR INDUSTRIES LTD.",
-"isin": "INE372A01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.19,
@@ -8350,6 +8359,15 @@
 "symbol": "MAFANG",
 "name": "MIRAEAMC - MAFANG",
 "isin": "INF769K01HF4",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.18,
+"ownPct": 31.45
+},
+{
+"symbol": "JLHL",
+"name": "JUPITER LIFE LINE HOSP L",
+"isin": "INE682M01020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.18,
@@ -8455,6 +8473,15 @@
 "ownPct": 31.55
 },
 {
+"symbol": "CEATLTD",
+"name": "CEAT LIMITED",
+"isin": "INE482A01020",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.17,
+"ownPct": 31.55
+},
+{
 "symbol": "GSPCROP",
 "name": "GSP CROP SCIENCE LIMITED",
 "isin": "INE713R01022",
@@ -8467,15 +8494,6 @@
 "symbol": "AKUMS",
 "name": "AKUMS DRUGS AND PHARMA L",
 "isin": "INE09XN01023",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.17,
-"ownPct": 31.55
-},
-{
-"symbol": "JLHL",
-"name": "JUPITER LIFE LINE HOSP L",
-"isin": "INE682M01020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.17,
@@ -8527,9 +8545,9 @@
 "ownPct": 31.55
 },
 {
-"symbol": "KALYANKJIL",
-"name": "KALYAN JEWELLERS IND LTD",
-"isin": "INE303R01014",
+"symbol": "IEX",
+"name": "INDIAN ENERGY EXC LTD",
+"isin": "INE022Q01020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.16,
@@ -8545,9 +8563,9 @@
 "ownPct": 31.65
 },
 {
-"symbol": "CEATLTD",
-"name": "CEAT LIMITED",
-"isin": "INE482A01020",
+"symbol": "ARVINDFASN",
+"name": "ARVIND FASHIONS LIMITED",
+"isin": "INE955V01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.16,
@@ -8644,9 +8662,9 @@
 "ownPct": 31.65
 },
 {
-"symbol": "IEX",
-"name": "INDIAN ENERGY EXC LTD",
-"isin": "INE022Q01020",
+"symbol": "KALYANKJIL",
+"name": "KALYAN JEWELLERS IND LTD",
+"isin": "INE303R01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.15,
@@ -8665,15 +8683,6 @@
 "symbol": "LLOYDSME",
 "name": "LLOYDS METALS N ENERGY L",
 "isin": "INE281B01032",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.15,
-"ownPct": 31.75
-},
-{
-"symbol": "ARVINDFASN",
-"name": "ARVIND FASHIONS LIMITED",
-"isin": "INE955V01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.15,
@@ -8761,15 +8770,6 @@
 "ownPct": 31.75
 },
 {
-"symbol": "PATANJALI",
-"name": "PATANJALI FOODS LIMITED",
-"isin": "INE619A01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.14,
-"ownPct": 31.85
-},
-{
 "symbol": "MUFIN",
 "name": "MUFIN GREEN FINANCE LTD",
 "isin": "INE08KJ01020",
@@ -8791,15 +8791,6 @@
 "symbol": "PSB",
 "name": "PUNJAB & SIND BANK",
 "isin": "INE608A01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.14,
-"ownPct": 31.85
-},
-{
-"symbol": "ARKADE",
-"name": "ARKADE DEVELOPERS LIMITED",
-"isin": "INE0QRL01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.14,
@@ -8887,15 +8878,6 @@
 "ownPct": 31.85
 },
 {
-"symbol": "TBOTEK",
-"name": "TBO TEK LIMITED",
-"isin": "INE673O01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.14,
-"ownPct": 31.85
-},
-{
 "symbol": "VARDHACRLC",
 "name": "VARDHAMAN ACRYLICS LTD",
 "isin": "INE116G01013",
@@ -8950,9 +8932,9 @@
 "ownPct": 31.95
 },
 {
-"symbol": "RELIGARE",
-"name": "RELIGARE ENTER. LTD.",
-"isin": "INE621H01010",
+"symbol": "ARKADE",
+"name": "ARKADE DEVELOPERS LIMITED",
+"isin": "INE0QRL01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.13,
@@ -8962,15 +8944,6 @@
 "symbol": "SUMICHEM",
 "name": "SUMITOMO CHEM INDIA LTD",
 "isin": "INE258G01013",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.13,
-"ownPct": 31.95
-},
-{
-"symbol": "VIJAYA",
-"name": "VIJAYA DIAGNOSTIC CEN LTD",
-"isin": "INE043W01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.13,
@@ -9022,6 +8995,15 @@
 "ownPct": 31.95
 },
 {
+"symbol": "TBOTEK",
+"name": "TBO TEK LIMITED",
+"isin": "INE673O01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.13,
+"ownPct": 31.95
+},
+{
 "symbol": "VENKEYS",
 "name": "VENKY S (INDIA) LIMITED",
 "isin": "INE398A01010",
@@ -9067,6 +9049,15 @@
 "ownPct": 32.05
 },
 {
+"symbol": "RELIGARE",
+"name": "RELIGARE ENTER. LTD.",
+"isin": "INE621H01010",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.12,
+"ownPct": 32.05
+},
+{
 "symbol": "M&MFIN",
 "name": "M&M FIN. SERVICES LTD",
 "isin": "INE774D01024",
@@ -9106,6 +9097,15 @@
 "symbol": "RITES",
 "name": "RITES LIMITED",
 "isin": "INE320J01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.12,
+"ownPct": 32.05
+},
+{
+"symbol": "VIJAYA",
+"name": "VIJAYA DIAGNOSTIC CEN LTD",
+"isin": "INE043W01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.12,
@@ -9241,6 +9241,15 @@
 "symbol": "VIKASECO",
 "name": "VIKAS ECOTECH LIMITED",
 "isin": "INE806A01020",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.11,
+"ownPct": 32.15
+},
+{
+"symbol": "GESHIP",
+"name": "THE GE SHPG.LTD",
+"isin": "INE017A01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.11,
@@ -9391,15 +9400,6 @@
 "ownPct": 32.26
 },
 {
-"symbol": "GESHIP",
-"name": "THE GE SHPG.LTD",
-"isin": "INE017A01032",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.1,
-"ownPct": 32.26
-},
-{
 "symbol": "JUBLINGREA",
 "name": "JUBILANT INGREVIA LIMITED",
 "isin": "INE0BY001018",
@@ -9481,6 +9481,15 @@
 "ownPct": 32.26
 },
 {
+"symbol": "SEAMECLTD",
+"name": "SEAMEC LIMITED",
+"isin": "INE497B01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.1,
+"ownPct": 32.26
+},
+{
 "symbol": "GTPL",
 "name": "GTPL HATHWAY LIMITED",
 "isin": "INE869I01013",
@@ -9506,6 +9515,15 @@
 "type": "equity",
 "lev": 3.1,
 "ownPct": 32.26
+},
+{
+"symbol": "EQUITASBNK",
+"name": "EQUITAS SMALL FIN BNK LTD",
+"isin": "INE063P01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.09,
+"ownPct": 32.36
 },
 {
 "symbol": "AARTIDRUGS",
@@ -9544,9 +9562,9 @@
 "ownPct": 32.36
 },
 {
-"symbol": "SEAMECLTD",
-"name": "SEAMEC LIMITED",
-"isin": "INE497B01018",
+"symbol": "POWERMECH",
+"name": "POWER MECH PROJECTS LTD.",
+"isin": "INE211R01019",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.09,
@@ -9589,24 +9607,6 @@
 "ownPct": 32.47
 },
 {
-"symbol": "CARBORUNIV",
-"name": "CARBORUNDUM UNIVERSAL LTD",
-"isin": "INE120A01034",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.08,
-"ownPct": 32.47
-},
-{
-"symbol": "EQUITASBNK",
-"name": "EQUITAS SMALL FIN BNK LTD",
-"isin": "INE063P01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.08,
-"ownPct": 32.47
-},
-{
 "symbol": "RTNPOWER",
 "name": "RATTANINDIA POWER LIMITED",
 "isin": "INE399K01017",
@@ -9637,6 +9637,15 @@
 "symbol": "KNRCON",
 "name": "KNR CONSTRU LTD.",
 "isin": "INE634I01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.08,
+"ownPct": 32.47
+},
+{
+"symbol": "NAZARA",
+"name": "NAZARA TECHNOLOGIES LTD",
+"isin": "INE418L01047",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.08,
@@ -9733,15 +9742,6 @@
 "ownPct": 32.47
 },
 {
-"symbol": "POWERMECH",
-"name": "POWER MECH PROJECTS LTD.",
-"isin": "INE211R01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.08,
-"ownPct": 32.47
-},
-{
 "symbol": "SATIA",
 "name": "SATIA INDUSTRIES LIMITED",
 "isin": "INE170E01023",
@@ -9754,6 +9754,15 @@
 "symbol": "KSCL",
 "name": "KAVERI SEED CO. LTD.",
 "isin": "INE455I01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.08,
+"ownPct": 32.47
+},
+{
+"symbol": "SUNCLAY",
+"name": "SUNDARAM CLAYTON LIMITED",
+"isin": "INE0Q3R01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.08,
@@ -9778,18 +9787,18 @@
 "ownPct": 32.47
 },
 {
-"symbol": "SOUTHBANK",
-"name": "THE SOUTH INDIAN BANK LTD",
-"isin": "INE683A01023",
+"symbol": "CARBORUNIV",
+"name": "CARBORUNDUM UNIVERSAL LTD",
+"isin": "INE120A01034",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.07,
 "ownPct": 32.57
 },
 {
-"symbol": "NAZARA",
-"name": "NAZARA TECHNOLOGIES LTD",
-"isin": "INE418L01047",
+"symbol": "SOUTHBANK",
+"name": "THE SOUTH INDIAN BANK LTD",
+"isin": "INE683A01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.07,
@@ -9868,15 +9877,6 @@
 "ownPct": 32.57
 },
 {
-"symbol": "AURUM",
-"name": "AURUM PROPTECH LIMITED",
-"isin": "INE898S01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.07,
-"ownPct": 32.57
-},
-{
 "symbol": "STYLAMIND",
 "name": "STYLAM INDUSTRIES LIMITED",
 "isin": "INE239C01020",
@@ -9913,18 +9913,18 @@
 "ownPct": 32.57
 },
 {
-"symbol": "SUNCLAY",
-"name": "SUNDARAM CLAYTON LIMITED",
-"isin": "INE0Q3R01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.07,
-"ownPct": 32.57
-},
-{
 "symbol": "NSLNISP",
 "name": "NMDC STEEL LIMITED",
 "isin": "INE0NNS01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.06,
+"ownPct": 32.68
+},
+{
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.06,
@@ -9985,6 +9985,15 @@
 "ownPct": 32.68
 },
 {
+"symbol": "AURUM",
+"name": "AURUM PROPTECH LIMITED",
+"isin": "INE898S01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.06,
+"ownPct": 32.68
+},
+{
 "symbol": "CAPILLARY",
 "name": "CAPILLARY TECHNO INDIA L",
 "isin": "INE0ILV01024",
@@ -10030,18 +10039,18 @@
 "ownPct": 32.68
 },
 {
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.06,
-"ownPct": 32.68
-},
-{
 "symbol": "SHADOWFAX",
 "name": "SHADOWFAX TECHNOLOGIES L",
 "isin": "INE12UN01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.05,
+"ownPct": 32.79
+},
+{
+"symbol": "CGCL",
+"name": "CAPRI GLOBAL CAPITAL LTD",
+"isin": "INE180C01042",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.05,
@@ -10078,6 +10087,15 @@
 "symbol": "KPRMILL",
 "name": "KPR MILL LTD.",
 "isin": "INE930H01031",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.05,
+"ownPct": 32.79
+},
+{
+"symbol": "ACI",
+"name": "ARCHEAN CHEMICAL IND LTD",
+"isin": "INE128X01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.05,
@@ -10201,9 +10219,9 @@
 "ownPct": 32.79
 },
 {
-"symbol": "CGCL",
-"name": "CAPRI GLOBAL CAPITAL LTD",
-"isin": "INE180C01042",
+"symbol": "ORICONENT",
+"name": "ORICON ENTERPRISES LTD",
+"isin": "INE730A01022",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.04,
@@ -10249,15 +10267,6 @@
 "symbol": "TITAGARH",
 "name": "TITAGARH RAIL SYSTEMS LTD",
 "isin": "INE615H01020",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.04,
-"ownPct": 32.89
-},
-{
-"symbol": "ACI",
-"name": "ARCHEAN CHEMICAL IND LTD",
-"isin": "INE128X01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.04,
@@ -10336,6 +10345,15 @@
 "ownPct": 32.89
 },
 {
+"symbol": "NSIL",
+"name": "NALWA SONS INVESTMENT LTD",
+"isin": "INE023A01030",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.04,
+"ownPct": 32.89
+},
+{
 "symbol": "KICL",
 "name": "KALYANI INVEST CO LTD",
 "isin": "INE029L01018",
@@ -10343,15 +10361,6 @@
 "type": "equity",
 "lev": 3.04,
 "ownPct": 32.89
-},
-{
-"symbol": "ORICONENT",
-"name": "ORICON ENTERPRISES LTD",
-"isin": "INE730A01022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.03,
-"ownPct": 33.0
 },
 {
 "symbol": "PPLPHARMA",
@@ -10462,18 +10471,18 @@
 "ownPct": 33.0
 },
 {
-"symbol": "MODIS",
-"name": "MODIS NAVNIRMAN LTD",
-"isin": "INE0L0L01012",
+"symbol": "STYL",
+"name": "SESHAASAI TECHNOLOGIES L",
+"isin": "INE04VU01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.03,
 "ownPct": 33.0
 },
 {
-"symbol": "STYL",
-"name": "SESHAASAI TECHNOLOGIES L",
-"isin": "INE04VU01023",
+"symbol": "TOLINS",
+"name": "TOLINS TYRES LIMITED",
+"isin": "INE0RWQ01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.03,
@@ -10501,6 +10510,15 @@
 "symbol": "PONNIERODE",
 "name": "PONNIE SUGARS (ERODE) LTD",
 "isin": "INE838E01017",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.03,
+"ownPct": 33.0
+},
+{
+"symbol": "PVSL",
+"name": "POPULAR VEHICLES N SER L",
+"isin": "INE772T01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.03,
@@ -10561,15 +10579,6 @@
 "ownPct": 33.0
 },
 {
-"symbol": "NSIL",
-"name": "NALWA SONS INVESTMENT LTD",
-"isin": "INE023A01030",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.03,
-"ownPct": 33.0
-},
-{
 "symbol": "MALLCOM",
 "name": "MALLCOM (INDIA) LIMITED",
 "isin": "INE389C01015",
@@ -10577,6 +10586,24 @@
 "type": "equity",
 "lev": 3.03,
 "ownPct": 33.0
+},
+{
+"symbol": "TIMETECHNO",
+"name": "TIME TECHNOPLAST LTD.",
+"isin": "INE508G01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.02,
+"ownPct": 33.11
+},
+{
+"symbol": "IGIL",
+"name": "INTL GEMOLOGICAL INST LTD",
+"isin": "INE0Q9301021",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.02,
+"ownPct": 33.11
 },
 {
 "symbol": "DCBBANK",
@@ -10591,6 +10618,15 @@
 "symbol": "ACMESOLAR",
 "name": "ACME SOLAR HOLDINGS LTD",
 "isin": "INE622W01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.02,
+"ownPct": 33.11
+},
+{
+"symbol": "VSSL",
+"name": "VARDHMAN SPC STEEL LTD",
+"isin": "INE050M01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.02,
@@ -10678,6 +10714,15 @@
 "ownPct": 33.11
 },
 {
+"symbol": "MODIS",
+"name": "MODIS NAVNIRMAN LTD",
+"isin": "INE0L0L01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.02,
+"ownPct": 33.11
+},
+{
 "symbol": "FMGOETZE",
 "name": "FEDERAL-MOGUL GOETZE (IND",
 "isin": "INE529A01010",
@@ -10703,42 +10748,6 @@
 "type": "equity",
 "lev": 3.02,
 "ownPct": 33.11
-},
-{
-"symbol": "TOLINS",
-"name": "TOLINS TYRES LIMITED",
-"isin": "INE0RWQ01014",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.02,
-"ownPct": 33.11
-},
-{
-"symbol": "PVSL",
-"name": "POPULAR VEHICLES N SER L",
-"isin": "INE772T01024",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.02,
-"ownPct": 33.11
-},
-{
-"symbol": "TIMETECHNO",
-"name": "TIME TECHNOPLAST LTD.",
-"isin": "INE508G01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.01,
-"ownPct": 33.22
-},
-{
-"symbol": "IGIL",
-"name": "INTL GEMOLOGICAL INST LTD",
-"isin": "INE0Q9301021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.01,
-"ownPct": 33.22
 },
 {
 "symbol": "RBA",
@@ -10822,6 +10831,15 @@
 "ownPct": 33.22
 },
 {
+"symbol": "ABCIND",
+"name": "ABC INDUSTRIES INDIA LTD",
+"isin": "INE08PH01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.01,
+"ownPct": 33.22
+},
+{
 "symbol": "KRYSTAL",
 "name": "KRYSTAL INTEGRATED SER L",
 "isin": "INE0QN801017",
@@ -10885,15 +10903,6 @@
 "ownPct": 33.33
 },
 {
-"symbol": "VSSL",
-"name": "VARDHMAN SPC STEEL LTD",
-"isin": "INE050M01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.0,
-"ownPct": 33.33
-},
-{
 "symbol": "TI",
 "name": "TILAKNAGAR INDUSTRIES LTD",
 "isin": "INE133E01013",
@@ -10906,6 +10915,15 @@
 "symbol": "NILAINFRA",
 "name": "NILA INFRASTRUCTURES LTD",
 "isin": "INE937C01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.0,
+"ownPct": 33.33
+},
+{
+"symbol": "TGVSL",
+"name": "T G V SRAAC LTD.",
+"isin": "INE284B01028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.0,
@@ -11023,15 +11041,6 @@
 "symbol": "RATNAMANI",
 "name": "RATNAMANI MET & TUB LTD.",
 "isin": "INE703B01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.0,
-"ownPct": 33.33
-},
-{
-"symbol": "ABCIND",
-"name": "ABC INDUSTRIES INDIA LTD",
-"isin": "INE08PH01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.0,
@@ -11191,15 +11200,6 @@
 "ownPct": 33.44
 },
 {
-"symbol": "TGVSL",
-"name": "T G V SRAAC LTD.",
-"isin": "INE284B01028",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.99,
-"ownPct": 33.44
-},
-{
 "symbol": "OMPOWER",
 "name": "OM POWER TRANSMISSION LTD",
 "isin": "INE25E901019",
@@ -11344,6 +11344,15 @@
 "ownPct": 33.56
 },
 {
+"symbol": "ASHOKA",
+"name": "ASHOKA BUILDCON LTD",
+"isin": "INE442H01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.98,
+"ownPct": 33.56
+},
+{
 "symbol": "TRITURBINE",
 "name": "TRIVENI TURBINE LIMITED",
 "isin": "INE152M01016",
@@ -11461,15 +11470,6 @@
 "ownPct": 33.67
 },
 {
-"symbol": "ASHOKA",
-"name": "ASHOKA BUILDCON LTD",
-"isin": "INE442H01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.97,
-"ownPct": 33.67
-},
-{
 "symbol": "BORORENEW",
 "name": "BOROSIL RENEWABLES LTD",
 "isin": "INE666D01022",
@@ -11506,15 +11506,6 @@
 "ownPct": 33.67
 },
 {
-"symbol": "MANCREDIT",
-"name": "MANGAL CREDIT N FINCORP L",
-"isin": "INE545L01039",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.97,
-"ownPct": 33.67
-},
-{
 "symbol": "ASHIKAG",
 "name": "ASHIKA GLOBAL SEC LTD",
 "isin": "INE094B01013",
@@ -11545,6 +11536,15 @@
 "symbol": "CPPLUS",
 "name": "ADITYA INFOTECH LIMITED",
 "isin": "INE819V01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.97,
+"ownPct": 33.67
+},
+{
+"symbol": "JUSTDIAL",
+"name": "JUSTDIAL LTD.",
+"isin": "INE599M01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.97,
@@ -11641,6 +11641,15 @@
 "ownPct": 33.78
 },
 {
+"symbol": "MANCREDIT",
+"name": "MANGAL CREDIT N FINCORP L",
+"isin": "INE545L01039",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.96,
+"ownPct": 33.78
+},
+{
 "symbol": "SANSERA",
 "name": "SANSERA ENGINEERING LTD",
 "isin": "INE953O01021",
@@ -11650,18 +11659,18 @@
 "ownPct": 33.78
 },
 {
-"symbol": "JUSTDIAL",
-"name": "JUSTDIAL LTD.",
-"isin": "INE599M01018",
+"symbol": "TEGA",
+"name": "TEGA INDUSTRIES LIMITED",
+"isin": "INE011K01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.96,
 "ownPct": 33.78
 },
 {
-"symbol": "TEGA",
-"name": "TEGA INDUSTRIES LIMITED",
-"isin": "INE011K01018",
+"symbol": "KOTARISUG",
+"name": "KOTHARI SUG & CHEM LTD.",
+"isin": "INE419A01022",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.96,
@@ -11758,15 +11767,6 @@
 "ownPct": 33.9
 },
 {
-"symbol": "KOTARISUG",
-"name": "KOTHARI SUG & CHEM LTD.",
-"isin": "INE419A01022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.95,
-"ownPct": 33.9
-},
-{
 "symbol": "ATULAUTO",
 "name": "ATUL AUTO LIMITED",
 "isin": "INE951D01028",
@@ -11779,6 +11779,15 @@
 "symbol": "WINDLAS",
 "name": "WINDLAS BIOTECH LIMITED",
 "isin": "INE0H5O01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.95,
+"ownPct": 33.9
+},
+{
+"symbol": "ARIHANTSUP",
+"name": "ARIHANT SUPERSTRUCT LTD",
+"isin": "INE643K01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.95,
@@ -11824,6 +11833,15 @@
 "symbol": "KOTHARIPET",
 "name": "KOTHARI PETROCHEM LTD",
 "isin": "INE720A01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.95,
+"ownPct": 33.9
+},
+{
+"symbol": "TVSSRICHAK",
+"name": "TVS SRICHAKRA LIMITED",
+"isin": "INE421C01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.95,
@@ -11974,15 +11992,6 @@
 "ownPct": 34.01
 },
 {
-"symbol": "ARIHANTSUP",
-"name": "ARIHANT SUPERSTRUCT LTD",
-"isin": "INE643K01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.94,
-"ownPct": 34.01
-},
-{
 "symbol": "ALLTIME",
 "name": "ALL TIME PLASTICS LIMITED",
 "isin": "INE0GV601021",
@@ -12022,15 +12031,6 @@
 "symbol": "EMAMIPAP",
 "name": "EMAMI PAPER MILLS LIMITED",
 "isin": "INE830C01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.94,
-"ownPct": 34.01
-},
-{
-"symbol": "TVSSRICHAK",
-"name": "TVS SRICHAKRA LIMITED",
-"isin": "INE421C01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.94,
@@ -12145,6 +12145,15 @@
 "ownPct": 34.13
 },
 {
+"symbol": "IGCL",
+"name": "INDOGULF CROPSCIENCES LTD",
+"isin": "INE05J901018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.93,
+"ownPct": 34.13
+},
+{
 "symbol": "PSPPROJECT",
 "name": "PSP PROJECTS LIMITED",
 "isin": "INE488V01015",
@@ -12179,15 +12188,6 @@
 "type": "equity",
 "lev": 2.93,
 "ownPct": 34.13
-},
-{
-"symbol": "KWIL",
-"name": "KWALITY WALL'S (INDIA) L",
-"isin": "INE2KCE01013",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.92,
-"ownPct": 34.25
 },
 {
 "symbol": "EXCELSOFT",
@@ -12271,15 +12271,6 @@
 "ownPct": 34.25
 },
 {
-"symbol": "IGCL",
-"name": "INDOGULF CROPSCIENCES LTD",
-"isin": "INE05J901018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.92,
-"ownPct": 34.25
-},
-{
 "symbol": "NAHARINDUS",
 "name": "NAHAR INDS ENT LTD",
 "isin": "INE289A01011",
@@ -12296,6 +12287,15 @@
 "type": "equity",
 "lev": 2.92,
 "ownPct": 34.25
+},
+{
+"symbol": "KWIL",
+"name": "KWALITY WALL'S (INDIA) L",
+"isin": "INE2KCE01013",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.91,
+"ownPct": 34.36
 },
 {
 "symbol": "SAMMAANCAP",
@@ -12472,6 +12472,15 @@
 "symbol": "MOLBIO",
 "name": "MOLBIO DIAGNOSTICS LTD",
 "isin": "INE869T01028",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.9,
+"ownPct": 34.48
+},
+{
+"symbol": "KIRLPNU",
+"name": "KIRLOSKAR PNEUMATIC COM L",
+"isin": "INE811A01038",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.9,
@@ -12658,9 +12667,27 @@
 "ownPct": 34.6
 },
 {
-"symbol": "KIRLPNU",
-"name": "KIRLOSKAR PNEUMATIC COM L",
-"isin": "INE811A01038",
+"symbol": "ZENTEC",
+"name": "ZEN TECHNOLOGIES LIMITED",
+"isin": "INE251B01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.89,
+"ownPct": 34.6
+},
+{
+"symbol": "SRD",
+"name": "SHANKAR LAL RAMPAL LTD",
+"isin": "INE01NE01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.89,
+"ownPct": 34.6
+},
+{
+"symbol": "BHAGCHEM",
+"name": "BHAGIRADHA CHEM & INDS L",
+"isin": "INE414D01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.89,
@@ -12748,13 +12775,13 @@
 "ownPct": 34.6
 },
 {
-"symbol": "ZENTEC",
-"name": "ZEN TECHNOLOGIES LIMITED",
-"isin": "INE251B01027",
+"symbol": "NAHARPOLY",
+"name": "NAHAR POLY FILMS LIMITED",
+"isin": "INE308A01027",
 "exchange": "NSE",
 "type": "equity",
-"lev": 2.88,
-"ownPct": 34.72
+"lev": 2.89,
+"ownPct": 34.6
 },
 {
 "symbol": "JAINREC",
@@ -12805,24 +12832,6 @@
 "symbol": "SAREGAMA",
 "name": "SAREGAMA INDIA LIMITED",
 "isin": "INE979A01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.88,
-"ownPct": 34.72
-},
-{
-"symbol": "SRD",
-"name": "SHANKAR LAL RAMPAL LTD",
-"isin": "INE01NE01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.88,
-"ownPct": 34.72
-},
-{
-"symbol": "UDS",
-"name": "UPDATER SERVICES LIMITED",
-"isin": "INE851I01011",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.88,
@@ -12919,9 +12928,9 @@
 "ownPct": 34.72
 },
 {
-"symbol": "NAHARPOLY",
-"name": "NAHAR POLY FILMS LIMITED",
-"isin": "INE308A01027",
+"symbol": "DYNAMATECH",
+"name": "DYNAMATIC TECHNOLOGIES",
+"isin": "INE221B01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.88,
@@ -12991,15 +13000,6 @@
 "ownPct": 34.84
 },
 {
-"symbol": "BHAGCHEM",
-"name": "BHAGIRADHA CHEM & INDS L",
-"isin": "INE414D01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.87,
-"ownPct": 34.84
-},
-{
 "symbol": "TARC",
 "name": "TARC LIMITED",
 "isin": "INE0EK901012",
@@ -13012,6 +13012,15 @@
 "symbol": "JASH",
 "name": "JASH ENGINEERING LIMITED",
 "isin": "INE039O01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.87,
+"ownPct": 34.84
+},
+{
+"symbol": "UDS",
+"name": "UPDATER SERVICES LIMITED",
+"isin": "INE851I01011",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.87,
@@ -13048,15 +13057,6 @@
 "symbol": "SUBROS",
 "name": "SUBROS LIMITED",
 "isin": "INE287B01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.87,
-"ownPct": 34.84
-},
-{
-"symbol": "DYNAMATECH",
-"name": "DYNAMATIC TECHNOLOGIES",
-"isin": "INE221B01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.87,
@@ -13183,6 +13183,15 @@
 "symbol": "PRABHA",
 "name": "PRABHA ENERGY LIMITED",
 "isin": "INE0I0M01023",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.86,
+"ownPct": 34.97
+},
+{
+"symbol": "RAMRAT",
+"name": "RAM RATNA WIRES LIMITED",
+"isin": "INE207E01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.86,
@@ -13351,18 +13360,18 @@
 "ownPct": 35.09
 },
 {
-"symbol": "RAMRAT",
-"name": "RAM RATNA WIRES LIMITED",
-"isin": "INE207E01023",
+"symbol": "VISHWARAJ",
+"name": "VISHWARAJ SUGAR IND LTD",
+"isin": "INE430N01022",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.85,
 "ownPct": 35.09
 },
 {
-"symbol": "VISHWARAJ",
-"name": "VISHWARAJ SUGAR IND LTD",
-"isin": "INE430N01022",
+"symbol": "WAAREEINDO",
+"name": "INDOSOLAR LIMITED",
+"isin": "INE866K01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.85,
@@ -13513,15 +13522,6 @@
 "ownPct": 35.21
 },
 {
-"symbol": "WAAREEINDO",
-"name": "INDOSOLAR LIMITED",
-"isin": "INE866K01023",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.84,
-"ownPct": 35.21
-},
-{
 "symbol": "IGARASHI",
 "name": "IGARASHI MOTORS INDIA LTD",
 "isin": "INE188B01013",
@@ -13630,15 +13630,6 @@
 "ownPct": 35.34
 },
 {
-"symbol": "HCL-INSYS",
-"name": "HCL INFOSYSTEMS LTD",
-"isin": "INE236A01020",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.83,
-"ownPct": 35.34
-},
-{
 "symbol": "GTL",
 "name": "GTL LTD",
 "isin": "INE043A01012",
@@ -13693,18 +13684,18 @@
 "ownPct": 35.34
 },
 {
-"symbol": "SILVER360",
-"name": "360 ONE Silver ETF",
-"isin": "INF579M01BC3",
+"symbol": "SURAJEST",
+"name": "SURAJ ESTATE DEVELOPERS L",
+"isin": "INE843S01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.83,
 "ownPct": 35.34
 },
 {
-"symbol": "SURAJEST",
-"name": "SURAJ ESTATE DEVELOPERS L",
-"isin": "INE843S01025",
+"symbol": "RML",
+"name": "RANE (MADRAS) LIMITED",
+"isin": "INE050H01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.83,
@@ -13738,6 +13729,15 @@
 "ownPct": 35.34
 },
 {
+"symbol": "DCW",
+"name": "DCW LTD",
+"isin": "INE500A01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.82,
+"ownPct": 35.46
+},
+{
 "symbol": "GTLINFRA",
 "name": "GTL INFRA.LTD",
 "isin": "INE221H01019",
@@ -13759,15 +13759,6 @@
 "symbol": "STEELXIND",
 "name": "STEEL EXCHANGE INDIA LTD",
 "isin": "INE503B01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.82,
-"ownPct": 35.46
-},
-{
-"symbol": "AYE",
-"name": "AYE FINANCE LIMITED",
-"isin": "INE501X01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.82,
@@ -13801,9 +13792,9 @@
 "ownPct": 35.46
 },
 {
-"symbol": "VINYLINDIA",
-"name": "VINYL CHEMICALS (I) LTD.",
-"isin": "INE250B01029",
+"symbol": "HCL-INSYS",
+"name": "HCL INFOSYSTEMS LTD",
+"isin": "INE236A01020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.82,
@@ -13855,6 +13846,15 @@
 "ownPct": 35.46
 },
 {
+"symbol": "SILVER360",
+"name": "360 ONE Silver ETF",
+"isin": "INF579M01BC3",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.82,
+"ownPct": 35.46
+},
+{
 "symbol": "INVPRECQ",
 "name": "INVESTMENT & PREC CAST L",
 "isin": "INE155E01016",
@@ -13891,15 +13891,6 @@
 "ownPct": 35.46
 },
 {
-"symbol": "RML",
-"name": "RANE (MADRAS) LIMITED",
-"isin": "INE050H01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.82,
-"ownPct": 35.46
-},
-{
 "symbol": "TRITONV",
 "name": "TRITON VALVES LTD.",
 "isin": "INE440G01017",
@@ -13927,6 +13918,15 @@
 "ownPct": 35.46
 },
 {
+"symbol": "AXTEL",
+"name": "AXTEL INDUSTRIES LTD.",
+"isin": "INE767C01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.82,
+"ownPct": 35.46
+},
+{
 "symbol": "SWELECTES",
 "name": "SWELECT ENERGY SYS LTD",
 "isin": "INE409B01013",
@@ -13943,6 +13943,15 @@
 "type": "equity",
 "lev": 2.82,
 "ownPct": 35.46
+},
+{
+"symbol": "PNCINFRA",
+"name": "PNC INFRATECH LTD.",
+"isin": "INE195J01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.81,
+"ownPct": 35.59
 },
 {
 "symbol": "ROTO",
@@ -13966,6 +13975,15 @@
 "symbol": "DHAMPURSUG",
 "name": "DHAMPUR SUGAR MILLS LTD.",
 "isin": "INE041A01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.81,
+"ownPct": 35.59
+},
+{
+"symbol": "AYE",
+"name": "AYE FINANCE LIMITED",
+"isin": "INE501X01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.81,
@@ -14020,6 +14038,15 @@
 "symbol": "SANDUMA",
 "name": "SANDUR MANG & IRON ORES L",
 "isin": "INE149K01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.81,
+"ownPct": 35.59
+},
+{
+"symbol": "VINYLINDIA",
+"name": "VINYL CHEMICALS (I) LTD.",
+"isin": "INE250B01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.81,
@@ -14098,27 +14125,9 @@
 "ownPct": 35.59
 },
 {
-"symbol": "AXTEL",
-"name": "AXTEL INDUSTRIES LTD.",
-"isin": "INE767C01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.81,
-"ownPct": 35.59
-},
-{
 "symbol": "MARKSANS",
 "name": "MARKSANS PHARMA LIMITED",
 "isin": "INE750C01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.8,
-"ownPct": 35.71
-},
-{
-"symbol": "PNCINFRA",
-"name": "PNC INFRATECH LTD.",
-"isin": "INE195J01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.8,
@@ -14233,15 +14242,6 @@
 "ownPct": 35.71
 },
 {
-"symbol": "DCW",
-"name": "DCW LTD",
-"isin": "INE500A01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.79,
-"ownPct": 35.84
-},
-{
 "symbol": "TEMBO",
 "name": "TEMBO GLOBAL IND LTD",
 "isin": "INE869Y01028",
@@ -14260,9 +14260,9 @@
 "ownPct": 35.84
 },
 {
-"symbol": "CAPACITE",
-"name": "CAPACITE INFRAPROJECT LTD",
-"isin": "INE264T01014",
+"symbol": "SHAKTIPUMP",
+"name": "SHAKTI PUMPS (I) LTD",
+"isin": "INE908D01010",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.79,
@@ -14377,9 +14377,9 @@
 "ownPct": 35.97
 },
 {
-"symbol": "SHAKTIPUMP",
-"name": "SHAKTI PUMPS (I) LTD",
-"isin": "INE908D01010",
+"symbol": "CAPACITE",
+"name": "CAPACITE INFRAPROJECT LTD",
+"isin": "INE264T01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.78,
@@ -14452,15 +14452,6 @@
 "symbol": "ZOTA",
 "name": "ZOTA HEALTH CARE LIMITED",
 "isin": "INE358U01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.78,
-"ownPct": 35.97
-},
-{
-"symbol": "FOCUS",
-"name": "FOCUS LIGHTG & FIXTRS LTD",
-"isin": "INE593W01028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.78,
@@ -14701,6 +14692,15 @@
 "ownPct": 36.1
 },
 {
+"symbol": "FOCUS",
+"name": "FOCUS LIGHTG & FIXTRS LTD",
+"isin": "INE593W01028",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.77,
+"ownPct": 36.1
+},
+{
 "symbol": "ORIENTBELL",
 "name": "ORIENT BELL LIMITED",
 "isin": "INE607D01018",
@@ -14818,6 +14818,15 @@
 "ownPct": 36.36
 },
 {
+"symbol": "PENIND",
+"name": "PENNAR INDUSTRIES LTD",
+"isin": "INE932A01024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.75,
+"ownPct": 36.36
+},
+{
 "symbol": "JYOTICNC",
 "name": "JYOTI CNC AUTOMATION LTD",
 "isin": "INE980O01024",
@@ -14848,6 +14857,15 @@
 "symbol": "FUSION",
 "name": "FUSION FINANCE LIMITED",
 "isin": "INE139R01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.75,
+"ownPct": 36.36
+},
+{
+"symbol": "SUNFLAG",
+"name": "SUNFLAG IRON AND STEEL CO",
+"isin": "INE947A01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.75,
@@ -14962,15 +14980,6 @@
 "ownPct": 36.5
 },
 {
-"symbol": "PENIND",
-"name": "PENNAR INDUSTRIES LTD",
-"isin": "INE932A01024",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.74,
-"ownPct": 36.5
-},
-{
 "symbol": "SILVERAXIS",
 "name": "Axis Silver ETF",
 "isin": "INF846K011K1",
@@ -14992,15 +15001,6 @@
 "symbol": "SMCGLOBAL",
 "name": "SMC GLOBAL SECURITIES LTD",
 "isin": "INE103C01036",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.74,
-"ownPct": 36.5
-},
-{
-"symbol": "SUNFLAG",
-"name": "SUNFLAG IRON AND STEEL CO",
-"isin": "INE947A01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.74,
@@ -15151,6 +15151,15 @@
 "ownPct": 36.63
 },
 {
+"symbol": "KOTYARK",
+"name": "KOTYARK INDUSTRIES LTD",
+"isin": "INE0J0B01017",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.73,
+"ownPct": 36.63
+},
+{
 "symbol": "REGAAL",
 "name": "REGAAL RESOURCES LIMITED",
 "isin": "INE0MHO01029",
@@ -15208,15 +15217,6 @@
 "symbol": "SONAMLTD",
 "name": "SONAM LIMITED",
 "isin": "INE00LM01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.73,
-"ownPct": 36.63
-},
-{
-"symbol": "BELDING",
-"name": "BELDING INDIA LIMITED",
-"isin": "INE363L01045",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.73,
@@ -15304,15 +15304,6 @@
 "ownPct": 36.76
 },
 {
-"symbol": "AJMERA",
-"name": "AJMERA REALTY & INF I LTD",
-"isin": "INE298G01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.72,
-"ownPct": 36.76
-},
-{
 "symbol": "AARTIPHARM",
 "name": "AARTI PHARMALABS LIMITED",
 "isin": "INE0LRU01027",
@@ -15394,6 +15385,15 @@
 "ownPct": 36.76
 },
 {
+"symbol": "BELDING",
+"name": "BELDING INDIA LIMITED",
+"isin": "INE363L01045",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.72,
+"ownPct": 36.76
+},
+{
 "symbol": "UNICHEMLAB",
 "name": "UNICHEM LABORATORIES LTD",
 "isin": "INE351A01035",
@@ -15448,18 +15448,18 @@
 "ownPct": 36.9
 },
 {
-"symbol": "POCL",
-"name": "PONDY OXIDES & CHEM LTD",
-"isin": "INE063E01061",
+"symbol": "AJMERA",
+"name": "AJMERA REALTY & INF I LTD",
+"isin": "INE298G01035",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.71,
 "ownPct": 36.9
 },
 {
-"symbol": "KOTYARK",
-"name": "KOTYARK INDUSTRIES LTD",
-"isin": "INE0J0B01017",
+"symbol": "POCL",
+"name": "PONDY OXIDES & CHEM LTD",
+"isin": "INE063E01061",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.71,
@@ -15628,18 +15628,9 @@
 "ownPct": 37.04
 },
 {
-"symbol": "KRISHNADEF",
-"name": "KRISHNA DEF AND ALD IND L",
-"isin": "INE0J5601015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.7,
-"ownPct": 37.04
-},
-{
-"symbol": "ASMS",
-"name": "AVIO SMART MRKT STACK LTD",
-"isin": "INE855F01042",
+"symbol": "AVG",
+"name": "AVG LOGISTICS LIMITED",
+"isin": "INE680Z01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.7,
@@ -15658,6 +15649,15 @@
 "symbol": "JETFREIGHT",
 "name": "JET FREIGHT LOGISTICS LTD",
 "isin": "INE982V01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.7,
+"ownPct": 37.04
+},
+{
+"symbol": "IFGLEXPOR",
+"name": "IFGL REFRACTORIES LIMITED",
+"isin": "INE133Y01011",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.7,
@@ -15739,6 +15739,24 @@
 "symbol": "BANCOINDIA",
 "name": "BANCO PRODUCTS (I) LTD",
 "isin": "INE213C01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.69,
+"ownPct": 37.17
+},
+{
+"symbol": "HCC",
+"name": "HINDUSTAN CONSTRUCTION CO",
+"isin": "INE549A01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.69,
+"ownPct": 37.17
+},
+{
+"symbol": "RSYSTEMS",
+"name": "R SYS INTERNATIONAL LTD",
+"isin": "INE411H01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.69,
@@ -15844,9 +15862,9 @@
 "ownPct": 37.17
 },
 {
-"symbol": "AVG",
-"name": "AVG LOGISTICS LIMITED",
-"isin": "INE680Z01018",
+"symbol": "KRISHNADEF",
+"name": "KRISHNA DEF AND ALD IND L",
+"isin": "INE0J5601015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.69,
@@ -15856,6 +15874,15 @@
 "symbol": "KOHINOOR",
 "name": "KOHINOOR FOODS LIMITED",
 "isin": "INE080B01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.69,
+"ownPct": 37.17
+},
+{
+"symbol": "ASMS",
+"name": "AVIO SMART MRKT STACK LTD",
+"isin": "INE855F01042",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.69,
@@ -15883,15 +15910,6 @@
 "symbol": "JINDRILL",
 "name": "JINDAL DRILLING IND. LTD",
 "isin": "INE742C01031",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.69,
-"ownPct": 37.17
-},
-{
-"symbol": "IFGLEXPOR",
-"name": "IFGL REFRACTORIES LIMITED",
-"isin": "INE133Y01011",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.69,
@@ -15943,15 +15961,6 @@
 "ownPct": 37.17
 },
 {
-"symbol": "HCC",
-"name": "HINDUSTAN CONSTRUCTION CO",
-"isin": "INE549A01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.68,
-"ownPct": 37.31
-},
-{
 "symbol": "HDFCSILVER",
 "name": "HDFC Silver ETF",
 "isin": "INF179KC1DI2",
@@ -16000,15 +16009,6 @@
 "symbol": "MANAKCOAT",
 "name": "MAN COAT METAL & IND LTD",
 "isin": "INE830Q01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.68,
-"ownPct": 37.31
-},
-{
-"symbol": "RSYSTEMS",
-"name": "R SYS INTERNATIONAL LTD",
-"isin": "INE411H01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.68,
@@ -16085,24 +16085,6 @@
 "type": "equity",
 "lev": 2.68,
 "ownPct": 37.31
-},
-{
-"symbol": "HIKAL",
-"name": "HIKAL LIMITED",
-"isin": "INE475B01022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.67,
-"ownPct": 37.45
-},
-{
-"symbol": "AFIL",
-"name": "AKME FINTRADE (INDIA) LTD",
-"isin": "INE916Y01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.67,
-"ownPct": 37.45
 },
 {
 "symbol": "DIACABS",
@@ -16186,6 +16168,15 @@
 "ownPct": 37.45
 },
 {
+"symbol": "ASAHISONG",
+"name": "ASAHI SONGWON COLOR LTD",
+"isin": "INE228I01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.67,
+"ownPct": 37.45
+},
+{
 "symbol": "BELLACASA",
 "name": "BELLA CASA FASH AND RET L",
 "isin": "INE344T01014",
@@ -16193,6 +16184,24 @@
 "type": "equity",
 "lev": 2.67,
 "ownPct": 37.45
+},
+{
+"symbol": "HIKAL",
+"name": "HIKAL LIMITED",
+"isin": "INE475B01022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.66,
+"ownPct": 37.59
+},
+{
+"symbol": "AFIL",
+"name": "AKME FINTRADE (INDIA) LTD",
+"isin": "INE916Y01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.66,
+"ownPct": 37.59
 },
 {
 "symbol": "EMBDL",
@@ -16225,15 +16234,6 @@
 "symbol": "PROTEAN",
 "name": "PROTEAN EGOV TECHNO LTD",
 "isin": "INE004A01022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.66,
-"ownPct": 37.59
-},
-{
-"symbol": "NEWGEN",
-"name": "NEWGEN SOFTWARE TECH LTD",
-"isin": "INE619B01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.66,
@@ -16330,15 +16330,6 @@
 "ownPct": 37.59
 },
 {
-"symbol": "ASAHISONG",
-"name": "ASAHI SONGWON COLOR LTD",
-"isin": "INE228I01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.66,
-"ownPct": 37.59
-},
-{
 "symbol": "PIGL",
 "name": "POWER INSTRUMENT (G) LTD",
 "isin": "INE557Z01018",
@@ -16378,6 +16369,15 @@
 "symbol": "MRPL",
 "name": "MRPL",
 "isin": "INE103A01014",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.65,
+"ownPct": 37.74
+},
+{
+"symbol": "NEWGEN",
+"name": "NEWGEN SOFTWARE TECH LTD",
+"isin": "INE619B01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.65,
@@ -16465,6 +16465,15 @@
 "ownPct": 37.74
 },
 {
+"symbol": "DBREALTY",
+"name": "VALOR ESTATE LIMITED",
+"isin": "INE879I01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.64,
+"ownPct": 37.88
+},
+{
 "symbol": "MOSCHIP",
 "name": "MOSCHIP TECHNOLOGIES LTD",
 "isin": "INE935B01025",
@@ -16495,15 +16504,6 @@
 "symbol": "TATVA",
 "name": "TATVA CHIN PHARM CHEM LTD",
 "isin": "INE0GK401011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.64,
-"ownPct": 37.88
-},
-{
-"symbol": "WSI",
-"name": "W.S.INDUSTRIES (I) LTD.",
-"isin": "INE100D01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.64,
@@ -16555,9 +16555,9 @@
 "ownPct": 37.88
 },
 {
-"symbol": "DBREALTY",
-"name": "VALOR ESTATE LIMITED",
-"isin": "INE879I01012",
+"symbol": "HPL",
+"name": "HPL ELECTRIC & POWER LTD",
+"isin": "INE495S01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.63,
@@ -16585,15 +16585,6 @@
 "symbol": "DWARKESH",
 "name": "DWARIKESH SUGAR IND LTD",
 "isin": "INE366A01041",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.63,
-"ownPct": 38.02
-},
-{
-"symbol": "SPAL",
-"name": "S. P. APPARELS LIMITED",
-"isin": "INE212I01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.63,
@@ -16648,6 +16639,24 @@
 "symbol": "ORIENTTECH",
 "name": "ORIENT TECHNOLOGIES LTD",
 "isin": "INE0PPK01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.63,
+"ownPct": 38.02
+},
+{
+"symbol": "SOLEX",
+"name": "SOLEX ENERGY LIMITED",
+"isin": "INE880Y01017",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.63,
+"ownPct": 38.02
+},
+{
+"symbol": "WSI",
+"name": "W.S.INDUSTRIES (I) LTD.",
+"isin": "INE100D01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.63,
@@ -16726,6 +16735,15 @@
 "ownPct": 38.17
 },
 {
+"symbol": "NDL",
+"name": "NANDAN DENIM LIMITED",
+"isin": "INE875G01048",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.62,
+"ownPct": 38.17
+},
+{
 "symbol": "EPACKPEB",
 "name": "EPACK PREFAB TECHN LTD",
 "isin": "INE0MLS01022",
@@ -16753,6 +16771,15 @@
 "ownPct": 38.17
 },
 {
+"symbol": "SPAL",
+"name": "S. P. APPARELS LIMITED",
+"isin": "INE212I01024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.62,
+"ownPct": 38.17
+},
+{
 "symbol": "SGFIN",
 "name": "SG FINSERVE LIMITED",
 "isin": "INE618R01015",
@@ -16774,15 +16801,6 @@
 "symbol": "HALDYNGL",
 "name": "HALDYN GLASS LTD.",
 "isin": "INE506D01020",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.62,
-"ownPct": 38.17
-},
-{
-"symbol": "SOLEX",
-"name": "SOLEX ENERGY LIMITED",
-"isin": "INE880Y01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.62,
@@ -16834,15 +16852,6 @@
 "ownPct": 38.17
 },
 {
-"symbol": "ALPHAGEO",
-"name": "ALPHAGEO (INDIA) LIMITED",
-"isin": "INE137C01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.62,
-"ownPct": 38.17
-},
-{
 "symbol": "RMDRIP",
 "name": "R M DRIP & SPRINK SYS LTD",
 "isin": "INE219Y01026",
@@ -16852,9 +16861,9 @@
 "ownPct": 38.31
 },
 {
-"symbol": "NDL",
-"name": "NANDAN DENIM LIMITED",
-"isin": "INE875G01048",
+"symbol": "VASCONEQ",
+"name": "VASCON ENGINEERS LTD",
+"isin": "INE893I01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.61,
@@ -16897,6 +16906,15 @@
 "ownPct": 38.31
 },
 {
+"symbol": "ASHAPURMIN",
+"name": "ASHAPURA MINECHEM LTD",
+"isin": "INE348A01023",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.61,
+"ownPct": 38.31
+},
+{
 "symbol": "AXISCADES",
 "name": "AXISCADES TECH LTD",
 "isin": "INE555B01013",
@@ -16918,6 +16936,15 @@
 "symbol": "RPEL",
 "name": "RAGHAV PRODUCTIVITY ENH L",
 "isin": "INE912T01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.61,
+"ownPct": 38.31
+},
+{
+"symbol": "IKIO",
+"name": "IKIO TECHNOLOGIES LIMITED",
+"isin": "INE0LOJ01019",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.61,
@@ -16951,6 +16978,15 @@
 "ownPct": 38.31
 },
 {
+"symbol": "ALPHAGEO",
+"name": "ALPHAGEO (INDIA) LIMITED",
+"isin": "INE137C01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.61,
+"ownPct": 38.31
+},
+{
 "symbol": "LLOYDSENGG",
 "name": "LLOYDS ENGG WORK LIMITED",
 "isin": "INE093R01011",
@@ -16978,15 +17014,6 @@
 "ownPct": 38.46
 },
 {
-"symbol": "VASCONEQ",
-"name": "VASCON ENGINEERS LTD",
-"isin": "INE893I01013",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
 "symbol": "IXIGO",
 "name": "LE TRAVENUES TECHNOLOGY L",
 "isin": "INE0HV901016",
@@ -16999,24 +17026,6 @@
 "symbol": "SPARC",
 "name": "SUN PHARMA ADV.RES.CO.LTD",
 "isin": "INE232I01014",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
-"symbol": "ASHAPURMIN",
-"name": "ASHAPURA MINECHEM LTD",
-"isin": "INE348A01023",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.6,
@@ -17044,15 +17053,6 @@
 "symbol": "MVGJL",
 "name": "MANOJ VAIBHAV GEM N JEW L",
 "isin": "INE0KNT01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
-"symbol": "IKIO",
-"name": "IKIO TECHNOLOGIES LIMITED",
-"isin": "INE0LOJ01019",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.6,
@@ -17095,15 +17095,6 @@
 "ownPct": 38.46
 },
 {
-"symbol": "SIKA",
-"name": "SIKA INTERPLANT SYSTEMS L",
-"isin": "INE438E01032",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
 "symbol": "SHILCTECH",
 "name": "SHILCHAR TECHNOLOGIES LTD",
 "isin": "INE024F01011",
@@ -17113,9 +17104,18 @@
 "ownPct": 38.46
 },
 {
-"symbol": "HPL",
-"name": "HPL ELECTRIC & POWER LTD",
-"isin": "INE495S01016",
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.6,
+"ownPct": 38.46
+},
+{
+"symbol": "NITCO",
+"name": "NITCO LIMITED",
+"isin": "INE858F01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.59,
@@ -17149,15 +17149,6 @@
 "ownPct": 38.61
 },
 {
-"symbol": "KRN",
-"name": "KRN HEAT EXCHANGE N REF L",
-"isin": "INE0Q3J01015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.59,
-"ownPct": 38.61
-},
-{
 "symbol": "ASIANENE",
 "name": "ASIAN ENERGY SERVICES LTD",
 "isin": "INE276G01015",
@@ -17170,6 +17161,15 @@
 "symbol": "SINGERIND",
 "name": "SINGER INDIA LIMITED",
 "isin": "INE638A01035",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.59,
+"ownPct": 38.61
+},
+{
+"symbol": "JNKINDIA",
+"name": "JNK INDIA LIMITED",
+"isin": "INE0OAF01028",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.59,
@@ -17248,13 +17248,13 @@
 "ownPct": 38.61
 },
 {
-"symbol": "NITCO",
-"name": "NITCO LIMITED",
-"isin": "INE858F01012",
+"symbol": "SIKA",
+"name": "SIKA INTERPLANT SYSTEMS L",
+"isin": "INE438E01032",
 "exchange": "NSE",
 "type": "equity",
-"lev": 2.58,
-"ownPct": 38.76
+"lev": 2.59,
+"ownPct": 38.61
 },
 {
 "symbol": "CHENNPETRO",
@@ -17284,9 +17284,18 @@
 "ownPct": 38.76
 },
 {
-"symbol": "JNKINDIA",
-"name": "JNK INDIA LIMITED",
-"isin": "INE0OAF01028",
+"symbol": "KRN",
+"name": "KRN HEAT EXCHANGE N REF L",
+"isin": "INE0Q3J01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.58,
+"ownPct": 38.76
+},
+{
+"symbol": "DREDGECORP",
+"name": "DREDGING CORP OF INDIA",
+"isin": "INE506A01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.58,
@@ -17350,15 +17359,6 @@
 "symbol": "HIRECT",
 "name": "HIRECT LIMITED",
 "isin": "INE835D01023",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.57,
-"ownPct": 38.91
-},
-{
-"symbol": "DREDGECORP",
-"name": "DREDGING CORP OF INDIA",
-"isin": "INE506A01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.57,
@@ -17482,15 +17482,6 @@
 "ownPct": 39.06
 },
 {
-"symbol": "MSTCLTD",
-"name": "MSTC LIMITED",
-"isin": "INE255X01014",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.56,
-"ownPct": 39.06
-},
-{
 "symbol": "AUTOIND",
 "name": "AUTOLINE INDUSTRIES LTD",
 "isin": "INE718H01014",
@@ -17581,15 +17572,6 @@
 "ownPct": 39.06
 },
 {
-"symbol": "SUPRIYA",
-"name": "SUPRIYA LIFESCIENCE LTD",
-"isin": "INE07RO01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.55,
-"ownPct": 39.22
-},
-{
 "symbol": "JSLL",
 "name": "JEENA SIKHO LIFECARE LTD",
 "isin": "INE0J5801029",
@@ -17617,9 +17599,18 @@
 "ownPct": 39.22
 },
 {
-"symbol": "COASTCORP",
-"name": "COASTAL CORPORATION LTD",
-"isin": "INE377E01024",
+"symbol": "QPOWER",
+"name": "QUALITY POWER ELEC EQUP L",
+"isin": "INE0SII01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.55,
+"ownPct": 39.22
+},
+{
+"symbol": "MSTCLTD",
+"name": "MSTC LIMITED",
+"isin": "INE255X01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.55,
@@ -17671,6 +17662,15 @@
 "ownPct": 39.22
 },
 {
+"symbol": "KOTIC",
+"name": "KOTHARI INDUSTRIAL CORP L",
+"isin": "INE972A01020",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.55,
+"ownPct": 39.22
+},
+{
 "symbol": "IFBAGRO",
 "name": "IFB AGRO INDUSTRIES LTD",
 "isin": "INE076C01018",
@@ -17678,6 +17678,15 @@
 "type": "equity",
 "lev": 2.55,
 "ownPct": 39.22
+},
+{
+"symbol": "SUPRIYA",
+"name": "SUPRIYA LIFESCIENCE LTD",
+"isin": "INE07RO01027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.54,
+"ownPct": 39.37
 },
 {
 "symbol": "NETWEB",
@@ -17707,9 +17716,9 @@
 "ownPct": 39.37
 },
 {
-"symbol": "QPOWER",
-"name": "QUALITY POWER ELEC EQUP L",
-"isin": "INE0SII01026",
+"symbol": "COASTCORP",
+"name": "COASTAL CORPORATION LTD",
+"isin": "INE377E01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.54,
@@ -17743,9 +17752,18 @@
 "ownPct": 39.37
 },
 {
-"symbol": "KOTIC",
-"name": "KOTHARI INDUSTRIAL CORP L",
-"isin": "INE972A01020",
+"symbol": "GENCON",
+"name": "GENERIC ENG CONS PROJ LTD",
+"isin": "INE854S01022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.54,
+"ownPct": 39.37
+},
+{
+"symbol": "TAALTECH",
+"name": "TAAL TECH LTD.",
+"isin": "INE524T01029",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.54,
@@ -17779,18 +17797,18 @@
 "ownPct": 39.53
 },
 {
-"symbol": "JTLIND",
-"name": "JTL INDUSTRIES LIMITED",
-"isin": "INE391J01032",
+"symbol": "INOXGREEN",
+"name": "INOX GREEN ENERGY SER LTD",
+"isin": "INE510W01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.53,
 "ownPct": 39.53
 },
 {
-"symbol": "GENCON",
-"name": "GENERIC ENG CONS PROJ LTD",
-"isin": "INE854S01022",
+"symbol": "JTLIND",
+"name": "JTL INDUSTRIES LIMITED",
+"isin": "INE391J01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.53,
@@ -17833,27 +17851,9 @@
 "ownPct": 39.53
 },
 {
-"symbol": "TAALTECH",
-"name": "TAAL TECH LTD.",
-"isin": "INE524T01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.53,
-"ownPct": 39.53
-},
-{
 "symbol": "STYLEBAAZA",
 "name": "BAAZAR STYLE RETAIL LTD",
 "isin": "INE01FR01028",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.52,
-"ownPct": 39.68
-},
-{
-"symbol": "INOXGREEN",
-"name": "INOX GREEN ENERGY SER LTD",
-"isin": "INE510W01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.52,
@@ -17968,6 +17968,15 @@
 "ownPct": 39.84
 },
 {
+"symbol": "KROSS",
+"name": "KROSS LIMITED",
+"isin": "INE0O6601022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.51,
+"ownPct": 39.84
+},
+{
 "symbol": "SALSTEEL",
 "name": "S.A.L. STEEL LTD.",
 "isin": "INE658G01014",
@@ -18013,24 +18022,6 @@
 "ownPct": 39.84
 },
 {
-"symbol": "UNIECOM",
-"name": "UNICOMMERCE ESOLUTIONS L",
-"isin": "INE00U401027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
-"symbol": "CEMPRO",
-"name": "CEMINDIA PROJECTS LIMITED",
-"isin": "INE686A01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
 "symbol": "TIL",
 "name": "TIL LTD",
 "isin": "INE806C01018",
@@ -18061,15 +18052,6 @@
 "symbol": "ESSARSHPNG",
 "name": "ESSAR SHIPPING LTD",
 "isin": "INE122M01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
-"symbol": "SASKEN",
-"name": "SASKEN TECHNOLOGIES LTD",
-"isin": "INE231F01020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.51,
@@ -18112,15 +18094,6 @@
 "ownPct": 39.84
 },
 {
-"symbol": "HPAL",
-"name": "HP ADHESIVES LIMITED",
-"isin": "INE0GSL01024",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
 "symbol": "NGLFINE",
 "name": "NGL FINE CHEM LIMITED",
 "isin": "INE887E01022",
@@ -18148,15 +18121,6 @@
 "ownPct": 40.0
 },
 {
-"symbol": "KROSS",
-"name": "KROSS LIMITED",
-"isin": "INE0O6601022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.5,
-"ownPct": 40.0
-},
-{
 "symbol": "JAYBARMARU",
 "name": "JAY BHARAT MARUTI LTD",
 "isin": "INE571B01036",
@@ -18169,6 +18133,15 @@
 "symbol": "RCF",
 "name": "RASHTRIYA CHEMICALS & FER",
 "isin": "INE027A01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "TCC",
+"name": "TCC CONCEPT LIMITED",
+"isin": "INE887D01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.5,
@@ -18211,6 +18184,33 @@
 "ownPct": 40.0
 },
 {
+"symbol": "UNIECOM",
+"name": "UNICOMMERCE ESOLUTIONS L",
+"isin": "INE00U401027",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "CEMPRO",
+"name": "CEMINDIA PROJECTS LIMITED",
+"isin": "INE686A01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "SASKEN",
+"name": "SASKEN TECHNOLOGIES LTD",
+"isin": "INE231F01020",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
 "symbol": "PRECOT",
 "name": "PRECOT LIMITED",
 "isin": "INE283A01014",
@@ -18223,6 +18223,15 @@
 "symbol": "ZUARI",
 "name": "ZUARI AGRO CHEMICALS LTD",
 "isin": "INE840M01016",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "HPAL",
+"name": "HP ADHESIVES LIMITED",
+"isin": "INE0GSL01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.5,
@@ -18250,15 +18259,6 @@
 "symbol": "WALCHANNAG",
 "name": "WALCHANDNAGAR INDUSTRIES",
 "isin": "INE711A01022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.49,
-"ownPct": 40.16
-},
-{
-"symbol": "TCC",
-"name": "TCC CONCEPT LIMITED",
-"isin": "INE887D01024",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.49,
@@ -18454,6 +18454,15 @@
 "ownPct": 40.65
 },
 {
+"symbol": "SGRL",
+"name": "SHREE GANESH REMEDIES LTD",
+"isin": "INE414Y01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.46,
+"ownPct": 40.65
+},
+{
 "symbol": "DYCL",
 "name": "DYNAMIC CABLES LIMITED",
 "isin": "INE600Y01019",
@@ -18488,6 +18497,15 @@
 "type": "equity",
 "lev": 2.46,
 "ownPct": 40.65
+},
+{
+"symbol": "PFOCUS",
+"name": "PRIME FOCUS LIMITED",
+"isin": "INE367G01038",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.45,
+"ownPct": 40.82
 },
 {
 "symbol": "APOLLO",
@@ -18544,18 +18562,18 @@
 "ownPct": 40.82
 },
 {
+"symbol": "LAMBODHARA",
+"name": "LAMBODHARA TEXTILES LTD.",
+"isin": "INE112F01022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.45,
+"ownPct": 40.82
+},
+{
 "symbol": "SUVEN",
 "name": "SUVEN LIFE SCIENCES LTD",
 "isin": "INE495B01038",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.44,
-"ownPct": 40.98
-},
-{
-"symbol": "PFOCUS",
-"name": "PRIME FOCUS LIMITED",
-"isin": "INE367G01038",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.44,
@@ -18574,15 +18592,6 @@
 "symbol": "DEEDEV",
 "name": "DEE DEVELOPMENT ENG LTD",
 "isin": "INE841L01016",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.44,
-"ownPct": 40.98
-},
-{
-"symbol": "SGRL",
-"name": "SHREE GANESH REMEDIES LTD",
-"isin": "INE414Y01015",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.44,
@@ -18610,15 +18619,6 @@
 "symbol": "ASTEC",
 "name": "ASTEC LIFESCIENCES LTD",
 "isin": "INE563J01010",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.44,
-"ownPct": 40.98
-},
-{
-"symbol": "LAMBODHARA",
-"name": "LAMBODHARA TEXTILES LTD.",
-"isin": "INE112F01022",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.44,
@@ -18859,6 +18859,15 @@
 "ownPct": 42.02
 },
 {
+"symbol": "YATRA",
+"name": "YATRA ONLINE LIMITED",
+"isin": "INE0JR601024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.38,
+"ownPct": 42.02
+},
+{
 "symbol": "NELCAST",
 "name": "NELCAST LIMITED",
 "isin": "INE189I01024",
@@ -18913,9 +18922,9 @@
 "ownPct": 42.19
 },
 {
-"symbol": "YATRA",
-"name": "YATRA ONLINE LIMITED",
-"isin": "INE0JR601024",
+"symbol": "FAZE3Q",
+"name": "FAZE THREE LIMITED",
+"isin": "INE963C01033",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.37,
@@ -18947,15 +18956,6 @@
 "type": "equity",
 "lev": 2.37,
 "ownPct": 42.19
-},
-{
-"symbol": "FAZE3Q",
-"name": "FAZE THREE LIMITED",
-"isin": "INE963C01033",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.36,
-"ownPct": 42.37
 },
 {
 "symbol": "AVANCE",
@@ -19035,8 +19035,8 @@
 "isin": "INE0RYC01010",
 "exchange": "NSE",
 "type": "equity",
-"lev": 2.31,
-"ownPct": 43.29
+"lev": 2.32,
+"ownPct": 43.1
 },
 {
 "symbol": "DECNGOLD",
@@ -20209,18 +20209,18 @@
 "ownPct": 100.0
 },
 {
-"symbol": "RBZJEWEL",
-"name": "RBZ JEWELLERS LIMITED",
-"isin": "INE0PEQ01016",
+"symbol": "MODISONLTD",
+"name": "MODISON LIMITED",
+"isin": "INE737D01021",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
 "ownPct": 100.0
 },
 {
-"symbol": "SREEL",
-"name": "SREELEATHERS LIMITED",
-"isin": "INE099F01013",
+"symbol": "RBZJEWEL",
+"name": "RBZ JEWELLERS LIMITED",
+"isin": "INE0PEQ01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
@@ -20236,9 +20236,9 @@
 "ownPct": 100.0
 },
 {
-"symbol": "MODISONLTD",
-"name": "MODISON LIMITED",
-"isin": "INE737D01021",
+"symbol": "SREEL",
+"name": "SREELEATHERS LIMITED",
+"isin": "INE099F01013",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
