@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-14T09:31:50Z",
+"fetchedAt": "2026-12-14T10:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-14T09:31:45Z",
+"fetchedAt": "2026-12-14T10:31:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-14T09:31:46Z",
+"fetchedAt": "2026-12-14T10:31:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-14T09:31:50Z",
-"count": 166,
+"fetchedAt": "2026-12-14T10:31:48Z",
+"count": 175,
 "error": null
 }
 },
@@ -2042,6 +2042,14 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD"
 },
 {
+"symbol": "BPL",
+"date": "2026-12-17",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "BPL LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1043_20261214_152000324_WEB.html"
+},
+{
 "symbol": "CALSOFT",
 "date": "2026-12-11",
 "kind": "result",
@@ -2064,6 +2072,14 @@
 "title": "Dividend",
 "detail": "CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_760_20261211_190358370_WEB.html"
+},
+{
+"symbol": "CEREBRAINT",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Cerebra Integrated Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ",
+"link": "-"
 },
 {
 "symbol": "CLEDUCATE",
@@ -2130,6 +2146,14 @@
 "title": "Fund raising",
 "detail": "CUBE HIGHWAYS TRUST has informed the Exchange about Board Meeting to be held on 14-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21901_20261207_193454806_WEB.html"
+},
+{
+"symbol": "CUPID",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Cupid Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is requi",
+"link": "-"
 },
 {
 "symbol": "DJML",
@@ -2260,6 +2284,15 @@
 "link": "-"
 },
 {
+"symbol": "GPPL",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Gujarat Pipavav Port Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/GPPL_14122026155459_Intimation.pdf"
+},
+{
 "symbol": "GREAVESCOT",
 "date": "2026-12-11",
 "kind": "news",
@@ -2323,6 +2356,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Hero Motors Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is",
+"link": "-"
+},
+{
+"symbol": "HGS",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Hinduja Global Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "-"
 },
 {
@@ -2559,6 +2600,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/MONEYBOXX_12122026192539_Appointment_of_SA.pdf"
 },
 {
+"symbol": "MSTCLTD",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Mstc Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is requir",
+"link": "-"
+},
+{
 "symbol": "MTARTECH",
 "date": "2026-12-14",
 "kind": "result",
@@ -2599,6 +2648,22 @@
 "title": "Auditor change",
 "detail": "Navin Fluorine International Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/NAVINFLUOR_11122026141102_NFILOutcomeofBoardMeeting.pdf"
+},
+{
+"symbol": "NAVKARURB",
+"date": "2026-12-21",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "NAVKAR URBANSTRUCTURE LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23630_20261214_155416785_WEB.html"
+},
+{
+"symbol": "NDRINVIT",
+"date": "2026-12-14",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/NDRINVIT_14122026154726_Intimation_of_BM_signed.pdf"
 },
 {
 "symbol": "NELCAST",
@@ -3199,6 +3264,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Universus Photo Imagings Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "-"
+},
+{
+"symbol": "UTLSOLAR",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Fujiyama Power Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_14122026154046_Dis14.pdf"
 },
 {
 "symbol": "VENKEYS",
