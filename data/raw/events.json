@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-14T13:31:48Z",
+"fetchedAt": "2026-12-14T14:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-14T13:31:41Z",
+"fetchedAt": "2026-12-14T14:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-14T13:31:42Z",
+"fetchedAt": "2026-12-14T14:31:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-14T13:31:48Z",
-"count": 192,
+"fetchedAt": "2026-12-14T14:31:44Z",
+"count": 200,
 "error": null
 }
 },
@@ -48,6 +48,10 @@
 "BLUECHIP": {
 "band": 2,
 "series": "EQ"
+},
+"DHARAN": {
+"band": 2,
+"series": "BZ"
 },
 "DSKULKARNI": {
 "band": 2,
@@ -136,6 +140,10 @@
 "VIVIMEDLAB": {
 "band": 2,
 "series": "BZ"
+},
+"VTMLTD": {
+"band": 2,
+"series": "BE"
 },
 "21STCENMGM": {
 "band": 5,
@@ -273,10 +281,6 @@
 "band": 5,
 "series": "BE"
 },
-"BGLOBAL": {
-"band": 5,
-"series": "BZ"
-},
 "BGRENERGY": {
 "band": 5,
 "series": "BE"
@@ -329,10 +333,6 @@
 "band": 5,
 "series": "EQ"
 },
-"CEREBRAINT": {
-"band": 5,
-"series": "BZ"
-},
 "CFEL": {
 "band": 5,
 "series": "BE"
@@ -340,10 +340,6 @@
 "CLCIND": {
 "band": 5,
 "series": "BE"
-},
-"CMICABLES": {
-"band": 5,
-"series": "BZ"
 },
 "COMFINTE": {
 "band": 5,
@@ -393,10 +389,6 @@
 "band": 5,
 "series": "BE"
 },
-"DHARAN": {
-"band": 5,
-"series": "BZ"
-},
 "DIGJAMLMTD": {
 "band": 5,
 "series": "EQ"
@@ -428,10 +420,6 @@
 "EBIX": {
 "band": 5,
 "series": "EQ"
-},
-"EDUCOMP": {
-"band": 5,
-"series": "BZ"
 },
 "ELCIDIN": {
 "band": 5,
@@ -613,6 +601,10 @@
 "band": 5,
 "series": "BE"
 },
+"KALYANIFRG": {
+"band": 5,
+"series": "EQ"
+},
 "KAPSTON": {
 "band": 5,
 "series": "BE"
@@ -646,10 +638,6 @@
 "series": "BZ"
 },
 "LANDSMILL": {
-"band": 5,
-"series": "BE"
-},
-"LASA": {
 "band": 5,
 "series": "BE"
 },
@@ -741,7 +729,15 @@
 "band": 5,
 "series": "BE"
 },
+"MBLINFRA": {
+"band": 5,
+"series": "EQ"
+},
 "MEDICAMEQ": {
+"band": 5,
+"series": "BE"
+},
+"MEHTAHITEC": {
 "band": 5,
 "series": "BE"
 },
@@ -800,10 +796,6 @@
 "MUKKA": {
 "band": 5,
 "series": "BE"
-},
-"NAGAFERT": {
-"band": 5,
-"series": "BZ"
 },
 "NATIONSTD": {
 "band": 5,
@@ -921,9 +913,9 @@
 "band": 5,
 "series": "BZ"
 },
-"RAJVIR": {
+"RAJTV": {
 "band": 5,
-"series": "BZ"
+"series": "BE"
 },
 "RAMBHAJO": {
 "band": 5,
@@ -985,10 +977,6 @@
 "band": 5,
 "series": "EQ"
 },
-"SELMC": {
-"band": 5,
-"series": "BE"
-},
 "SETUINFRA": {
 "band": 5,
 "series": "BZ"
@@ -1033,10 +1021,6 @@
 "band": 5,
 "series": "EQ"
 },
-"SKIL": {
-"band": 5,
-"series": "BZ"
-},
 "SMLT": {
 "band": 5,
 "series": "BE"
@@ -1044,6 +1028,10 @@
 "SOMATEX": {
 "band": 5,
 "series": "EQ"
+},
+"SONA": {
+"band": 5,
+"series": "BE"
 },
 "SONAL": {
 "band": 5,
@@ -1177,10 +1165,6 @@
 "band": 5,
 "series": "BE"
 },
-"UNIVAFOODS": {
-"band": 5,
-"series": "BE"
-},
 "UNIVPHOTO": {
 "band": 5,
 "series": "BE"
@@ -1232,14 +1216,6 @@
 "VISL": {
 "band": 5,
 "series": "EQ"
-},
-"VTMLTD": {
-"band": 5,
-"series": "BE"
-},
-"WARDINMOBI": {
-"band": 5,
-"series": "BZ"
 },
 "WEL": {
 "band": 5,
@@ -1529,10 +1505,6 @@
 "band": 10,
 "series": "EQ"
 },
-"KALYANIFRG": {
-"band": 10,
-"series": "EQ"
-},
 "KARAMTARA": {
 "band": 10,
 "series": "EQ"
@@ -1598,10 +1570,6 @@
 "series": "EQ"
 },
 "MANGALAM": {
-"band": 10,
-"series": "EQ"
-},
-"MBLINFRA": {
 "band": 10,
 "series": "EQ"
 },
@@ -1689,10 +1657,6 @@
 "band": 10,
 "series": "EQ"
 },
-"RAJTV": {
-"band": 10,
-"series": "EQ"
-},
 "RKEC": {
 "band": 10,
 "series": "EQ"
@@ -1762,6 +1726,10 @@
 "series": "EQ"
 },
 "SIGIND": {
+"band": 10,
+"series": "EQ"
+},
+"SKCIL": {
 "band": 10,
 "series": "EQ"
 },
@@ -2016,6 +1984,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BHEL_11122026154225_jindal11122026.pdf"
 },
 {
+"symbol": "BODALCHEM",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bodal Chemicals Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BODALCHEM_14122026192955_BodalChem_Intimation_14_12_2026_Credit_rating.pdf"
+},
+{
 "symbol": "BOSCH-HCIL",
 "date": "2026-12-11",
 "kind": "news",
@@ -2214,6 +2191,14 @@
 "link": "-"
 },
 {
+"symbol": "EIFFL",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Euro India Fresh Foods Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "-"
+},
+{
 "symbol": "ENDURANCE",
 "date": "2026-12-11",
 "kind": "news",
@@ -2290,6 +2275,24 @@
 "title": "Board meeting",
 "detail": "GLOBAL EDUCATION LIMITED has informed the Exchange about Board Meeting to be held on 14-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14599_20261208_145816456_WEB.html"
+},
+{
+"symbol": "GLOSTERLTD",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Gloster Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/GLOSTER_14122026191229_signed.pdf"
+},
+{
+"symbol": "GNFC",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Gujarat Narmada Valley Fertilizers and Chemicals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GNFC_ROID_105922_KMP_Doc.zip"
 },
 {
 "symbol": "GODIGIT",
@@ -2448,6 +2451,15 @@
 "title": "Litigation",
 "detail": "Jindal Poly Films Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s)",
 "link": "https://nsearchives.nseindia.in/corporate/JINDALPOLY_13122026003226_JPFLSEIntimationLegal.pdf"
+},
+{
+"symbol": "JMFINANCIL",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "J M Financial and Investment Consultancy Services Private Ltd has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulat",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_14122026190446_JMFINANCIL.pdf"
 },
 {
 "symbol": "KANPRPLA",
@@ -2918,6 +2930,23 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23298_20261204_131016364_WEB.html"
 },
 {
+"symbol": "PILANIINVS",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Pilani Investment and Industries Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+"link": "-"
+},
+{
+"symbol": "PNGJL",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "P N Gadgil Jewellers Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/PNGJEWELLERS_14122026191036_Intimationofcreditrating.pdf"
+},
+{
 "symbol": "PRIMO",
 "date": "2026-12-14",
 "kind": "result",
@@ -3084,6 +3113,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Shiv Aum Steels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "-"
+},
+{
+"symbol": "SHRENIK",
+"date": "2026-12-14",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shrenik Limited has informed the Exchange about Prior Intimation of the 5th (Fifth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP).",
+"link": "https://nsearchives.nseindia.in/corporate/SHRENIK_14122026194048_Disclosure_of_the_Fifth_CoC_Meeting.pdf"
 },
 {
 "symbol": "SHYAMCENT",
