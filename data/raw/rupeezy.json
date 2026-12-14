@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-14T03:31:33Z",
+"fetchedAt": "2026-12-14T04:31:40Z",
 "count": 2251,
 "rows": [
 {
@@ -7060,6 +7060,15 @@
 "ownPct": 29.94
 },
 {
+"symbol": "PATANJALI",
+"name": "PATANJALI FOODS LIMITED",
+"isin": "INE619A01035",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.33,
+"ownPct": 30.03
+},
+{
 "symbol": "STEAMHOUSE",
 "name": "STEAMHOUSE INDIA LIMITED",
 "isin": "INE0FRO01022",
@@ -7225,15 +7234,6 @@
 "symbol": "INOXWIND",
 "name": "INOX WIND LIMITED",
 "isin": "INE066P01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.31,
-"ownPct": 30.21
-},
-{
-"symbol": "PATANJALI",
-"name": "PATANJALI FOODS LIMITED",
-"isin": "INE619A01035",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.31,
