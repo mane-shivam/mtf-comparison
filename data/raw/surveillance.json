@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-14T02:31:37Z",
+"fetchedAt": "2026-12-14T03:31:37Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 431,
-"fetchedAt": "2026-12-14T02:31:37Z",
+"count": 439,
+"fetchedAt": "2026-12-14T03:31:37Z",
 "error": null
 }
 },
@@ -1615,9 +1615,19 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "LTASM Stage I and GSM Stage 0",
+"desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2026-06-25"
+},
+{
+"symbol": "ARSHIYA",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "ASIL",
@@ -1664,10 +1674,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "II",
-"desc": "Graded Surveillance Measure - Stage II",
-"exact": true,
-"since": "2026-11-12"
+"stage": "I",
+"desc": "Graded Surveillance Measure - Stage I",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "BLUECOAST",
@@ -1678,6 +1688,16 @@
 "desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2025-12-12"
+},
+{
+"symbol": "BURNPUR",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Shortlisted under Graded Surveillance Measure",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "CBAZAAR",
@@ -1734,10 +1754,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "II",
-"desc": "Graded Surveillance Measure - Stage II",
-"exact": true,
-"since": "2026-11-18"
+"stage": "I",
+"desc": "Graded Surveillance Measure - Stage I",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "DNAMEDIA",
@@ -1748,6 +1768,16 @@
 "desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2026-06-25"
+},
+{
+"symbol": "DSKULKARNI",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "EDUCOMP",
@@ -1765,7 +1795,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "Shortlisted under Graded Surveillance Measure",
+"desc": "STASM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2025-10-10"
 },
@@ -2014,10 +2044,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "II",
-"desc": "GSM stage II and Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip",
-"exact": true,
-"since": "2026-11-08"
+"stage": "I",
+"desc": "GSM stage I and Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "ORTINGLOBE",
@@ -2025,7 +2055,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "LTASM Stage I and GSM Stage 0",
+"desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2024-02-09"
 },
@@ -2100,6 +2130,16 @@
 "since": "2026-06-25"
 },
 {
+"symbol": "ROLLT",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "ESM Stage II and GSM Stage 0",
+"since": "2026-12-14",
+"exact": true
+},
+{
 "symbol": "SANWARIA",
 "ex": "NSE",
 "list": "GSM",
@@ -2118,6 +2158,16 @@
 "desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2025-12-12"
+},
+{
+"symbol": "SETUINFRA",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "SHANTI",
@@ -2148,6 +2198,26 @@
 "desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2022-09-13"
+},
+{
+"symbol": "SITINET",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
+"since": "2026-12-14",
+"exact": true
+},
+{
+"symbol": "SPELS",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Shortlisted under Graded Surveillance Measure",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "SUPREMEENG",
@@ -2195,9 +2265,19 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "ESM Stage II and GSM Stage 0",
+"desc": "ESM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2022-04-08"
+},
+{
+"symbol": "TIPSFILMS",
+"ex": "NSE",
+"list": "GSM",
+"term": null,
+"stage": "0",
+"desc": "Shortlisted under Graded Surveillance Measure",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "TNTELE",
@@ -2224,10 +2304,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "IV",
-"desc": "Graded Surveillance Measure - Stage IV",
-"exact": true,
-"since": "2026-11-12"
+"stage": "III",
+"desc": "Graded Surveillance Measure - Stage III",
+"since": "2026-12-14",
+"exact": true
 },
 {
 "symbol": "VASA",
