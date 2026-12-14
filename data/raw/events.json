@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-14T04:31:50Z",
+"fetchedAt": "2026-12-14T05:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-14T04:31:45Z",
+"fetchedAt": "2026-12-14T05:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-14T04:31:46Z",
+"fetchedAt": "2026-12-14T05:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-14T04:31:50Z",
-"count": 130,
+"fetchedAt": "2026-12-14T05:31:46Z",
+"count": 132,
 "error": null
 }
 },
@@ -2140,6 +2140,15 @@
 "link": "-"
 },
 {
+"symbol": "DYNAMATECH",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dynamatic Technologies Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DYNAMATECH_14122026105948_StockExchangePenaltyorderDGFT11122026.pdf"
+},
+{
 "symbol": "EASEMYTRIP",
 "date": "2026-12-14",
 "kind": "result",
@@ -2332,6 +2341,15 @@
 "title": "Credit rating update",
 "detail": "Kanpur Plastipack Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/KANPRPLA_11122026171547_Intimation_Credit_Rating11-12-2026.pdf"
+},
+{
+"symbol": "KCP",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "KCP Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/radhika_14122026104010_SE_Rating141226.pdf"
 },
 {
 "symbol": "KHAICHEM",
@@ -2599,8 +2617,8 @@
 "date": "2026-12-16",
 "kind": "meeting",
 "title": "Buyback",
-"detail": "To consider buyback for equity shares",
-"link": "https://nsearchives.nseindia.in/corporate/RUCHI_13122026220433_Letter_to_SE.pdf"
+"detail": "Patanjali Foods Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Buyback.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17681_20261214_105112767_WEB.html"
 },
 {
 "symbol": "PFOCUS",
