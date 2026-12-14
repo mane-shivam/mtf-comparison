@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-14T07:31:45Z",
+"fetchedAt": "2026-12-14T08:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-14T07:31:40Z",
+"fetchedAt": "2026-12-14T08:31:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-14T07:31:41Z",
+"fetchedAt": "2026-12-14T08:31:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-14T07:31:45Z",
-"count": 148,
+"fetchedAt": "2026-12-14T08:31:52Z",
+"count": 149,
 "error": null
 }
 },
@@ -2436,6 +2436,15 @@
 "title": "Director/KMP resigned",
 "detail": "Lakshmi Finance & Industrial Corporation Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/LFIC_ROID_105796_KMP_Doc.zip"
+},
+{
+"symbol": "LT",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
 },
 {
 "symbol": "LTF",
