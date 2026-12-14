@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-14T11:31:46Z",
+"fetchedAt": "2026-12-14T12:31:45Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-14T10:31:43Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-14T12:31:40Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-14T10:31:44Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-14T12:31:41Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-14T10:31:48Z",
-"count": 175,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-14T12:31:45Z",
+"count": 186,
+"error": null
 }
 },
 "ban": {
@@ -2156,6 +2156,14 @@
 "link": "-"
 },
 {
+"symbol": "DBREALTY",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Valor Estate Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
+"link": "-"
+},
+{
 "symbol": "DJML",
 "date": "2026-12-14",
 "kind": "result",
@@ -2164,11 +2172,28 @@
 "link": "-"
 },
 {
+"symbol": "DRREDDY",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_14122026162909_SE_intimation_GST_Penalty__signed.pdf"
+},
+{
 "symbol": "DSSL",
 "date": "2026-12-11",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Dynacons Systems & Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "-"
+},
+{
+"symbol": "DVL",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Dhunseri Ventures Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "-"
 },
 {
@@ -2293,6 +2318,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/GPPL_14122026155459_Intimation.pdf"
 },
 {
+"symbol": "GRADIENTE",
+"date": "2026-12-21",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Gradiente Infotainment Limited has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider and approve Increase in authorised capital/Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26912_20261214_161438907_WEB.html"
+},
+{
 "symbol": "GREAVESCOT",
 "date": "2026-12-11",
 "kind": "news",
@@ -2367,6 +2400,14 @@
 "link": "-"
 },
 {
+"symbol": "HINDCOMPOS",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Hindustan Composites Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "-"
+},
+{
 "symbol": "HINDWAREAP",
 "date": "2026-12-11",
 "kind": "result",
@@ -2427,6 +2468,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/KHAICHEM_11122026124224_toupload.pdf"
 },
 {
+"symbol": "KOKUYOCMLN",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Kokuyo Camlin Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "-"
+},
+{
 "symbol": "KOTAKBANK",
 "date": "2026-12-19",
 "kind": "meeting",
@@ -2448,6 +2497,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Krishna Defence And Allied Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On bas",
+"link": "-"
+},
+{
+"symbol": "KRONOX",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Kronox Lab Sciences Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
 },
 {
@@ -2658,6 +2715,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23630_20261214_155416785_WEB.html"
 },
 {
+"symbol": "NBIFIN",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from N. B. I. Industrial Finance Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
+"link": "-"
+},
+{
 "symbol": "NDRINVIT",
 "date": "2026-12-14",
 "kind": "meeting",
@@ -2698,6 +2763,14 @@
 "title": "Regulatory/tax order",
 "detail": "Niva Bupa Health Insurance Company Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/MAXBUPA_11122026134657_Disclosure_under_Regulation_30-10122026_S.pdf"
+},
+{
+"symbol": "ONELIFECAP",
+"date": "2026-12-17",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "ONELIFE CAPITAL ADVISORS LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5295_20261214_165145928_WEB.html"
 },
 {
 "symbol": "ORCHPHARMA",
@@ -3099,6 +3172,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_12122026145432_REG_30_LODR_NSE_LIMITED.pdf"
 },
 {
+"symbol": "SUMEETINDS",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Sumeet Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
+},
+{
 "symbol": "SUNDARAM",
 "date": "2026-12-11",
 "kind": "result",
@@ -3264,6 +3345,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Universus Photo Imagings Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "-"
+},
+{
+"symbol": "UNIVPHOTO",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Universus Photo Imagings Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "https://nsearchives.nseindia.in/corporate/UNIVPHOTO_14122026162029_NSE_Clarification_for_Segment_Reporting_14122026_F.pdf"
 },
 {
 "symbol": "UTLSOLAR",
