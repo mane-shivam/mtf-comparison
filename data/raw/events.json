@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-14T12:31:45Z",
+"fetchedAt": "2026-12-14T13:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-14T12:31:40Z",
+"fetchedAt": "2026-12-14T13:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-14T12:31:41Z",
+"fetchedAt": "2026-12-14T13:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-14T12:31:45Z",
-"count": 186,
+"fetchedAt": "2026-12-14T13:31:48Z",
+"count": 192,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-14",
+"date": "2026-12-15",
 "symbols": [
 "AMBUJACEM",
 "APLAPOLLO",
@@ -2416,6 +2416,15 @@
 "link": "-"
 },
 {
+"symbol": "HOMEFIRST",
+"date": "2026-12-14",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Home First Finance Company India Limited has informed the Exchange about Renewal of Certificate of Registration by the Insurance Regulatory and Development Authority of India ( IRDAI ) to act as Corporate Agent (Composite)",
+"link": "https://nsearchives.nseindia.in/corporate/HOMEFIRST_14122026183040_IRDAI_Corporate_agent_-_COR.pdf"
+},
+{
 "symbol": "INDIACEM",
 "date": "2027-01-16",
 "kind": "meeting",
@@ -2615,6 +2624,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MEDICO_12122026184338_Intimation_of_Resignation_Final.pdf"
 },
 {
+"symbol": "MEDPLUS",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Closure of Buy Back with effect from December 14, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_14122026184328_Closure_of_BuyBack.pdf"
+},
+{
 "symbol": "MIRZAINT",
 "date": "2026-12-11",
 "kind": "meeting",
@@ -2799,6 +2817,23 @@
 "link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_11122026203324_Outcome_of_BM_and_Newspaper_Publication.pdf"
 },
 {
+"symbol": "OSIAHYPER",
+"date": "2026-12-14",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Prior Intimation of 10th CoC meeting scheduled to be held on 16.12.2026 3:00 p.m. of Osia Hyper Retail Limited undergoing CIRP",
+"link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_14122026181248_10th_CoC_Meeting_Intimation.pdf"
+},
+{
+"symbol": "OSIAHYPER",
+"date": "2026-12-16",
+"kind": "meeting",
+"title": "Results",
+"detail": "OSIA HYPER RETAIL LIMITED has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17239_WebXMLFile_20261214_180452627.xml"
+},
+{
 "symbol": "PACEDIGITK",
 "date": "2026-12-11",
 "kind": "news",
@@ -2898,6 +2933,14 @@
 "title": "Merger",
 "detail": "Privi Speciality Chemicals Limited has informed the Exchange about the Notice pursuant to the Order dated November 6,2026 passed by the Hon ble NCLT, Mumbai Bench in the matter of Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/FAIRCHEMDP_11122026171906_NoticetoNSEPSCLbyCompanysigned.pdf"
+},
+{
+"symbol": "PROZONER",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Prozone Realty Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "-"
 },
 {
 "symbol": "PVSL",
@@ -3066,6 +3109,14 @@
 "title": "Credit rating update",
 "detail": "Signatureglobal (India) Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_11122026151754_covratingfinalsigned.pdf"
+},
+{
+"symbol": "SILGO",
+"date": "2026-12-14",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Silgo Retail Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
+"link": "-"
 },
 {
 "symbol": "SILVERTUC",
