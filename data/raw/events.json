@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-14T15:31:46Z",
+"fetchedAt": "2026-12-14T16:01:58Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-14T15:31:40Z",
+"fetchedAt": "2026-12-14T16:01:51Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-14T15:31:42Z",
+"fetchedAt": "2026-12-14T16:01:52Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-14T15:31:46Z",
-"count": 201,
+"fetchedAt": "2026-12-14T16:01:58Z",
+"count": 202,
 "error": null
 }
 },
@@ -3308,6 +3308,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Supriya Lifescience Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "TATASTEEL",
+"date": "2026-12-14",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
+"link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf"
 },
 {
 "symbol": "TEMBO",
