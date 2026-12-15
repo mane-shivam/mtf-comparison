@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T13:31:52Z",
+"fetchedAt": "2026-12-15T14:31:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T13:31:46Z",
+"fetchedAt": "2026-12-15T14:31:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T13:31:47Z",
+"fetchedAt": "2026-12-15T14:31:49Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T13:31:52Z",
-"count": 170,
+"fetchedAt": "2026-12-15T14:31:53Z",
+"count": 178,
 "error": null
 }
 },
@@ -1953,6 +1953,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261215_172310315_WEB.html"
 },
 {
+"symbol": "ATALREAL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Atal Realtech Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ATALREAL_15122026190208_ARL_Infomerics_Rating.pdf"
+},
+{
 "symbol": "BAJAJELEC",
 "date": "2026-12-15",
 "kind": "news",
@@ -2011,6 +2020,15 @@
 "title": "Fund raising",
 "detail": "Camlin Fine Sciences Limited has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261210_175039262_WEB.html"
+},
+{
+"symbol": "CANBK",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Canara Bank has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CANBK_15122026191406_Intimationtose1s.pdf"
 },
 {
 "symbol": "CANFINHOME",
@@ -2215,6 +2233,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/EUROTEXIND_15122026161001_BSE_Signed.pdf"
 },
 {
+"symbol": "EVERESTIND",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 we wish to inform you that CRISIL Ratings vide rating rationale dated Decemebr 14, 2026, has revised Credit Rating for long term Bank faci",
+"link": "https://nsearchives.nseindia.in/corporate/EVERESTINDUSTRIES_15122026192844_IntimationCRA151226.pdf"
+},
+{
 "symbol": "FSL",
 "date": "2026-12-15",
 "kind": "news",
@@ -2247,6 +2274,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from GFL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is require",
 "link": "-"
+},
+{
+"symbol": "GLAXO",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_15122026191933_Disclosure_under_Regualtion_30_-_Karnataka_FY_2022-23.pdf"
 },
 {
 "symbol": "GLOBAL",
@@ -2366,6 +2402,15 @@
 "link": "-"
 },
 {
+"symbol": "HITECHCORP",
+"date": "2026-12-15",
+"kind": "news",
+"level": "alert",
+"title": "Delisting",
+"detail": "Hitech Corporation Limited (the Company) has applied for Voluntary Delisting in terms of Regulation 25 of the Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2021, pursuant to the same, it is hereby notified",
+"link": "-"
+},
+{
 "symbol": "HOMEFIRST",
 "date": "2026-12-14",
 "kind": "news",
@@ -2450,6 +2495,14 @@
 "title": "Credit rating update",
 "detail": "Jubilant Foodworks Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_15122026114626_SE_Credit_Rating_Dec2026.pdf"
+},
+{
+"symbol": "JUNIPER",
+"date": "2026-12-18",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "JUNIPER HOTELS LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22603_20261215_195233972_WEB.html"
 },
 {
 "symbol": "KCP",
@@ -2986,6 +3039,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SHRENIK_14122026194048_Disclosure_of_the_Fifth_CoC_Meeting.pdf"
 },
 {
+"symbol": "SHRENIK",
+"date": "2026-12-15",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shrenik Limited has informed the Exchange about Intimation of Rescheduling of the 5th (Fifth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP).",
+"link": "https://nsearchives.nseindia.in/corporate/SHRENIK_15122026190222_Disclosure_of_the_Fifth_CoC_Meeting-Revised.pdf"
+},
+{
 "symbol": "SHYAMCENT",
 "date": "2026-12-14",
 "kind": "result",
@@ -3283,6 +3345,15 @@
 "title": "Credit rating update",
 "detail": "Waaree Energies Limited has informed the Exchange about ESG Rating.",
 "link": "https://nsearchives.nseindia.in/corporate/WAAREE_15122026181614_ESG_Ratings_Signed.pdf"
+},
+{
+"symbol": "WAAREERTL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Waaree Renewable Technologies Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_15122026191242_Intimation-s.pdf"
 },
 {
 "symbol": "WEBELSOLAR",

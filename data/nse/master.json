@@ -16002,7 +16002,7 @@
 "type": "etf"
 },
 {
-"symbol": "MOM50",
+"symbol": "MONIFTY",
 "name": "Nifty 50",
 "isin": "INF247L01536",
 "type": "etf"
@@ -16032,7 +16032,7 @@
 "type": "etf"
 },
 {
-"symbol": "MOM100",
+"symbol": "MOMID100",
 "name": "Nifty Midcap 100",
 "isin": "INF247L01023",
 "type": "etf"
@@ -18111,6 +18111,12 @@
 "symbol": "IVZBSEBK10",
 "name": "BSE TOP 10 BANKS",
 "isin": "INF205KA1CW5",
+"type": "etf"
+},
+{
+"symbol": "BIRLALIQID",
+"name": "CRISIL Liquid Overnight",
+"isin": "INF209KC1AB7",
 "type": "etf"
 }
 ]
