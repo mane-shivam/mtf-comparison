@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T14:31:53Z",
+"fetchedAt": "2026-12-15T15:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T14:31:48Z",
+"fetchedAt": "2026-12-15T15:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T14:31:49Z",
+"fetchedAt": "2026-12-15T15:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T14:31:53Z",
-"count": 178,
+"fetchedAt": "2026-12-15T15:31:47Z",
+"count": 181,
 "error": null
 }
 },
@@ -2420,6 +2420,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HOMEFIRST_14122026183040_IRDAI_Corporate_agent_-_COR.pdf"
 },
 {
+"symbol": "ICICIBANK",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+},
+{
 "symbol": "IIFL",
 "date": "2026-12-15",
 "kind": "news",
@@ -2443,6 +2452,15 @@
 "title": "Results",
 "detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
+},
+{
+"symbol": "INDIANB",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Indian Bank has informed the Exchange about Assignment of fresh rating by CARE Ratings Ltd. and CRISIL Ratings Ltd. to Bank's proposed Rs.5000 Crore Infrastructure Bonds",
+"link": "https://nsearchives.nseindia.in/corporate/INDIANB_15122026201406_SE_Rating_CARE_and_CRISIL_Infrabonds.pdf"
 },
 {
 "symbol": "INDUSFILA",
@@ -2503,6 +2521,15 @@
 "title": "Fund raising",
 "detail": "JUNIPER HOTELS LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22603_20261215_195233972_WEB.html"
+},
+{
+"symbol": "KARURVYSYA",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Karur Vysya Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_15122026202557_NSE_BSE_CR_DSC.pdf"
 },
 {
 "symbol": "KCP",
