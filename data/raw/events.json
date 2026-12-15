@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T09:31:48Z",
+"fetchedAt": "2026-12-15T10:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T09:31:43Z",
+"fetchedAt": "2026-12-15T10:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T09:31:44Z",
+"fetchedAt": "2026-12-15T10:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T09:31:48Z",
-"count": 139,
+"fetchedAt": "2026-12-15T10:31:47Z",
+"count": 144,
 "error": null
 }
 },
@@ -2306,8 +2306,8 @@
 "date": "2026-12-18",
 "kind": "meeting",
 "title": "Fund raising",
-"detail": "Pursuant to Regulation 29 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time, we wish to inform that a meeting of the Board of Directors of the Com",
-"link": "https://nsearchives.nseindia.in/corporate/INA_15122026133809_BSE_NSE_Board_Meeting_Intimation_15_12_2026.pdf"
+"detail": "Insolation Energy Limited has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27673_20261215_153405387_WEB.html"
 },
 {
 "symbol": "INDIACEM",
@@ -2324,6 +2324,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Indus Fila Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is ",
 "link": "-"
+},
+{
+"symbol": "INFY",
+"date": "2027-01-13",
+"kind": "meeting",
+"title": "Results",
+"detail": "INFOSYS LIMITED has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_180_20261215_153342382_WEB.html"
 },
 {
 "symbol": "INOXINDIA",
@@ -2516,6 +2524,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/MONEYBOXX_12122026192539_Appointment_of_SA.pdf"
 },
 {
+"symbol": "MONTEIL",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from MONTEIL LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is req",
+"link": "-"
+},
+{
 "symbol": "MSTCLTD",
 "date": "2026-12-14",
 "kind": "result",
@@ -2602,6 +2618,14 @@
 "title": "Fund raising",
 "detail": "ORCHID PHARMA LIMITED has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18871_20261211_200614907_WEB.html"
+},
+{
+"symbol": "ORIENTCABL",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Orient Cables (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+"link": "-"
 },
 {
 "symbol": "OSIAHYPER",
@@ -2879,6 +2903,14 @@
 "link": "-"
 },
 {
+"symbol": "SUPREME",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Supreme Holdings & Hospitality (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On ba",
+"link": "-"
+},
+{
 "symbol": "SUPRIYA",
 "date": "2026-12-14",
 "kind": "result",
@@ -3042,6 +3074,15 @@
 "title": "Open offer",
 "detail": "Motilal Oswal Investment Advisors Limited (Manager to the Offer) has submitted to the Exchange a copy of Public Announcement under Regulation 3(1) and Regulation 4 read with Regulations 13(1), 14 and 15(1) of the Securities And Exchange Boa",
 "link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_15122026113504_Yatra.pdf"
+},
+{
+"symbol": "ZEEL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Zee Entertainment Enterprises Limited has informed the Exchange about post Buyback Public Announcement for Buyback of Equity Shares",
+"link": "https://nsearchives.nseindia.in/corporate/ZEEL_15122026155313_SEIntimationPOPA15Decsigned.pdf"
 },
 {
 "symbol": "ZENITHSTL",
