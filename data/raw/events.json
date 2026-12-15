@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T10:31:47Z",
+"fetchedAt": "2026-12-15T11:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T10:31:41Z",
+"fetchedAt": "2026-12-15T11:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T10:31:43Z",
+"fetchedAt": "2026-12-15T11:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T10:31:47Z",
-"count": 144,
+"fetchedAt": "2026-12-15T11:31:47Z",
+"count": 154,
 "error": null
 }
 },
@@ -1934,6 +1934,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_11122026191908_Prior_intimation_Board_Meeting.pdf"
 },
 {
+"symbol": "ANSALAPI",
+"date": "2026-12-18",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended September 30, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_15122026164628_Prior_Intimation.pdf"
+},
+{
 "symbol": "BAJAJELEC",
 "date": "2026-12-15",
 "kind": "news",
@@ -2169,6 +2177,15 @@
 "link": "-"
 },
 {
+"symbol": "EUROTEXIND",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Eurotex Industries and Exports Limited has informed regarding Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI LODR) Proposal for sale of land at Uchagaon, Kolhapur for which A",
+"link": "https://nsearchives.nseindia.in/corporate/EUROTEXIND_15122026161001_BSE_Signed.pdf"
+},
+{
 "symbol": "GAIL",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -2275,6 +2292,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from HEC Infra Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
 "link": "-"
+},
+{
+"symbol": "HGINFRA",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "H.G. Infra Engineering Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/HGINFRA_15122026162808_FinalIntimation.pdf"
 },
 {
 "symbol": "HGS",
@@ -2580,6 +2606,14 @@
 "link": "-"
 },
 {
+"symbol": "NDLVENTURE",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from NDL Ventures Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
+"link": "-"
+},
+{
 "symbol": "NDRINVIT",
 "date": "2026-12-14",
 "kind": "meeting",
@@ -2712,6 +2746,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/PNGJEWELLERS_14122026191036_Intimationofcreditrating.pdf"
 },
 {
+"symbol": "PREMIER",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Premier Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is req",
+"link": "-"
+},
+{
 "symbol": "PRIMO",
 "date": "2026-12-14",
 "kind": "result",
@@ -2746,6 +2788,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/RAMCOIND_15122026131750_Reg30Intimation15122026.pdf"
 },
 {
+"symbol": "RAMCOSYS",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Ramco Systems Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOSYS_15122026163817_15122026UpdationofAppealStatus.pdf"
+},
+{
 "symbol": "RHL",
 "date": "2026-12-14",
 "kind": "result",
@@ -2769,6 +2820,15 @@
 "title": "Fund raising",
 "detail": "SBC Exports Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20202_20261210_181434802_WEB.html"
+},
+{
+"symbol": "SCHNEIDER",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Schneider Electric Infrastructure Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SCHNEIDER_15122026161748_IntimationAY_2021-22Dec152026.pdf"
 },
 {
 "symbol": "SEYAIND",
@@ -2852,6 +2912,14 @@
 "title": "Regulatory/tax order",
 "detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of an order for Vascular Concepts Limited ( VCL , merged with the Company) from the Office of the Commissioner of Central Tax, Appeals-II Commissionerate, Benga",
 "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_15122026111348_26_GST_Appeal_Order_VCL_JC.pdf"
+},
+{
+"symbol": "SRPL",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Shree Ram Proteins Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
+"link": "-"
 },
 {
 "symbol": "STCINDIA",
@@ -2961,6 +3029,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/TRAVELFOOD_ROID_105877_KMP_Doc.zip"
 },
 {
+"symbol": "TVSSCS",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "TVS Supply Chain Solutions Limited has informed the Exchange about Corrigendum to the order of the NCLT, Bengaluru Bench sanctioning the Scheme of Amalgamation",
+"link": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_15122026164641_Intimation_-_NCLT_Bengaluru_Corrigendumsd.pdf"
+},
+{
 "symbol": "ULTRACEMCO",
 "date": "2027-01-18",
 "kind": "meeting",
@@ -2984,6 +3061,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Fujiyama Power Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_14122026154046_Dis14.pdf"
+},
+{
+"symbol": "VADILALIND",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Vadilal Industries Limited has informed the Exchange about Credit Rating- Others",
+"link": "https://nsearchives.nseindia.in/corporate/VADILALIND_15122026165203_Credit_Rating_VIL_15122026.pdf"
 },
 {
 "symbol": "VIKASECO",
