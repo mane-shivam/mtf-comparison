@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T03:31:44Z",
+"fetchedAt": "2026-12-15T04:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T03:31:38Z",
+"fetchedAt": "2026-12-15T04:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T03:31:40Z",
+"fetchedAt": "2026-12-15T04:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T03:31:44Z",
-"count": 117,
+"fetchedAt": "2026-12-15T04:31:46Z",
+"count": 118,
 "error": null
 }
 },
@@ -1899,6 +1899,15 @@
 "title": "Credit rating update",
 "detail": "Adani Green Energy Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_14122026205819_Letters.pdf"
+},
+{
+"symbol": "ADANIGREEN",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Adani Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_15122026091528_Letters.pdf"
 },
 {
 "symbol": "ADL",
