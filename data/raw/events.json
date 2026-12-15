@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T12:31:49Z",
+"fetchedAt": "2026-12-15T12:56:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T12:31:42Z",
+"fetchedAt": "2026-12-15T12:56:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T12:31:43Z",
+"fetchedAt": "2026-12-15T12:56:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T12:31:49Z",
-"count": 166,
+"fetchedAt": "2026-12-15T12:56:36Z",
+"count": 168,
 "error": null
 }
 },
@@ -2830,6 +2830,15 @@
 "link": "-"
 },
 {
+"symbol": "PRIORITY",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Priority Jewels Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/PRIORITY_15122026180309_Intimation_to_Stock_Exchange_Revision_in_credit_rating.pdf"
+},
+{
 "symbol": "PROZONER",
 "date": "2026-12-14",
 "kind": "result",
@@ -3147,6 +3156,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2210_20261201_115717788_WEB.html"
 },
 {
+"symbol": "UNIPARTS",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Uniparts India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/UNIPARTS_ROID_105962_KMP_Doc.zip"
+},
+{
 "symbol": "UNIVPHOTO",
 "date": "2026-12-14",
 "kind": "result",
@@ -3235,7 +3253,7 @@
 "level": "watch",
 "title": "Credit rating update",
 "detail": "Waaree Energies Limited has informed the Exchange about ESG Rating.",
-"link": "https://nsearchives.nseindia.in/corporate/WAAREE_15122026124319_ESG_Ratings_Signed.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/WAAREE_15122026181614_ESG_Ratings_Signed.pdf"
 },
 {
 "symbol": "WEBELSOLAR",
