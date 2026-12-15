@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-15T01:31:44Z",
+"fetchedAt": "2026-12-15T02:31:47Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 440,
-"fetchedAt": "2026-12-15T01:31:44Z",
+"fetchedAt": "2026-12-15T02:31:47Z",
 "error": null
 }
 },
@@ -496,8 +496,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "KAPSTON",
@@ -546,8 +546,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "MANGALAM",
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "INTENTECH",
@@ -1506,8 +1506,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "SYNCOMF",
@@ -1576,8 +1576,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "WOMANCART",
@@ -4316,8 +4316,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "VEEKAYEM",
@@ -4386,8 +4386,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-15",
-"exact": true
+"exact": true,
+"since": "2026-12-15"
 },
 {
 "symbol": "ZEAL",
