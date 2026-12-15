@@ -1,28 +1,27 @@
 {
-"fetchedAt": "2026-12-15T12:56:36Z",
+"fetchedAt": "2026-12-15T13:31:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T12:56:30Z",
+"fetchedAt": "2026-12-15T13:31:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T12:56:31Z",
+"fetchedAt": "2026-12-15T13:31:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T12:56:36Z",
-"count": 168,
+"fetchedAt": "2026-12-15T13:31:52Z",
+"count": 170,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-15",
+"date": "2026-12-16",
 "symbols": [
 "AMBUJACEM",
-"APLAPOLLO",
 "KAYNES",
 "MANAPPURAM",
 "SAIL"
@@ -47,7 +46,7 @@
 },
 "BLUECHIP": {
 "band": 2,
-"series": "EQ"
+"series": "BE"
 },
 "DHARAN": {
 "band": 2,
@@ -136,6 +135,10 @@
 "SUPREMEENG": {
 "band": 2,
 "series": "BZ"
+},
+"TIKONA": {
+"band": 2,
+"series": "BE"
 },
 "VIVIMEDLAB": {
 "band": 2,
@@ -237,6 +240,10 @@
 "band": 5,
 "series": "BE"
 },
+"ARCOTECH": {
+"band": 5,
+"series": "BE"
+},
 "ARENTERP": {
 "band": 5,
 "series": "BE"
@@ -294,6 +301,10 @@
 "series": "BE"
 },
 "BIRLACABLE": {
+"band": 5,
+"series": "EQ"
+},
+"BIRLALIQID": {
 "band": 5,
 "series": "EQ"
 },
@@ -1113,10 +1124,6 @@
 "band": 5,
 "series": "BE"
 },
-"TIKONA": {
-"band": 5,
-"series": "BE"
-},
 "TIL": {
 "band": 5,
 "series": "EQ"
@@ -1191,7 +1198,7 @@
 },
 "VCL": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "VENUSREM": {
 "band": 5,
@@ -1825,6 +1832,10 @@
 "band": 10,
 "series": "EQ"
 },
+"TECILCHEM": {
+"band": 10,
+"series": "EQ"
+},
 "THELEELA": {
 "band": 10,
 "series": "EQ"
@@ -2202,6 +2213,15 @@
 "title": "Material issue",
 "detail": "Eurotex Industries and Exports Limited has informed regarding Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI LODR) Proposal for sale of land at Uchagaon, Kolhapur for which A",
 "link": "https://nsearchives.nseindia.in/corporate/EUROTEXIND_15122026161001_BSE_Signed.pdf"
+},
+{
+"symbol": "FSL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Firstsource Solutions Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/FSL_15122026184854_Reg_30-_Credit_Rating_CAREsigned.pdf"
 },
 {
 "symbol": "GAIL",
@@ -2795,6 +2815,15 @@
 "title": "Bonus",
 "detail": "PRIME FOCUS LIMITED has informed the Exchange about Board Meeting to be held on 12-Dec-2026 to consider and approve Increase in authorised capital/Bonus.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2413_20261209_222100178_WEB.html"
+},
+{
+"symbol": "PIGL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Power & Instrumentation (Gujarat) Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/PIGL_15122026184853_Regulation_30_Disclosure_-_Award_of_Order.pdf"
 },
 {
 "symbol": "PILANIINVS",
