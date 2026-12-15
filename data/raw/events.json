@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T11:31:47Z",
+"fetchedAt": "2026-12-15T12:31:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T11:31:42Z",
+"fetchedAt": "2026-12-15T12:31:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T11:31:43Z",
+"fetchedAt": "2026-12-15T12:31:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T11:31:47Z",
-"count": 154,
+"fetchedAt": "2026-12-15T12:31:49Z",
+"count": 166,
 "error": null
 }
 },
@@ -1938,8 +1938,8 @@
 "date": "2026-12-18",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended September 30, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_15122026164628_Prior_Intimation.pdf"
+"detail": "ANSAL PROPERTIES & INFRASTRUCTURE LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261215_172310315_WEB.html"
 },
 {
 "symbol": "BAJAJELEC",
@@ -1949,6 +1949,15 @@
 "title": "Director/KMP resigned",
 "detail": "Bajaj Electricals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_ROID_105939_KMP_Doc.zip"
+},
+{
+"symbol": "BALKRISIND",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Balkrishna Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BALKRISIND_15122026175514_Credit_Rating_Signed.pdf"
 },
 {
 "symbol": "BODALCHEM",
@@ -2117,6 +2126,15 @@
 "link": "-"
 },
 {
+"symbol": "DNAMEDIA",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Diligent Media Corporation Limited has informed the Exchange about Initiation of Arbitration Proceedings by the Company.",
+"link": "https://nsearchives.nseindia.in/corporate/DNAMEDIA_15122026173448_DMCL.pdf"
+},
+{
 "symbol": "DRREDDY",
 "date": "2026-12-14",
 "kind": "news",
@@ -2262,6 +2280,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26912_20261214_161438907_WEB.html"
 },
 {
+"symbol": "GREENPLY",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Greenply Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/GREEN_15122026173455_Updates_15122026.pdf"
+},
+{
 "symbol": "GUJAPOLLO",
 "date": "2026-12-14",
 "kind": "result",
@@ -2326,6 +2353,15 @@
 "title": "Licence suspended",
 "detail": "Home First Finance Company India Limited has informed the Exchange about Renewal of Certificate of Registration by the Insurance Regulatory and Development Authority of India ( IRDAI ) to act as Corporate Agent (Composite)",
 "link": "https://nsearchives.nseindia.in/corporate/HOMEFIRST_14122026183040_IRDAI_Corporate_agent_-_COR.pdf"
+},
+{
+"symbol": "IIFL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "IIFL Finance Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/IIFL_15122026172135_RatingSEIntimation.pdf"
 },
 {
 "symbol": "INA",
@@ -2590,6 +2626,22 @@
 "link": "-"
 },
 {
+"symbol": "NAHARINDUS",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Nahar Industrial Enterprises Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "-"
+},
+{
+"symbol": "NATHBIOGEN",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Nath Bio-Genes (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "-"
+},
+{
 "symbol": "NAVKARURB",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -2622,11 +2674,27 @@
 "link": "https://nsearchives.nseindia.in/corporate/NDRINVIT_14122026154726_Intimation_of_BM_signed.pdf"
 },
 {
+"symbol": "NECLIFE",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Nectar Lifesciences Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "-"
+},
+{
 "symbol": "NELCAST",
 "date": "2026-12-14",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Nelcast Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is req",
+"link": "-"
+},
+{
+"symbol": "NITINFIRE",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Nitin Fire Protection Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of",
 "link": "-"
 },
 {
@@ -2797,12 +2865,28 @@
 "link": "https://nsearchives.nseindia.in/corporate/RAMCOSYS_15122026163817_15122026UpdationofAppealStatus.pdf"
 },
 {
+"symbol": "RELINFRA",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Reliance Infrastructure Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "-"
+},
+{
 "symbol": "RHL",
 "date": "2026-12-14",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Robust Hotels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "-"
+},
+{
+"symbol": "RUSTOMJEE",
+"date": "2026-12-18",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "KEYSTONE REALTORS LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20807_20261215_172548761_WEB.html"
 },
 {
 "symbol": "SAPPHIRE",
@@ -2955,6 +3039,15 @@
 "link": "-"
 },
 {
+"symbol": "SUNPHARMA",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+},
+{
 "symbol": "SUNSHINE",
 "date": "2026-12-14",
 "kind": "result",
@@ -2976,6 +3069,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Supreme Holdings & Hospitality (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On ba",
+"link": "-"
+},
+{
+"symbol": "SUPREMEINF",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Supreme Infrastructure India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
 "link": "-"
 },
 {
