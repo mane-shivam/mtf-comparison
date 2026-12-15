@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T08:31:44Z",
+"fetchedAt": "2026-12-15T09:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T08:31:39Z",
+"fetchedAt": "2026-12-15T09:31:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T08:31:40Z",
+"fetchedAt": "2026-12-15T09:31:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T08:31:44Z",
-"count": 134,
+"fetchedAt": "2026-12-15T09:31:48Z",
+"count": 139,
 "error": null
 }
 },
@@ -1934,6 +1934,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_11122026191908_Prior_intimation_Board_Meeting.pdf"
 },
 {
+"symbol": "BAJAJELEC",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Bajaj Electricals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_ROID_105939_KMP_Doc.zip"
+},
+{
 "symbol": "BODALCHEM",
 "date": "2026-12-14",
 "kind": "news",
@@ -1999,6 +2008,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Cerebra Integrated Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ",
 "link": "-"
+},
+{
+"symbol": "CHOICEIN",
+"date": "2026-12-18",
+"kind": "action",
+"title": "Bonus",
+"detail": "Bonus 1:1",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=CHOICEIN"
 },
 {
 "symbol": "CHOLAFIN",
@@ -2301,6 +2318,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
 },
 {
+"symbol": "INDUSFILA",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Indus Fila Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is ",
+"link": "-"
+},
+{
 "symbol": "INOXINDIA",
 "date": "2026-12-15",
 "kind": "news",
@@ -2413,6 +2438,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/LANCOR2023_15122026114327_AvignaS.pdf"
 },
 {
+"symbol": "LEEL",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from LEEL Electricals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
+"link": "-"
+},
+{
 "symbol": "LT",
 "date": "2026-12-14",
 "kind": "news",
@@ -2438,6 +2471,14 @@
 "title": "Credit rating update",
 "detail": "L&T Technology Services Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/LTTS_13122026224734_CFCFinleaseESGRating13122026_sd.pdf"
+},
+{
+"symbol": "MADHUCON",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Madhucon Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf"
 },
 {
 "symbol": "MEDICAMEQ",
