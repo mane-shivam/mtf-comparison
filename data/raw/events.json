@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T06:31:46Z",
+"fetchedAt": "2026-12-15T07:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T06:31:41Z",
+"fetchedAt": "2026-12-15T07:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T06:31:42Z",
+"fetchedAt": "2026-12-15T07:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T06:31:46Z",
-"count": 123,
+"fetchedAt": "2026-12-15T07:31:45Z",
+"count": 127,
 "error": null
 }
 },
@@ -1975,6 +1975,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_760_20261211_190358370_WEB.html"
 },
 {
+"symbol": "CCCL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Consolidated Construction Consortium Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CCCL_15122026124531_CCCLCREDITRATING.pdf"
+},
+{
 "symbol": "CEREBRAINT",
 "date": "2026-12-14",
 "kind": "result",
@@ -2072,6 +2081,15 @@
 "title": "Regulatory/tax order",
 "detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/DRREDDY_14122026162909_SE_intimation_GST_Penalty__signed.pdf"
+},
+{
+"symbol": "DSFCL",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "DCM Shriram Fine Chemicals Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/DSFCL_15122026121007_intimationofcreditratingsigned.pdf"
 },
 {
 "symbol": "DVL",
@@ -2611,6 +2629,15 @@
 "link": "-"
 },
 {
+"symbol": "SAPPHIRE",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_15122026122513_UpdateofGSTLitigation15122026.pdf"
+},
+{
 "symbol": "SBC",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -2880,6 +2907,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Visagar Polytex Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "-"
+},
+{
+"symbol": "WAAREEENER",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Waaree Energies Limited has informed the Exchange about ESG Rating.",
+"link": "https://nsearchives.nseindia.in/corporate/WAAREE_15122026124319_ESG_Ratings_Signed.pdf"
 },
 {
 "symbol": "WEBELSOLAR",
