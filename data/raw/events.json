@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T07:31:45Z",
+"fetchedAt": "2026-12-15T08:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T07:31:40Z",
+"fetchedAt": "2026-12-15T08:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T07:31:41Z",
+"fetchedAt": "2026-12-15T08:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T07:31:45Z",
-"count": 127,
+"fetchedAt": "2026-12-15T08:31:44Z",
+"count": 134,
 "error": null
 }
 },
@@ -1943,6 +1943,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BODALCHEM_14122026192955_BodalChem_Intimation_14_12_2026_Credit_rating.pdf"
 },
 {
+"symbol": "BODALCHEM",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bodal Chemicals Limited has informed the Exchange about Credit Rating- Others",
+"link": "https://nsearchives.nseindia.in/corporate/BODALCHEM_15122026134404_BodalChem_15_12_2026_Revise_inti_rating.pdf"
+},
+{
 "symbol": "BOSCHLTD",
 "date": "2026-12-23",
 "kind": "action",
@@ -1990,6 +1999,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Cerebra Integrated Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ",
 "link": "-"
+},
+{
+"symbol": "CHOLAFIN",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Cholamandalam Investment and Finance Company Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/lakshmits_15122026130341_SE_Intimation_-_Credit_Rating_SP_Dec2026.pdf"
 },
 {
 "symbol": "CLEDUCATE",
@@ -2115,6 +2133,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Easy Trip Planners Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
 "link": "-"
+},
+{
+"symbol": "EBGNG",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GNGNSE_15122026135147_Reg_30_Intimation.pdf"
 },
 {
 "symbol": "EIFFL",
@@ -2256,6 +2283,14 @@
 "title": "Licence suspended",
 "detail": "Home First Finance Company India Limited has informed the Exchange about Renewal of Certificate of Registration by the Insurance Regulatory and Development Authority of India ( IRDAI ) to act as Corporate Agent (Composite)",
 "link": "https://nsearchives.nseindia.in/corporate/HOMEFIRST_14122026183040_IRDAI_Corporate_agent_-_COR.pdf"
+},
+{
+"symbol": "INA",
+"date": "2026-12-18",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Pursuant to Regulation 29 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time, we wish to inform that a meeting of the Board of Directors of the Com",
+"link": "https://nsearchives.nseindia.in/corporate/INA_15122026133809_BSE_NSE_Board_Meeting_Intimation_15_12_2026.pdf"
 },
 {
 "symbol": "INDIACEM",
@@ -2464,6 +2499,14 @@
 "link": "-"
 },
 {
+"symbol": "MVELECTRO",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from MV Electrosystems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
+},
+{
 "symbol": "NAVKARURB",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -2502,6 +2545,14 @@
 "title": "Fund raising",
 "detail": "ONELIFE CAPITAL ADVISORS LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5295_20261214_165145928_WEB.html"
+},
+{
+"symbol": "ORCHASP",
+"date": "2026-12-15",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Orchasp Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is req",
+"link": "-"
 },
 {
 "symbol": "ORCHPHARMA",
@@ -2619,6 +2670,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Parminder Kaur and Anumeet Kaur has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) R",
 "link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_14122026112640_Disclosure1.pdf"
+},
+{
+"symbol": "RAMCOIND",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Ramco Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOIND_15122026131750_Reg30Intimation15122026.pdf"
 },
 {
 "symbol": "RHL",
