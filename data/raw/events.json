@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T15:31:47Z",
+"fetchedAt": "2026-12-15T16:31:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T15:31:41Z",
+"fetchedAt": "2026-12-15T16:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T15:31:43Z",
+"fetchedAt": "2026-12-15T16:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T15:31:47Z",
-"count": 181,
+"fetchedAt": "2026-12-15T16:31:47Z",
+"count": 183,
 "error": null
 }
 },
@@ -1962,6 +1962,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ATALREAL_15122026190208_ARL_Infomerics_Rating.pdf"
 },
 {
+"symbol": "AXISBANK",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Axis Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/AXISBANK1_15122026214800_Axis_Bank_SE_Intimation_Moodys_Signed.pdf"
+},
+{
 "symbol": "BAJAJELEC",
 "date": "2026-12-15",
 "kind": "news",
@@ -2426,7 +2435,7 @@
 "level": "watch",
 "title": "Credit rating update",
 "detail": "ICICI Bank Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
 },
 {
 "symbol": "IIFL",
@@ -2649,6 +2658,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Madhucon Projects Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf"
+},
+{
+"symbol": "MAXHEALTH",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Max Healthcare Institute Limited has informed the Exchange about disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/MAXHEALTH_15122026211626_SE_Disclosure__Kalinga_Hearing.pdf"
 },
 {
 "symbol": "MEDICAMEQ",
