@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T11:31:44Z",
+"fetchedAt": "2026-12-16T12:31:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T11:31:39Z",
+"fetchedAt": "2026-12-16T12:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T11:31:40Z",
+"fetchedAt": "2026-12-16T12:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T11:31:44Z",
-"count": 223,
+"fetchedAt": "2026-12-16T12:31:46Z",
+"count": 236,
 "error": null
 }
 },
@@ -294,7 +294,7 @@
 },
 "BI": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "BILVYAPAR": {
 "band": 5,
@@ -909,6 +909,10 @@
 "series": "BE"
 },
 "PVP": {
+"band": 5,
+"series": "EQ"
+},
+"QUICKHEAL": {
 "band": 5,
 "series": "EQ"
 },
@@ -1548,6 +1552,10 @@
 "band": 10,
 "series": "EQ"
 },
+"LALBABA": {
+"band": 10,
+"series": "EQ"
+},
 "LALITHAA": {
 "band": 10,
 "series": "EQ"
@@ -1657,10 +1665,6 @@
 "series": "EQ"
 },
 "PRASOLCHEM": {
-"band": 10,
-"series": "EQ"
-},
-"QUICKHEAL": {
 "band": 10,
 "series": "EQ"
 },
@@ -1903,6 +1907,14 @@
 },
 "events": [
 {
+"symbol": "3PLAND",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from 3P Land Holdings Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
+"link": "https://nsearchives.nseindia.in/corporate/3PLAND_19112026084851_NSEQuerySept2026Results_Reply.pdf"
+},
+{
 "symbol": "773GS2034",
 "date": "2026-12-18",
 "kind": "action",
@@ -2081,6 +2093,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1043_20261214_152000324_WEB.html"
 },
 {
+"symbol": "BRNL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharat Road Network Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BRNL_16122026174112_Announcement_Fine_BSE_and_NSE-Signed.pdf"
+},
+{
 "symbol": "CAMLINFINE",
 "date": "2026-12-15",
 "kind": "meeting",
@@ -2207,6 +2228,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf"
 },
 {
+"symbol": "CRAFTSMAN",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Craftsman Automation Limited has has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) ",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_16122026173840_Dis22.pdf"
+},
+{
 "symbol": "CUB",
 "date": "2026-12-16",
 "kind": "news",
@@ -2240,6 +2270,15 @@
 "link": "-"
 },
 {
+"symbol": "DALMIASUG",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Dalmia Bharat Sugar and Industries Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_16122026170205_Dalmia.pdf"
+},
+{
 "symbol": "DAMODARIND",
 "date": "2026-12-15",
 "kind": "news",
@@ -2255,6 +2294,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Valor Estate Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
 "link": "-"
+},
+{
+"symbol": "DCM",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "DCM Limited has informed the Exchange about Administrative warning letter received from SEBI.",
+"link": "https://nsearchives.nseindia.in/corporate/DCMCS_16122026172428_SE_Intimation_SD.pdf"
 },
 {
 "symbol": "DEVX",
@@ -2385,6 +2433,14 @@
 "title": "Dividend",
 "detail": "GAIL (India) Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1594_20261211_165015807_WEB.html"
+},
+{
+"symbol": "GAIL",
+"date": "2026-12-22",
+"kind": "action",
+"title": "Ex-dividend",
+"detail": "Interim Dividend - Rs 5 Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=GAIL"
 },
 {
 "symbol": "GALAPREC",
@@ -2738,6 +2794,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22603_20261215_195233972_WEB.html"
 },
 {
+"symbol": "JYOTHYLAB",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "M. P. Divakaran has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_16122026174449_15122026190639_JYOTHYLAB.pdf"
+},
+{
 "symbol": "KANPRPLA",
 "date": "2026-12-16",
 "kind": "news",
@@ -2771,6 +2836,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Kokuyo Camlin Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "-"
+},
+{
+"symbol": "KOKUYOCMLN",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Announcement under regulation 30 of SEBI (LODR) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/RAVIDAMLE_16122026180030_KCLReg30DisclosureLucknowGSTorder.pdf"
 },
 {
 "symbol": "KOTAKBANK",
@@ -2883,6 +2957,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf"
 },
 {
+"symbol": "MANGALAM",
+"date": "2026-12-16",
+"kind": "news",
+"level": "alert",
+"title": "Default",
+"detail": "Mangalam Drugs And Organics Limited has informed the Exchange about Fraud/Default/Arrest",
+"link": "https://nsearchives.nseindia.in/corporate/MANGALAM_16122026171658_SE51_s.pdf"
+},
+{
 "symbol": "MANIKA",
 "date": "2026-12-16",
 "kind": "news",
@@ -2890,6 +2973,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Bharat Value Fund-Series III has submitted to the Exchange a copy of Disclosure under Regulation 29(2) of SEBI (SAST) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_15122026184908_MANIKA29.pdf"
+},
+{
+"symbol": "MANINFRA",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Man Infraconstruction Limited has informed the Exchange regarding Closure of Buy Back with effect from December 16, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/kunjalparekh_16122026172251_MICL.pdf"
 },
 {
 "symbol": "MAXHEALTH",
@@ -3163,12 +3255,30 @@
 "link": "https://nsearchives.nseindia.in/corporate/PIGL_15122026184853_Regulation_30_Disclosure_-_Award_of_Order.pdf"
 },
 {
+"symbol": "PIIND",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "PI Industries Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/PIIND_16122026173901_RevisioninCreditRatingsd.pdf"
+},
+{
 "symbol": "PILANIINVS",
 "date": "2026-12-14",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Pilani Investment and Industries Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
 "link": "-"
+},
+{
+"symbol": "PITTIENG",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Pitti Engineering Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/PITTIENG_ROID_105990_KMP_Doc.zip"
 },
 {
 "symbol": "PNGJL",
@@ -3448,6 +3558,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Shree Ram Proteins Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
 "link": "-"
+},
+{
+"symbol": "STARCEMENT",
+"date": "2026-12-16",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Star Cement Limited has informed the Exchange about receipt of Environmental Clearance by Star Cement North-East Limited, a Material Subsidiary of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/STARCEMENT_16122026174431_Intimation_to_SE_EC_SCNEL_Rajasthan.pdf"
 },
 {
 "symbol": "STCINDIA",
