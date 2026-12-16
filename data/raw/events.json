@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T15:31:50Z",
+"fetchedAt": "2026-12-16T16:32:04Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T15:31:44Z",
+"fetchedAt": "2026-12-16T16:31:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T15:31:46Z",
+"fetchedAt": "2026-12-16T16:32:00Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T15:31:50Z",
-"count": 256,
+"fetchedAt": "2026-12-16T16:32:04Z",
+"count": 259,
 "error": null
 }
 },
@@ -2462,6 +2462,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/FSL_15122026184854_Reg_30-_Credit_Rating_CAREsigned.pdf"
 },
 {
+"symbol": "FUSIONCX",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Fusion CX Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/FUSIONCX_16122026214125_FusionCXReg30IntimationAppointmentofStatutoryAuditorsin23rdAGMSigned.pdf"
+},
+{
 "symbol": "GAIL",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -3352,6 +3361,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17681_20261214_105112767_WEB.html"
 },
 {
+"symbol": "PATANJALI",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Patanjali Foods Limited has informed the Exchange about Buyback",
+"link": "https://nsearchives.nseindia.in/corporate/RUCHI_16122026211313_Outcome.pdf"
+},
+{
 "symbol": "PIGL",
 "date": "2026-12-15",
 "kind": "news",
@@ -3453,6 +3471,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Prudential Sugar Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
 "link": "-"
+},
+{
+"symbol": "PTL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "PTL Enterprises Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/meenakshi_cs13_gmail_com_16122026214904_Final_SEBI_Disclosure_under_regulation_30_of_DRT_order_16_Dec_2026_.pdf"
 },
 {
 "symbol": "QUADFUTURE",
