@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-16T12:31:46Z",
+"fetchedAt": "2026-12-16T13:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T12:31:40Z",
+"fetchedAt": "2026-12-16T13:31:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T12:31:42Z",
+"fetchedAt": "2026-12-16T13:31:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T12:31:46Z",
-"count": 236,
+"fetchedAt": "2026-12-16T13:31:48Z",
+"count": 244,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-16",
+"date": "2026-12-17",
 "symbols": [
 "AMBUJACEM",
 "KAYNES",
@@ -2007,6 +2007,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/AXISBANK1_15122026214800_Axis_Bank_SE_Intimation_Moodys_Signed.pdf"
 },
 {
+"symbol": "AXISBANK",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Axis Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/AXISBANK1_16122026184845_SEIntimationAnalystPresentationSigned.pdf"
+},
+{
 "symbol": "BAJAJ-AUTO",
 "date": "2026-12-16",
 "kind": "news",
@@ -2049,6 +2058,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from BF Utilities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
 "link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf"
+},
+{
+"symbol": "BHARATFORG",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharat Forge Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_16122026183051_SEIntimationKdriveOrder_sd.pdf"
 },
 {
 "symbol": "BODALCHEM",
@@ -2596,6 +2614,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HGINFRA_15122026162808_FinalIntimation.pdf"
 },
 {
+"symbol": "HGINFRA",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "H.G. Infra Engineering Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/HGINFRA_16122026183603_FinalIntimation.pdf"
+},
+{
 "symbol": "HGS",
 "date": "2026-12-14",
 "kind": "result",
@@ -2646,6 +2673,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HOMEFIRST_14122026183040_IRDAI_Corporate_agent_-_COR.pdf"
 },
 {
+"symbol": "HPIL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Hindprakash Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/HPIL_ROID_105998_KMP_Doc.zip"
+},
+{
 "symbol": "ICICIBANK",
 "date": "2026-12-15",
 "kind": "news",
@@ -2671,6 +2707,15 @@
 "title": "Licence suspended",
 "detail": "ICICI Life Insurance Limited has informed the Exchange about granting of regulatory approval by the Insurance Regulatory and Development Authority of India for reclassification of Prudential Corporation Holdings Limited from Promoter to Inv",
 "link": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_16122026165045_Stock_Exchange_Intimation_December_16_2026.pdf"
+},
+{
+"symbol": "IDEA",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vodafone Idea Limited has informed the Exchange about announcement under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_16122026181720_SEIntimationGSTPenalty16122026Signed.pdf"
 },
 {
 "symbol": "IIFL",
@@ -2871,6 +2916,15 @@
 "link": "-"
 },
 {
+"symbol": "KRN",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "KRN Heat Exchanger and Refrigeration Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/KRN_ROID_106000_KMP_Doc.zip"
+},
+{
 "symbol": "KRONOX",
 "date": "2026-12-14",
 "kind": "result",
@@ -3065,6 +3119,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from MV Electrosystems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "-"
+},
+{
+"symbol": "NAGAFERT",
+"date": "2026-12-19",
+"kind": "meeting",
+"title": "Results",
+"detail": "NAGARJUNA FERTILIZERS AND CHEMICALS LIMITED has informed the Exchange about Board Meeting to be held on 19-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13915_20261216_184913248_WEB.html"
 },
 {
 "symbol": "NAHARINDUS",
@@ -3640,6 +3702,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Supreme Infrastructure India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
 "link": "-"
+},
+{
+"symbol": "SUPREMEINF",
+"date": "2026-12-19",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider and approve the conversion of warrants into equity shares of the Company, in accordance with the applicable provisions of the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, and other applicable laws.",
+"link": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_16122026180507_Intimation_Letter.pdf"
 },
 {
 "symbol": "SUPRIYA",
