@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T10:31:55Z",
+"fetchedAt": "2026-12-16T11:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T10:31:50Z",
+"fetchedAt": "2026-12-16T11:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T10:31:51Z",
+"fetchedAt": "2026-12-16T11:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T10:31:55Z",
-"count": 213,
+"fetchedAt": "2026-12-16T11:31:44Z",
+"count": 223,
 "error": null
 }
 },
@@ -2022,6 +2022,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BALKRISIND_15122026175514_Credit_Rating_Signed.pdf"
 },
 {
+"symbol": "BELRISE",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Belrise Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BELRISE_16122026162836_BELRISE_Submission_of_Credit_Ratings16122026Signed.pdf"
+},
+{
 "symbol": "BFUTILITIE",
 "date": "2026-12-16",
 "kind": "result",
@@ -2215,6 +2224,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21901_20261207_193454806_WEB.html"
 },
 {
+"symbol": "CUBEXTUB",
+"date": "2026-12-19",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider and approve a proposal for investment in the equity share capital of a company with a view to acquiring a controlling stake therein, thereby making it a subsidiary of Cubex Tubings Limited, subject to such approvals as may be re",
+"link": "https://nsearchives.nseindia.in/corporate/CUBEXTUB_16122026163156_Board_Meeting_Intimation__1_.pdf"
+},
+{
 "symbol": "CUPID",
 "date": "2026-12-14",
 "kind": "result",
@@ -2238,6 +2255,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Valor Estate Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
 "link": "-"
+},
+{
+"symbol": "DEVX",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Shah Parth Naimeshbhai,Rushit Shah,Umesh Uttamchandani has submitted to the Exchange a copy of Disclosure under Regulation 31 of the SEBI (SAST) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_15122026190120_DEVX.pdf"
 },
 {
 "symbol": "DJML",
@@ -2522,12 +2548,28 @@
 "link": "-"
 },
 {
+"symbol": "HGS",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Hinduja Global Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf"
+},
+{
 "symbol": "HINDCOMPOS",
 "date": "2026-12-14",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Hindustan Composites Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "-"
+},
+{
+"symbol": "HINDCOMPOS",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Hindustan Composites Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "https://nsearchives.nseindia.in/corporate/HINDCOMPOS_16122026150803_Clarification_Letter.pdf"
 },
 {
 "symbol": "HITECHCORP",
@@ -2564,6 +2606,15 @@
 "title": "Regulatory/tax order",
 "detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/ICICIGI_16122026111944_SE_Intimation_West_Bengal_FY2022-23.pdf"
+},
+{
+"symbol": "ICICILIFE",
+"date": "2026-12-16",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "ICICI Life Insurance Limited has informed the Exchange about granting of regulatory approval by the Insurance Regulatory and Development Authority of India for reclassification of Prudential Corporation Holdings Limited from Promoter to Inv",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_16122026165045_Stock_Exchange_Intimation_December_16_2026.pdf"
 },
 {
 "symbol": "IIFL",
@@ -2632,6 +2683,15 @@
 "title": "Credit rating update",
 "detail": "INOX India Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/KAMLESHS_15122026113913_SECreditRatingIndiaRatings15122026signed.pdf"
+},
+{
+"symbol": "INTENTECH",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Intense Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/INTENTECH_ROID_105982_KMP_Doc.zip"
 },
 {
 "symbol": "JINDALPOLY",
@@ -2823,6 +2883,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MADHUCON_14122026142720_REVOBMBSENSEReply141226MR.pdf"
 },
 {
+"symbol": "MANIKA",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Bharat Value Fund-Series III has submitted to the Exchange a copy of Disclosure under Regulation 29(2) of SEBI (SAST) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_15122026184908_MANIKA29.pdf"
+},
+{
 "symbol": "MAXHEALTH",
 "date": "2026-12-15",
 "kind": "news",
@@ -2936,6 +3005,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from N. B. I. Industrial Finance Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
 "link": "-"
+},
+{
+"symbol": "NBIFIN",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from N. B. I. Industrial Finance Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
+"link": "https://nsearchives.nseindia.in/corporate/NBIFIN_15122026111708_NBI_reply_Dec2026.pdf"
 },
 {
 "symbol": "NDLVENTURE",
@@ -3452,6 +3529,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Supriya Lifescience Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "SWARA",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Results",
+"detail": "SWARA BABY PRODUCTS LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28885_20261216_165005602_WEB.html"
 },
 {
 "symbol": "TATASTEEL",
