@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T08:31:45Z",
+"fetchedAt": "2026-12-16T09:31:55Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T08:31:40Z",
+"fetchedAt": "2026-12-16T09:31:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T08:31:41Z",
+"fetchedAt": "2026-12-16T09:31:49Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T08:31:45Z",
-"count": 202,
+"fetchedAt": "2026-12-16T09:31:55Z",
+"count": 208,
 "error": null
 }
 },
@@ -1903,6 +1903,14 @@
 },
 "events": [
 {
+"symbol": "773GS2034",
+"date": "2026-12-18",
+"kind": "action",
+"title": "Interest payment",
+"detail": "Interest Payment",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=773GS2034"
+},
+{
 "symbol": "AAREYDRUGS",
 "date": "2026-12-16",
 "kind": "result",
@@ -2446,6 +2454,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2235_20261210_183307119_WEB.html"
 },
 {
+"symbol": "HATSUN",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Hatsun Agro Product Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/HATSUN_16122026145951_Credit_rating_intimationsd.pdf"
+},
+{
 "symbol": "HDBFS",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -2633,6 +2650,15 @@
 "title": "Fund raising",
 "detail": "JUNIPER HOTELS LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22603_20261215_195233972_WEB.html"
+},
+{
+"symbol": "KANPRPLA",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Kanpur Plastipack Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/KANPRPLA_16122026144047_Intimation_Credit_Rating16-12-2026with_Rationale.pdf"
 },
 {
 "symbol": "KARURVYSYA",
@@ -3195,6 +3221,15 @@
 "link": "-"
 },
 {
+"symbol": "SGL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "STL Global Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SGL_16122026150013_Disclosure.pdf"
+},
+{
 "symbol": "SHAH",
 "date": "2026-12-14",
 "kind": "meeting",
@@ -3394,6 +3429,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/TEJASNET_16122026133306_December_16-2026-Intimation-under-Reg-30-of-LODR_Signed.pdf"
 },
 {
+"symbol": "TFL",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Transwarranty Finance Limited for the quarter ended 31-Dec-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+"link": "https://nsearchives.nseindia.in/corporate/TFL_18112026210636_ClarificationLetterFinalsd.pdf"
+},
+{
 "symbol": "TNTELE",
 "date": "2026-12-14",
 "kind": "result",
@@ -3500,6 +3543,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Vineet Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "VINEETLAB",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Vineet Laboratories Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145301174_WEB.html"
 },
 {
 "symbol": "VISACHROME",
