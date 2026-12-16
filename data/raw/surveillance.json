@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-16T01:31:51Z",
+"fetchedAt": "2026-12-16T02:31:45Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 447,
-"fetchedAt": "2026-12-16T01:31:51Z",
+"fetchedAt": "2026-12-16T02:31:45Z",
 "error": null
 }
 },
@@ -916,8 +916,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "SKP",
@@ -1256,8 +1256,8 @@
 "term": "short",
 "stage": "II",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "ENSER",
@@ -1346,8 +1346,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "MARINETRAN",
@@ -1376,8 +1376,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "MIRZAINT",
@@ -1386,8 +1386,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "NELCAST",
@@ -1516,8 +1516,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "TCC",
@@ -1526,8 +1526,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "TECHD",
@@ -1536,8 +1536,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "TRIGYN",
@@ -1576,8 +1576,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "VISAMAN",
@@ -2486,8 +2486,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "AHLWEST",
@@ -2746,8 +2746,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "BIKEWO",
@@ -2846,8 +2846,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "CADSYS",
@@ -4006,8 +4006,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "SHREEDHAR",
@@ -4246,8 +4246,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-16",
-"exact": true
+"exact": true,
+"since": "2026-12-16"
 },
 {
 "symbol": "TNTELE",
