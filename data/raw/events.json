@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T16:32:04Z",
+"fetchedAt": "2026-12-16T18:13:20Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T16:31:59Z",
+"fetchedAt": "2026-12-16T18:13:14Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T16:32:00Z",
+"fetchedAt": "2026-12-16T18:13:15Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T16:32:04Z",
-"count": 259,
+"fetchedAt": "2026-12-16T18:13:20Z",
+"count": 260,
 "error": null
 }
 },
@@ -3601,6 +3601,15 @@
 "title": "Regulatory/tax order",
 "detail": "STL Global Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/SGL_16122026150013_Disclosure.pdf"
+},
+{
+"symbol": "SHADOWFAX",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Shadowfax Technologies Limited has informed the Exchange regarding Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/9900590024_16122026233137_Disclosure_-_Reg_30.pdf"
 },
 {
 "symbol": "SHAH",
