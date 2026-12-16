@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T07:31:48Z",
+"fetchedAt": "2026-12-16T08:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T07:31:41Z",
+"fetchedAt": "2026-12-16T08:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T07:31:42Z",
+"fetchedAt": "2026-12-16T08:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T07:31:48Z",
-"count": 195,
+"fetchedAt": "2026-12-16T08:31:45Z",
+"count": 202,
 "error": null
 }
 },
@@ -1903,6 +1903,14 @@
 },
 "events": [
 {
+"symbol": "AAREYDRUGS",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Aarey Drugs & Pharmaceuticals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ab",
+"link": "https://nsearchives.nseindia.in/corporate/AAREYDRUGS_15122026173523_AAREY_RESULT_FINAL.pdf"
+},
+{
 "symbol": "ADANIGREEN",
 "date": "2026-12-14",
 "kind": "news",
@@ -1977,6 +1985,15 @@
 "title": "Credit rating update",
 "detail": "Axis Bank Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/AXISBANK1_15122026214800_Axis_Bank_SE_Intimation_Moodys_Signed.pdf"
+},
+{
+"symbol": "BAJAJ-AUTO",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bajaj Auto Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_16122026134828_SE_Intimation_-_GST_Order_-_16_Dec_26.pdf"
 },
 {
 "symbol": "BAJAJELEC",
@@ -2107,6 +2124,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/lakshmits_15122026130341_SE_Intimation_-_Credit_Rating_SP_Dec2026.pdf"
 },
 {
+"symbol": "CHOLAFIN",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Cholamandalam Investment and Finance Company Limited has informed the Exchange about the receipt of GST Assessment order from Office of the Joint Commissioner, GST division, West Bengal.",
+"link": "https://nsearchives.nseindia.in/corporate/lakshmits_16122026131346_Intimation_-_GST_Assessment_Order_16Dec2026.pdf"
+},
+{
 "symbol": "COASTCORP",
 "date": "2026-12-14",
 "kind": "result",
@@ -2145,6 +2171,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Waterways Leisure Tourism Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above ",
 "link": "https://nsearchives.nseindia.in/corporate/CORDELIA_10122026125200_Clarification_Letter101202026FR.pdf"
+},
+{
+"symbol": "CUB",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "City Union Bank Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/CUB_16122026131311_CARE_Rating.pdf"
 },
 {
 "symbol": "CUBEINVIT",
@@ -2290,6 +2325,15 @@
 "title": "Dividend",
 "detail": "GAIL (India) Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1594_20261211_165015807_WEB.html"
+},
+{
+"symbol": "GALAPREC",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Gala Precision Engineering Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/GALAPRE_16122026135726_Credit_ratingintimation.pdf"
 },
 {
 "symbol": "GENCON",
@@ -2690,6 +2734,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from LEEL Electricals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
+"link": "-"
+},
+{
+"symbol": "LIBAS",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Libas Consumer Products Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
 "link": "-"
 },
 {
@@ -3331,6 +3383,15 @@
 "title": "Merger",
 "detail": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
 "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf"
+},
+{
+"symbol": "TEJASNET",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Tejas Networks Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/TEJASNET_16122026133306_December_16-2026-Intimation-under-Reg-30-of-LODR_Signed.pdf"
 },
 {
 "symbol": "TNTELE",
