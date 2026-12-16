@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T13:31:48Z",
+"fetchedAt": "2026-12-16T14:31:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T13:31:43Z",
+"fetchedAt": "2026-12-16T14:31:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T13:31:44Z",
+"fetchedAt": "2026-12-16T14:31:49Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T13:31:48Z",
-"count": 244,
+"fetchedAt": "2026-12-16T14:31:53Z",
+"count": 252,
 "error": null
 }
 },
@@ -2418,6 +2418,14 @@
 "link": "-"
 },
 {
+"symbol": "EMAMIPAP",
+"date": "2026-12-21",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "EMAMI PAPER MILLS LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17478_20261216_190712918_WEB.html"
+},
+{
 "symbol": "EUROTEXIND",
 "date": "2026-12-15",
 "kind": "news",
@@ -2519,6 +2527,15 @@
 "title": "Merger",
 "detail": "Gloster Limited has informed the Exchange about Amalgamation/Merger",
 "link": "https://nsearchives.nseindia.in/corporate/GLOSTER_14122026191229_signed.pdf"
+},
+{
+"symbol": "GLOTTIS",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Glottis Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/GLOTTISLTD_16122026194642_SE_Intimation_Regulation_30.pdf"
 },
 {
 "symbol": "GNFC",
@@ -2795,6 +2812,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/INTENTECH_ROID_105982_KMP_Doc.zip"
 },
 {
+"symbol": "JHS",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "NSE has levied a fine on the Company for delayed compliance with Regulation 33 of the SEBI (LODR) Regulations, 2015.",
+"link": "https://nsearchives.nseindia.in/corporate/JHS_16122026194210_Covering_NSE.pdf"
+},
+{
 "symbol": "JINDALPOLY",
 "date": "2026-12-13",
 "kind": "news",
@@ -2873,6 +2899,15 @@
 "title": "Credit rating update",
 "detail": "KCP Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/radhika_14122026104010_SE_Rating141226.pdf"
+},
+{
+"symbol": "KMEW",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Knowledge Marine & Engineering Works Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/KMEW_16122026195452_Intimation-_Letter_to_shareholders-s.pdf"
 },
 {
 "symbol": "KOKUYOCMLN",
@@ -3343,6 +3378,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PITTIENG_ROID_105990_KMP_Doc.zip"
 },
 {
+"symbol": "PNB",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Punjab National Bank has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/pnb2_16122026193535_Intimation_SEBI_16122026_DS.pdf"
+},
+{
 "symbol": "PNGJL",
 "date": "2026-12-14",
 "kind": "news",
@@ -3737,6 +3781,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf"
 },
 {
+"symbol": "TEAMLEASE",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Conclusion of proceedings with NIL observations in respect of the Show Cause Notice received from the Department of Commercial Taxes, Government of Karnataka under Section 73(1) of the Karnataka Goods and Services Tax Act, 2017 ( KGST Act )",
+"link": "https://nsearchives.nseindia.in/corporate/TEAMLEASE_16122026190116_TeamLeaseSCNClosureIntimation15122026.pdf"
+},
+{
 "symbol": "TEJASNET",
 "date": "2026-12-16",
 "kind": "news",
@@ -3776,6 +3829,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Tolins Tyres Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
 "link": "-"
+},
+{
+"symbol": "TRAVELPLUS",
+"date": "2026-12-21",
+"kind": "meeting",
+"title": "Results",
+"detail": "TRAVELSTACK TECH LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27537_20261216_191146006_WEB.html"
 },
 {
 "symbol": "TVSSCS",
@@ -3900,6 +3961,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Visagar Polytex Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "-"
+},
+{
+"symbol": "VOGL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Vedanta Oil and Gas Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/VOGL1_16122026192915_FINALVOGLSEIntimationCreditRatingCRISIL.pdf"
 },
 {
 "symbol": "WAAREEENER",
