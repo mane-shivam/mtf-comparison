@@ -63,6 +63,10 @@
 "exact": true,
 "since": "2026-06-25"
 },
+"AGUL|ESM|None|I": {
+"exact": true,
+"since": "2026-12-16"
+},
 "AHCL|ASM|long|I": {
 "exact": true,
 "since": "2026-09-25"
@@ -239,9 +243,9 @@
 "exact": true,
 "since": "2026-10-01"
 },
-"BI|ASM|short|I": {
+"BI|ESM|None|I": {
 "exact": true,
-"since": "2026-12-08"
+"since": "2026-12-16"
 },
 "BLAL|GSM|None|0": {
 "exact": true,
@@ -307,9 +311,9 @@
 "exact": true,
 "since": "2026-12-14"
 },
-"C2C|ASM|long|I": {
+"C2C|ESM|None|I": {
 "exact": true,
-"since": "2026-12-09"
+"since": "2026-12-16"
 },
 "CADSYS|ESM|None|I": {
 "exact": true,
@@ -483,9 +487,9 @@
 "exact": true,
 "since": "2026-11-24"
 },
-"EMUDHRA|ASM|short|I": {
+"EMUDHRA|ASM|short|II": {
 "exact": true,
-"since": "2026-12-08"
+"since": "2026-12-16"
 },
 "ENNATURE|ESM|None|I": {
 "exact": true,
@@ -767,6 +771,10 @@
 "exact": true,
 "since": "2026-09-28"
 },
+"KALYANIFRG|ASM|short|I": {
+"exact": true,
+"since": "2026-12-16"
+},
 "KANORICHEM|ASM|long|I": {
 "exact": true,
 "since": "2026-12-15"
@@ -895,9 +903,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"MAXENGS|ASM|short|I": {
+"MBLINFRA|ASM|short|I": {
 "exact": true,
-"since": "2026-12-08"
+"since": "2026-12-16"
 },
 "MCCHRLS-B|GSM|None|0": {
 "exact": true,
@@ -930,6 +938,10 @@
 "MILTON|ESM|None|II": {
 "exact": true,
 "since": "2026-11-18"
+},
+"MIRZAINT|ASM|short|I": {
+"exact": true,
+"since": "2026-12-16"
 },
 "MLKFOOD|ESM|None|I": {
 "exact": true,
@@ -978,10 +990,6 @@
 "NATIONSTD|ESM|None|I": {
 "exact": true,
 "since": "2026-11-27"
-},
-"NDLVENTURE|ASM|short|I": {
-"exact": true,
-"since": "2026-12-08"
 },
 "NECCLTD|ESM|None|I": {
 "exact": true,
@@ -1195,10 +1203,6 @@
 "exact": true,
 "since": "2026-12-09"
 },
-"RBMINFRA|ASM|short|I": {
-"exact": true,
-"since": "2026-12-08"
-},
 "RCDL|ESM|None|I": {
 "exact": true,
 "since": "2026-12-08"
@@ -1319,6 +1323,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"SHETHJI|ESM|None|I": {
+"exact": true,
+"since": "2026-12-16"
+},
 "SHILPAMED|ASM|long|I": {
 "exact": true,
 "since": "2026-08-25"
@@ -1378,6 +1386,10 @@
 "SITINET|GSM|None|0": {
 "exact": true,
 "since": "2026-12-14"
+},
+"SKCIL|ASM|long|I": {
+"exact": true,
+"since": "2026-12-16"
 },
 "SKP|ASM|long|I": {
 "exact": true,
@@ -1479,6 +1491,10 @@
 "exact": true,
 "since": "2026-12-08"
 },
+"TAC|ASM|short|I": {
+"exact": true,
+"since": "2026-12-16"
+},
 "TAKE|ESM|None|I": {
 "exact": true,
 "since": "2026-12-04"
@@ -1499,9 +1515,17 @@
 "exact": true,
 "since": "2026-09-18"
 },
+"TCC|ASM|short|I": {
+"exact": true,
+"since": "2026-12-16"
+},
 "TCIFINANCE|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
+},
+"TECHD|ASM|short|I": {
+"exact": true,
+"since": "2026-12-16"
 },
 "TECHERA|ASM|long|I": {
 "exact": true,
@@ -1539,9 +1563,9 @@
 "exact": true,
 "since": "2022-04-08"
 },
-"TIKONA|ESM|None|I": {
-"exact": false,
-"since": "2026-11-08"
+"TIKONA|ESM|None|II": {
+"exact": true,
+"since": "2026-12-16"
 },
 "TIPSFILMS|GSM|None|0": {
 "exact": true,
@@ -1678,6 +1702,10 @@
 "VIJIFIN|ESM|None|I": {
 "exact": true,
 "since": "2026-11-23"
+},
+"VINYLINDIA|ASM|short|I": {
+"exact": true,
+"since": "2026-12-16"
 },
 "VISAKAIND|ESM|None|I": {
 "exact": false,

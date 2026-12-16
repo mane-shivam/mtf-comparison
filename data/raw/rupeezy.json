@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-15T16:31:37Z",
+"fetchedAt": "2026-12-16T01:31:47Z",
 "count": 2250,
 "rows": [
 {
@@ -10012,15 +10012,6 @@
 "ownPct": 32.68
 },
 {
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.06,
-"ownPct": 32.68
-},
-{
 "symbol": "HAPPYFORGE",
 "name": "HAPPY FORGINGS LIMITED",
 "isin": "INE330T01021",
@@ -10078,6 +10069,15 @@
 "symbol": "PYRAMID",
 "name": "PYRAMID TECHNOPLAST LTD",
 "isin": "INE0MIS01010",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.06,
+"ownPct": 32.68
+},
+{
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.06,
@@ -17086,15 +17086,6 @@
 "ownPct": 38.46
 },
 {
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
 "symbol": "THOMASCOOK",
 "name": "THOMAS COOK (INDIA) LTD",
 "isin": "INE332A01027",
@@ -17179,6 +17170,15 @@
 "symbol": "SIKA",
 "name": "SIKA INTERPLANT SYSTEMS L",
 "isin": "INE438E01032",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.6,
+"ownPct": 38.46
+},
+{
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.6,

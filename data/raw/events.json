@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-15T16:31:47Z",
+"fetchedAt": "2026-12-16T01:31:58Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-15T16:31:41Z",
+"fetchedAt": "2026-12-16T01:31:51Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-15T16:31:42Z",
+"fetchedAt": "2026-12-16T01:31:52Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-15T16:31:47Z",
-"count": 183,
+"fetchedAt": "2026-12-16T01:31:58Z",
+"count": 179,
 "error": null
 }
 },
@@ -1953,6 +1953,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261215_172310315_WEB.html"
 },
 {
+"symbol": "ARCOTECH",
+"date": "2026-12-21",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Arcotech Limited has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_9494_20261215_230318993_WEB.html"
+},
+{
 "symbol": "ATALREAL",
 "date": "2026-12-15",
 "kind": "news",
@@ -2082,15 +2090,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/lakshmits_15122026130341_SE_Intimation_-_Credit_Rating_SP_Dec2026.pdf"
 },
 {
-"symbol": "CLEDUCATE",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "CL Educate Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/CLEDUCATE_ROID_105879_KMP_Doc.zip"
-},
-{
 "symbol": "COASTCORP",
 "date": "2026-12-14",
 "kind": "result",
@@ -2115,15 +2114,6 @@
 "link": "-"
 },
 {
-"symbol": "CONSOFINVT",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Material issue",
-"detail": "Consolidated Finvest & Holdings Limited has informed regarding Disclosure of material issue",
-"link": "https://nsearchives.nseindia.in/corporate/CONSOFINVT_12122026152458_DisclosureReg30_12122026_F.pdf"
-},
-{
 "symbol": "CORDELIA",
 "date": "2026-12-14",
 "kind": "result",
@@ -2146,6 +2136,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Cupid Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is requi",
 "link": "-"
+},
+{
+"symbol": "DAMODARIND",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Damodar Industries Limited has informed the Stock Exchanges regarding the receipt of requests seeking reclassification from the Promoter category to the Public category and from the Promoter Group category to the Public category.",
+"link": "https://nsearchives.nseindia.in/corporate/DAMODARIND_15122026234914_SEletter15122026.pdf"
 },
 {
 "symbol": "DBREALTY",
@@ -2515,6 +2514,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_14122026190446_JMFINANCIL.pdf"
 },
 {
+"symbol": "JNPR",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JGEL2025_15122026232302_2026_12_15-_Reg_30-_Credit_Rating-ICRA-_Gamma_One.pdf"
+},
+{
 "symbol": "JUBLFOOD",
 "date": "2026-12-15",
 "kind": "news",
@@ -2634,15 +2642,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
 },
 {
-"symbol": "LTF",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "L&T Finance Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/ltfinance_12122026225809_ESG_rating_PDf_signed.pdf"
-},
-{
 "symbol": "LTTS",
 "date": "2026-12-13",
 "kind": "news",
@@ -2677,15 +2676,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143522336_WEB.html"
 },
 {
-"symbol": "MEDICO",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Auditor change",
-"detail": "Medico Remedies Limited has informed the Exchange regarding Change in Auditors of the company.",
-"link": "https://nsearchives.nseindia.in/corporate/MEDICO_12122026184338_Intimation_of_Resignation_Final.pdf"
-},
-{
 "symbol": "MEDPLUS",
 "date": "2026-12-14",
 "kind": "news",
@@ -2693,15 +2683,6 @@
 "title": "Buyback",
 "detail": "Closure of Buy Back with effect from December 14, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_14122026184328_Closure_of_BuyBack.pdf"
-},
-{
-"symbol": "MONEYBOXX",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Auditor change",
-"detail": "Moneyboxx Finance Limited has informed the Exchange regarding Change in Auditors of the company.",
-"link": "https://nsearchives.nseindia.in/corporate/MONEYBOXX_12122026192539_Appointment_of_SA.pdf"
 },
 {
 "symbol": "MONTEIL",
@@ -2873,15 +2854,6 @@
 "link": "-"
 },
 {
-"symbol": "PAR",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Par Drugs And Chemicals Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/PAR_12122026200945_SignedUpdate.pdf"
-},
-{
 "symbol": "PARADEEP",
 "date": "2026-12-14",
 "kind": "result",
@@ -2905,14 +2877,6 @@
 "title": "Buyback",
 "detail": "Patanjali Foods Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17681_20261214_105112767_WEB.html"
-},
-{
-"symbol": "PFOCUS",
-"date": "2026-12-12",
-"kind": "meeting",
-"title": "Bonus",
-"detail": "PRIME FOCUS LIMITED has informed the Exchange about Board Meeting to be held on 12-Dec-2026 to consider and approve Increase in authorised capital/Bonus.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2413_20261209_222100178_WEB.html"
 },
 {
 "symbol": "PIGL",
@@ -3009,6 +2973,15 @@
 "link": "-"
 },
 {
+"symbol": "RENUKA",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Shree Renuka Sugars Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RENUKA_15122026235633_Reg30ITPenalty.pdf"
+},
+{
 "symbol": "RHL",
 "date": "2026-12-14",
 "kind": "result",
@@ -3032,6 +3005,15 @@
 "title": "Litigation",
 "detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_15122026122513_UpdateofGSTLitigation15122026.pdf"
+},
+{
+"symbol": "SASKEN",
+"date": "2026-12-15",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sasken Technologies Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SASKEN_15122026224829_Ltr_to_SE_Int_of_IT_order_dated_15Dec2026_signed.pdf"
 },
 {
 "symbol": "SBC",
@@ -3167,15 +3149,6 @@
 "link": "-"
 },
 {
-"symbol": "SUKHJITS",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Sukhjit Starch & Chemicals Limited has updated the Exchange (in furtherance to its earlier communication dated 28/11/2026), regarding deposit of amount under Regulations 17, 19 & 20 of SEBI (LODR) Regulations.",
-"link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_12122026145432_REG_30_LODR_NSE_LIMITED.pdf"
-},
-{
 "symbol": "SUMEETINDS",
 "date": "2026-12-14",
 "kind": "result",
@@ -3264,15 +3237,6 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Tolins Tyres Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
 "link": "-"
-},
-{
-"symbol": "TRAVELFOOD",
-"date": "2026-12-12",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "Travel Food Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/TRAVELFOOD_ROID_105877_KMP_Doc.zip"
 },
 {
 "symbol": "TVSSCS",
