@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T14:31:53Z",
+"fetchedAt": "2026-12-16T15:31:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T14:31:48Z",
+"fetchedAt": "2026-12-16T15:31:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T14:31:49Z",
+"fetchedAt": "2026-12-16T15:31:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T14:31:53Z",
-"count": 252,
+"fetchedAt": "2026-12-16T15:31:50Z",
+"count": 256,
 "error": null
 }
 },
@@ -1981,6 +1981,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261215_172310315_WEB.html"
 },
 {
+"symbol": "APOLLOTYRE",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Apollo Tyres Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_16122026200230_GSTINTIMATION016122026.pdf"
+},
+{
 "symbol": "ARCOTECH",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -3506,6 +3515,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20807_20261215_172548761_WEB.html"
 },
 {
+"symbol": "SAGCEM",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Sagar Cements Limited has informed the Exchange about Notice convening the meeting of the Unsecured Creditors of Sagar Cements Limited pursuant to the order dated November 30, 2026, passed by the Hon'ble National Company Law Tribunal, Hyder",
+"link": "https://nsearchives.nseindia.in/corporate/SAGCEM_16122026200753_SCLUnsecuredCreditors16122026.pdf"
+},
+{
 "symbol": "SAPPHIRE",
 "date": "2026-12-15",
 "kind": "news",
@@ -3656,6 +3674,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of an order for Vascular Concepts Limited ( VCL , merged with the Company) from the Office of the Commissioner of Central Tax, Appeals-II Commissionerate, Benga",
 "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_15122026111348_26_GST_Appeal_Order_VCL_JC.pdf"
+},
+{
+"symbol": "SPECIALITY",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Speciality Restaurants Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SPECIALITY_16122026200511_BSENSELETTERDATED16122026.pdf"
 },
 {
 "symbol": "SRPL",
@@ -3889,6 +3916,15 @@
 "title": "Credit rating update",
 "detail": "Vadilal Industries Limited has informed the Exchange about Credit Rating- Others",
 "link": "https://nsearchives.nseindia.in/corporate/VADILALIND_15122026165203_Credit_Rating_VIL_15122026.pdf"
+},
+{
+"symbol": "VAML",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Vedanta Aluminium Metal Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/VAML_16122026205204_VAMLSEIntimationCRISILrating16Dec2026signed.pdf"
 },
 {
 "symbol": "VIKASECO",
