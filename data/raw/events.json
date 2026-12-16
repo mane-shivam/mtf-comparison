@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T05:31:46Z",
+"fetchedAt": "2026-12-16T06:31:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T05:31:41Z",
+"fetchedAt": "2026-12-16T06:31:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T05:31:42Z",
+"fetchedAt": "2026-12-16T06:31:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T05:31:46Z",
-"count": 184,
+"fetchedAt": "2026-12-16T06:31:45Z",
+"count": 188,
 "error": null
 }
 },
@@ -2023,6 +2023,14 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD"
 },
 {
+"symbol": "BOSCHLTD",
+"date": "2027-02-03",
+"kind": "meeting",
+"title": "Results",
+"detail": "BOSCH LIMITED has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_249_20261216_113632729_WEB.html"
+},
+{
 "symbol": "BPL",
 "date": "2026-12-17",
 "kind": "meeting",
@@ -2445,6 +2453,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
 },
 {
+"symbol": "ICICIGI",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_16122026111944_SE_Intimation_West_Bengal_FY2022-23.pdf"
+},
+{
 "symbol": "IIFL",
 "date": "2026-12-15",
 "kind": "news",
@@ -2452,6 +2469,15 @@
 "title": "Credit rating update",
 "detail": "IIFL Finance Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/IIFL_15122026172135_RatingSEIntimation.pdf"
+},
+{
+"symbol": "IKS",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Inventurus Knowledge Solutions Limited has informed the Exchange about (i) Merger of Healthland Holding Inc. and Healthland, Inc., wholly owned step-down subsidiaries with and into TruBridge, Inc., a wholly owned step-down subsidiary and (i",
+"link": "https://nsearchives.nseindia.in/corporate/IKS2006_16122026112005_MergerSEDisclosure16Dec026SEUpload.pdf"
 },
 {
 "symbol": "INA",
@@ -3103,8 +3129,8 @@
 "date": "2026-12-23",
 "kind": "meeting",
 "title": "Dividend \u00b7 Bonus",
-"detail": "proposal for issue of fully paid up bonus equity shares, to increase the Authorised Share Capital, Notice of Postal Ballot for seeking the approval of the shareholders, Corrigendum to the Notice dated December 02, 2026 of the Extra-Ordinary",
-"link": "https://nsearchives.nseindia.in/corporate/SHUKRA_16122026103136_BM_Notice_Bonus_Shukra.pdf"
+"detail": "Shukra Medtech Ltd has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider and approve Bonus/Increase in authorised capital/Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28577_20261216_110926592_WEB.html"
 },
 {
 "symbol": "SHYAMCENT",
@@ -3445,6 +3471,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Zenith Steel Pipes & Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ",
 "link": "-"
+},
+{
+"symbol": "ZYDUSLIFE",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Zydus Lifesciences Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
+"link": "https://nsearchives.nseindia.in/corporate/Cadilahc_15122026175047_Clarificationletter.pdf"
 }
 ]
 }
