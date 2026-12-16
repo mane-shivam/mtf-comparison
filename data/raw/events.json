@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T09:31:55Z",
+"fetchedAt": "2026-12-16T10:31:55Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T09:31:48Z",
+"fetchedAt": "2026-12-16T10:31:50Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T09:31:49Z",
+"fetchedAt": "2026-12-16T10:31:51Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T09:31:55Z",
-"count": 208,
+"fetchedAt": "2026-12-16T10:31:55Z",
+"count": 213,
 "error": null
 }
 },
@@ -2022,6 +2022,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BALKRISIND_15122026175514_Credit_Rating_Signed.pdf"
 },
 {
+"symbol": "BFUTILITIE",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from BF Utilities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+"link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_09122026112409_NSE_Clarification_on_XBRL_result_30092026_09122026.pdf"
+},
+{
 "symbol": "BODALCHEM",
 "date": "2026-12-14",
 "kind": "news",
@@ -2147,6 +2155,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Coastal Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "COASTCORP",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Coastal Corporation Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/COASTCORP_16122026154844_creditrating161226.pdf"
 },
 {
 "symbol": "COASTCORP",
@@ -2290,6 +2307,15 @@
 "title": "Regulatory/tax order",
 "detail": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/GNGNSE_15122026135147_Reg_30_Intimation.pdf"
+},
+{
+"symbol": "EIEL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Enviro Infra Engineers Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/ENVIRO_16122026160026_GST_appeal_intimation.pdf"
 },
 {
 "symbol": "EIFFL",
@@ -3093,6 +3119,15 @@
 "link": "-"
 },
 {
+"symbol": "PRINCEPIPE",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Prince Pipes And Fittings Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/PRINCEPIPE_16122026154313_PPFL_Credit_Rating.pdf"
+},
+{
 "symbol": "PRIORITY",
 "date": "2026-12-15",
 "kind": "news",
@@ -3286,6 +3321,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Shyam Metalics And Energy Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above ",
 "link": "-"
+},
+{
+"symbol": "SIGMAADV",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf"
 },
 {
 "symbol": "SILGO",
