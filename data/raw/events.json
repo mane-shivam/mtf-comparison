@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T06:45:02Z",
+"fetchedAt": "2026-12-16T07:31:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T06:44:56Z",
+"fetchedAt": "2026-12-16T07:31:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T06:44:57Z",
+"fetchedAt": "2026-12-16T07:31:42Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T06:45:02Z",
-"count": 189,
+"fetchedAt": "2026-12-16T07:31:48Z",
+"count": 195,
 "error": null
 }
 },
@@ -2056,6 +2056,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CANBK_15122026191406_Intimationtose1s.pdf"
 },
 {
+"symbol": "CANBK",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Canara Bank has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CANBK_16122026125526_crisilratings.pdf"
+},
+{
 "symbol": "CANFINHOME",
 "date": "2026-12-22",
 "kind": "meeting",
@@ -2104,6 +2113,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Coastal Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "COASTCORP",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Coastal Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "https://nsearchives.nseindia.in/corporate/COASTCORP_14122026165816_CoverLetterLRRFinancialnotes.pdf"
 },
 {
 "symbol": "COFORGE",
@@ -2659,6 +2676,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/LANCOR2023_15122026114327_AvignaS.pdf"
 },
 {
+"symbol": "LANCORHOL",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Lancor Holdings Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/LANCOR2023_16122026124451_Saidapet_signed.pdf"
+},
+{
 "symbol": "LEEL",
 "date": "2026-12-15",
 "kind": "result",
@@ -2733,6 +2759,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from MONTEIL LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is req",
 "link": "-"
+},
+{
+"symbol": "MOTILALOFS",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Motilal Oswal Financial Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/MOTILALOFS_ROID_105975_KMP_Doc.zip"
 },
 {
 "symbol": "MSTCLTD",
@@ -2845,6 +2880,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Nitin Fire Protection Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of",
+"link": "-"
+},
+{
+"symbol": "OMINFRAL",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from OM INFRA LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is re",
 "link": "-"
 },
 {
@@ -3380,6 +3423,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Vikram Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company i",
 "link": "-"
+},
+{
+"symbol": "VIKRAMSOLR",
+"date": "2026-12-16",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Vikram Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+"link": "https://nsearchives.nseindia.in/corporate/VSLCS_16122026113745_VSL_Letter_14122026.pdf"
 },
 {
 "symbol": "VINEETLAB",
