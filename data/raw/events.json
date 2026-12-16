@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T06:31:45Z",
+"fetchedAt": "2026-12-16T06:45:02Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T06:31:40Z",
+"fetchedAt": "2026-12-16T06:44:56Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T06:31:41Z",
+"fetchedAt": "2026-12-16T06:44:57Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T06:31:45Z",
-"count": 188,
+"fetchedAt": "2026-12-16T06:45:02Z",
+"count": 189,
 "error": null
 }
 },
@@ -2829,6 +2829,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Nelcast Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is req",
 "link": "-"
+},
+{
+"symbol": "NINSYS",
+"date": "2026-12-16",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Nintec Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_16122026120805_Dis12.pdf"
 },
 {
 "symbol": "NITINFIRE",
