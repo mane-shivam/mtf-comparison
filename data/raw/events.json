@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T14:15:46Z",
+"fetchedAt": "2026-12-17T14:34:55Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T14:15:40Z",
+"fetchedAt": "2026-12-17T14:34:49Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T14:15:40Z",
+"fetchedAt": "2026-12-17T14:34:51Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T14:15:46Z",
-"count": 307,
+"fetchedAt": "2026-12-17T14:34:55Z",
+"count": 310,
 "error": null
 }
 },
@@ -1991,6 +1991,15 @@
 "link": "-"
 },
 {
+"symbol": "AKSHARCHEM",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "AksharChem India Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/AKSHARCHEM_17122026195937_Rating.pdf"
+},
+{
 "symbol": "ANSALAPI",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -2824,6 +2833,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Hinduja Global Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "https://nsearchives.nseindia.in/corporate/HGSN_16122026161827_Letter16122026.pdf"
+},
+{
+"symbol": "HGS",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Hinduja Global Solutions Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/HGSN_17122026200143_HGSReg3017122026S.pdf"
 },
 {
 "symbol": "HINDCOMPOS",
@@ -4190,6 +4208,15 @@
 "title": "Merger",
 "detail": "Tata Steel Limited has informed the Exchange about Pronouncement of Order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and Neelachal Ispat Nigam",
 "link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_14122026212933_BSENSE.pdf"
+},
+{
+"symbol": "TATASTEEL",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Copy of Order pronounced by the Hon ble National Company Law Tribunal, CuttackBench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limitedand Neelachal Ispat Nigam Limited and their respective shareholders",
+"link": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195051_BSENSE.pdf"
 },
 {
 "symbol": "TEAMLEASE",
