@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T10:00:39Z",
+"fetchedAt": "2026-12-17T10:15:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:00:33Z",
+"fetchedAt": "2026-12-17T10:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:00:34Z",
+"fetchedAt": "2026-12-17T10:15:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:00:39Z",
-"count": 278,
+"fetchedAt": "2026-12-17T10:15:35Z",
+"count": 280,
 "error": null
 }
 },
@@ -2872,6 +2872,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/INTENTECH_ROID_105982_KMP_Doc.zip"
 },
 {
+"symbol": "IOB",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Indian Overseas Bank has informed the Exchange about Announcement under Regulation 30",
+"link": "https://nsearchives.nseindia.in/corporate/IOB_17122026153918_GST_DISLCOSURE.pdf"
+},
+{
 "symbol": "IOC",
 "date": "2026-12-23",
 "kind": "meeting",
@@ -2914,6 +2923,15 @@
 "title": "Credit rating update",
 "detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/JGEL2025_15122026232302_2026_12_15-_Reg_30-_Credit_Rating-ICRA-_Gamma_One.pdf"
+},
+{
+"symbol": "JSWCEMENT",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "JSW Cement Limited has informed the Exchange about Crisil ESG Ratings .",
+"link": "https://nsearchives.nseindia.in/corporate/JSWCL_17122026154025_ESGRatingupload.pdf"
 },
 {
 "symbol": "JUBLFOOD",
