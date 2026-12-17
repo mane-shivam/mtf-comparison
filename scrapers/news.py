@@ -91,12 +91,15 @@ ALIASES = {
 # Symbols that are also ordinary words, other companies' names or index names: never matched as a bare word.
 AMBIGUOUS = {"BSE", "NSE", "ACE", "SJS", "IGIL", "ICIL", "AZAD", "APOLLO", "INDIGO", "SOLARA", "CHALET", "AMBER",
              "DIXON", "SHAILY", "BIOCON", "GLENMARK", "SUVEN", "CENTUM", "AETHER", "CRAFTSMAN", "MANKIND", "ENTERO",
-             "NELCAST", "RUBICON", "SIGMAADV", "AKUMS", "PGIL", "HEGAM", "ZENTEC", "RAYMOND", "INDGN", "SGFIN"}
+             "NELCAST", "RUBICON", "SIGMAADV", "AKUMS", "PGIL", "HEGAM", "ZENTEC", "RAYMOND", "INDGN", "SGFIN",
+             # Ordinary words: "urban development", "persistent inflation", "endurance race".
+             "URBANCO", "PERSISTENT", "ENDURANCE"}
 STOP = {"limited", "ltd", "the", "co", "company", "corporation", "corp"}
 # Names that also belong to people, other companies or brokerages quoted as the source ("..., says Nuvama"):
 # they count only when a stock word follows them ("Bosch shares", "Cummins India", "Nuvama Q3 results").
 WEAK = {"bosch", "cummins", "crisil", "mcx", "raymond", "dixon", "amber", "apollo", "chalet", "solara", "centum",
-        "aether", "craftsman", "mankind", "rubicon", "nuvama", "motilal oswal", "anand rathi", "axis", "inox", "sigma"}
+        "aether", "craftsman", "mankind", "rubicon", "nuvama", "motilal oswal", "anand rathi", "axis", "inox", "sigma",
+        "skipper"}
 NEXT = r"(?:'s )?(?:share|shares|stock|stocks|ltd|limited|india|q[1-4]|results?|profit|order|orders|board|ipo|target|stake|block) "
 SECOND_WORD_STOP = {"of", "and", "&", "india", "the"}
 
@@ -152,11 +155,18 @@ MARKET = re.compile(r" (shares?|stocks?|price|target|rating|buy|sell|hold|q[1-4]
                     r"listing|lists|block|bulk|promoter|pledge|fund|funding|invest|investment|quarter|fy\d\d) ")
 
 
+# Quote pages and grey-market trackers that Google News lists as headlines: not news.
+NOT_NEWS = re.compile(r"share price today|stock price live|price live nse|live nse|ipo gmp|grey market premium|"
+                      r"share price news: price rise|trader analysis \| stockiq", re.I)
+
+
 def match(items: list[dict], stocks: dict[str, list[str]]) -> dict[str, list[dict]]:
     """Headlines per stock: the title must name it. A headline naming two stocks counts for both."""
     keys = {sym: [norm(n) for n in names] for sym, names in stocks.items()}
     out: dict[str, list[dict]] = {}
     for it in items:
+        if NOT_NEWS.search(it["t"]):
+            continue
         t = norm(it["t"])
         for sym, ks in keys.items():
             if any(k in t and (re.search(re.escape(k) + NEXT, t) if k.strip() in WEAK
@@ -332,7 +342,11 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
     # Earlier headlines still inside the window stay, so a quiet hour doesn't empty a stock.
     for sym, old in ((prev or {}).get("stocks") or {}).items():
         if sym in stocks:
-            out.setdefault(sym, []).extend(x for x in old if x["at"] >= keep_from.isoformat().replace("+00:00", "Z"))
+            # Re-checked against today's matching rules, so a rule tightened later also clears old headlines.
+            kept = [x for x in old if x["at"] >= keep_from.isoformat().replace("+00:00", "Z")]
+            kept = [{**x, "also": [a for a in x.get("also") or [] if match([a], {sym: stocks[sym]})]}
+                    for x in kept if match([x], {sym: stocks[sym]})]
+            out.setdefault(sym, []).extend(kept)
     for sym, its in out.items():
         out[sym] = stories(its, stocks[sym])[:PER_STOCK]
     fresh_from = (now - timedelta(hours=FRESH_HOURS)).isoformat().replace("+00:00", "Z")

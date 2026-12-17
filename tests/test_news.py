@@ -113,3 +113,17 @@ def test_the_same_story_from_several_outlets_is_one_entry():
     # A different event with the same company name isn't merged.
     assert not news.same_story(news.story_words("Ather Energy opens new plant in Maharashtra", names),
                                news.story_words("Ather Energy shares fall 3%", names))
+
+
+def test_ordinary_words_and_quote_pages_are_not_news():
+    st = stocks(("URBANCO", "Urban Company Limited"), ("PERSISTENT", "Persistent Systems Limited"), ("SKIPPER", "Skipper Limited"),
+                ("CDSL", "Central Depository Services (India) Limited"))
+    got = news.match([item("Madhya Pradesh clears ₹45,300 crore package for urban infrastructure"),
+                      item("Persistent inflation keeps RBI cautious on rate cuts"),
+                      item("India skipper scores 120, team wins by 200 runs"),
+                      item("Central Depository Services (India) IPO GMP, Grey Market Premium Today"),
+                      item("Urban Company shares jump 8% on strong Q3"),
+                      item("Persistent Systems wins $200 million deal"),
+                      item("Skipper Ltd bags ₹500 crore order")], st)
+    assert {k: [x["t"].split()[0] for x in v] for k, v in got.items()} == {
+        "URBANCO": ["Urban"], "PERSISTENT": ["Persistent"], "SKIPPER": ["Skipper"]}
