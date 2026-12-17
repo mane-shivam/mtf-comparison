@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T07:15:39Z",
+"fetchedAt": "2026-12-17T07:40:19Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:15:33Z",
+"fetchedAt": "2026-12-17T07:40:13Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:15:34Z",
+"fetchedAt": "2026-12-17T07:40:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:15:39Z",
-"count": 268,
+"fetchedAt": "2026-12-17T07:40:19Z",
+"count": 270,
 "error": null
 }
 },
@@ -1923,6 +1923,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=773GS2034"
 },
 {
+"symbol": "AAATECH",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Aaa Technologies Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/AAATECH_17122026130057_INTIMATION.pdf"
+},
+{
 "symbol": "AAREYDRUGS",
 "date": "2026-12-16",
 "kind": "result",
@@ -2085,6 +2094,14 @@
 "title": "Regulatory/tax order",
 "detail": "Bharat Forge Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_16122026183051_SEIntimationKdriveOrder_sd.pdf"
+},
+{
+"symbol": "BLS",
+"date": "2026-12-22",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "To consider and evaluate the proposal for raising funds by way of issuance of fresh Equity Shares, Convertible Warrants, Optionally Convertible Debentures, Convertible Preference Shares and/or other securities, as may be permissible under a",
+"link": "https://nsearchives.nseindia.in/corporate/BLS_17122026130058_Intimation_under_Regulation_29_signed.pdf"
 },
 {
 "symbol": "BODALCHEM",
