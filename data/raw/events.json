@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T07:40:19Z",
+"fetchedAt": "2026-12-17T07:45:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:40:13Z",
+"fetchedAt": "2026-12-17T07:45:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:40:13Z",
+"fetchedAt": "2026-12-17T07:45:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:40:19Z",
-"count": 270,
+"fetchedAt": "2026-12-17T07:45:40Z",
+"count": 272,
 "error": null
 }
 },
@@ -3304,6 +3304,15 @@
 "link": "-"
 },
 {
+"symbol": "NEPHROPLUS",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Nephrocare Health Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/NEPHROPLUS_ROID_106016_KMP_Doc.zip"
+},
+{
 "symbol": "NETWORK18",
 "date": "2026-12-17",
 "kind": "news",
@@ -3385,6 +3394,15 @@
 "title": "Results",
 "detail": "OSIA HYPER RETAIL LIMITED has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_17239_WebXMLFile_20261214_180452627.xml"
+},
+{
+"symbol": "OSIAHYPER",
+"date": "2026-12-17",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Intimation about the status of Financial results for the Quarter ending on 30th September 2026 of Osia Hyper Retail Limited Undergoing CIRP",
+"link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_17122026131221_BM_Outcome-Sep2026-Financial_Result.pdf"
 },
 {
 "symbol": "PAKKA",
