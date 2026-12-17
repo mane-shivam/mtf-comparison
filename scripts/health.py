@@ -7,7 +7,7 @@ catch up). Each stuck source is reported once a day: data/health.json (gitignore
 data/health_seen.json keeps which were sent today (names only).
 
 Sources: the Kotak and Rupeezy MTF lists, NSE surveillance, F&O ban and events, prices and NSE market files
-(public/data/meta.json), and the broker account syncs (data/broker.enc.json; needs POSITIONS_PASSPHRASE).
+(public/data/meta.json), the news outlets (data/raw/news.json; RedBox India within the hour), and the broker account syncs (data/broker.enc.json; needs POSITIONS_PASSPHRASE).
 A Rupeezy account that is only signed out isn't reported here: that has its own daily sign-in message.
 """
 
@@ -22,10 +22,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 META = ROOT / "public" / "data" / "meta.json"
 BROKER = ROOT / "data" / "broker.enc.json"
+NEWS = ROOT / "data" / "raw" / "news.json"
 OUT = ROOT / "data" / "health.json"
 SEEN = ROOT / "data" / "health_seen.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 STUCK_AFTER = timedelta(hours=3)
+# News sources that must not go quiet: reported after an hour instead of three.
+REQUIRED_NEWS = {"RedBox India"}
+REQUIRED_AFTER = timedelta(hours=1)
 CHECK_FROM_HOUR = 10
 NAMES = {"kotak": "Kotak MTF list", "rupeezy": "Rupeezy MTF list", "NSE": "NSE ASM/GSM lists", "ban": "F&O ban list",
          "bands": "price bands", "events": "company events", "prices": "prices", "var": "NSE margin file",
@@ -58,9 +62,24 @@ def accounts(snapshot: dict) -> list[tuple[str, datetime | None, str | None]]:
     return out
 
 
+def news(raw: dict) -> list[tuple]:
+    """Each news outlet's last good read (scrapers/news.py); RedBox India must be read within the hour."""
+    src = raw.get("sources") or {}
+    out = [(f"{n} news", _ts(x.get("fetchedAt")), x.get("error"), REQUIRED_AFTER if n in REQUIRED_NEWS else STUCK_AFTER)
+           for n, x in src.items()]
+    for n in REQUIRED_NEWS - set(src):
+        out.append((f"{n} news", None, "never read", REQUIRED_AFTER))
+    return out
+
+
 def stuck(items, now: datetime) -> list[dict]:
-    return [{"name": n, "since": t.isoformat() if t else None, "error": e} for n, t, e in items
-            if t is None or now - t > STUCK_AFTER]
+    out = []
+    for it in items:
+        n, t, e = it[:3]
+        limit = it[3] if len(it) > 3 else STUCK_AFTER
+        if t is None or now - t > limit:
+            out.append({"name": n, "since": t.isoformat() if t else None, "error": e})
+    return out
 
 
 def main(now: datetime | None = None) -> int:
@@ -69,6 +88,8 @@ def main(now: datetime | None = None) -> int:
     if now.astimezone(IST).hour < CHECK_FROM_HOUR:
         return 0
     items = sources(json.loads(META.read_text())) if META.exists() else []
+    if NEWS.exists():
+        items += news(json.loads(NEWS.read_text()))
     passphrase = os.environ.get("POSITIONS_PASSPHRASE", "").strip()
     if passphrase and BROKER.exists():
         try:

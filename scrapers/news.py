@@ -28,6 +28,7 @@ import html
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import quote_plus
@@ -42,17 +43,33 @@ PINS = ROOT / "data" / "pins.json"
 NAMES = ROOT / "public" / "data" / "mtf.json"
 MASTER = ROOT / "data" / "nse" / "master.json"
 GOOGLE = "https://news.google.com/rss/search?q={q}+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
-FEEDS = {
-    "Economic Times": "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms",
-    "Moneycontrol": "https://www.moneycontrol.com/rss/business.xml",
-    "Business Standard": "https://www.business-standard.com/rss/markets-106.rss",
-    "Mint": "https://www.livemint.com/rss/markets",
-    "CNBC-TV18": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml",
-    "CNBC-TV18 ": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/latest.xml",
-    "NDTV Profit": "https://feeds.feedburner.com/ndtvprofit-latest",
-}
+# Outlets' own feeds: (source, url). Several feeds per outlet, since each feed carries only one section.
+FEEDS = [
+    ("Economic Times", "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms"),
+    ("Economic Times", "https://economictimes.indiatimes.com/markets/stocks/news/rssfeeds/2146843.cms"),
+    ("Economic Times", "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"),
+    ("Economic Times", "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/business.xml"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/latestnews.xml"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/buzzingstocks.xml"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/results.xml"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/marketreports.xml"),
+    ("Business Standard", "https://www.business-standard.com/rss/markets-106.rss"),
+    ("Business Standard", "https://www.business-standard.com/rss/markets-news-10601.rss"),
+    ("Business Standard", "https://www.business-standard.com/rss/companies-101.rss"),
+    ("Business Standard", "https://www.business-standard.com/rss/latest.rss"),
+    ("Mint", "https://www.livemint.com/rss/markets"),
+    ("Mint", "https://www.livemint.com/rss/companies"),
+    ("Mint", "https://www.livemint.com/rss/news"),
+    ("CNBC-TV18", "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml"),
+    ("CNBC-TV18", "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/latest.xml"),
+    ("NDTV Profit", "https://feeds.feedburner.com/ndtvprofit-latest"),
+]
 # Telegram channels: source name -> channel. Their public preview (t.me/s/<channel>) needs no account.
+# RedBox (its channel is titled "RedboxGlobal India") is mandatory: it is retried, and data/health
+# reports it within the hour when it can't be read (scripts/health.py).
 TELEGRAM = {"RedBox India": "Indiaredboxglobal", "Moneycontrol": "moneycontrolcom"}
+REQUIRED = {"RedBox India"}
 TG_PAGES = 15  # at most this many pages (about 20 posts each) back per channel per run
 BATCH = 8
 DAYS = 7
@@ -175,6 +192,8 @@ def read_telegram(s, channel: str, source: str, since: datetime) -> list[dict]:
     for _ in range(TG_PAGES):
         posts = parse_telegram(s.get(url).text, channel, source)
         if not posts:
+            if not got:  # an empty first page means the preview is blocked or its layout changed
+                raise ValueError("no posts on the channel page")
             break
         got += posts
         oldest = min(posts, key=lambda p: p["n"])
@@ -199,23 +218,47 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
     s = PoliteSession(referer="https://news.google.com/")
     items: list[dict] = []
     failed = 0
-    for src, url in FEEDS.items():
+    prev = json.loads(OUT.read_text()) if OUT.exists() else None
+    # Last good read and last error per source (names only), for the health check.
+    status: dict[str, dict] = dict((prev or {}).get("sources") or {})
+
+    def mark(src: str, ok: bool, err: str | None = None) -> None:
+        st = dict(status.get(src) or {})
+        if ok:
+            st["fetchedAt"], st["error"] = now_iso(), None
+        elif not st.get("error"):
+            st["error"] = err
+        status[src] = st
+
+    feed_ok: dict[str, bool] = {}
+    for src, url in FEEDS:
         try:
             items += parse_rss(s.get(url).text, src)
+            feed_ok[src] = True
         except Exception as e:  # noqa: BLE001 - one feed down doesn't stop the rest
             failed += 1
-            print(f"[news] {src}: {type(e).__name__}")
-    prev = json.loads(OUT.read_text()) if OUT.exists() else None
+            feed_ok.setdefault(src, False)
+            print(f"[news] {src} feed: {type(e).__name__}")
+    for src, ok in feed_ok.items():
+        mark(src, ok, None if ok else "every feed failed")
     # Telegram back to the last run (a little overlap), or the last few hours on a first run.
     last = datetime.fromisoformat(prev["fetchedAt"].replace("Z", "+00:00")) if prev and prev.get("fetchedAt") else None
     since = (last - timedelta(minutes=10)) if last else now - timedelta(hours=FRESH_HOURS)
     since = max(since, now - timedelta(days=1))
     for src, ch in TELEGRAM.items():
-        try:
-            items += read_telegram(s, ch, src, since)
-        except Exception as e:  # noqa: BLE001
-            failed += 1
-            print(f"[news] Telegram {src}: {type(e).__name__}")
+        for attempt in range(3 if src in REQUIRED else 1):
+            try:
+                items += read_telegram(s, ch, src, since)
+                mark(src, True)
+                break
+            except Exception as e:  # noqa: BLE001
+                if attempt == (2 if src in REQUIRED else 0):
+                    failed += 1
+                    mark(src, False, type(e).__name__)
+                    print(f"[news] Telegram {src}: {type(e).__name__}"
+                          + (" (required source)" if src in REQUIRED else ""))
+                else:
+                    time.sleep(5)
     syms = [x for x in pins if stocks.get(x)] if not fast else []
     for i in range(0, len(syms), BATCH):
         q = " OR ".join(f'"{stocks[x][0]}"' for x in syms[i:i + BATCH])
@@ -250,7 +293,8 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
     if failed == total:
         print("[news] every source failed: keeping the last news")
         return 1
-    OUT.write_text(json.dumps({"fetchedAt": now_iso(), "stocks": dict(sorted(out.items()))}, ensure_ascii=False,
+    OUT.write_text(json.dumps({"fetchedAt": now_iso(), "sources": dict(sorted(status.items())),
+                               "stocks": dict(sorted(out.items()))}, ensure_ascii=False,
                               separators=(",", ":")) + "\n")
     print(f"[news] {sum(map(len, out.values()))} headlines for {len(out)} of {len(pins)} stocks; "
           f"{len(new) if prev is not None else 0} new; {failed} of {total} sources failed")

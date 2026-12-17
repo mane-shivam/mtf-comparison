@@ -1,3 +1,4 @@
+import json
 from datetime import datetime, timezone
 
 from scrapers import news
@@ -71,3 +72,27 @@ def test_telegram_posts_become_headlines_back_to_the_last_run():
     st = {"SHAILY": news.names_for("SHAILY", "Shaily Engineering Plastics Limited", set())}
     assert list(news.match(got, st)) == ["SHAILY"]
     assert since - timedelta(hours=1) < got[0]["at"]
+
+
+def test_redbox_is_retried_and_its_status_recorded(tmp_path, monkeypatch):
+    calls = {"n": 0}
+
+    class S:
+        def __init__(self, *a, **k):
+            pass
+
+        def get(self, url):
+            if "t.me" in url and "Indiaredboxglobal" in url:
+                calls["n"] += 1
+                return type("R", (), {"text": ""})()  # empty page: blocked or layout changed
+            return type("R", (), {"text": "<rss></rss>"})()
+
+    for name in ("OUT", "NEW"):
+        monkeypatch.setattr(news, name, tmp_path / name)
+    monkeypatch.setattr(news, "PoliteSession", S)
+    monkeypatch.setattr(news.time, "sleep", lambda _: None)
+    news.main(datetime(2026, 12, 17, 6, 30, tzinfo=timezone.utc), fast=True)
+    assert calls["n"] == 3  # required source: three tries
+    src = json.loads((tmp_path / "OUT").read_text())["sources"]
+    assert src["RedBox India"]["error"] == "ValueError" and not src["RedBox India"].get("fetchedAt")
+    assert src["Mint"]["fetchedAt"] and src["Mint"]["error"] is None

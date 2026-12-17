@@ -188,6 +188,7 @@ def test_health_reports_a_stuck_source_once_a_day(tmp_path, monkeypatch):
     for name in ("META", "OUT", "SEEN"):
         monkeypatch.setattr(health, name, tmp_path / name)
     monkeypatch.setattr(health, "BROKER", tmp_path / "none")
+    monkeypatch.setattr(health, "NEWS", tmp_path / "none")
     (tmp_path / "META").write_text(json.dumps({
         "brokers": {"kotak": {"fetchedAt": "2026-11-27T11:32:16Z", "error": "MTF table not found on Kotak page"},
                     "rupeezy": {"fetchedAt": "2026-12-17T04:31:56Z", "error": None}},
@@ -208,3 +209,18 @@ def test_health_reports_a_stuck_source_once_a_day(tmp_path, monkeypatch):
     monkeypatch.setattr(notify, "HEALTH", tmp_path / "OUT")
     (m,) = notify.messages()
     assert m[0].startswith("Not updating: Kotak MTF list") and "since 27 Nov, 5:02 PM. MTF table not found" in m[1] and m[2] == "high"
+
+
+def test_health_reports_redbox_within_the_hour(tmp_path, monkeypatch):
+    import health
+
+    for name in ("META", "OUT", "SEEN", "NEWS"):
+        monkeypatch.setattr(health, name, tmp_path / name)
+    monkeypatch.setattr(health, "BROKER", tmp_path / "none")
+    noon = datetime(2026, 12, 17, 6, 30, tzinfo=timezone.utc)  # 12:00 IST
+    (tmp_path / "NEWS").write_text(json.dumps({"sources": {
+        "RedBox India": {"fetchedAt": "2026-12-17T05:15:00Z", "error": "ValueError"},  # 75 min ago: required, stuck
+        "Mint": {"fetchedAt": "2026-12-17T05:15:00Z", "error": None}}}))  # 75 min: fine for an ordinary outlet
+    health.main(noon)
+    got = json.loads((tmp_path / "OUT").read_text())
+    assert [g["name"] for g in got] == ["RedBox India news"] and got[0]["error"] == "ValueError"
