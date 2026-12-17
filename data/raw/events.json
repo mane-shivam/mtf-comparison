@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T13:34:32Z",
+"fetchedAt": "2026-12-17T13:45:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T13:34:24Z",
+"fetchedAt": "2026-12-17T13:45:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T13:34:25Z",
+"fetchedAt": "2026-12-17T13:45:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T13:34:32Z",
-"count": 306,
+"fetchedAt": "2026-12-17T13:45:35Z",
+"count": 307,
 "error": null
 }
 },
@@ -3631,6 +3631,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Paradeep Phosphates Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "https://nsearchives.nseindia.in/corporate/PPLTD_16122026181944_Clarification_for_financial_results_FY_26.pdf"
+},
+{
+"symbol": "PARKHOSPS",
+"date": "2026-12-22",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "To consider Fund Raising and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/PARKMEDIWORLD2025_17122026191320_bmintimarion1712.pdf"
 },
 {
 "symbol": "PATANJALI",
