@@ -813,6 +813,26 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('the watchlist link opens the Watchlist; Share list and Download CSV', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/pins.json', JSON.stringify({ pins: ['ENTERO', 'CDSL'] }));
+    const p = await page({ gh, storage: { 'mtf.view': 'all' } });
+    await p.goto(`${url}#watchlist`);
+    await p.waitForSelector('[data-wl-csv]');
+    assert.equal(await p.getAttribute('[data-view="pinned"]', 'aria-selected'), 'true');
+    const [dl] = await Promise.all([p.waitForEvent('download'), p.click('[data-wl-csv]')]);
+    const csv = fs.readFileSync(await dl.path(), 'utf8').trim().split('\n');
+    assert.equal(csv[0], 'Symbol,Name,Kotak MTF leverage,Rupeezy MTF leverage,Held');
+    assert.deepEqual(csv.slice(1).map((r) => r.split(',')[0]), ['CDSL', 'ENTERO']);
+    await p.evaluate(() => { delete navigator.share; navigator.clipboard.writeText = async (t) => { window.__copied = t; }; });
+    await p.click('[data-wl-share]');
+    await p.waitForFunction(() => window.__copied);
+    assert.match(await p.evaluate(() => window.__copied), /#watchlist$/);
+    await noOverflow(p);
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
   await scenario('closed trades: one row per stock with its trades inside', async () => {
     const t = (id, sym, broker, qty, buy, sell, pnl) => ({ id, sym, broker, qty, buy, sell, buyDate: daysAgo(9), sellDate: daysAgo(2), lev: 4, charges: 40, interest: 20, pnl, own: qty * buy / 4 });
     const gh = new FakeGitHub();

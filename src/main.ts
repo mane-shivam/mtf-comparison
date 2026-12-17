@@ -1023,7 +1023,7 @@ function renderList() {
   const foot: string[] = [];
   if (searching && list.length === 50) foot.push('<p class="muted">Showing the top 50 matches. Keep typing to narrow it down.</p>');
   if (!searching && state.view === 'pinned' && state.pins.length) {
-    foot.push('<button class="btn btn-ghost" data-add>+ Add or edit pinned stocks</button>', syncHTML());
+    foot.push(`<div class="wl-actions"><button class="btn btn-ghost" data-add>+ Add or edit stocks</button><button class="btn btn-ghost" data-wl-share>Share list</button><button class="btn btn-ghost" data-wl-csv>Download CSV</button></div>`, syncHTML());
   }
   if (!searching && state.view === 'all' && list.length > shown.length) {
     foot.push(`<button class="btn btn-ghost" id="more">Show more <span class="muted">${fmtNum(shown.length)} of ${fmtNum(list.length)}</span></button>`);
@@ -3974,6 +3974,45 @@ async function importPins(file: File) {
   }
 }
 
+// The watchlist's own link: opens the site on the Watchlist (the list itself comes from data/pins.json, so the
+// link always shows the current list). Anyone can view it; adding and removing needs your GitHub token.
+const WATCHLIST_URL = () => `${location.origin}${location.pathname}#watchlist`;
+async function shareWatchlist() {
+  const url = WATCHLIST_URL();
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: 'Watchlist', text: `My watchlist: ${state.pins.length} stocks`, url });
+      return;
+    } catch (e) {
+      if ((e as Error).name === 'AbortError') return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    toast('Watchlist link copied');
+  } catch {
+    prompt('Copy this link', url);
+  }
+}
+
+function watchlistCSV(): string {
+  const held = new Set(loadPositions().map((p) => p.sym));
+  const lev = (s: Stock, b: BrokerKey) => (isFunded(s[b]) ? round1(s[b]!.lev).toString() : '');
+  const cell = (v: string) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
+  const rows = [...state.pins].sort().map((sym) => {
+    const s = state.bySymbol.get(sym) ?? stubStock(sym);
+    return [sym, s.name || state.symbols?.get(sym) || '', lev(s, 'kotak'), lev(s, 'rupeezy'), held.has(sym) ? 'yes' : ''].map(cell).join(',');
+  });
+  return ['Symbol,Name,Kotak MTF leverage,Rupeezy MTF leverage,Held', ...rows].join('\n') + '\n';
+}
+function downloadWatchlist() {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([watchlistCSV()], { type: 'text/csv' }));
+  a.download = `watchlist-${localISO()}.csv`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
 async function copyPinLink() {
   const url = `${location.origin}${location.pathname}?pins=${state.pins.map(encodeURIComponent).join(',')}`;
   try {
@@ -4233,6 +4272,8 @@ function bind() {
       return;
     }
     if (t.closest('[data-add]')) return void openAddSheet();
+    if (t.closest('[data-wl-share]')) return void shareWatchlist();
+    if (t.closest('[data-wl-csv]')) return void downloadWatchlist();
     const st = t.closest<HTMLElement>('[data-sheet-tab]');
     if (st && state.sheetSym) {
       openSheet(state.sheetSym, st.dataset.sheetTab as SheetTab);
@@ -4554,8 +4595,12 @@ async function boot() {
   checkToken();
   const rzAuth = new URLSearchParams(location.search).get('auth');
   if (rzAuth) finishRupeezyLogin(rzAuth);
+  // The shared watchlist link opens on the Watchlist.
+  else if (location.hash === '#watchlist') {
+    state.view = 'pinned';
+    state.query = '';
   // The morning "sign in to Rupeezy" notification opens the site with #rupeezy-login: go straight to Rupeezy.
-  else if (location.hash === '#rupeezy-login') {
+  } else if (location.hash === '#rupeezy-login') {
     history.replaceState(null, '', location.pathname + location.search);
     connectRupeezy();
   }
