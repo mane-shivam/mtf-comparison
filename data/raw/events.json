@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-16T18:13:20Z",
+"fetchedAt": "2026-12-17T01:31:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-16T18:13:14Z",
+"fetchedAt": "2026-12-17T01:31:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-16T18:13:15Z",
+"fetchedAt": "2026-12-17T01:31:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-16T18:13:20Z",
-"count": 260,
+"fetchedAt": "2026-12-17T01:31:44Z",
+"count": 258,
 "error": null
 }
 },
@@ -2137,6 +2137,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11353_20261210_175039262_WEB.html"
 },
 {
+"symbol": "CAMLINFINE",
+"date": "2026-12-18",
+"kind": "action",
+"title": "Rights",
+"detail": "Rights 51:290 @ Premium Rs 73/-",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=CAMLINFINE"
+},
+{
 "symbol": "CANBK",
 "date": "2026-12-15",
 "kind": "news",
@@ -2839,15 +2847,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/JHS_16122026194210_Covering_NSE.pdf"
 },
 {
-"symbol": "JINDALPOLY",
-"date": "2026-12-13",
-"kind": "news",
-"level": "watch",
-"title": "Litigation",
-"detail": "Jindal Poly Films Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s)",
-"link": "https://nsearchives.nseindia.in/corporate/JINDALPOLY_13122026003226_JPFLSEIntimationLegal.pdf"
-},
-{
 "symbol": "JMFINANCIL",
 "date": "2026-12-14",
 "kind": "news",
@@ -3045,15 +3044,6 @@
 "title": "Credit rating update",
 "detail": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
 "link": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
-},
-{
-"symbol": "LTTS",
-"date": "2026-12-13",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "L&T Technology Services Limited has informed the Exchange about Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/LTTS_13122026224734_CFCFinleaseESGRating13122026_sd.pdf"
 },
 {
 "symbol": "MADHUCON",
@@ -3342,15 +3332,6 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Paradeep Phosphates Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
-},
-{
-"symbol": "PATANJALI",
-"date": "2026-12-13",
-"kind": "news",
-"level": "watch",
-"title": "Buyback",
-"detail": "Patanjali Foods Limited has informed the Exchange that the meeting of Board of Directors to be held on December 16, 2026 to consider and approve proposal for buyback of fully paid-up equity shares of the Company.",
-"link": "https://nsearchives.nseindia.in/corporate/RUCHI_13122026220927_Letter_to_SE.pdf"
 },
 {
 "symbol": "PATANJALI",

@@ -319,10 +319,6 @@
 "exact": true,
 "since": "2026-12-03"
 },
-"CARRARO|ASM|short|I": {
-"exact": true,
-"since": "2026-12-09"
-},
 "CBAZAAR|GSM|None|I": {
 "exact": true,
 "since": "2026-12-02"
@@ -663,10 +659,6 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"HILTON|ASM|short|I": {
-"exact": true,
-"since": "2026-12-09"
-},
 "HINDCON|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -839,6 +831,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"LAXMICOT|ASM|short|I": {
+"exact": true,
+"since": "2026-12-17"
+},
 "LCCINFOTEC|ASM|long|I": {
 "exact": true,
 "since": "2026-11-10"
@@ -850,6 +846,10 @@
 "LGHL|ASM|long|I": {
 "exact": false,
 "since": "2026-11-04"
+},
+"LIBERTSHOE|ASM|long|I": {
+"exact": true,
+"since": "2026-12-17"
 },
 "MADHURKNIT|ESM|None|I": {
 "exact": true,
@@ -954,6 +954,10 @@
 "MODISONLTD|ASM|long|III": {
 "exact": true,
 "since": "2026-12-14"
+},
+"MODTHREAD|ASM|short|I": {
+"exact": true,
+"since": "2026-12-17"
 },
 "MORARJEE|GSM|None|I": {
 "exact": true,
@@ -1279,10 +1283,6 @@
 "exact": false,
 "since": "2026-11-04"
 },
-"SAKSOFT|ASM|short|I": {
-"exact": true,
-"since": "2026-12-09"
-},
 "SALASAR|ESM|None|I": {
 "exact": true,
 "since": "2026-12-07"
@@ -1290,6 +1290,10 @@
 "SANWARIA|GSM|None|0": {
 "exact": true,
 "since": "2026-03-18"
+},
+"SARTELE|ASM|short|I": {
+"exact": true,
+"since": "2026-12-17"
 },
 "SBCL|ASM|long|I": {
 "exact": true,
@@ -1411,10 +1415,6 @@
 "exact": true,
 "since": "2026-11-18"
 },
-"SOMATEX|ASM|short|I": {
-"exact": true,
-"since": "2026-12-09"
-},
 "SONA|ESM|None|I": {
 "exact": true,
 "since": "2026-12-14"
@@ -1523,9 +1523,9 @@
 "exact": true,
 "since": "2026-06-25"
 },
-"TECHD|ASM|short|I": {
+"TECHD|ESM|None|I": {
 "exact": true,
-"since": "2026-12-16"
+"since": "2026-12-17"
 },
 "TECHERA|ASM|long|I": {
 "exact": true,
@@ -1534,6 +1534,10 @@
 "TECILCHEM|GSM|None|0": {
 "exact": true,
 "since": "2025-07-14"
+},
+"TEJA|ESM|None|I": {
+"exact": true,
+"since": "2026-12-17"
 },
 "TERAI|ESM|None|I": {
 "exact": true,
