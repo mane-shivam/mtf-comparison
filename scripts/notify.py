@@ -24,7 +24,8 @@ PRIVATE = ROOT / "data" / "private_alerts.json"  # top-up warnings, from scripts
 SUMMARY = ROOT / "data" / "summary.json"  # morning summary, from scripts/portfolio.py
 SIGNIN = ROOT / "data" / "signin.json"  # "sign in to Rupeezy", from scripts/brokers.py
 HEALTH = ROOT / "data" / "health.json"  # data sources that stopped updating, from scripts/health.py
-HELD = ROOT / "data" / "held.json"  # stocks held, per broker, from scripts/portfolio.py (gitignored)
+HELD = ROOT / "data" / "held.json"
+NEWS = ROOT / "data" / "news_new.json"  # new headlines, from scrapers/news.py (gitignored)  # stocks held, per broker, from scripts/portfolio.py (gitignored)
 
 # ntfy priority: what concerns your holdings is "high"; a held stock entering ASM/GSM/ESM (or moving up a stage)
 # is "urgent", the top level, which can sound through Do Not Disturb; everything else stays "default".
@@ -133,6 +134,14 @@ def messages(site: str | None = None) -> list[tuple]:
     if others:
         title, body = compose(others)
         out.append((title, body, PRIORITY_NORMAL))
+    # News: only on stocks you hold (the rest is on the site), one message, newest first.
+    news = [n for n in (json.loads(NEWS.read_text()) if NEWS.exists() else []) if n["symbol"] in held]
+    if news:
+        news.sort(key=lambda n: n["at"], reverse=True)
+        lines = [f"📰 {n['symbol']}: {n['t']}" + (f" ({n['src']})" if n.get("src") else "") for n in news[:MAX_LINES]]
+        syms = sorted({n["symbol"] for n in news})
+        out.append((f"News on {', '.join(syms[:4])}{' +' + str(len(syms) - 4) if len(syms) > 4 else ''}", "\n".join(lines),
+                    PRIORITY_PORTFOLIO))
     if SUMMARY.exists():
         s = json.loads(SUMMARY.read_text())
         out.append((s["title"], "\n".join(s["lines"]), PRIORITY_NORMAL))

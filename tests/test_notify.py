@@ -52,3 +52,17 @@ def test_priorities_portfolio_high_surveillance_urgent_rest_default(tmp_path, mo
     assert got[1][1] == "high" and got[1][0].startswith("2 changes to your holdings")
     assert got[2][1] == "default" and got[2][0].startswith("2 watchlist changes")
     assert "Rupeezy leverage cut" in msgs[2][1] and "TCS" in msgs[2][1]
+
+
+def test_news_is_sent_only_for_stocks_you_hold(tmp_path, monkeypatch):
+    import json
+
+    for name in ("NEW", "PRIVATE", "SUMMARY", "SIGNIN", "HELD", "HEALTH", "NEWS"):
+        monkeypatch.setattr(notify, name, tmp_path / name)
+    (tmp_path / "HELD").write_text(json.dumps({"NAVINFLUOR": ["kotak"]}))
+    (tmp_path / "NEWS").write_text(json.dumps([
+        {"symbol": "NAVINFLUOR", "t": "Navin Fluorine announces share split", "src": "Mint", "at": "2026-12-17T05:00:00Z"},
+        {"symbol": "TCS", "t": "TCS wins a deal", "src": "ET", "at": "2026-12-17T06:00:00Z"},
+    ]))
+    (m,) = notify.messages()
+    assert m[0] == "News on NAVINFLUOR" and m[1] == "📰 NAVINFLUOR: Navin Fluorine announces share split (Mint)" and m[2] == "high"

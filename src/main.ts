@@ -183,6 +183,7 @@ const state = {
   alerts: [] as WatchAlert[], // changes to pinned stocks, newest last
   market: null as MarketFile | null, // prices (pins), exchange margin, F&O OI, delivery, pledges, deals
   events: {} as Record<string, CoEvent[]>, // company events from 3 days ago onwards
+  news: {} as Record<string, NewsItem[]>, // watchlist headlines, last 7 days (scrapers/news.py)
   ban: null as { date: string; symbols: Set<string> } | null, // NSE F&O ban list
   bands: {} as Record<string, { band: number | null; series: string }>, // tight circuits and T2T series
 };
@@ -516,6 +517,13 @@ function loadExtras() {
       renderBell();
     })
     .catch(() => {});
+  // Watchlist news (hourly): headlines that name the stock, from business channels, papers and Google News.
+  getJSON<{ stocks: Record<string, NewsItem[]> }>('data/news.json')
+    .then((n) => {
+      state.news = n.stocks ?? {};
+      render();
+    })
+    .catch(() => {});
   // Events and the F&O ban list are extra too.
   getJSON<EventsFile>('data/events.json')
     .then((ev) => {
@@ -662,9 +670,28 @@ function marketFlagsHTML(sym: string): string {
 const PILL_RANK = (html: string) =>
   html.includes('severe') ? 0 : html.includes(' past') ? 4 : html.includes(' good') ? 3 : html.includes(' event') ? 2 : 1;
 
+interface NewsItem { id: string; t: string; src: string; url: string; at: string }
+// Headlines from the last 24 hours, newest first.
+const newsToday = (sym: string) => (state.news[sym] ?? []).filter((n) => Date.now() - Date.parse(n.at) < 86_400_000);
+const newsFlagHTML = (sym: string) => {
+  const n = newsToday(sym).length;
+  return n ? `<span class="flag event news" title="${n} headline${n === 1 ? '' : 's'} in the last day">News ${n}</span>` : '';
+};
+const agoText = (iso: string) => {
+  const m = Math.max(1, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : shortDate(localISO(new Date(iso)));
+};
+
+function newsSectionHTML(sym: string): string {
+  const items = state.news[sym] ?? [];
+  if (!items.length) return '<p class="muted small">No headlines naming this company in the last 7 days. News is checked every hour from business channels, papers and Google News.</p>';
+  return `<ul class="news-list">${items.map((n) => `<li><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener"><span class="news-t">${esc(n.t)}</span><span class="news-m">${esc(n.src)}${n.src ? ' · ' : ''}${agoText(n.at)}</span></a></li>`).join('')}</ul>
+    <p class="muted small">Headlines that name the company, last 7 days, from business channels, papers and Google News; checked every hour. News on stocks you hold also comes to your phone.</p>`;
+}
+
 // Every flag for a stock, most serious first. Rows show the first `max` and a quiet "+N".
 function flagsHTML(sym: string, max = Infinity): string {
-  const all = (eventFlagsHTML(sym) + marketFlagsHTML(sym) + (state.surv[sym] ?? [])
+  const all = (eventFlagsHTML(sym) + marketFlagsHTML(sym) + newsFlagHTML(sym) + (state.surv[sym] ?? [])
     .map((f) => {
       const title = `${f.ex.join(' + ')} · ${survName(f)} · Stage ${f.stage} · ${survSince(f)}`;
       return `<span class="flag${survSevere(f) ? ' severe' : ''}" title="${esc(title)}">${esc(survLabel(f))}</span>`;
@@ -3519,7 +3546,7 @@ function brokerRowsHTML(s: Stock): string {
   }).join('');
 }
 
-type SheetTab = 'overview' | 'position' | 'costs' | 'market';
+type SheetTab = 'overview' | 'position' | 'costs' | 'market' | 'news';
 let sheetTab: SheetTab = 'overview';
 
 async function openSheet(sym: string, tab?: SheetTab) {
@@ -3536,9 +3563,11 @@ async function openSheet(sym: string, tab?: SheetTab) {
     ['overview', 'Overview', attention ? `<span class="tab-dot" title="${attention} to look at"></span>` : ''],
     ...(s.stub ? [] : ([['position', 'Position', held ? `<span class="count">${held}</span>` : ''], ['costs', 'Costs', '']] as [SheetTab, string, string][])),
     ['market', 'Market', ''],
+    ['news', 'News', (state.news[sym] ?? []).length ? `<span class="count">${(state.news[sym] ?? []).length}</span>` : ''],
   ];
   const panel =
-    sheetTab === 'position' ? positionSectionHTML(s)
+    sheetTab === 'news' ? newsSectionHTML(sym)
+    : sheetTab === 'position' ? positionSectionHTML(s)
     : sheetTab === 'costs' ? calcSectionHTML()
     : sheetTab === 'market'
       ? `${marketSectionHTML(sym, s)}${eventsSectionHTML(sym)}${survSectionHTML(sym)}<h3>Multiplier, last 7 days</h3><div class="history" id="history"><p class="muted small">Loading…</p></div><p class="muted small">Kotak does not publish an own-funds share; it is 1 ÷ leverage.</p>`
@@ -3814,8 +3843,9 @@ function accountPopHTML(b: BrokerKey): string {
 }
 
 // Everything flagged on a stock, in plain words: what a tapped pill opens.
-function flagDetails(sym: string): { level: string; title: string; detail: string; link: string | null }[] {
-  const out: { level: string; title: string; detail: string; link: string | null }[] = attentionItems(sym);
+function flagDetails(sym: string): { level: string; title: string; detail: string; link: string | null; linkLabel?: string }[] {
+  const out: { level: string; title: string; detail: string; link: string | null; linkLabel?: string }[] = attentionItems(sym);
+  for (const n of newsToday(sym).slice(0, 5)) out.push({ level: 'info', title: n.t, detail: `${n.src ? `${n.src}, ` : ''}${agoText(n.at)}`, link: n.url, linkLabel: 'Read' });
   for (const e of stockEvents(sym)) {
     if (e.kind === 'meeting' || e.kind === 'action' || e.kind === 'result') {
       const when = e.date === localISO() ? 'today' : shortDate(e.date);
@@ -3837,7 +3867,7 @@ function flagDetails(sym: string): { level: string; title: string; detail: strin
 function showFlags(anchor: HTMLElement, sym: string) {
   const items = flagDetails(sym);
   const list = items
-    .map((a) => `<li class="att-item"><span class="a-dot ${a.level === 'good' ? 'good' : a.level}" aria-hidden="true"></span><div><div class="att-title">${esc(a.title)}</div>${a.detail ? `<p class="tl-detail">${esc(a.detail)}</p>` : ''}${a.link ? `<a class="tl-link" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">Read the filing</a>` : ''}</div></li>`)
+    .map((a) => `<li class="att-item"><span class="a-dot ${a.level === 'good' ? 'good' : a.level}" aria-hidden="true"></span><div><div class="att-title">${esc(a.title)}</div>${a.detail ? `<p class="tl-detail">${esc(a.detail)}</p>` : ''}${a.link ? `<a class="tl-link" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">${a.linkLabel ?? 'Read the filing'}</a>` : ''}</div></li>`)
     .join('');
   showPanel(anchor, `<div class="pop-title">${esc(sym)}<span class="pop-sub">${items.length} flag${items.length === 1 ? '' : 's'}</span></div>
     <ul class="att pop-list">${list || '<li class="muted small">Nothing flagged right now.</li>'}</ul>

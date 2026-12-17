@@ -324,6 +324,11 @@ def main() -> None:
     (OUT / "market.json").write_text(json.dumps(market, separators=(",", ":"), ensure_ascii=False) + "\n")
     (OUT / "events.json").write_text(json.dumps(events, separators=(",", ":"), ensure_ascii=False) + "\n")
     (OUT / "surveillance.json").write_text(json.dumps(surveillance, separators=(",", ":")) + "\n")
+    # Watchlist news (scrapers/news.py), for the stock sheet and the news flag.
+    news = load_json(RAW / "news.json", {}) or {}
+    (OUT / "news.json").write_text(json.dumps({"fetchedAt": news.get("fetchedAt"),
+                                               "stocks": {k: v for k, v in (news.get("stocks") or {}).items() if k in pins}},
+                                              ensure_ascii=False, separators=(",", ":")) + "\n")
     # ISIN -> NSE symbol, for the site's tax P&L import (Kotak's report names stocks by company name and ISIN).
     (OUT / "isin.json").write_text(json.dumps({m["isin"]: m["symbol"] for m in master if m.get("isin")},
                                               separators=(",", ":")) + "\n")

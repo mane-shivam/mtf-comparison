@@ -98,6 +98,12 @@ jobs:
         run: python scrapers/events.py
         continue-on-error: true
 
+      # Headlines for the watchlist from business channels, papers and Google News: hourly, with the full refresh.
+      - name: Watchlist news
+        if: steps.mode.outputs.full == 'true'
+        run: python scrapers/news.py
+        continue-on-error: true
+
       - name: Prices, exchange margin, F&O OI, delivery, deals, pledges
         run: python scrapers/market.py ${{ steps.mode.outputs.full == 'true' && ' ' || '--prices-only' }}
         continue-on-error: true

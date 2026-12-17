@@ -748,6 +748,38 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('watchlist news: a News tag on the row, headlines in the stock sheet', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));
+    const at = (h) => new Date(clock() - h * 3_600_000).toISOString();
+    const p = await page({ gh, storage: { 'mtf.view': 'pinned' } });
+    await p.route(`**${BASE}data/news.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ stocks: {
+      CDSL: [
+        { id: 'a', t: 'CDSL shares slip after SEBI circular on demat fees', src: 'Mint', url: 'https://www.livemint.com/a', at: at(2) },
+        { id: 'b', t: 'CDSL Q2 results: profit up 18%', src: 'Moneycontrol', url: 'https://www.moneycontrol.com/b', at: at(50) },
+      ],
+    } }) }));
+    await p.goto(url);
+    await p.waitForSelector('.row[data-sym="CDSL"]');
+    await settle(p, 1500);
+    // Only the last day's headline counts on the row.
+    assert.match(await text(p, '.row[data-sym="CDSL"]'), /News 1/);
+    assert.doesNotMatch(await text(p, '.row[data-sym="ENTERO"]'), /News/);
+    await p.click('.row[data-sym="CDSL"] .flag.news');
+    await p.waitForSelector('#popover .att-item');
+    assert.match(await text(p, '#popover'), /CDSL shares slip after SEBI circular on demat fees Mint, 2 h ago Read/);
+    assert.equal(await p.getAttribute('#popover .tl-link', 'href'), 'https://www.livemint.com/a');
+    await p.keyboard.press('Escape');
+    await p.click('.row[data-sym="CDSL"]', { position: { x: 30, y: 20 } }); // the stock's sheet
+    await p.waitForSelector('#sheet[open]');
+    await p.click('[data-sheet-tab="news"]');
+    const panel = await text(p, '.sheet-panel');
+    assert.match(panel, /^CDSL shares slip after SEBI circular on demat fees Mint · 2 h ago CDSL Q2 results: profit up 18% Moneycontrol · /);
+    assert.match(await text(p, '[data-sheet-tab="news"]'), /News 2/);
+    await noOverflow(p);
+    await p.context().close();
+  });
+
   await scenario('closed trades: one row per stock with its trades inside', async () => {
     const t = (id, sym, broker, qty, buy, sell, pnl) => ({ id, sym, broker, qty, buy, sell, buyDate: daysAgo(9), sellDate: daysAgo(2), lev: 4, charges: 40, interest: 20, pnl, own: qty * buy / 4 });
     const gh = new FakeGitHub();
