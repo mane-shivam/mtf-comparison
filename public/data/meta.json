@@ -1,88 +1,88 @@
 {
-  "generatedAt": "2026-12-17T04:32:31Z",
+  "generatedAt": "2026-12-17T05:35:24Z",
   "surveillance": {
-    "fetchedAt": "2026-12-17T04:32:02Z",
+    "fetchedAt": "2026-12-17T05:34:53Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 448,
-        "fetchedAt": "2026-12-17T04:32:02Z",
+        "fetchedAt": "2026-12-17T05:34:53Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-17T04:32:07Z",
+    "fetchedAt": "2026-12-17T05:34:59Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:03Z",
+        "fetchedAt": "2026-12-17T05:34:54Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:03Z",
+        "fetchedAt": "2026-12-17T05:34:55Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:07Z",
-        "count": 258,
+        "fetchedAt": "2026-12-17T05:34:59Z",
+        "count": 259,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-17T04:32:31Z",
+    "fetchedAt": "2026-12-17T05:35:24Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:25Z",
+        "fetchedAt": "2026-12-17T05:35:17Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:27Z",
+        "fetchedAt": "2026-12-17T05:35:20Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:28Z",
+        "fetchedAt": "2026-12-17T05:35:20Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:28Z",
+        "fetchedAt": "2026-12-17T05:35:20Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:29Z",
+        "fetchedAt": "2026-12-17T05:35:22Z",
         "error": null
       },
       "pledge": {
         "status": "ok",
-        "fetchedAt": "2026-12-17T04:32:31Z",
+        "fetchedAt": "2026-12-17T05:35:24Z",
         "error": null
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-11-27T11:32:16Z",
-      "count": 1714,
-      "status": "stale",
-      "error": "MTF table not found on Kotak page",
-      "matched": 1714
+      "fetchedAt": "2026-12-17T05:34:28Z",
+      "count": 1747,
+      "status": "ok",
+      "error": null,
+      "matched": 1747
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-17T04:31:56Z",
+      "fetchedAt": "2026-12-17T05:34:50Z",
       "count": 2247,
       "status": "ok",
       "error": null,
       "matched": 2247
     }
   },
-  "total": 2259,
+  "total": 2254,
   "unmatched": 0
 }

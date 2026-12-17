@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T04:32:07Z",
+"fetchedAt": "2026-12-17T05:34:59Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T04:32:03Z",
+"fetchedAt": "2026-12-17T05:34:54Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T04:32:03Z",
+"fetchedAt": "2026-12-17T05:34:55Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T04:32:07Z",
-"count": 258,
+"fetchedAt": "2026-12-17T05:34:59Z",
+"count": 259,
 "error": null
 }
 },
@@ -2212,6 +2212,14 @@
 "title": "Regulatory/tax order",
 "detail": "Cholamandalam Investment and Finance Company Limited has informed the Exchange about the receipt of GST Assessment order from Office of the Joint Commissioner, GST division, West Bengal.",
 "link": "https://nsearchives.nseindia.in/corporate/lakshmits_16122026131346_Intimation_-_GST_Assessment_Order_16Dec2026.pdf"
+},
+{
+"symbol": "CLEAN",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Clean Science And Technology Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf"
 },
 {
 "symbol": "COASTCORP",
