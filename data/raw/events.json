@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T10:15:35Z",
+"fetchedAt": "2026-12-17T10:35:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:15:29Z",
+"fetchedAt": "2026-12-17T10:35:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:15:31Z",
+"fetchedAt": "2026-12-17T10:35:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:15:35Z",
-"count": 280,
+"fetchedAt": "2026-12-17T10:35:31Z",
+"count": 283,
 "error": null
 }
 },
@@ -2563,6 +2563,14 @@
 "link": "-"
 },
 {
+"symbol": "GICL",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Globe International Carriers Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "https://nsearchives.nseindia.in/corporate/GICL_04122026102806_Query_Reply_FS.pdf"
+},
+{
 "symbol": "GLAXO",
 "date": "2026-12-15",
 "kind": "news",
@@ -3391,6 +3399,15 @@
 "link": "-"
 },
 {
+"symbol": "NUVOCO",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Nuvoco Vistas Corporation Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/NUVOCO_17122026155903_SEIntimation_17122026_.pdf"
+},
+{
 "symbol": "OMINFRAL",
 "date": "2026-12-16",
 "kind": "result",
@@ -3762,6 +3779,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Shah Investor's Home Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "-"
+},
+{
+"symbol": "SHAHINVEST",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Shah Investor's Home Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "https://nsearchives.nseindia.in/corporate/SHAHINVESTORS_17122026122912_Clarification_Letter_and_financials.pdf"
 },
 {
 "symbol": "SHRENIK",
