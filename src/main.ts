@@ -1810,6 +1810,33 @@ function detailsViewHTML(list: Position[]): string {
 const TAX_KEY = 'mtf.taxpnl';
 interface TaxSummary { from: string; to: string; trades: number; gross: number; charges: number; unmatched: string[]; importedAt: string; debits?: TaxDebit[] }
 
+// The days a broker's imported tax P&L is the record for: its date range, up to the day before it was imported
+// (a statement downloaded during the day doesn't have that day's sales yet). Inside it, the statement's trades
+// are the only closed trades for that broker.
+function taxCovered(b: BrokerKey): { from: string; to: string } | null {
+  const t = (store<Record<string, TaxSummary>>(TAX_KEY) ?? {})[b];
+  if (!t?.from || !t.to) return null;
+  const importDay = localISO(new Date(t.importedAt));
+  const dayBefore = localISO(new Date(Date.parse(`${importDay}T12:00:00`) - 86_400_000));
+  return { from: t.from, to: t.to < importDay ? t.to : dayBefore };
+}
+const inTaxRange = (b: BrokerKey, d: string) => {
+  const r = taxCovered(b);
+  return !!r && d >= r.from && d <= r.to;
+};
+
+// Sales booked here after a tax P&L import for days the statement already covers: the same sales again (a lot
+// left open here was "sold" a second time from the broker's sell fill). The statement's trades stay.
+function dropSalesCoveredByStatement(): number {
+  const all = loadClosed();
+  const keep = all.filter((c) => c.src === 'taxpnl' || !inTaxRange(c.broker, c.sellDate));
+  const n = all.length - keep.length;
+  if (!n) return 0;
+  saveClosed(keep);
+  toast(`Removed ${n} closed trade${n === 1 ? '' : 's'} booked twice: your broker's tax P&L already has ${n === 1 ? 'that sale' : 'those sales'}.`);
+  return n;
+}
+
 async function importTaxPnl(files: File[]) {
   let isin: Record<string, string> = {};
   try { isin = await getJSON<Record<string, string>>('data/isin.json'); } catch { /* names only */ }
@@ -2466,7 +2493,7 @@ function upgradeEstimatedSales(): number {
 
 function reconcileFromBrokers() {
   migrateLotDates();
-  if (dedupeClosed() + repairFalseSales() + dropDerivativeLots() + upgradeEstimatedSales()) render();
+  if (dropSalesCoveredByStatement() + dedupeClosed() + repairFalseSales() + dropDerivativeLots() + upgradeEstimatedSales()) render();
   // Needs prices and broker rates: spare margin decides how new buys were paid, and a sale needs a price.
   // Called again when they arrive.
   if (!brokerSnap || !state.market || !state.stocks.length) return;
@@ -2525,8 +2552,25 @@ function reconcileFromBrokers() {
         let toSell = have - brokerQty;
         const sells = log.filter((x) => x.sym === sym && x.side === 'S' && x.left > 0 && x.d >= lots[0].date);
         if (!sells.length) continue;
+        // A sell on a day the broker's imported tax P&L covers is already a closed trade from that statement:
+        // the lot left open here just goes, with no second sale.
+        for (const f of sells.filter((x) => inTaxRange(b, x.d))) {
+          let q = Math.min(toSell, f.left);
+          for (const lot of lots) {
+            if (q <= 0) break;
+            const cur = list.find((p) => p.id === lot.id);
+            if (!cur) continue;
+            const part = Math.min(cur.qty, q);
+            list = part >= cur.qty ? list.filter((p) => p.id !== cur.id) : list.map((p) => (p.id === cur.id ? resizeLot(p, p.qty - part) : p));
+            q -= part;
+            f.left -= part;
+            toSell -= part;
+            sold += 1;
+          }
+        }
+        if (!toSell) continue;
         let booked = false;
-        for (const f of sells) {
+        for (const f of sells.filter((x) => !inTaxRange(b, x.d))) {
           let q = Math.min(toSell, f.left);
           for (const lot of lots) {
             if (q <= 0) break;

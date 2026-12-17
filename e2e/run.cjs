@@ -536,6 +536,36 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('after a tax P&L import, a sale the statement has is never booked again from the broker fills', async () => {
+    const gh = new FakeGitHub();
+    // Kotak no longer holds NUVAMA; its sell is in the fill log and in the imported statement.
+    gh.put('data/broker.enc.json', await encrypt(snapshot({
+      kotak: [['CDSL', 10, 1300]], rupeezy: [['ENTERO', 100, 2000]],
+      fills: { kotak: [['NUVAMA', 'S', 10, 2000, daysAgo(3)], ['CDSL', 'S', 5, 1400, daysAgo(0)]] },
+    })));
+    const lots = [
+      { id: 'n', sym: 'NUVAMA', broker: 'kotak', qty: 10, price: 1900, date: daysAgo(20), lev: 3 }, // left open here
+      { id: 'c', sym: 'CDSL', broker: 'kotak', qty: 15, price: 1300, date: daysAgo(20), lev: 4 },
+      { id: 'e', sym: 'ENTERO', broker: 'rupeezy', qty: 100, price: 2000, date: daysAgo(20), lev: 2.89 },
+    ];
+    const base = { broker: 'kotak', buyDate: daysAgo(20), lev: 3, charges: 30, interest: 40, own: 6333 };
+    const fromStatement = { ...base, id: 'tx1', sym: 'NUVAMA', qty: 10, buy: 1900, sell: 2000, sellDate: daysAgo(3), pnl: 930, src: 'taxpnl' };
+    // Booked by an earlier sync after the import: the same sale again (the bug), and a loss that never happened.
+    const twice = { ...base, id: 'dup', sym: 'NUVAMA', qty: 10, buy: 2100, sell: 2000, sellDate: daysAgo(3), pnl: -1070, fills: [{ id: 'x', qty: 10 }] };
+    const tax = { kotak: { from: '2026-04-01', to: daysAgo(0), trades: 1, gross: 1000, charges: 30, unmatched: [], importedAt: new Date(clock()).toISOString() } };
+    const p = await page({ gh, storage: { 'mtf.positions': lots, 'mtf.closed': [fromStatement, twice], 'mtf.taxpnl': tax } });
+    await p.goto(url);
+    await p.waitForSelector('.hero');
+    await settle(p, 3500);
+    const c = await closed(p);
+    // The duplicate is gone; the lot left open closes without a second sale; today's CDSL sell (after the
+    // statement) is booked as usual.
+    assert.deepEqual(c.map((x) => [x.sym, x.sellDate, x.src ?? 'fill']).sort(), [['CDSL', daysAgo(0), 'fill'], ['NUVAMA', daysAgo(3), 'taxpnl']]);
+    assert.deepEqual((await positions(p)).map((x) => [x.sym, x.qty]).sort(), [['CDSL', 10], ['ENTERO', 100]]);
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
   await scenario('Details tab: net if sold now, interest per day and so far, by broker and position', async () => {
     const gh = await seededSync();
     const p = await page({ gh, storage: { 'mtf.positions': MANUAL, 'mtf.posView': { mode: 'details', sort: 'risk' } } });
