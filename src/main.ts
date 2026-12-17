@@ -670,12 +670,12 @@ function marketFlagsHTML(sym: string): string {
 const PILL_RANK = (html: string) =>
   html.includes('severe') ? 0 : html.includes(' past') ? 4 : html.includes(' good') ? 3 : html.includes(' event') ? 2 : 1;
 
-interface NewsItem { id: string; t: string; src: string; url: string; at: string }
-// Headlines from the last 24 hours, newest first.
+interface NewsItem { id: string; t: string; src: string; url: string; at: string; also?: NewsItem[] }
+// Stories from the last 24 hours, newest first. Each story is its earliest headline; other outlets' copies are under `also`.
 const newsToday = (sym: string) => (state.news[sym] ?? []).filter((n) => Date.now() - Date.parse(n.at) < 86_400_000);
 const newsFlagHTML = (sym: string) => {
   const n = newsToday(sym).length;
-  return n ? `<span class="flag event news" title="${n} headline${n === 1 ? '' : 's'} in the last day">News ${n}</span>` : '';
+  return n ? `<span class="flag event news" title="${n} stor${n === 1 ? 'y' : 'ies'} in the last day">News ${n}</span>` : '';
 };
 const agoText = (iso: string) => {
   const m = Math.max(1, Math.round((Date.now() - Date.parse(iso)) / 60000));
@@ -684,9 +684,12 @@ const agoText = (iso: string) => {
 
 function newsSectionHTML(sym: string): string {
   const items = state.news[sym] ?? [];
-  if (!items.length) return '<p class="muted small">No headlines naming this company in the last 7 days. News is checked every hour from business channels, papers and Google News.</p>';
-  return `<ul class="news-list">${items.map((n) => `<li><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener"><span class="news-t">${esc(n.t)}</span><span class="news-m">${esc(n.src)}${n.src ? ' · ' : ''}${agoText(n.at)}</span></a></li>`).join('')}</ul>
-    <p class="muted small">Headlines that name the company, last 7 days, from business channels, papers and Google News; checked every hour. News on stocks you hold also comes to your phone.</p>`;
+  if (!items.length) return '<p class="muted small">No headlines naming this company in the last 7 days. News is checked every 15 minutes from business channels and papers.</p>';
+  const also = (n: NewsItem) => n.also?.length
+    ? `<span class="news-also">Also on ${n.also.map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener" title="${esc(a.t)}">${esc(a.src || 'another site')}</a>`).join(', ')}</span>`
+    : '';
+  return `<ul class="news-list">${items.map((n) => `<li><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener"><span class="news-t">${esc(n.t)}</span><span class="news-m">${esc(n.src)}${n.src ? ' · ' : ''}${agoText(n.at)}${n.also?.length ? ` · ${n.also.length + 1} sources` : ''}</span></a>${also(n)}</li>`).join('')}</ul>
+    <p class="muted small">Stories naming the company, last 7 days. The same story from several outlets shows once, under whoever had it first. RedBox, NDTV Profit, CNBC-TV18, ET, Moneycontrol, Business Standard and Mint are checked every 15 minutes (7 AM–10 PM), Google News every hour. News on stocks you hold also comes to your phone.</p>`;
 }
 
 // Every flag for a stock, most serious first. Rows show the first `max` and a quiet "+N".

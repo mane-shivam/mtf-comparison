@@ -6147,3 +6147,7 @@ span.run-failed a {
   color: var(--faint-2);
   font-size: 12px;
 }
+
+.news-list li:has(.news-also) > a { border-bottom: 0; padding-bottom: 2px; }
+.news-list .news-also { display: block; padding: 0 2px 10px; border-bottom: 1px solid var(--line); color: var(--faint-2); font-size: 12px; }
+.news-list .news-also a { display: inline; padding: 0; border: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }

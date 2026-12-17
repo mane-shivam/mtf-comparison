@@ -73,7 +73,8 @@ REQUIRED = {"RedBox India"}
 TG_PAGES = 15  # at most this many pages (about 20 posts each) back per channel per run
 BATCH = 8
 DAYS = 7
-PER_STOCK = 20
+PER_STOCK = 20  # stories per stock
+MAX_ALSO = 6  # other outlets' copies kept per story
 FRESH_HOURS = 6
 # Brand names a headline uses instead of the company name.
 ALIASES = {
@@ -203,6 +204,58 @@ def read_telegram(s, channel: str, source: str, since: datetime) -> list[dict]:
     return [{k: v for k, v in p.items() if k != "n"} for p in got if p["at"] > since]
 
 
+# Words that say nothing about which story it is.
+FILLER = set("a an the of to in on for and as at by with from is are was be its it this that after amid over into up "
+             "down shares share stock stocks ltd limited india co company says said news today market markets nse bse "
+             "rs cr crore".split())
+SAME_WINDOW = timedelta(hours=36)
+
+
+def story_words(title: str, names: list[str]) -> set[str]:
+    """The words of a headline that say what happened: the company's own names and filler words removed,
+    the rest cut to 6 letters so "raises"/"raised" match."""
+    t = norm(title)
+    for n in names:
+        t = t.replace(norm(n), " ")
+    return {w[:6] for w in t.split() if w not in FILLER and len(w) > 1}
+
+
+def same_story(a: set[str], b: set[str]) -> bool:
+    """Two headlines report one story when at least half the smaller one's words (and two or more) are shared."""
+    common = len(a & b)
+    return common >= 2 and common >= 0.5 * min(len(a), len(b))
+
+
+def stories(items: list[dict], names: list[str]) -> list[dict]:
+    """One entry per story: the earliest headline (the fastest source), with the other outlets' copies under "also"."""
+    flat = []
+    for x in items:
+        flat.append({k: v for k, v in x.items() if k != "also"})
+        flat += [dict(a) for a in x.get("also") or []]
+    uniq: dict[str, dict] = {}
+    for x in sorted(flat, key=lambda x: x["at"]):
+        uniq.setdefault(x["id"], x)
+    groups: list[list[tuple[set[str], dict]]] = []
+    for x in uniq.values():
+        w = story_words(x["t"], names)
+        for g in groups:
+            if any(same_story(w, gw) and _gap(x["at"], gx["at"]) <= SAME_WINDOW for gw, gx in g):
+                g.append((w, x))
+                break
+        else:
+            groups.append([(w, x)])
+    out = []
+    for g in groups:
+        first, rest = g[0][1], [x for _, x in g[1:]]
+        out.append({**first, **({"also": [{k: x[k] for k in ("id", "t", "src", "url", "at")} for x in rest][:MAX_ALSO]}
+                                 if rest else {})})
+    return sorted(out, key=lambda x: x["at"], reverse=True)
+
+
+def _gap(a: str, b: str) -> timedelta:
+    return abs(datetime.fromisoformat(a.replace("Z", "+00:00")) - datetime.fromisoformat(b.replace("Z", "+00:00")))
+
+
 def item_id(title: str) -> str:
     return hashlib.sha1(norm(title).encode()).hexdigest()[:12]
 
@@ -267,7 +320,8 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
         except Exception as e:  # noqa: BLE001
             failed += 1
             print(f"[news] Google News batch {i // BATCH + 1}: {type(e).__name__}")
-    seen = {x["id"] for v in (prev or {}).get("stocks", {}).values() for x in v}
+    seen = {i for v in (prev or {}).get("stocks", {}).values() for x in v
+            for i in [x["id"], *(a["id"] for a in x.get("also") or [])]}
     keep_from = now - timedelta(days=DAYS)
     out: dict[str, list[dict]] = {}
     for sym, its in match(items, stocks).items():
@@ -280,12 +334,11 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
         if sym in stocks:
             out.setdefault(sym, []).extend(x for x in old if x["at"] >= keep_from.isoformat().replace("+00:00", "Z"))
     for sym, its in out.items():
-        uniq = {}
-        for x in sorted(its, key=lambda x: x["at"], reverse=True):
-            uniq.setdefault(x["id"], x)
-        out[sym] = list(uniq.values())[:PER_STOCK]
+        out[sym] = stories(its, stocks[sym])[:PER_STOCK]
     fresh_from = (now - timedelta(hours=FRESH_HOURS)).isoformat().replace("+00:00", "Z")
-    new = [{"symbol": sym, **x} for sym, its in out.items() for x in its if x["id"] not in seen and x["at"] >= fresh_from]
+    # New stories only: a story is new when none of its copies was seen before (another outlet repeating it isn't).
+    new = [{"symbol": sym, **{k: v for k, v in x.items() if k != "also"}} for sym, its in out.items() for x in its
+           if x["at"] >= fresh_from and not ({x["id"], *(a["id"] for a in x.get("also") or [])} & seen)]
     NEW.unlink(missing_ok=True)
     if prev is not None and new:
         NEW.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n")
@@ -296,7 +349,7 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
     OUT.write_text(json.dumps({"fetchedAt": now_iso(), "sources": dict(sorted(status.items())),
                                "stocks": dict(sorted(out.items()))}, ensure_ascii=False,
                               separators=(",", ":")) + "\n")
-    print(f"[news] {sum(map(len, out.values()))} headlines for {len(out)} of {len(pins)} stocks; "
+    print(f"[news] {sum(map(len, out.values()))} stories for {len(out)} of {len(pins)} stocks; "
           f"{len(new) if prev is not None else 0} new; {failed} of {total} sources failed")
     return 0
 

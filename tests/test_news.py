@@ -96,3 +96,20 @@ def test_redbox_is_retried_and_its_status_recorded(tmp_path, monkeypatch):
     src = json.loads((tmp_path / "OUT").read_text())["sources"]
     assert src["RedBox India"]["error"] == "ValueError" and not src["RedBox India"].get("fetchedAt")
     assert src["Mint"]["fetchedAt"] and src["Mint"]["error"] is None
+
+
+def test_the_same_story_from_several_outlets_is_one_entry():
+    names = news.names_for("ATHERENERG", "Ather Energy Limited", set())
+    x = lambda i, t, src, at: {"id": i, "t": t, "src": src, "url": f"https://{src}/{i}", "at": at}
+    got = news.stories([
+        x("a", "JPMorgan Raises Ather Energy Target 36% to Rs 2,510, Backs Stock", "CNBC-TV18", "2026-12-17T05:00:00Z"),
+        x("b", "Ather Energy Ltd Hits ₹2,167 as JPMorgan Lifts Target to ₹2,510", "Mint", "2026-12-17T05:40:00Z"),
+        x("c", "Ather Energy Q3 results: loss narrows, revenue up 40%", "Moneycontrol", "2026-12-17T06:00:00Z"),
+    ], names)
+    assert [s["id"] for s in got] == ["c", "a"]  # newest story first; the JPMorgan story under its first outlet
+    assert [a["src"] for a in got[1]["also"]] == ["Mint"] and "also" not in got[0]
+    # Grouping again (the next run reads its own output back) keeps the same stories.
+    assert [(s["id"], [a["id"] for a in s.get("also", [])]) for s in news.stories(got, names)] == [("c", []), ("a", ["b"])]
+    # A different event with the same company name isn't merged.
+    assert not news.same_story(news.story_words("Ather Energy opens new plant in Maharashtra", names),
+                               news.story_words("Ather Energy shares fall 3%", names))

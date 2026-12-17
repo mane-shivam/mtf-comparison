@@ -755,7 +755,8 @@ async function run() {
     const p = await page({ gh, storage: { 'mtf.view': 'pinned' } });
     await p.route(`**${BASE}data/news.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ stocks: {
       CDSL: [
-        { id: 'a', t: 'CDSL shares slip after SEBI circular on demat fees', src: 'Mint', url: 'https://www.livemint.com/a', at: at(2) },
+        { id: 'a', t: 'CDSL shares slip after SEBI circular on demat fees', src: 'Mint', url: 'https://www.livemint.com/a', at: at(2),
+          also: [{ id: 'c', t: 'CDSL falls as SEBI demat fee circular hits', src: 'Economic Times', url: 'https://economictimes.indiatimes.com/c', at: at(1) }] },
         { id: 'b', t: 'CDSL Q2 results: profit up 18%', src: 'Moneycontrol', url: 'https://www.moneycontrol.com/b', at: at(50) },
       ],
     } }) }));
@@ -774,8 +775,10 @@ async function run() {
     await p.waitForSelector('#sheet[open]');
     await p.click('[data-sheet-tab="news"]');
     const panel = await text(p, '.sheet-panel');
-    assert.match(panel, /^CDSL shares slip after SEBI circular on demat fees Mint · 2 h ago CDSL Q2 results: profit up 18% Moneycontrol · /);
+    // The same story from a second outlet shows once, with a link to the other copy.
+    assert.match(panel, /^CDSL shares slip after SEBI circular on demat fees Mint · 2 h ago · 2 sources Also on Economic Times CDSL Q2 results: profit up 18% Moneycontrol · /);
     assert.match(await text(p, '[data-sheet-tab="news"]'), /News 2/);
+    assert.equal(await p.getAttribute('.news-also a', 'href'), 'https://economictimes.indiatimes.com/c');
     await noOverflow(p);
     await p.context().close();
   });
