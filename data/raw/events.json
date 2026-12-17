@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T11:15:36Z",
+"fetchedAt": "2026-12-17T11:33:02Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:15:31Z",
+"fetchedAt": "2026-12-17T11:32:56Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:15:31Z",
+"fetchedAt": "2026-12-17T11:32:57Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:15:36Z",
-"count": 289,
+"fetchedAt": "2026-12-17T11:33:02Z",
+"count": 290,
 "error": null
 }
 },
@@ -4214,6 +4214,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Vikram Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
 "link": "https://nsearchives.nseindia.in/corporate/VSLCS_16122026113745_VSL_Letter_14122026.pdf"
+},
+{
+"symbol": "VINCOFE",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Vintage Coffee And Beverages Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/VINTAGE_17122026164816_Credit_Rating_Intimation.pdf"
 },
 {
 "symbol": "VINEETLAB",
