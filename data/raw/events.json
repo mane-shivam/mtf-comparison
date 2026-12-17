@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T16:15:36Z",
+"fetchedAt": "2026-12-17T16:35:01Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T16:15:31Z",
+"fetchedAt": "2026-12-17T16:34:55Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T16:15:32Z",
+"fetchedAt": "2026-12-17T16:34:55Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T16:15:36Z",
-"count": 311,
+"fetchedAt": "2026-12-17T16:35:01Z",
+"count": 313,
 "error": null
 }
 },
@@ -3960,6 +3960,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SHAHINVESTORS_17122026122912_Clarification_Letter_and_financials.pdf"
 },
 {
+"symbol": "SHALPAINTS",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Shalimar Paints Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SHALPAINTS_ROID_106049_KMP_Doc.zip"
+},
+{
 "symbol": "SHRENIK",
 "date": "2026-12-14",
 "kind": "news",
@@ -4372,6 +4381,14 @@
 "title": "Credit rating update",
 "detail": "Vedanta Aluminium Metal Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/VAML_16122026205204_VAMLSEIntimationCRISILrating16Dec2026signed.pdf"
+},
+{
+"symbol": "VAML",
+"date": "2026-12-22",
+"kind": "meeting",
+"title": "Buyback",
+"detail": "VEDANTA ALUMINIUM METAL LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Buyback.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28585_20261217_215606313_WEB.html"
 },
 {
 "symbol": "VERANDA",
