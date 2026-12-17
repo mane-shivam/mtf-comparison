@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T08:15:37Z",
+"fetchedAt": "2026-12-17T08:38:56Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T08:15:32Z",
+"fetchedAt": "2026-12-17T08:38:50Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T08:15:32Z",
+"fetchedAt": "2026-12-17T08:38:51Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T08:15:37Z",
-"count": 273,
+"fetchedAt": "2026-12-17T08:38:56Z",
+"count": 274,
 "error": null
 }
 },
@@ -2958,6 +2958,15 @@
 "title": "Credit rating update",
 "detail": "Karur Vysya Bank Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_15122026202557_NSE_BSE_CR_DSC.pdf"
+},
+{
+"symbol": "KARURVYSYA",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Karur Vysya Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_17122026134816_NSE_BSE_CR_ICRA_DSC.pdf"
 },
 {
 "symbol": "KCP",
