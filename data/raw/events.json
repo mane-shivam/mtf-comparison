@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T09:15:35Z",
+"fetchedAt": "2026-12-17T09:36:25Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T09:15:30Z",
+"fetchedAt": "2026-12-17T09:36:20Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T09:15:31Z",
+"fetchedAt": "2026-12-17T09:36:20Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T09:15:35Z",
-"count": 274,
+"fetchedAt": "2026-12-17T09:36:25Z",
+"count": 275,
 "error": null
 }
 },
@@ -3437,6 +3437,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Paradeep Phosphates Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
 "link": "-"
+},
+{
+"symbol": "PARADEEP",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Paradeep Phosphates Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "https://nsearchives.nseindia.in/corporate/PPLTD_16122026181944_Clarification_for_financial_results_FY_26.pdf"
 },
 {
 "symbol": "PATANJALI",
