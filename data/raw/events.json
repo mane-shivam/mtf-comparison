@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T11:45:37Z",
+"fetchedAt": "2026-12-17T12:00:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:45:31Z",
+"fetchedAt": "2026-12-17T12:00:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:45:33Z",
+"fetchedAt": "2026-12-17T12:00:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:45:37Z",
-"count": 291,
+"fetchedAt": "2026-12-17T12:00:37Z",
+"count": 295,
 "error": null
 }
 },
@@ -1987,7 +1987,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "ANSAL PROPERTIES & INFRASTRUCTURE LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261215_172310315_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261217_172144463_WEB.html"
 },
 {
 "symbol": "APOLLOTYRE",
@@ -2103,6 +2103,15 @@
 "title": "Regulatory/tax order",
 "detail": "Bharat Forge Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_16122026183051_SEIntimationKdriveOrder_sd.pdf"
+},
+{
+"symbol": "BILVYAPAR",
+"date": "2026-12-17",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "BIL VYAPAR LIMITED has informed the Exchange about Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Approval of Resolution Plan of Fair Plan Distributors Private Limited by Hon'ble N",
+"link": "https://nsearchives.nseindia.in/corporate/BINANIIND_17122026172514_Reg_30__1_.pdf"
 },
 {
 "symbol": "BLS",
@@ -2486,6 +2495,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17478_20261216_190712918_WEB.html"
 },
 {
+"symbol": "EMSLIMITED",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Ems Limited has informed the Exchange about imposition of Penalty on account of Termination of contract awarded by NHAI on request submitted by company",
+"link": "https://nsearchives.nseindia.in/corporate/EMSLIMITED_17122026172436_Intimation_Tender_Cancellation.pdf"
+},
+{
 "symbol": "EUROTEXIND",
 "date": "2026-12-15",
 "kind": "news",
@@ -2553,6 +2571,15 @@
 "title": "Credit rating update",
 "detail": "Gala Precision Engineering Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/GALAPRE_16122026135726_Credit_ratingintimation.pdf"
+},
+{
+"symbol": "GEEKAYWIRE",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Geekay Wires Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/GEEKAYWIRE_17122026172905_FORM_C.PDF"
 },
 {
 "symbol": "GENCON",
@@ -4199,6 +4226,15 @@
 "title": "Credit rating update",
 "detail": "Vedanta Aluminium Metal Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/VAML_16122026205204_VAMLSEIntimationCRISILrating16Dec2026signed.pdf"
+},
+{
+"symbol": "VERANDA",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Veranda Learning Solutions Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/Verandaipo_17122026172526_VLSCreditRating.pdf"
 },
 {
 "symbol": "VIKASECO",
