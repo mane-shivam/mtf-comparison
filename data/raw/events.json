@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T09:36:25Z",
+"fetchedAt": "2026-12-17T09:45:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T09:36:20Z",
+"fetchedAt": "2026-12-17T09:45:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T09:36:20Z",
+"fetchedAt": "2026-12-17T09:45:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T09:36:25Z",
-"count": 275,
+"fetchedAt": "2026-12-17T09:45:37Z",
+"count": 277,
 "error": null
 }
 },
@@ -3150,6 +3150,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/MARKOLINES_ROID_106020_KMP_Doc.zip"
 },
 {
+"symbol": "MASTEK",
+"date": "2027-01-22",
+"kind": "meeting",
+"title": "Results",
+"detail": "MASTEK LIMITED has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_158_20261217_151354435_WEB.html"
+},
+{
 "symbol": "MAXHEALTH",
 "date": "2026-12-15",
 "kind": "news",
@@ -3531,6 +3539,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Primo Chemicals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "-"
+},
+{
+"symbol": "PRIMO",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Primo Chemicals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "https://nsearchives.nseindia.in/corporate/PRIMO607_16122026165143_Clarification_Letter_dated_16122026_to_NSE.pdf"
 },
 {
 "symbol": "PRINCEPIPE",
