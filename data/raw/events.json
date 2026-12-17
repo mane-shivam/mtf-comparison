@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T07:00:43Z",
+"fetchedAt": "2026-12-17T07:15:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:00:38Z",
+"fetchedAt": "2026-12-17T07:15:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:00:39Z",
+"fetchedAt": "2026-12-17T07:15:34Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T07:00:43Z",
-"count": 267,
+"fetchedAt": "2026-12-17T07:15:39Z",
+"count": 268,
 "error": null
 }
 },
@@ -1998,6 +1998,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_9494_20261215_230318993_WEB.html"
 },
 {
+"symbol": "ARMANFIN",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Arman Financial Services Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ARMANFIN_17122026123612_Arman_Credit_Rating_Intimation_Acuite.pdf"
+},
+{
 "symbol": "ATALREAL",
 "date": "2026-12-15",
 "kind": "news",
@@ -2850,8 +2859,8 @@
 "date": "2026-12-23",
 "kind": "meeting",
 "title": "Dividend",
-"detail": "To consider Interim dividend for financial year 2026-2027.",
-"link": "https://nsearchives.nseindia.in/corporate/IOC_17122026121246_2026_12_17_Reg_29_Intimation_of_Board_Meeting_Int_Div_26_27_S.pdf"
+"detail": "INDIAN OIL CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_854_20261217_123938770_WEB.html"
 },
 {
 "symbol": "JHS",
