@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T11:33:02Z",
+"fetchedAt": "2026-12-17T11:45:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:32:56Z",
+"fetchedAt": "2026-12-17T11:45:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:32:57Z",
+"fetchedAt": "2026-12-17T11:45:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:33:02Z",
-"count": 290,
+"fetchedAt": "2026-12-17T11:45:37Z",
+"count": 291,
 "error": null
 }
 },
@@ -3956,6 +3956,15 @@
 "title": "Board meeting",
 "detail": "THE STATE TRADING CORPORATION OF INDIA LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1754_20261209_120856981_WEB.html"
+},
+{
+"symbol": "STEELCITY",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Steel City Securities Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/STEELCITY_17122026171215_Reg30.pdf"
 },
 {
 "symbol": "STEELXIND",
