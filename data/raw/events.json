@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T12:15:39Z",
+"fetchedAt": "2026-12-17T12:34:14Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T12:15:33Z",
+"fetchedAt": "2026-12-17T12:34:07Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T12:15:34Z",
+"fetchedAt": "2026-12-17T12:34:09Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T12:15:39Z",
-"count": 296,
+"fetchedAt": "2026-12-17T12:34:14Z",
+"count": 302,
 "error": null
 }
 },
@@ -1923,6 +1923,14 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=773GS2034"
 },
 {
+"symbol": "813GS2045",
+"date": "2026-12-21",
+"kind": "action",
+"title": "Interest payment",
+"detail": "Interest Payment",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=813GS2045"
+},
+{
 "symbol": "AAATECH",
 "date": "2026-12-17",
 "kind": "news",
@@ -2383,6 +2391,14 @@
 "link": "-"
 },
 {
+"symbol": "DBREALTY",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Valor Estate Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+"link": "https://nsearchives.nseindia.in/corporate/DBR_17122026174619_Clarification_Letter__NSE.pdf"
+},
+{
 "symbol": "DCM",
 "date": "2026-12-16",
 "kind": "news",
@@ -2442,6 +2458,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Dhunseri Ventures Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "-"
+},
+{
+"symbol": "DVL",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Dhunseri Ventures Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "https://nsearchives.nseindia.in/corporate/DVL_17122026173856_Revised_Outcome_061126.pdf"
 },
 {
 "symbol": "DYNAMATECH",
@@ -3295,6 +3319,14 @@
 "link": "-"
 },
 {
+"symbol": "MONTEIL",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from MONTEIL LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was re",
+"link": "https://nsearchives.nseindia.in/corporate/LAL_16122026175614_Coverreply.pdf"
+},
+{
 "symbol": "MOTILALOFS",
 "date": "2026-12-16",
 "kind": "news",
@@ -3359,6 +3391,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Nahar Industrial Enterprises Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
 "link": "-"
+},
+{
+"symbol": "NAHARINDUS",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Nahar Industrial Enterprises Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "https://nsearchives.nseindia.in/corporate/NAHARINDUS_16122026154832_NSE_CLARIsigned.pdf"
 },
 {
 "symbol": "NATHBIOGEN",
@@ -4173,6 +4213,15 @@
 "title": "Merger",
 "detail": "TVS Supply Chain Solutions Limited has informed the Exchange about Corrigendum to the order of the NCLT, Bengaluru Bench sanctioning the Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_15122026164641_Intimation_-_NCLT_Bengaluru_Corrigendumsd.pdf"
+},
+{
+"symbol": "TVSSCS",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "TVS Supply Chain Solutions Limited has informed the Exchange about an order received from office of the Commissioner of Central Tax, Karnataka.",
+"link": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_17122026175914_SE_Disclosure___SCS__Karnataka___ordersd.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
