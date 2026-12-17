@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T06:33:22Z",
+"fetchedAt": "2026-12-17T06:45:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T06:33:17Z",
+"fetchedAt": "2026-12-17T06:45:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T06:33:18Z",
+"fetchedAt": "2026-12-17T06:45:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T06:33:22Z",
-"count": 266,
+"fetchedAt": "2026-12-17T06:45:44Z",
+"count": 267,
 "error": null
 }
 },
@@ -2844,6 +2844,14 @@
 "title": "Director/KMP resigned",
 "detail": "Intense Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/INTENTECH_ROID_105982_KMP_Doc.zip"
+},
+{
+"symbol": "IOC",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Dividend",
+"detail": "To consider Interim dividend for financial year 2026-2027.",
+"link": "https://nsearchives.nseindia.in/corporate/IOC_17122026121246_2026_12_17_Reg_29_Intimation_of_Board_Meeting_Int_Div_26_27_S.pdf"
 },
 {
 "symbol": "JHS",
