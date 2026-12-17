@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T16:35:01Z",
+"fetchedAt": "2026-12-17T17:19:27Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T16:34:55Z",
+"fetchedAt": "2026-12-17T17:19:21Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T16:34:55Z",
+"fetchedAt": "2026-12-17T17:19:22Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T16:35:01Z",
-"count": 313,
+"fetchedAt": "2026-12-17T17:19:27Z",
+"count": 314,
 "error": null
 }
 },
@@ -2265,6 +2265,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Cerebra Integrated Technologies Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ",
 "link": "-"
+},
+{
+"symbol": "CGCL",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Capri Global Capital Limited has informed regarding Disclosure of material issue - Issue Closure, Price Determination and PD Approval",
+"link": "https://nsearchives.nseindia.in/corporate/CGCL_17122026222722_DhruvaSEIntimationforIssueClosingandPricing.pdf"
 },
 {
 "symbol": "CHOICEIN",
