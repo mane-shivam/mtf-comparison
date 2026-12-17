@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T12:34:14Z",
+"fetchedAt": "2026-12-17T12:45:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T12:34:07Z",
+"fetchedAt": "2026-12-17T12:45:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T12:34:09Z",
+"fetchedAt": "2026-12-17T12:45:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T12:34:14Z",
-"count": 302,
+"fetchedAt": "2026-12-17T12:45:37Z",
+"count": 303,
 "error": null
 }
 },
@@ -572,6 +572,10 @@
 "band": 5,
 "series": "BE"
 },
+"HLEGLAS": {
+"band": 5,
+"series": "EQ"
+},
 "HMT": {
 "band": 5,
 "series": "BZ"
@@ -761,6 +765,10 @@
 "series": "BE"
 },
 "MILKYMIST": {
+"band": 5,
+"series": "EQ"
+},
+"MINALIND": {
 "band": 5,
 "series": "EQ"
 },
@@ -1036,6 +1044,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SKCIL": {
+"band": 5,
+"series": "EQ"
+},
 "SMLT": {
 "band": 5,
 "series": "BE"
@@ -1077,6 +1089,10 @@
 "series": "BE"
 },
 "SUPREMEINF": {
+"band": 5,
+"series": "EQ"
+},
+"SUPTANERY": {
 "band": 5,
 "series": "EQ"
 },
@@ -1424,6 +1440,10 @@
 "band": 10,
 "series": "EQ"
 },
+"GRANDOAK": {
+"band": 10,
+"series": "EQ"
+},
 "GREAVESCOT": {
 "band": 10,
 "series": "EQ"
@@ -1453,10 +1473,6 @@
 "series": "EQ"
 },
 "HINDOILEXP": {
-"band": 10,
-"series": "EQ"
-},
-"HLEGLAS": {
 "band": 10,
 "series": "EQ"
 },
@@ -1584,6 +1600,10 @@
 "band": 10,
 "series": "EQ"
 },
+"MANAKSIA": {
+"band": 10,
+"series": "EQ"
+},
 "MANGALAM": {
 "band": 10,
 "series": "EQ"
@@ -1597,10 +1617,6 @@
 "series": "EQ"
 },
 "MHLXMIRU": {
-"band": 10,
-"series": "EQ"
-},
-"MINALIND": {
 "band": 10,
 "series": "EQ"
 },
@@ -1740,10 +1756,6 @@
 "band": 10,
 "series": "EQ"
 },
-"SKCIL": {
-"band": 10,
-"series": "EQ"
-},
 "SMLMAH": {
 "band": 10,
 "series": "EQ"
@@ -1805,10 +1817,6 @@
 "series": "EQ"
 },
 "SUPERSPIN": {
-"band": 10,
-"series": "EQ"
-},
-"SUPTANERY": {
 "band": 10,
 "series": "EQ"
 },
@@ -3283,6 +3291,15 @@
 "title": "Board meeting",
 "detail": "MEDICAMEN BIOTECH LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143522336_WEB.html"
+},
+{
+"symbol": "MEDICO",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Medico Remedies Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/MEDICO_17122026181430_Outcome_of_Board_Meeting.pdf"
 },
 {
 "symbol": "MEDPLUS",
