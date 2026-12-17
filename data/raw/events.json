@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T11:00:36Z",
+"fetchedAt": "2026-12-17T11:15:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:00:30Z",
+"fetchedAt": "2026-12-17T11:15:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:00:31Z",
+"fetchedAt": "2026-12-17T11:15:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T11:00:36Z",
-"count": 287,
+"fetchedAt": "2026-12-17T11:15:36Z",
+"count": 289,
 "error": null
 }
 },
@@ -2522,6 +2522,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/FUSIONCX_16122026214125_FusionCXReg30IntimationAppointmentofStatutoryAuditorsin23rdAGMSigned.pdf"
 },
 {
+"symbol": "GABRIEL",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Gabriel India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026115730_NSE_Merged_signed.pdf"
+},
+{
 "symbol": "GAIL",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -3225,6 +3233,15 @@
 "title": "Buyback",
 "detail": "Closure of Buy Back with effect from December 14, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_14122026184328_Closure_of_BuyBack.pdf"
+},
+{
+"symbol": "MEGASTAR",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Vikas Gupta has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_17122026163747_MEGASTAR.pdf"
 },
 {
 "symbol": "MERCURYEV",
