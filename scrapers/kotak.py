@@ -1,4 +1,4 @@
-"""Kotak Neo MTF list: server-rendered HTML table, 30 rows per page.
+"""Kotak Neo MTF list: server-rendered HTML table (15 rows a page since Nov 2026; 30 before).
 
 Route: /margin-requirement/margin-trading/{page}/. The page count is read from
 the `totalPages` value embedded in the page (falls back to the pager links).
@@ -30,11 +30,19 @@ def parse_page(html: str) -> tuple[list[dict], int]:
         total = max(pages, default=1)
 
     soup = BeautifulSoup(html, "html.parser")
-    table = None
+    # Columns are found by their header names, not their exact wording or position: Kotak renamed
+    # "NSE Symbol" to "Symbol" (and the name cell's title from a p to a div) in Nov 2026.
+    table, cols = None, {}
     for t in soup.find_all("table"):
         head = t.find("tr")
-        if head and "NSE Symbol" in head.get_text(" ", strip=True):
-            table = t
+        if not head:
+            continue
+        names = [c.get_text(" ", strip=True).lower() for c in head.find_all(["th", "td"])]
+        find = lambda *keys: next((i for i, n in enumerate(names) if any(k in n for k in keys)), None)  # noqa: E731
+        c = {"name": find("scrip", "name", "company"), "symbol": find("symbol"), "lev": find("leverage", "multiple"),
+             "exp": find("exposure")}
+        if c["symbol"] is not None and c["lev"] is not None:
+            table, cols = t, c
             break
     if table is None:
         raise ValueError("MTF table not found on Kotak page")
@@ -42,13 +50,15 @@ def parse_page(html: str) -> tuple[list[dict], int]:
     rows = []
     for tr in table.find_all("tr")[1:]:
         tds = tr.find_all("td")
-        if len(tds) < 4:
+        if len(tds) <= max(v for v in cols.values() if v is not None):
             continue
+        cell = lambda k: tds[cols[k]] if cols.get(k) is not None else None  # noqa: E731
         # The name cell also holds a two-letter avatar; read the title element only.
-        title = tds[0].select_one("p.company-card-title-content")
-        name = (title or tds[0]).get_text(" ", strip=True)
-        symbol, lev, exp = (td.get_text(" ", strip=True) for td in tds[1:4])
-        lev_f = to_float(lev)
+        name_td = cell("name")
+        title = name_td.select_one(".company-card-title-content") if name_td else None
+        name = (title or name_td).get_text(" ", strip=True) if name_td else ""
+        symbol = cell("symbol").get_text(" ", strip=True)
+        lev_f = to_float(cell("lev").get_text(" ", strip=True))
         if lev_f is None:
             continue
         rows.append({
@@ -56,7 +66,7 @@ def parse_page(html: str) -> tuple[list[dict], int]:
             "name": name,
             "exchange": "NSE",
             "lev": round(lev_f, 2),
-            "maxExposureCr": to_float(exp),
+            "maxExposureCr": to_float(cell("exp").get_text(" ", strip=True)) if cell("exp") else None,
         })
     return rows, total
 

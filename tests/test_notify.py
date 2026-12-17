@@ -30,3 +30,25 @@ def test_rupeezy_sign_in_message_opens_the_sign_in(tmp_path, monkeypatch):
     (tmp_path / "SIGNIN").write_text('{"broker": "rupeezy"}')
     msgs = notify.messages("https://x.github.io/mtf/")
     assert msgs[0][0] == "Sign in to Rupeezy for today" and msgs[0][3] == "https://x.github.io/mtf/#rupeezy-login"
+
+
+def test_priorities_portfolio_high_surveillance_urgent_rest_default(tmp_path, monkeypatch):
+    import json
+
+    for name in ("NEW", "PRIVATE", "SUMMARY", "SIGNIN", "HELD"):
+        monkeypatch.setattr(notify, name, tmp_path / name)
+    (tmp_path / "HELD").write_text(json.dumps({"NAVINFLUOR": ["kotak"], "ENTERO": ["rupeezy"]}))
+    a = lambda sym, level, text: {"symbol": sym, "name": sym, "level": level, "text": text}  # noqa: E731
+    (tmp_path / "NEW").write_text(json.dumps([
+        a("ENTERO", "alert", "Entered ST-ASM II"),                                   # held: urgent, on its own
+        a("NAVINFLUOR", "good", "At a 52-week high (₹9,649.00)"),                    # held: high
+        a("NAVINFLUOR", "watch", "Rupeezy leverage cut 4.1× → 4.0×: you need more margin"),  # held at Kotak only: default
+        a("TCS", "alert", "Entered GSM 1"),                                          # not held: default
+        a("ENTERO", "good", "Exited LT-ASM I"),                                      # held, good news: high, not urgent
+    ]))
+    msgs = notify.messages("https://x/")
+    got = [(m[0], m[2]) for m in msgs]
+    assert got[0] == ("ENTERO (you hold it): Entered ST-ASM II", "urgent")
+    assert got[1][1] == "high" and got[1][0].startswith("2 changes to your holdings")
+    assert got[2][1] == "default" and got[2][0].startswith("2 watchlist changes")
+    assert "Rupeezy leverage cut" in msgs[2][1] and "TCS" in msgs[2][1]

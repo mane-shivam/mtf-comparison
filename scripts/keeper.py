@@ -19,11 +19,13 @@ import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-# Refresh slots in UTC (hour, minute): every hour 07:00-22:00 IST, none overnight (Kotak's funds API is
-# down for maintenance and the Rupeezy session has ended by then).
-SLOTS = [(h, 30) for h in range(1, 17)]
+# Refresh slots in UTC (hour, minute): every 15 minutes 07:00-22:00 IST, none overnight (Kotak's funds API
+# is down for maintenance and the Rupeezy session has ended by then). The :30 slot (the hour in IST) is a
+# full refresh; the others are light (accounts, prices, surveillance, alerts).
+SLOTS = [(h, m) for h in range(1, 17) for m in (0, 15, 30, 45) if (1, 30) <= (h, m) <= (16, 30)]
+FULL_MINUTE = 30
 BUDGET = timedelta(hours=5, minutes=30)  # hand over before the 6-hour job limit
-RECENT = timedelta(minutes=25)
+RECENT = timedelta(minutes=10)  # a refresh started this recently covers the slot
 
 
 def next_slot(after: datetime) -> datetime:
@@ -58,12 +60,12 @@ def recent_refresh(now: datetime) -> bool:
     return False
 
 
-def dispatch(workflow: str) -> None:
+def dispatch(workflow: str, inputs: dict | None = None) -> None:
     if os.environ.get("DRY_RUN"):
-        print(f"[keeper] would start {workflow}")
+        print(f"[keeper] would start {workflow} {inputs or ''}")
         return
-    api("POST", f"/actions/workflows/{workflow}/dispatches", {"ref": os.environ["GITHUB_REF_NAME"]})
-    print(f"[keeper] started {workflow}")
+    api("POST", f"/actions/workflows/{workflow}/dispatches", {"ref": os.environ["GITHUB_REF_NAME"], **({"inputs": inputs} if inputs else {})})
+    print(f"[keeper] started {workflow} {inputs or ''}")
 
 
 def main() -> int:
@@ -81,7 +83,7 @@ def main() -> int:
             if recent_refresh(now):
                 print("[keeper] a refresh ran or is running already: skipped")
             else:
-                dispatch("refresh.yml")
+                dispatch("refresh.yml", {"full": "true" if slot.minute == FULL_MINUTE else "false"})
         except Exception as e:  # noqa: BLE001 - one failed call must not end the chain
             print(f"[keeper] could not start the refresh: {e}")
     for attempt in range(4):  # continue in a fresh run; the backup schedule restarts the chain if this fails

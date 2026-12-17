@@ -112,11 +112,14 @@ def test_keeper_slots():
 
     u = lambda *a: datetime(*a, tzinfo=timezone.utc)  # noqa: E731
     assert keeper.next_slot(u(2026, 11, 10, 1, 0)) == u(2026, 11, 10, 1, 30)  # 07:00 IST
-    assert keeper.next_slot(u(2026, 11, 10, 1, 30)) == u(2026, 11, 10, 2, 30)  # then every hour
-    assert keeper.next_slot(u(2026, 11, 10, 15, 31)) == u(2026, 11, 10, 16, 30)  # 22:00 IST, the last
+    assert keeper.next_slot(u(2026, 11, 10, 1, 30)) == u(2026, 11, 10, 1, 45)  # then every 15 minutes
+    assert keeper.next_slot(u(2026, 11, 10, 2, 50)) == u(2026, 11, 10, 3, 0)
+    assert keeper.next_slot(u(2026, 11, 10, 16, 20)) == u(2026, 11, 10, 16, 30)  # 22:00 IST, the last
     assert keeper.next_slot(u(2026, 11, 10, 16, 31)) == u(2026, 11, 11, 1, 30)  # nothing overnight: 07:00 IST
-    ist = [((h * 60 + m + 330) // 60) % 24 for h, m in keeper.SLOTS]
-    assert sorted(ist) == list(range(7, 23))
+    ist = sorted(((h * 60 + m + 330) % 1440) for h, m in keeper.SLOTS)
+    assert ist[0] == 7 * 60 and ist[-1] == 22 * 60 and len(ist) == 61 and all(b - a == 15 for a, b in zip(ist, ist[1:]))
+    # Full refresh on the hour in IST (:30 UTC); light at the other quarters.
+    assert {m for _, m in keeper.SLOTS if m == keeper.FULL_MINUTE} == {30}
 
 
 def test_lot_bought_with_spare_margin_uses_up_spare():
@@ -176,3 +179,32 @@ def test_kotak_rate_change_applies_from_its_date():
     # A rate set in the calculator wins; the old 9.69 default saved by an earlier version doesn't count.
     assert round(portfolio.metrics(pos, None, {"kotak": {"interest": 9.5}}, date(2026, 12, 6))["interest"], 4) == round(30000 * 15 * 9.5 / 36500, 4)
     assert portfolio.metrics(pos, None, {"kotak": {"interest": 9.69}}, date(2026, 12, 6))["interest"] == m["interest"]
+
+
+def test_health_reports_a_stuck_source_once_a_day(tmp_path, monkeypatch):
+    import health
+    import notify
+
+    for name in ("META", "OUT", "SEEN"):
+        monkeypatch.setattr(health, name, tmp_path / name)
+    monkeypatch.setattr(health, "BROKER", tmp_path / "none")
+    (tmp_path / "META").write_text(json.dumps({
+        "brokers": {"kotak": {"fetchedAt": "2026-11-27T11:32:16Z", "error": "MTF table not found on Kotak page"},
+                    "rupeezy": {"fetchedAt": "2026-12-17T04:31:56Z", "error": None}},
+        "market": {"sources": {"prices": {"fetchedAt": "2026-12-17T04:32:25Z", "error": None}}}}))
+    noon = datetime(2026, 12, 17, 6, 30, tzinfo=timezone.utc)  # 12:00 IST
+    health.main(datetime(2026, 12, 17, 2, 0, tzinfo=timezone.utc))  # 07:30 IST: too early to judge
+    assert not (tmp_path / "OUT").exists()
+    health.main(noon)
+    got = json.loads((tmp_path / "OUT").read_text())
+    assert [g["name"] for g in got] == ["Kotak MTF list"] and "not found" in got[0]["error"]
+    health.main(noon.replace(hour=7))  # same day, half an hour later: not again
+    assert not (tmp_path / "OUT").exists()
+    health.main(noon.replace(day=18))  # next day: again
+    assert (tmp_path / "OUT").exists()
+    # The phone message names it and says since when.
+    for name in ("NEW", "PRIVATE", "SUMMARY", "SIGNIN", "HELD"):
+        monkeypatch.setattr(notify, name, tmp_path / f"x{name}")
+    monkeypatch.setattr(notify, "HEALTH", tmp_path / "OUT")
+    (m,) = notify.messages()
+    assert m[0].startswith("Not updating: Kotak MTF list") and "since 27 Nov, 5:02 PM. MTF table not found" in m[1] and m[2] == "high"

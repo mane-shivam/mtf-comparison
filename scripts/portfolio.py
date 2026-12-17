@@ -32,6 +32,7 @@ BROKER = ROOT / "data" / "broker.enc.json"
 SEEN = ROOT / "data" / "portfolio_seen.json"
 PRIVATE = ROOT / "data" / "private_alerts.json"
 SUMMARY = ROOT / "data" / "summary.json"
+HELD = ROOT / "data" / "held.json"  # gitignored: stocks held, per broker, so notify.py can rank portfolio alerts
 PUB = ROOT / "public" / "data"
 IST = timezone(timedelta(hours=5, minutes=30))
 CALL_WARN = 3.0  # % above the top-up price that counts as close (same as the site)
@@ -270,7 +271,7 @@ def load_json(p: Path, default):
 def main(now: datetime | None = None) -> int:
     now = (now or datetime.now(timezone.utc)).astimezone(IST)
     today = now.date()
-    for p in (PRIVATE, SUMMARY):
+    for p in (PRIVATE, SUMMARY, HELD):
         p.unlink(missing_ok=True)
     seen = load_json(SEEN, {"summary": None, "sent": []})
     passphrase = os.environ.get("POSITIONS_PASSPHRASE", "").strip()
@@ -295,6 +296,10 @@ def main(now: datetime | None = None) -> int:
         print("[portfolio] POSITIONS_PASSPHRASE not set: no top-up warnings")
 
     if payload is not None:
+        holding: dict[str, set[str]] = {}
+        for p in payload.get("positions") or []:
+            holding.setdefault(p["sym"], set()).add(p["broker"])
+        HELD.write_text(json.dumps({k: sorted(v) for k, v in holding.items()}) + "\n")
         fresh, sent = [], set(seen.get("sent") or [])
         day = today.isoformat()
         for w in warnings(payload.get("positions") or [], prices, payload.get("rates") or {}, today, mtf, reported):

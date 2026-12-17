@@ -17,7 +17,7 @@ A personal dashboard for margin trading (MTF) on NSE. It compares Kotak Neo and 
 ## How it runs
 
 ```
-keeper.yml        starts each refresh on time (hourly 07:00-22:00 IST, none overnight)
+keeper.yml        starts each refresh on time (every 15 min 07:00-22:00 IST: full on the hour, light in between; none overnight)
 refresh.yml       scrapers/*.py → merge.py → alerts.py → scripts/portfolio.py → commit → notify → deploy
 pages.yml         builds the Vite site and publishes it to GitHub Pages
 ```

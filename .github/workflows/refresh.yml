@@ -2,10 +2,18 @@ name: Refresh MTF data
 
 on:
   schedule:
-    # Every hour 07:00-22:00 IST, none overnight (Kotak's funds API is down for maintenance then, and the
-    # Rupeezy session ends overnight). GitHub cron is UTC (IST - 5:30) and often starts a few minutes late.
-    - cron: "30 1-16 * * *"
-  workflow_dispatch:       # Refresh button (/api/refresh) or GitHub's "Run workflow"
+    # Every 15 minutes 07:00-22:00 IST, none overnight (Kotak's funds API is down for maintenance then, and
+    # the Rupeezy session ends overnight). GitHub cron is UTC (IST - 5:30) and often starts a few minutes late.
+    # The :30 run is a full refresh; the others are light (see "Full or light" below).
+    - cron: "30,45 1 * * *"         # 07:00, 07:15 IST
+    - cron: "0,15,30,45 2-15 * * *" # 07:30-21:45 IST
+    - cron: "0,15,30 16 * * *"      # 21:30-22:00 IST
+  workflow_dispatch:       # the keeper, the site's Refresh button, or GitHub's "Run workflow"
+    inputs:
+      full:
+        description: "Full refresh (all scrapers); false = light: accounts, prices, surveillance and alerts"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -27,6 +35,17 @@ jobs:
           cache: pip
 
       - run: pip install -r requirements.txt
+
+      # Full: every scraper. Light (the :00, :15 and :45 runs): accounts, prices, ASM/GSM and events, alerts.
+      # The leverage lists (118 Kotak pages, the full Rupeezy list) and NSE's daily files stay hourly: they
+      # rarely change within the hour, and fetching them every 15 minutes risks being blocked.
+      - name: Full or light
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then full="${{ inputs.full }}"
+          else m=$(date -u +%M); m=$((10#$m)); if [ $m -ge 25 ] && [ $m -le 40 ]; then full=true; else full=false; fi; fi
+          echo "full=$full" >> "$GITHUB_OUTPUT"
+          echo "Full refresh: $full"
 
       # Your accounts first: nothing after this (a scraper, the tests, the merge) can keep them from syncing.
       # Read-only pull of holdings, positions, trades and funds from the brokers' APIs, saved encrypted
@@ -59,12 +78,15 @@ jobs:
       # Each scraper keeps the previous good file on failure, so one broken
       # site never blanks its column; merge.py marks it stale instead.
       - name: NSE master lists
+        if: steps.mode.outputs.full == 'true'
         run: python scrapers/nse.py
         continue-on-error: true
       - name: Kotak Neo
+        if: steps.mode.outputs.full == 'true'
         run: python scrapers/kotak.py
         continue-on-error: true
       - name: Rupeezy
+        if: steps.mode.outputs.full == 'true'
         run: python scrapers/rupeezy.py
         continue-on-error: true
 
@@ -77,7 +99,7 @@ jobs:
         continue-on-error: true
 
       - name: Prices, exchange margin, F&O OI, delivery, deals, pledges
-        run: python scrapers/market.py
+        run: python scrapers/market.py ${{ steps.mode.outputs.full == 'true' && ' ' || '--prices-only' }}
         continue-on-error: true
 
       # A failure here still lets the broker data, portfolio checks and notifications go out; the job is
@@ -100,6 +122,13 @@ jobs:
       - name: Portfolio checks and morning summary
         continue-on-error: true
         run: python scripts/portfolio.py
+        env:
+          POSITIONS_PASSPHRASE: ${{ secrets.POSITIONS_PASSPHRASE }}
+
+      # A data source that stopped updating (say, a broker redesigned its page): one phone message that day.
+      - name: Data health check
+        continue-on-error: true
+        run: python scripts/health.py
         env:
           POSITIONS_PASSPHRASE: ${{ secrets.POSITIONS_PASSPHRASE }}
 

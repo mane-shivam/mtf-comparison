@@ -47,3 +47,11 @@ def test_partial_list_is_rejected(tmp_path, monkeypatch):
     assert common.run_scraper("x", lambda: half, min_rows=10) == 1
     assert len(_json.loads((tmp_path / "x.json").read_text())["rows"]) == 1000  # last good kept
     assert common.run_scraper("x", lambda: good[:950], min_rows=10) == 0  # a normal change passes
+
+
+def test_kotak_page_after_the_nov_2026_redesign():
+    # "NSE Symbol" became "Symbol", 15 rows a page, the name's title is a div: found by header names now.
+    rows, total = kotak.parse_page((SAMPLES / "kotak_2026-12_p1.html").read_text())
+    assert total == 118 and len(rows) == 15
+    assert rows[0] == {"symbol": "ASHIANA", "name": "Ashiana Housing Limited", "exchange": "NSE", "lev": 1.0, "maxExposureCr": 0.1}
+    assert rows[2]["symbol"] == "GOLD360" and rows[2]["lev"] == 3.33

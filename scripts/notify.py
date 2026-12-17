@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import json
 import os
+import re
+from datetime import datetime, timedelta, timezone
 import sys
 from pathlib import Path
 
@@ -21,6 +23,28 @@ NEW = ROOT / "data" / "alerts_new.json"
 PRIVATE = ROOT / "data" / "private_alerts.json"  # top-up warnings, from scripts/portfolio.py
 SUMMARY = ROOT / "data" / "summary.json"  # morning summary, from scripts/portfolio.py
 SIGNIN = ROOT / "data" / "signin.json"  # "sign in to Rupeezy", from scripts/brokers.py
+HEALTH = ROOT / "data" / "health.json"  # data sources that stopped updating, from scripts/health.py
+HELD = ROOT / "data" / "held.json"  # stocks held, per broker, from scripts/portfolio.py (gitignored)
+
+# ntfy priority: what concerns your holdings is "high"; a held stock entering ASM/GSM/ESM (or moving up a stage)
+# is "urgent", the top level, which can sound through Do Not Disturb; everything else stays "default".
+PRIORITY_NORMAL, PRIORITY_PORTFOLIO, PRIORITY_SURVEILLANCE = "default", "high", "urgent"
+SURVEILLANCE = re.compile(r"\b(ASM|GSM|ESM)\b")
+BROKER_WORDS = {"kotak": "Kotak", "rupeezy": "Rupeezy"}
+
+
+def is_held(alert: dict, held: dict) -> bool:
+    """About a stock you hold; one about a single broker (a Rupeezy leverage cut) only if held at that broker."""
+    at = held.get(alert["symbol"])
+    if not at:
+        return False
+    about = [b for b, w in BROKER_WORDS.items() if re.search(rf"\b{w}\b", alert["text"], re.I)]
+    return not about or any(b in at for b in about)
+
+
+def surveillance_up(alert: dict) -> bool:
+    """Entered ASM/GSM/ESM or moved up a stage (not an exit or a step down, which are "good")."""
+    return bool(SURVEILLANCE.search(alert["text"])) and alert["level"] in ("alert", "watch")
 ICON = {"alert": "🔴", "watch": "🟠", "info": "🔵", "good": "🟢"}
 ORDER = {"alert": 0, "watch": 1, "good": 2, "info": 3}
 MAX_LINES = 40
@@ -41,7 +65,7 @@ def line(a: dict) -> str:
     return f"{ICON.get(a['level'], '•')} {a['symbol']}: {short(a['text'])}"
 
 
-def compose(alerts: list[dict], site: str | None = None) -> tuple[str, str]:
+def compose(alerts: list[dict], site: str | None = None, what: str = "watchlist change") -> tuple[str, str]:
     """(title, body): most serious first, one short line per change."""
     alerts = sorted(alerts, key=lambda a: (ORDER.get(a["level"], 9), a["symbol"]))
     lines = [line(a) for a in alerts[:MAX_LINES]]
@@ -49,7 +73,7 @@ def compose(alerts: list[dict], site: str | None = None) -> tuple[str, str]:
         lines.append(f"+{len(alerts) - MAX_LINES} more")
     serious = sum(a["level"] == "alert" for a in alerts)
     n = len(alerts)
-    title = f"{n} watchlist change{'s' if n != 1 else ''}" + (f", {serious} serious" if serious else "")
+    title = f"{n} {what}{'s' if n != 1 else ''}" + (f", {serious} serious" if serious else "")
     return title, "\n".join(lines)
 
 
@@ -61,9 +85,9 @@ def send_telegram(token: str, chat: str, title: str, body: str, site: str | None
     r.raise_for_status()
 
 
-def send_ntfy(topic: str, title: str, body: str, site: str | None, serious: bool) -> None:
-    headers = {"Title": title.encode("utf-8"), "Tags": "chart_with_downwards_trend" if serious else "bell",
-               "Priority": "high" if serious else "default"}
+def send_ntfy(topic: str, title: str, body: str, site: str | None, priority: str) -> None:
+    tags = {PRIORITY_SURVEILLANCE: "rotating_light", PRIORITY_PORTFOLIO: "chart_with_downwards_trend"}.get(priority, "bell")
+    headers = {"Title": title.encode("utf-8"), "Tags": tags, "Priority": priority}
     if site:
         headers["Click"] = site
     r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), headers=headers, timeout=20)
@@ -71,12 +95,12 @@ def send_ntfy(topic: str, title: str, body: str, site: str | None, serious: bool
 
 
 def messages(site: str | None = None) -> list[tuple]:
-    """(title, body, serious[, link]) for each message this run sends: Rupeezy sign-in, top-up warnings,
-    watchlist changes, summary. A link replaces the site link (the sign-in one opens Rupeezy's page)."""
+    """(title, body, priority[, link]) for each message this run sends: Rupeezy sign-in, top-up warnings, changes
+    to your holdings, other watchlist changes, summary. A link replaces the site link (the sign-in opens Rupeezy)."""
     out: list[tuple] = []
     if SIGNIN.exists():
-        out.append(("Sign in to Rupeezy for today", "Tap to sign in; its sync then starts. Kotak syncs on its own.", False,
-                    f"{site}#rupeezy-login" if site else None))
+        out.append(("Sign in to Rupeezy for today", "Tap to sign in; its sync then starts. Kotak syncs on its own.",
+                    PRIORITY_PORTFOLIO, f"{site}#rupeezy-login" if site else None))
     private = json.loads(PRIVATE.read_text()) if PRIVATE.exists() else []
     if private:
         private = sorted(private, key=lambda a: ORDER.get(a["level"], 9))
@@ -84,14 +108,34 @@ def messages(site: str | None = None) -> list[tuple]:
         title = (f"Top-up needed: {top['symbol']} {top['text']}" if top["level"] == "alert"
                  else f"Margin low: {top['symbol']}")
         rest = private[1:] if top["level"] == "alert" else private
-        out.append((title, "\n".join(line(a) for a in rest) or "Add funds or reduce positions", True))
+        out.append((title, "\n".join(line(a) for a in rest) or "Add funds or reduce positions", PRIORITY_PORTFOLIO))
+    stuck = json.loads(HEALTH.read_text()) if HEALTH.exists() else []
+    if stuck:
+        def ago(s):
+            t = datetime.fromisoformat(s["since"].replace("Z", "+00:00")) if s.get("since") else None
+            return f"since {t.astimezone(timezone(timedelta(hours=5, minutes=30))):%-d %b, %-I:%M %p}" if t else "never fetched"
+        names = ", ".join(s["name"] for s in stuck)
+        out.append((f"Not updating: {names}", "\n".join(f"{s['name']}: {ago(s)}" + (f". {s['error']}" if s.get("error") else "")
+                                                         for s in stuck) + "\nThe site shows the last good data meanwhile.", PRIORITY_PORTFOLIO))
     alerts = json.loads(NEW.read_text()) if NEW.exists() else []
-    if alerts:
-        title, body = compose(alerts)
-        out.append((title, body, any(a["level"] == "alert" for a in alerts)))
+    held = json.loads(HELD.read_text()) if HELD.exists() else {}
+    mine = [a for a in alerts if is_held(a, held)]
+    others = [a for a in alerts if a not in mine]
+    # A held stock into ASM/GSM/ESM: its own message, at the top priority, so it isn't lost in a list.
+    surv = [a for a in mine if surveillance_up(a)]
+    for a in surv:
+        out.append((f"{a['symbol']} (you hold it): {short(a['text'])}", f"{a.get('name') or a['symbol']}. Check your position.",
+                    PRIORITY_SURVEILLANCE))
+    rest = [a for a in mine if a not in surv]
+    if rest:
+        title, body = compose(rest, what="change")
+        out.append((title.replace("change", "change to your holdings", 1) if len(rest) == 1 else title.replace("changes", "changes to your holdings", 1), body, PRIORITY_PORTFOLIO))
+    if others:
+        title, body = compose(others)
+        out.append((title, body, PRIORITY_NORMAL))
     if SUMMARY.exists():
         s = json.loads(SUMMARY.read_text())
-        out.append((s["title"], "\n".join(s["lines"]), False))
+        out.append((s["title"], "\n".join(s["lines"]), PRIORITY_NORMAL))
     return out
 
 
@@ -103,7 +147,7 @@ def main() -> int:
         return 0
     sent, failed = [], []
     token, chat, topic = (os.environ.get(k, "").strip() for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "NTFY_TOPIC"))
-    for title, body, serious, *link in msgs:
+    for title, body, priority, *link in msgs:
         url = (link[0] if link else None) or site
         if token and chat:
             try:
@@ -113,7 +157,7 @@ def main() -> int:
                 failed.append(f"Telegram: {e}")
         if topic:
             try:
-                send_ntfy(topic, title, body, url, serious)
+                send_ntfy(topic, title, body, url, priority)
                 sent.append("ntfy")
             except Exception as e:  # noqa: BLE001
                 failed.append(f"ntfy: {e}")
