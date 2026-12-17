@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-17T10:35:31Z",
+"fetchedAt": "2026-12-17T10:45:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:35:25Z",
+"fetchedAt": "2026-12-17T10:45:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:35:26Z",
+"fetchedAt": "2026-12-17T10:45:35Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-17T10:35:31Z",
-"count": 283,
+"fetchedAt": "2026-12-17T10:45:40Z",
+"count": 286,
 "error": null
 }
 },
@@ -2007,6 +2007,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_9494_20261215_230318993_WEB.html"
 },
 {
+"symbol": "ARDEE",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Ardee Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ARDEE_ROID_106026_KMP_Doc.zip"
+},
+{
 "symbol": "ARMANFIN",
 "date": "2026-12-17",
 "kind": "news",
@@ -2655,6 +2664,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Gujarat Apollo Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above ",
 "link": "-"
+},
+{
+"symbol": "GUJAPOLLO",
+"date": "2026-12-17",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Gujarat Apollo Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above ",
+"link": "https://nsearchives.nseindia.in/corporate/GUJAPOLLO_17122026134940_GAILNeapsClarification15122026.pdf"
 },
 {
 "symbol": "GULFPETRO",
@@ -4229,6 +4246,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Visagar Polytex Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "-"
+},
+{
+"symbol": "VIVIDHA",
+"date": "2026-12-17",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Visagar Polytex Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/VIVIDHA_17122026161430_Revised_Intimation_of_Resignation_of_Auditor.pdf"
 },
 {
 "symbol": "VOGL",
