@@ -449,6 +449,7 @@ async function run() {
     assert.deepEqual(nuv, [[101, 1921, daysAgo(9)], [12, 1876, daysAgo(7)]], 'both lots back as they were');
     assert.deepEqual((await closed(p)).map((x) => x.sym), ['TATACOMM']);
     // TATACOMM: estimated, nothing came back yet. Undo sale puts it back in Open.
+    await p.click('[data-cl-group="TATACOMM"] > summary'); // trades sit inside their stock's row
     await p.click('[data-closed-undo="t1"]');
     await p.waitForTimeout(300);
     assert.equal((await closed(p)).length, 0);
@@ -616,7 +617,15 @@ async function run() {
     await p.click('[data-posmode="closed"]');
     await p.click('[data-period="all"]');
     await p.waitForTimeout(200);
-    assert.match(await text(p, '.pr-list'), /From Kotak's tax P&L/);
+    await p.click('[data-cl-group="CDSL"] > summary');
+    assert.match(await text(p, '[data-cl-group="CDSL"]'), /Kotak's tax P&L/);
+    // Charges paid opens a breakdown by kind and broker, from the statements' own columns.
+    await p.click('[data-charges-toggle]');
+    await p.waitForSelector('.cb');
+    const cb = await text(p, '.cb');
+    assert.match(cb, /^On closed trades Kotak Rupeezy Total Brokerage — ₹3 ₹3 STT ₹827 ₹6 ₹833 Exchange, SEBI & stamp duty ₹360 ₹2 ₹362 GST — ₹1 ₹1 Not itemised \(older records\) ₹100 — ₹100 Total ₹1,287 ₹12 ₹1,299/);
+    // Open counts stocks: 2 (ENTERO, NUVAMA), not lots.
+    assert.match(await text(p, '[data-posmode="open"]'), /^Open 2$/);
     const synced = await p.evaluate(() => JSON.parse(localStorage.getItem('mtf.taxpnl')));
     assert.deepEqual(Object.keys(synced).sort(), ['kotak', 'rupeezy']);
     await noOverflow(p);
@@ -739,6 +748,27 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('closed trades: one row per stock with its trades inside', async () => {
+    const t = (id, sym, broker, qty, buy, sell, pnl) => ({ id, sym, broker, qty, buy, sell, buyDate: daysAgo(9), sellDate: daysAgo(2), lev: 4, charges: 40, interest: 20, pnl, own: qty * buy / 4 });
+    const gh = new FakeGitHub();
+    const p = await page({ gh, storage: { 'mtf.positions': [MANUAL[0]], 'mtf.posView': { mode: 'closed', sort: 'risk' }, 'mtf.closedPeriod': 'all',
+      'mtf.closed': [t('1', 'CDSL', 'kotak', 100, 1300, 1400, 9940), t('2', 'CDSL', 'rupeezy', 50, 1300, 1250, -2560), t('3', 'BSE', 'kotak', 10, 3000, 3100, 940)] } });
+    await p.goto(url);
+    await p.waitForSelector('.cl-group');
+    assert.equal((await p.$$('.cl-group')).length, 2);
+    assert.match(await text(p, '[data-posmode="closed"]'), /^Closed 2$/, 'tab counts stocks');
+    assert.match(await text(p, '.ps-count'), /2 stocks · 3 trades/);
+    const cdsl = await text(p, '[data-cl-group="CDSL"]');
+    assert.match(cdsl, /^CDSL .*\+₹7,380 \+3\.8% on total Kotak \+ Rupeezy 2 trades, 1 won 150 shares 7 days held avg/);
+    assert.equal((await p.$$('[data-cl-group="CDSL"] .cl-trade')).length, 2);
+    assert.equal(await p.$eval('[data-cl-group="CDSL"]', (d) => d.open), false, 'collapsed until tapped');
+    await p.click('[data-cl-group="CDSL"] > summary');
+    assert.match(await text(p, '[data-cl-group="CDSL"] .cl-trades'), /Kotak 4× · 100 @ ₹1,300 → ₹1,400.*Rupeezy 4× · 50 @ ₹1,300 → ₹1,250/);
+    await noOverflow(p);
+    await shot(p, 'closed-grouped-phone');
+    await p.context().close();
+  });
+
   await scenario('booked returns by period: Closed tab and Details', async () => {
     const trade = (id, sym, buyDate, sellDate, pnl) => ({ id, sym, broker: 'kotak', qty: 10, buy: 1000, sell: 1000 + pnl / 10, buyDate, sellDate, lev: 4, charges: 50, interest: 20, pnl, own: 2500 });
     const closedList = [
@@ -754,10 +784,10 @@ async function run() {
     await p.click('[data-period="week"]');
     await p.waitForTimeout(200);
     assert.match(await text(p, '.ps'), /^Realised P&L, this week\s*\d+ \w+ to \d+ \w+\s*\+₹1,000 .*1 trade\b/);
-    assert.equal((await p.$$('.cl')).length, 1);
+    assert.equal((await p.$$('.cl-group')).length, 1);
     await p.click('[data-period="fy"]');
     await p.waitForTimeout(200);
-    assert.equal((await p.$$('.cl')).length, 1, 'a sale 400 days ago is in an earlier financial year');
+    assert.equal((await p.$$('.cl-group')).length, 1, 'a sale 400 days ago is in an earlier financial year');
     // Details uses the same period; the undated "earlier" P&L counts only in All time.
     await p.click('[data-posmode="details"]');
     await p.waitForSelector('.kvc');

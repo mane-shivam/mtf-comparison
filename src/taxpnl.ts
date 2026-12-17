@@ -24,9 +24,19 @@ export interface TaxTrade {
   charges: number; // every charge, STT included
   gross: number; // (sell - buy) x qty
   intraday: boolean;
+  parts: Record<string, number>; // charges by kind (CHARGE_KINDS)
 }
 
-export interface TaxReport { broker: TaxBroker; from: string; to: string; trades: TaxTrade[]; skipped: number }
+// Account debits outside the trades (Rupeezy's "Other Debits and Credits"): DP, pledge and maintenance charges.
+export interface TaxDebit { d: string; kind: string; amount: number }
+
+export interface TaxReport { broker: TaxBroker; from: string; to: string; trades: TaxTrade[]; skipped: number; debits: TaxDebit[] }
+
+// Charge kinds, the same for both brokers. Kotak lumps exchange, SEBI and stamp duty into "Misc.", so they share one.
+export const CHARGE_KINDS = ['Brokerage', 'STT', 'Exchange, SEBI & stamp duty', 'GST', 'DP & pledge', 'Other'] as const;
+const addPart = (parts: Record<string, number>, kind: string, v: number) => {
+  if (Number.isFinite(v) && v) parts[kind] = (parts[kind] ?? 0) + v;
+};
 
 /* ---------- .xlsx ---------- */
 
@@ -135,7 +145,8 @@ function kotak(sheets: Record<string, Cell[][]>, symbolOf: (name: string, isin: 
     buyDate: at(top, 'buy date'), buyAmt: at(top, 'buy amt'), sellDate: at(top, 'sell date'), sellAmt: at(top, 'sell amt'),
     qty: at(top, 'qty'), gross: at(top, 'gross p&l'),
     buySTT: at(sub, 'buy stt'), buyTotal: at(sub, 'buy total'), sellSTT: at(sub, 'sell stt'), sellTotal: at(sub, 'sell total'),
-    charges: at(sub, 'total charges'),
+    charges: at(sub, 'total charges'), buyGST: at(sub, 'buy gst'), buyBrok: at(sub, 'buy brokerage'), buyMisc: at(sub, 'buy misc'),
+    sellGST: at(sub, 'sell gst'), sellBrok: at(sub, 'sell brokerage'), sellMisc: at(sub, 'sell misc'),
   };
   if (Object.values(c).some((i) => i < 0)) return null;
   const period = rows.flat().map(txt).find((s) => /From\s*:\s*\d{4}-\d{2}-\d{2}\s*To\s*:\s*\d{4}-\d{2}-\d{2}/i.test(s)) ?? '';
@@ -154,13 +165,19 @@ function kotak(sheets: Record<string, Cell[][]>, symbolOf: (name: string, isin: 
     const buy = (num(r[c.buyAmt]) - buyCharges) / qty;
     const sell = (num(r[c.sellAmt]) + sellCharges) / qty;
     const name = txt(r[c.name]);
+    const parts: Record<string, number> = {};
+    addPart(parts, 'Brokerage', num(r[c.buyBrok]) + num(r[c.sellBrok]));
+    addPart(parts, 'STT', num(r[c.buySTT]) + num(r[c.sellSTT]));
+    addPart(parts, 'Exchange, SEBI & stamp duty', num(r[c.buyMisc]) + num(r[c.sellMisc]));
+    addPart(parts, 'GST', num(r[c.buyGST]) + num(r[c.sellGST]));
     trades.push({
+      parts,
       sym: symbolOf(name, txt(r[c.isin])), name, qty, buy: r4(buy), sell: r4(sell), buyDate, sellDate,
       charges: r2(num(r[c.charges])), gross: r2(Number.isFinite(num(r[c.gross])) ? num(r[c.gross]) : (sell - buy) * qty),
       intraday: buyDate === sellDate,
     });
   }
-  return { broker: 'kotak', from, to, trades, skipped };
+  return { broker: 'kotak', from, to, trades, skipped, debits: [] };
 }
 
 function rupeezy(sheets: Record<string, Cell[][]>): TaxReport | null {
@@ -183,16 +200,33 @@ function rupeezy(sheets: Record<string, Cell[][]>): TaxReport | null {
     if (!first || !(qty > 0) || !buyDate || !sellDate) continue;
     const from_ = hdr.findIndex((n) => n.startsWith('brokerage'));
     const charges = r.slice(from_).reduce<number>((t, x) => t + (Number.isFinite(num(x)) ? num(x) : 0), 0);
+    const parts: Record<string, number> = {};
+    hdr.forEach((n, i) => {
+      if (i < from_) return;
+      const kind = n.startsWith('brokerage') ? 'Brokerage' : n.includes('gst') ? 'GST' : n.includes('securities transaction') ? 'STT'
+        : /sebi|exchange|stamp|ipft/.test(n) ? 'Exchange, SEBI & stamp duty' : 'Other';
+      addPart(parts, kind, num(r[i]));
+    });
     const buy = num(r[at('buy price')]);
     const sell = num(r[at('sell price')]);
     const key = [first, buyDate, sellDate, buy, sell].join('|');
     const o = merged.get(key);
     const gross = Number.isFinite(num(r[at('gross pnl')])) ? num(r[at('gross pnl')]) : (sell - buy) * qty;
-    if (o) { o.qty += qty; o.charges += charges; o.gross += gross; }
-    else merged.set(key, { sym: first.toUpperCase(), name: first, qty, buy, sell, buyDate, sellDate, charges, gross, intraday: /intraday/i.test(section) || buyDate === sellDate });
+    if (o) { o.qty += qty; o.charges += charges; o.gross += gross; for (const [k, v] of Object.entries(parts)) addPart(o.parts, k, v); }
+    else merged.set(key, { sym: first.toUpperCase(), name: first, qty, buy, sell, buyDate, sellDate, charges, gross, parts, intraday: /intraday/i.test(section) || buyDate === sellDate });
   }
-  const trades = [...merged.values()].map((t) => ({ ...t, charges: r2(t.charges), gross: r2(t.gross) }));
-  return { broker: 'rupeezy', from, to, trades, skipped: 0 };
+  const trades = [...merged.values()].map((t) => ({ ...t, charges: r2(t.charges), gross: r2(t.gross),
+    parts: Object.fromEntries(Object.entries(t.parts).map(([k, v]) => [k, r2(v)])) }));
+  // Account debits: DP on sale, pledge and unpledge, maintenance. Not part of any trade's charges.
+  const debits: TaxDebit[] = [];
+  for (const r of sheets['Other Debits and Credits'] ?? []) {
+    const d = isoDate(r[0]);
+    const amount = num(r[2]);
+    if (!d || !Number.isFinite(amount) || !amount) continue;
+    const n = txt(r[1]).toLowerCase();
+    debits.push({ d, kind: /dp|pledge/.test(n) ? 'DP & pledge' : /maintenance|amc/.test(n) ? 'Account maintenance' : 'Other', amount: r2(amount) });
+  }
+  return { broker: 'rupeezy', from, to, trades, skipped: 0, debits };
 }
 
 /** A Kotak or Rupeezy tax P&L workbook, or null when the file isn't one. */

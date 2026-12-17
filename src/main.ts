@@ -1,7 +1,7 @@
 import './style.css';
 import { computeCosts, STATUTORY, type BrokerRates, type CostBreakdown } from './calc';
 import { type LedgerSummary } from './ledger';
-import { parseTaxPnl, type TaxReport } from './taxpnl';
+import { CHARGE_KINDS, parseTaxPnl, type TaxDebit, type TaxReport } from './taxpnl';
 
 type BrokerKey = 'kotak' | 'rupeezy';
 
@@ -1496,8 +1496,10 @@ const posView = (): PosView => ({ mode: 'open', broker: 'all', status: 'all', pn
 function positionsViewHTML(): string {
   const list = loadPositions();
   const v0 = posView();
-  const closedN = loadClosed().length;
-  const modes = `<div class="seg pr-modes" role="tablist"><button role="tab" data-posmode="open" aria-selected="${v0.mode === 'open'}">Open <span class="count">${list.length || ''}</span></button><button role="tab" data-posmode="details" aria-selected="${v0.mode === 'details'}">Details</button><button role="tab" data-posmode="closed" aria-selected="${v0.mode === 'closed'}">Closed <span class="count">${closedN || ''}</span></button></div>`;
+  // Counts are stocks, not lots or trades: a stock bought in several fills is one holding, sold in several one row.
+  const closedN = new Set(loadClosed().map((x) => x.sym)).size;
+  const openN = holdingsOf(list).length;
+  const modes = `<div class="seg pr-modes" role="tablist"><button role="tab" data-posmode="open" aria-selected="${v0.mode === 'open'}">Open <span class="count">${openN || ''}</span></button><button role="tab" data-posmode="details" aria-selected="${v0.mode === 'details'}">Details</button><button role="tab" data-posmode="closed" aria-selected="${v0.mode === 'closed'}">Closed <span class="count">${closedN || ''}</span></button></div>`;
   if (v0.mode === 'closed') return modes + closedViewHTML();
   if (v0.mode === 'details') return modes + (list.length ? detailsViewHTML(list) : '<div class="empty"><p class="empty-title">No open positions</p></div>');
   if (!list.length) {
@@ -1776,7 +1778,7 @@ function detailsViewHTML(list: Position[]): string {
    broker's leverage for the stock today; 1x for intraday). A sale in the statement of a stock still open here
    also closes that lot, as far as the broker's current holdings confirm it was sold. */
 const TAX_KEY = 'mtf.taxpnl';
-interface TaxSummary { from: string; to: string; trades: number; gross: number; charges: number; unmatched: string[]; importedAt: string }
+interface TaxSummary { from: string; to: string; trades: number; gross: number; charges: number; unmatched: string[]; importedAt: string; debits?: TaxDebit[] }
 
 async function importTaxPnl(files: File[]) {
   let isin: Record<string, string> = {};
@@ -1817,7 +1819,7 @@ function applyTaxPnl(rep: TaxReport): string {
     const own = prev && prev.qty === t.qty ? prev.own : value / Math.max(1, lev);
     return {
       id: `tx${Date.now().toString(36)}${i}`, sym: t.sym!, broker: b, qty: t.qty, buy: t.buy, sell: t.sell, buyDate: t.buyDate, sellDate: t.sellDate,
-      lev, charges: t.charges, interest, pnl: Math.round((t.gross - t.charges - interest) * 100) / 100, own,
+      lev, charges: t.charges, parts: t.parts, interest, pnl: Math.round((t.gross - t.charges - interest) * 100) / 100, own,
       src: 'taxpnl', ...(prev?.fills ? { fills: prev.fills } : {}), ...(!prev && !t.intraday ? { levAssumed: true } : {}),
     };
   });
@@ -1848,6 +1850,7 @@ function applyTaxPnl(rep: TaxReport): string {
     from: rep.from, to, trades: imported.length, gross: Math.round(trades.reduce((t, x) => t + x.gross, 0)),
     charges: Math.round(trades.reduce((t, x) => t + x.charges, 0)),
     unmatched: [...new Set(rep.trades.filter((t) => !t.sym).map((t) => t.name))], importedAt: new Date().toISOString(),
+    debits: rep.debits,
   };
   store(TAX_KEY, { ...(store<Record<string, TaxSummary>>(TAX_KEY) ?? {}), [b]: summary });
   positionsChanged();
@@ -2019,6 +2022,7 @@ interface ClosedTrade {
   est?: boolean; // recorded from a broker sync without the exact sell price: last price used
   fills?: FillUse[]; // the sell fills this sale was booked from
   src?: 'taxpnl'; // from the broker's tax P&L statement: its prices, dates and charges
+  parts?: Record<string, number>; // charges by kind (CHARGE_KINDS); older records only have the total
   levAssumed?: boolean; // tax P&L sale with no record here: leverage (for interest) is the broker's today
 }
 
@@ -2766,7 +2770,15 @@ function saleResult(pos: Position, qty: number, price: number, date: string): Cl
   const days = Math.max(0, Math.floor((Date.parse(date) - Date.parse(pos.date)) / 86_400_000));
   const ra = { ...r, interest: avgRate(pos.broker, pos.date, date) };
   const c = shareBuyFees(computeCosts(ra, own, lev, days, (price / pos.price - 1) * 100), r, qty / (pos.orig ?? pos.qty));
+  // Charges by kind, scaled to the lot's share of the order's flat fees (shareBuyFees) so they add up to `fixed`.
+  const raw: Record<string, number> = {
+    Brokerage: c.brokBuy + c.brokSell, STT: c.stt, 'Exchange, SEBI & stamp duty': c.txn + c.sebi + c.stamp,
+    GST: c.gstTrade + c.gstDepository, 'DP & pledge': c.pledge + c.unpledge + c.dp,
+  };
+  const rawSum = Object.values(raw).reduce((t, v) => t + v, 0);
+  const parts = Object.fromEntries(Object.entries(raw).filter(([, v]) => v > 0).map(([k, v]) => [k, Math.round((v * c.fixed) / (rawSum || 1) * 100) / 100]));
   return {
+    parts,
     id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`,
     sym: pos.sym, broker: pos.broker, qty, buy: pos.price, sell: price, buyDate: pos.date, sellDate: date, lev,
     charges: c.fixed, interest: c.interest, pnl: (price - pos.price) * qty - c.total, own,
@@ -2840,6 +2852,42 @@ function saveSale() {
   render();
 }
 
+const CL_OPEN_KEY = 'mtf.closedOpen'; // stocks opened on the Closed tab
+const CHARGES_OPEN_KEY = 'mtf.chargesOpen';
+
+// Charges on the period's closed trades by kind and broker, and account debits from the brokers' statements.
+function chargesBreakdownHTML(list: ClosedTrade[], period: Period): string {
+  const sums: Record<string, Record<BrokerKey, number>> = {};
+  const add = (kind: string, b: BrokerKey, v: number) => {
+    sums[kind] ??= { kotak: 0, rupeezy: 0 };
+    sums[kind][b] += v;
+  };
+  for (const x of list) {
+    const parts = x.parts ?? {};
+    const itemised = Object.values(parts).reduce((t, v) => t + v, 0);
+    for (const [k, v] of Object.entries(parts)) add(k, x.broker, v);
+    if (x.charges - itemised > 0.5) add('Not itemised (older records)', x.broker, x.charges - itemised);
+  }
+  const kinds = [...CHARGE_KINDS, 'Not itemised (older records)'].filter((k) => sums[k]);
+  const tot = (b: BrokerKey) => kinds.reduce((t, k) => t + sums[k][b], 0);
+  const cell = (v: number) => (v ? inr(v) : '—');
+  // Account debits (DP, pledge, maintenance) from imported statements, in the period: not in any trade's charges.
+  const tax = store<Record<string, { debits?: TaxDebit[] }>>(TAX_KEY) ?? {};
+  const debits: Record<string, Record<BrokerKey, number>> = {};
+  for (const b of BROKERS) for (const d of tax[b]?.debits ?? []) {
+    if (!inPeriod({ sellDate: d.d } as ClosedTrade, period)) continue;
+    debits[d.kind] ??= { kotak: 0, rupeezy: 0 };
+    debits[d.kind][b] += d.amount;
+  }
+  const row = (k: string, v: Record<BrokerKey, number>, cls = '') => `<div class="cb-row${cls}"><span>${esc(k)}</span><span>${cell(v.kotak)}</span><span>${cell(v.rupeezy)}</span><b>${cell(v.kotak + v.rupeezy)}</b></div>`;
+  return `<div class="cb">
+      <div class="cb-row cb-head"><span>On closed trades</span><span>Kotak</span><span>Rupeezy</span><b>Total</b></div>
+      ${kinds.map((k) => row(k, sums[k])).join('')}
+      ${row('Total', { kotak: tot('kotak'), rupeezy: tot('rupeezy') }, ' cb-total')}
+      ${Object.keys(debits).length ? `<div class="cb-row cb-head cb-sub"><span>Also debited from your account</span><span></span><span></span><b></b></div>${Object.entries(debits).map(([k, v]) => row(k, v)).join('')}<p class="cb-note">From the brokers' tax P&amp;L statements: charged to the account rather than to a trade, so not in "Charges paid".</p>` : ''}
+    </div>`;
+}
+
 function closedViewHTML(): string {
   const all = loadClosed().sort((a, b) => b.sellDate.localeCompare(a.sellDate));
   if (!all.length) return '<div class="empty"><p class="empty-title">No closed trades yet</p><p>Use “Record sale” on a position to keep its result here, after every charge and interest.</p></div>';
@@ -2855,27 +2903,57 @@ function closedViewHTML(): string {
   const interest = list.reduce((t, x) => t + x.interest, 0);
   const wins = list.filter((x) => x.pnl >= 0).length;
   const sign = (n: number) => (n >= 0 ? '+' : '−');
-  const rows = list.map((x) => {
-    const days = Math.max(0, Math.floor((Date.parse(x.sellDate) - Date.parse(x.buyDate)) / 86_400_000));
-    return `<article class="pr cl">
-      <div class="pr-line"><span class="pr-sym">${esc(x.sym)}</span><span class="pr-pnl ${x.pnl >= 0 ? 'up' : 'down'}">${sign(x.pnl)}${inr(Math.abs(x.pnl)).replace('−', '')}</span></div>
-      <div class="pr-line pr-meta"><span>${BROKER_SHORT[x.broker]} ${round1(x.lev)}×, ${x.qty.toLocaleString('en-IN')} bought ${rupeeShort(x.buy)}, sold ${rupeeShort(x.sell)}${x.est ? ' (last price; broker sync)' : ''}</span><span class="cl-ret"><b>${sign(x.pnl)}${Math.abs((x.pnl / (x.qty * x.buy)) * 100).toFixed(1)}% on total</b>${x.own ? `<small>${sign(x.pnl)}${Math.abs((x.pnl / x.own) * 100).toFixed(1)}% on own money</small>` : ''}</span></div>
-      <div class="pr-day">${shortDate(x.buyDate)} to ${shortDate(x.sellDate)}, ${days} day${days === 1 ? '' : 's'}. Charges ${inr(x.charges)}, interest ${inr(x.interest)}${x.src === 'taxpnl' ? `<span class="cl-src">From ${BROKER_SHORT[x.broker]}'s tax P&amp;L${x.levAssumed ? `; interest at ${round1(x.lev)}× assumed` : ''}</span>` : ''}</div>
-      <div class="pr-actions">${x.est ? `<button class="pr-remove" data-closed-undo="${esc(x.id)}" title="Booked at the last price without a sell from the broker. If you still hold it, put it back in Open">Undo sale, still held</button>` : ''}<button class="pr-remove" data-closed-del="${esc(x.id)}">Delete record</button></div>
+  const nights = (x: ClosedTrade) => Math.max(0, Math.round((Date.parse(x.sellDate) - Date.parse(x.buyDate)) / 86_400_000));
+  const pctOwn = (n: number, own: number) => (own > 0.5 ? `${pctStr(n, own)} on own money` : '');
+  // One trade, inside its stock: when, how much, at what prices, what it cost and made.
+  const rowOf = (x: ClosedTrade) => {
+    const d = nights(x);
+    return `<article class="cl-trade">
+      <div class="cl-l"><span>${shortDate(x.buyDate)} → ${shortDate(x.sellDate)}<small>${d ? `${d} day${d === 1 ? '' : 's'}` : 'same day'}</small></span><b class="${tone(x.pnl)}">${signed(x.pnl)}</b></div>
+      <div class="cl-l cl-m"><span>${BROKER_SHORT[x.broker]} ${round1(x.lev)}× · ${x.qty.toLocaleString('en-IN')} @ ${rupeeShort(x.buy)} → ${rupeeShort(x.sell)}${x.est ? ' (last price)' : ''}</span><span>${pctStr(x.pnl, x.qty * x.buy)}</span></div>
+      <div class="cl-l cl-m"><span>Charges ${inr(x.charges)} · interest ${inr(x.interest)}${x.src === 'taxpnl' ? ` · ${BROKER_SHORT[x.broker]}'s tax P&amp;L${x.levAssumed ? `, ${round1(x.lev)}× assumed` : ''}` : ''}</span><span>${pctOwn(x.pnl, x.own)}</span></div>
+      <div class="cl-acts">${x.est ? `<button class="pr-remove" data-closed-undo="${esc(x.id)}" title="Booked at the last price without a sell from the broker. If you still hold it, put it back in Open">Undo sale, still held</button>` : ''}<button class="pr-remove" data-closed-del="${esc(x.id)}">Delete</button></div>
     </article>`;
+  };
+  // One row per stock: its trades in the period, total P&L, return, holding time and costs; opened, each trade.
+  const groups = new Map<string, ClosedTrade[]>();
+  for (const x of list) groups.set(x.sym, [...(groups.get(x.sym) ?? []), x]);
+  const openGroups = new Set(store<string[]>(CL_OPEN_KEY) ?? []);
+  const rows = [...groups].map(([sym, ts]) => {
+    const pnl = ts.reduce((t, x) => t + x.pnl, 0);
+    const inv = ts.reduce((t, x) => t + x.qty * x.buy, 0);
+    const ownSum = ts.reduce((t, x) => t + x.own, 0);
+    const qty = ts.reduce((t, x) => t + x.qty, 0);
+    const costs = ts.reduce((t, x) => t + x.charges + x.interest, 0);
+    const brokers = [...new Set(ts.map((x) => BROKER_SHORT[x.broker]))].join(' + ');
+    const first = ts.reduce((t, x) => (x.buyDate < t ? x.buyDate : t), ts[0].buyDate);
+    const last = ts.reduce((t, x) => (x.sellDate > t ? x.sellDate : t), ts[0].sellDate);
+    const won = ts.filter((x) => x.pnl >= 0).length;
+    const held = Math.round(ts.reduce((t, x) => t + nights(x), 0) / ts.length);
+    const name = state.bySymbol.get(sym)?.name;
+    return `<details class="cl-group" data-cl-group="${esc(sym)}"${openGroups.has(sym) ? ' open' : ''}>
+      <summary>
+        <span class="cl-l"><span class="cl-sym">${esc(sym)}${name ? `<small>${esc(name)}</small>` : ''}</span><span class="cl-pnl"><b class="${tone(pnl)}">${signed(pnl)}</b><small>${pctStr(pnl, inv)} on total</small></span></span>
+        <span class="cl-chips"><span>${brokers}</span><span>${ts.length} trade${ts.length === 1 ? '' : 's'}${ts.length > 1 ? `, ${won} won` : ''}</span><span>${qty.toLocaleString('en-IN')} shares</span><span>${held ? `${held} day${held === 1 ? '' : 's'} held${ts.length > 1 ? ' avg' : ''}` : 'intraday'}</span></span>
+        <span class="cl-l cl-m"><span>${shortDate(first)} → ${shortDate(last)} · costs ${inr(costs)}</span><span>${pctOwn(pnl, ownSum)}<svg class="cl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></span>
+      </summary>
+      <div class="cl-trades">${ts.map(rowOf).join('')}</div>
+    </details>`;
   });
+  const stocks = groups.size;
   const days = (a: string, b: string) => Math.max(0, Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000));
   const avgHeld = Math.round(list.reduce((t, x) => t + days(x.buyDate, x.sellDate), 0) / list.length);
   return `${chips}<section class="ps">
       <div class="ps-top"><div><div class="ps-label">Realised P&amp;L, ${PERIODS.find(([k]) => k === period)![1].toLowerCase()}<span class="ps-span">${span}</span></div><div class="ps-value ${total >= 0 ? 'up' : 'down'}">${sign(total)}${inr(Math.abs(total)).replace('−', '')}</div>
         <div class="ps-sub">${invested ? `<b class="cl-t">${sign(total)}${Math.abs((total / invested) * 100).toFixed(1)}% on ${inr(invested)} invested</b>${own ? `<br />${sign(total)}${Math.abs((total / own) * 100).toFixed(1)}% on ${inr(own)} own money` : ''}<br />After every charge and interest` : ''}</div></div>
-        <div class="ps-count">${list.length} trade${list.length === 1 ? '' : 's'}</div></div>
+        <div class="ps-count">${stocks} stock${stocks === 1 ? '' : 's'} · ${list.length} trade${list.length === 1 ? '' : 's'}</div></div>
       <div class="ps-grid">
         <div><i>Won</i><b>${wins} of ${list.length}</b></div>
         <div><i>Held on average</i><b>${avgHeld} day${avgHeld === 1 ? '' : 's'}</b></div>
-        <div><i>Charges paid</i><b>${inr(charges)}</b></div>
+        <button class="ps-charges" data-charges-toggle aria-expanded="${!!store<boolean>(CHARGES_OPEN_KEY)}"><i>Charges paid</i><b>${inr(charges)}</b><small>${store<boolean>(CHARGES_OPEN_KEY) ? 'Hide breakdown' : 'See breakdown'}</small></button>
         <div><i>Interest paid</i><b>${inr(interest)}</b></div>
       </div>
+      ${store<boolean>(CHARGES_OPEN_KEY) ? chargesBreakdownHTML(list, period) : ''}
       ${(() => {
         const rz = rupeezyPnl();
         if (rz == null || period !== 'fy') return '';
@@ -2883,7 +2961,7 @@ function closedViewHTML(): string {
         return `<p class="ps-check">Rupeezy's own P&amp;L report, this FY: <b class="${tone(rz)}">${signed(rz)}</b>. Rupeezy trades here, before charges and interest: <b class="${tone(here)}">${signed(here)}</b>.${Math.abs(rz - here) > Math.max(500, Math.abs(rz) * 0.02) ? ' They differ: a sale may be missing or recorded twice here.' : ''}</p>`;
       })()}
     </section>
-    <div class="pr-list">${rows.join('')}</div>`;
+    <div class="cl-list">${rows.join('')}</div>`;
 }
 
 function savePositionFromForm(sym: string) {
@@ -4108,6 +4186,10 @@ function bind() {
     if (t.closest('#pos-export')) return exportPositions();
     if (t.closest('#pos-clear')) return openClearSheet();
     if (t.closest('[data-sync-now]')) return void refresh();
+    if (t.closest('[data-charges-toggle]')) {
+      store(CHARGES_OPEN_KEY, !store<boolean>(CHARGES_OPEN_KEY));
+      return renderList();
+    }
     const per = t.closest<HTMLElement>('[data-period]');
     if (per) {
       store(PERIOD_KEY, per.dataset.period);
@@ -4372,6 +4454,13 @@ async function boot() {
     const d = e.target as HTMLElement;
     if (d.classList?.contains('ps-more')) store(PS_MORE_KEY, (d as HTMLDetailsElement).open);
     if (d.classList?.contains('ps-overall')) store(OV_OPEN_KEY, (d as HTMLDetailsElement).open);
+    // Stocks opened on the Closed tab stay open across refreshes.
+    if (d.classList?.contains('cl-group')) {
+      const sym = d.dataset.clGroup!;
+      const open = new Set(store<string[]>(CL_OPEN_KEY) ?? []);
+      if ((d as HTMLDetailsElement).open) open.add(sym); else open.delete(sym);
+      store(CL_OPEN_KEY, [...open]);
+    }
   }, true);
 
   // Pick up edits made on other devices when this tab comes back into view.
