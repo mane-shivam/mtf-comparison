@@ -569,37 +569,58 @@ async function run() {
     await p.context().close();
   });
 
-  await scenario('broker ledger import: money added, free cash, interest, charges, total gain', async () => {
+  await scenario("tax P&L import: the brokers' statements replace closed trades for their dates and close sold lots", async () => {
     const gh = new FakeGitHub();
-    const p = await page({ gh, storage: { 'mtf.positions': MANUAL } });
+    // Kotak no longer holds CDSL (sold 20 Nov, per its statement); Rupeezy holds 50 of the 100 ENTERO here.
+    gh.put('data/broker.enc.json', await encrypt(snapshot({ kotak: [['NUVAMA', 10, 1900]], rupeezy: [['ENTERO', 50, 2000]] })));
+    const cdsl = { id: 'c', sym: 'CDSL', broker: 'kotak', qty: 300, price: 1300, date: '2026-11-10', lev: 4, cash: 97500 };
+    const ent = { id: 'e', sym: 'ENTERO', broker: 'rupeezy', qty: 100, price: 2000, date: '2026-11-10', lev: 2.89 };
+    const nuv = { id: 'n', sym: 'NUVAMA', broker: 'kotak', qty: 10, price: 1900, date: '2026-11-10', lev: 3 };
+    // Recorded here before: a guessed CDSL sale (to be replaced), and a sale before 1 April (kept: outside the statement).
+    const guessed = { id: 'g', sym: 'CDSL', broker: 'kotak', qty: 100, buy: 1300, sell: 1400, buyDate: '2026-11-10', sellDate: '2026-11-19', lev: 4, charges: 100, interest: 50, pnl: 9850, own: 32500, est: true };
+    const old = { ...guessed, id: 'o', sym: 'BSE', buyDate: '2026-03-01', sellDate: '2026-03-20', est: undefined };
+    const p = await page({ gh, storage: { 'mtf.positions': [cdsl, ent, nuv], 'mtf.closed': [guessed, old] } });
     await p.goto(url);
     await p.waitForSelector('.manage');
-    await settle(p, 1500);
+    await settle(p, 3000);
     await p.click('.manage > summary');
-    await p.setInputFiles('.manage .ledger-import', [path.join(__dirname, 'fixtures/kotak-ledger.csv'), path.join(__dirname, 'fixtures/rupeezy-ledger.csv')]);
+    await p.setInputFiles('.manage .taxpnl-import', [path.join(__dirname, 'fixtures/kotak-taxpnl.xlsx'), path.join(__dirname, 'fixtures/rupeezy-taxpnl.xlsx')]);
+    await p.waitForTimeout(1500);
+    const c = await closed(p);
+    const k = c.filter((x) => x.broker === 'kotak' && x.sellDate >= '2026-04-01').sort((a, b) => a.sym.localeCompare(b.sym));
+    // Kotak: CDSL 300 at the trade prices (charges taken back out of Kotak's amounts) and an intraday HDFC Bank trade.
+    assert.deepEqual(k.map((x) => [x.sym, x.qty, x.buy, x.sell, x.buyDate, x.sellDate, x.charges, x.src]), [
+      ['CDSL', 300, 1300, 1450, '2026-11-10', '2026-11-20', 1175, 'taxpnl'],
+      ['HDFCBANK', 10, 800, 810, '2026-11-18', '2026-11-18', 12, 'taxpnl'],
+    ]);
+    // CDSL took the leverage of the record it replaced (4x); interest is 10 nights at 9.69% on 3/4 of 3,90,000.
+    const cd = k[0];
+    assert.equal(cd.lev, 4);
+    assert.equal(cd.interest, Math.round(292500 * 9.69 * 10 / 36500 * 100) / 100);
+    assert.equal(cd.pnl, Math.round((45000 - 1175 - cd.interest) * 100) / 100);
+    assert.equal(k[1].lev, 1, 'intraday: no interest');
+    assert.ok(c.some((x) => x.id === 'o'), 'a sale before the statement period is kept');
+    assert.ok(!c.some((x) => x.id === 'g'), 'the guessed sale is replaced');
+    // Rupeezy: the two intraday parts are one trade; ENTERO's 50 sold.
+    const r = c.filter((x) => x.broker === 'rupeezy').sort((a, b) => a.sym.localeCompare(b.sym));
+    assert.deepEqual(r.map((x) => [x.sym, x.qty, x.buy, x.sell]), [['BAJAJHCARE', 20, 434, 480], ['ENTERO', 50, 2000, 2100]]);
+    // Open lots: CDSL gone (Kotak has none), ENTERO down to the 50 Rupeezy still holds, NUVAMA untouched.
+    const pos = (await positions(p)).map((x) => [x.sym, x.qty]).sort();
+    assert.deepEqual(pos, [['ENTERO', 50], ['NUVAMA', 10]]);
+    // Details shows each statement's totals; the Closed tab marks where each sale came from.
+    await p.click('[data-posmode="details"]');
     await p.waitForSelector('.lg-card');
     const cards = await p.$$eval('.lg-card', (e) => e.map((x) => x.innerText.replace(/\s+/g, ' ').trim()));
-    const [k, r] = cards;
-    assert.match(k, /^Kotak Neo 1 Nov to 11 Nov/);
-    // Kotak: 1,00,000 in, 5,000 out; 97,500 blocked, 3,000 released; free cash 10,276.40.
-    assert.match(k, /Your money in the account ₹1,04,776/);
-    assert.match(k, /Money added ₹95,000 ₹1,00,000 in, ₹5,000 out/);
-    assert.match(k, /Profit booked \+₹10,000/);
-    assert.match(k, /Interest debited ₹200/);
-    // Total gain = free cash + margin in positions + unrealised on open Kotak lots - interest accrued - money added.
-    const accrued = (390000 - 97500) * rateDays('kotak', MANUAL[0].date) / 36500;
-    const gain = Math.round(10276.4 + 94500 + 60000 - accrued - 95000);
-    assert.ok(k.includes(`Total gain since 1 Nov +₹${gain.toLocaleString('en-IN')}`), `gain ₹${gain}: "${k}"`);
-    // Rupeezy statement starts mid-history: no lifetime gain, interest isn't in this ledger.
-    assert.match(r, /^Rupeezy 10 Nov to 11 Nov/);
-    assert.ok(!r.includes('Total gain'));
-    assert.match(r, /Free cash now ₹6,852/);
-    assert.match(r, /Interest — kept in the MTF ledger/);
-    const synced = await p.evaluate(() => JSON.parse(localStorage.getItem('mtf.ledgers')));
+    assert.match(cards[0], /^Kotak Neo 1 Apr to \d+ \w+ Sales 2 .*Gross P&L \+₹45,100 .*Charges ₹1,187/);
+    assert.match(cards[1], /^Rupeezy 1 Apr to 17 Dec Sales 2/);
+    await p.click('[data-posmode="closed"]');
+    await p.click('[data-period="all"]');
+    await p.waitForTimeout(200);
+    assert.match(await text(p, '.pr-list'), /From Kotak's tax P&L/);
+    const synced = await p.evaluate(() => JSON.parse(localStorage.getItem('mtf.taxpnl')));
     assert.deepEqual(Object.keys(synced).sort(), ['kotak', 'rupeezy']);
-    assert.ok(!JSON.stringify(synced).includes('TEST USER'), 'only totals are kept');
     await noOverflow(p);
-    await shot(p, 'ledgers-phone');
+    await shot(p, 'taxpnl-phone');
     assert.deepEqual(errorsOf.get(p), []);
     await p.context().close();
   });

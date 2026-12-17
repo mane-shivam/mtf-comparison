@@ -324,6 +324,9 @@ def main() -> None:
     (OUT / "market.json").write_text(json.dumps(market, separators=(",", ":"), ensure_ascii=False) + "\n")
     (OUT / "events.json").write_text(json.dumps(events, separators=(",", ":"), ensure_ascii=False) + "\n")
     (OUT / "surveillance.json").write_text(json.dumps(surveillance, separators=(",", ":")) + "\n")
+    # ISIN -> NSE symbol, for the site's tax P&L import (Kotak's report names stocks by company name and ISIN).
+    (OUT / "isin.json").write_text(json.dumps({m["isin"]: m["symbol"] for m in master if m.get("isin")},
+                                              separators=(",", ":")) + "\n")
 
     # Change alerts for pinned stocks (compared with the previous refresh).
     live = {b for b, info in meta_brokers.items() if info["status"] != "failed"}

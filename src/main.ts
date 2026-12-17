@@ -1,6 +1,7 @@
 import './style.css';
 import { computeCosts, STATUTORY, type BrokerRates, type CostBreakdown } from './calc';
-import { parseLedger, type LedgerSummary } from './ledger';
+import { type LedgerSummary } from './ledger';
+import { parseTaxPnl, type TaxReport } from './taxpnl';
 
 type BrokerKey = 'kotak' | 'rupeezy';
 
@@ -970,7 +971,7 @@ function renderList() {
     document.body.classList.remove('searching');
     $('#list').innerHTML = positionsViewHTML();
     $('#list-head').hidden = true;
-    $('#list-foot').innerHTML = `<details class="manage"${loadPositions().length ? '' : ' open'}><summary>Manage positions</summary><div class="pin-actions"><button class="btn btn-primary" data-import-holdings>Import holdings</button><button class="btn btn-ghost" id="pos-export">Export file</button><label class="btn btn-ghost">Import file<input type="file" id="pos-import" accept="application/json,.json" hidden /></label><label class="btn btn-ghost">Import broker ledger<input type="file" class="ledger-import" accept=".csv,text/csv" multiple hidden /></label>${loadPositions().length ? '<button class="btn btn-ghost btn-danger" id="pos-clear">Remove all positions</button>' : ''}</div>${posSyncHTML()}</details>`;
+    $('#list-foot').innerHTML = `<details class="manage"${loadPositions().length ? '' : ' open'}><summary>Manage positions</summary><div class="pin-actions"><button class="btn btn-primary" data-import-holdings>Import holdings</button><button class="btn btn-ghost" id="pos-export">Export file</button><label class="btn btn-ghost">Import file<input type="file" id="pos-import" accept="application/json,.json" hidden /></label><label class="btn btn-ghost">Import tax P&amp;L<input type="file" class="taxpnl-import" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" multiple hidden /></label>${loadPositions().length ? '<button class="btn btn-ghost btn-danger" id="pos-clear">Remove all positions</button>' : ''}</div>${posSyncHTML()}</details>`;
     $('#pin-count').textContent = state.pins.length ? String(state.pins.length) : '';
     return;
   }
@@ -1762,74 +1763,118 @@ function detailsViewHTML(list: Position[]): string {
           return `<button class="dt-row" role="row" data-open-pos="${esc(h.sym)}"><span><b>${esc(h.sym)}</b><small>${days ? `${days} day${days === 1 ? '' : 's'}` : 'Starts tomorrow'}, ${BROKER_SHORT[h.broker]} ${rates[h.broker].interest}%</small></span><span>${lakh(f)}</span><span>${inr2(d)}</span><span>${inr(so)}</span></button>`;
         }).join('')}
       </div>
-      ${ledgerSectionHTML(list)}
+      ${taxSectionHTML()}
       <p class="dt-note">Interest runs on the broker's money (value at purchase minus the initial margin, whether that margin came from cash or spare margin), from the day after you buy, every calendar day including weekends, up to the day you sell. Kotak keeps it in your MTF ledger and moves it to your main ledger when you close the whole MTF position; it's counted against your equity here as it builds up.</p>
     </section>`;
 }
 
-/* ---------- broker ledgers ---------- */
+/* ---------- tax P&L statements ----------
+   Kotak's and Rupeezy's tax P&L (.xlsx) list every closed trade of a period with its dates, quantity, prices and
+   charges. Importing one makes it the record for that broker and period: the closed trades here in its dates
+   are replaced by the statement's. MTF interest isn't in either statement, so it's worked out here from the
+   buy and sell dates at each day's rate, on the leverage the trade had (from the record it replaces, else the
+   broker's leverage for the stock today; 1x for intraday). A sale in the statement of a stock still open here
+   also closes that lot, as far as the broker's current holdings confirm it was sold. */
+const TAX_KEY = 'mtf.taxpnl';
+interface TaxSummary { from: string; to: string; trades: number; gross: number; charges: number; unmatched: string[]; importedAt: string }
 
-async function importLedgers(files: File[]) {
-  const got = store<Record<string, LedgerSummary>>(LEDGER_KEY) ?? {};
+async function importTaxPnl(files: File[]) {
+  let isin: Record<string, string> = {};
+  try { isin = await getJSON<Record<string, string>>('data/isin.json'); } catch { /* names only */ }
+  const names = state.stocks.map((x) => ({ symbol: x.symbol, name: x.name }));
   const done: string[] = [];
   for (const f of files) {
-    const s = parseLedger(await f.text());
-    if (!s) { toast(`${f.name} isn't a Kotak or Rupeezy ledger CSV`); continue; }
-    got[s.broker] = s;
-    done.push(`${BROKER_SHORT[s.broker]} ${shortDate(s.from)} to ${shortDate(s.to)}`);
+    let rep: TaxReport | null = null;
+    try { rep = await parseTaxPnl(await f.arrayBuffer(), isin, names); } catch { rep = null; }
+    if (!rep || !rep.trades.length || !rep.from) { toast(`${f.name} isn't a Kotak or Rupeezy tax P&L (.xlsx)`); continue; }
+    done.push(applyTaxPnl(rep));
   }
   if (!done.length) return;
-  store(LEDGER_KEY, got);
-  positionsChanged();
-  store(POS_VIEW_KEY, { ...posView(), mode: 'details' });
-  toast(`Ledger imported: ${done.join(', ')}`);
+  store(POS_VIEW_KEY, { ...posView(), mode: 'closed' });
+  toast(done.join(' '));
   render();
 }
 
-function ledgerSectionHTML(list: Position[]): string {
-  const led = store<Record<string, LedgerSummary>>(LEDGER_KEY) ?? {};
+function applyTaxPnl(rep: TaxReport): string {
+  const b = rep.broker;
+  const to = rep.to && rep.to < localISO() ? rep.to : localISO();
+  const inRange = (c: ClosedTrade) => c.broker === b && c.sellDate >= rep.from && c.sellDate <= to;
+  const before = loadClosed();
+  const old = before.filter(inRange);
+  const used = new Set<string>();
+  const trades = rep.trades.filter((t) => t.sym).sort((x, y) => x.sellDate.localeCompare(y.sellDate));
+  const imported: ClosedTrade[] = trades.map((t, i) => {
+    // The record this sale replaces, if one was kept here: its leverage, cash and fills carry over.
+    const prev = old.find((c) => !used.has(c.id) && c.sym === t.sym && c.sellDate === t.sellDate && c.qty === t.qty)
+      ?? old.find((c) => !used.has(c.id) && c.sym === t.sym && Math.abs(Date.parse(c.sellDate) - Date.parse(t.sellDate)) <= 3 * 86_400_000);
+    if (prev) used.add(prev.id);
+    const cur = state.bySymbol.get(t.sym!)?.[b] ?? null;
+    const lev = t.intraday ? 1 : prev?.lev ?? (isFunded(cur) ? cur!.lev : 1);
+    const value = t.qty * t.buy;
+    const days = Math.max(0, Math.round((Date.parse(t.sellDate) - Date.parse(t.buyDate)) / 86_400_000));
+    const funded = value - value / Math.max(1, lev);
+    const interest = Math.round(((funded * avgRate(b, t.buyDate, t.sellDate) * days) / 36500) * 100) / 100;
+    const own = prev && prev.qty === t.qty ? prev.own : value / Math.max(1, lev);
+    return {
+      id: `tx${Date.now().toString(36)}${i}`, sym: t.sym!, broker: b, qty: t.qty, buy: t.buy, sell: t.sell, buyDate: t.buyDate, sellDate: t.sellDate,
+      lev, charges: t.charges, interest, pnl: Math.round((t.gross - t.charges - interest) * 100) / 100, own,
+      src: 'taxpnl', ...(prev?.fills ? { fills: prev.fills } : {}), ...(!prev && !t.intraday ? { levAssumed: true } : {}),
+    };
+  });
+  saveClosed([...before.filter((c) => !inRange(c)), ...imported]);
+
+  // Lots still open here for stocks the statement says were sold: closed, as far as the broker confirms.
+  let list = loadPositions();
+  const held = brokerHoldings(b);
+  let closedLots = 0;
+  if (held) {
+    for (const sym of new Set(trades.map((t) => t.sym!))) {
+      const lots = list.filter((p) => p.broker === b && p.sym === sym).sort((x, y) => x.date.localeCompare(y.date));
+      const have = lots.reduce((t, p) => t + p.qty, 0);
+      let extra = have - (held.find((h) => h.sym === sym)?.qty ?? 0); // shares here the broker no longer has
+      const lastSale = trades.filter((t) => t.sym === sym).at(-1)!.sellDate;
+      for (const lot of lots) {
+        if (extra <= 0 || lot.date > lastSale) break;
+        const q = Math.min(lot.qty, extra);
+        list = q >= lot.qty ? list.filter((p) => p.id !== lot.id) : list.map((p) => (p.id === lot.id ? resizeLot(p, p.qty - q) : p));
+        extra -= q;
+        closedLots += 1;
+      }
+    }
+    if (closedLots) savePositions(list);
+  }
+
+  const summary: TaxSummary = {
+    from: rep.from, to, trades: imported.length, gross: Math.round(trades.reduce((t, x) => t + x.gross, 0)),
+    charges: Math.round(trades.reduce((t, x) => t + x.charges, 0)),
+    unmatched: [...new Set(rep.trades.filter((t) => !t.sym).map((t) => t.name))], importedAt: new Date().toISOString(),
+  };
+  store(TAX_KEY, { ...(store<Record<string, TaxSummary>>(TAX_KEY) ?? {}), [b]: summary });
+  positionsChanged();
+  return `${BROKER_SHORT[b]}: ${imported.length} sales from ${shortDate(rep.from)} to ${shortDate(to)} now replace the ${old.length} recorded here${closedLots ? `; ${closedLots} open lot${closedLots === 1 ? '' : 's'} closed` : ''}${summary.unmatched.length ? `; not matched: ${summary.unmatched.join(', ')}` : ''}.`;
+}
+
+function taxSectionHTML(): string {
+  const tax = store<Record<string, TaxSummary>>(TAX_KEY) ?? {};
   const cards = BROKERS.map((b) => {
-    const l = led[b];
-    if (!l) return '';
-    const ms = list.filter((p) => p.broker === b).map(posMetrics);
-    const unreal = ms.reduce((t, m) => t + (m.gross ?? 0), 0);
-    const accrued = ms.reduce((t, m) => t + m.interest, 0);
-    const net = l.deposits - l.withdrawals;
-    const inMargin = l.marginBlocked - l.marginReleased;
-    const fromStart = Math.abs(l.opening) < 1; // the statement starts when the account did: totals are lifetime
-    const row = (k: string, v: string, note = '') => `<span>${k}</span><b>${v}</b>${note ? `<small>${note}</small>` : '<small></small>'}`;
-    const rows = b === 'kotak'
-      ? [
-          row('Your money in the account', inr(l.closing + inMargin), 'free cash + margin in positions'),
-          row('Free cash now', inr(l.closing), `on ${shortDate(l.to)}`),
-          row('In MTF margin', inr(inMargin), `${inr(l.marginBlocked)} blocked, ${inr(l.marginReleased)} released`),
-          row('Money added', inr(net), `${inr(l.deposits)} in, ${inr(l.withdrawals)} out`),
-          row('Profit booked', signed(l.booked ?? 0), 'on positions closed'),
-          row('Interest debited', inr(l.interest), 'taken when positions close'),
-          row('Charges', inr(l.charges), 'demat, subscription'),
-        ]
-      : [
-          row('Free cash now', inr(l.closing), `on ${shortDate(l.to)}`),
-          row('Money added', inr(net), `${inr(l.deposits)} in${l.withdrawals ? `, ${inr(l.withdrawals)} out` : ''}`),
-          row('Margin and MTM', signed(l.mtmNet), 'net daily settlement with the MTF ledger'),
-          row('Excess margin returned', inr(l.marginReleased), 'released to cash the next day'),
-          row('Charges', inr(l.charges), 'DP, pledge, unpledge'),
-          row('Interest', '—', 'kept in the MTF ledger, not this one'),
-        ];
-    // Account value if everything were sold now (before sale charges): free cash + cash still in MTF margin
-    // + unrealised P&L - interest accrued and not yet debited. Margin released from gains has already moved
-    // from "in margin" to free cash, so nothing is counted twice.
-    const gain = fromStart ? l.closing + inMargin + unreal - accrued - net : null;
+    const t = tax[b];
+    if (!t) return '';
+    const row = (k: string, v: string, note = '') => `<span>${k}</span><b>${v}</b><small>${note}</small>`;
     return `<div class="lg-card">
-        <div class="lg-h"><b>${BROKER_NAME[b]}</b><span>${shortDate(l.from)} to ${shortDate(l.to)}</span></div>
-        ${gain != null ? `<div class="lg-gain"><span>Total gain since ${shortDate(l.from)}</span><b class="${tone(gain)}">${signed(gain)}</b><small>booked + open now − interest − charges, on ${inr(net)} added</small></div>` : ''}
-        <div class="lg-kv">${rows.join('')}</div>
+        <div class="lg-h"><b>${BROKER_NAME[b]}</b><span>${shortDate(t.from)} to ${shortDate(t.to)}</span></div>
+        <div class="lg-kv">${[
+          row('Sales', String(t.trades), `imported ${fmtTime(t.importedAt)}`),
+          row('Gross P&amp;L', signed(t.gross), 'sell − buy, before charges'),
+          row('Charges', inr(t.charges), 'brokerage, STT, stamp duty, exchange, GST'),
+          row('After charges', signed(t.gross - t.charges), 'before MTF interest (not in the statement)'),
+          ...(t.unmatched.length ? [row('Not matched', String(t.unmatched.length), t.unmatched.join(', '))] : []),
+        ].join('')}</div>
       </div>`;
   }).join('');
-  return `<h2>Broker ledgers</h2>
+  return `<h2>Closed trades from your brokers</h2>
     ${cards ? `<div class="lg-cards">${cards}</div>` : ''}
-    <p class="dt-note">${cards ? 'From the statements you imported. ' : ''}Import the ledger CSV from Kotak (Reports, Ledger) or Rupeezy (Reports, Ledger) to see money added, free cash, interest and charges actually debited, and profit booked. Only these totals are kept, synced encrypted like your positions.</p>
-    <label class="btn btn-ghost btn-sm">Import broker ledger<input type="file" class="ledger-import" accept=".csv,text/csv" multiple hidden /></label>`;
+    <p class="dt-note">Import the tax P&amp;L (.xlsx) from Kotak (Reports, Tax P&amp;L) or Rupeezy (Reports, Tax P&amp;L): its trades replace the closed trades here for its dates, with the broker's own prices and charges. MTF interest isn't in the statement, so it's worked out here.</p>
+    <label class="btn btn-ghost btn-sm">Import tax P&amp;L<input type="file" class="taxpnl-import" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" multiple hidden /></label>`;
 }
 
 function portfolioHTML(list: Position[]): string {
@@ -1973,6 +2018,8 @@ interface ClosedTrade {
   own: number; // your money in this part of the position
   est?: boolean; // recorded from a broker sync without the exact sell price: last price used
   fills?: FillUse[]; // the sell fills this sale was booked from
+  src?: 'taxpnl'; // from the broker's tax P&L statement: its prices, dates and charges
+  levAssumed?: boolean; // tax P&L sale with no record here: leverage (for interest) is the broker's today
 }
 
 const CLOSED_KEY = 'mtf.closed';
@@ -2002,7 +2049,7 @@ const bytesB64 = (b: Uint8Array) => btoa(String.fromCharCode(...b));
 const b64Bytes = (s: string): Uint8Array<ArrayBuffer> => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
 interface EncFile { v: 1; kdf: 'PBKDF2-SHA256'; iter: number; salt: string; iv: string; data: string }
-interface PosPayload { at: string; positions: Position[]; closed: ClosedTrade[]; rates: unknown; start?: number; ledgers?: Record<string, LedgerSummary> }
+interface PosPayload { at: string; positions: Position[]; closed: ClosedTrade[]; rates: unknown; start?: number; ledgers?: Record<string, LedgerSummary>; taxpnl?: Record<string, unknown> }
 
 async function posKey(pass: string, salt: Uint8Array<ArrayBuffer>, iter: number): Promise<CryptoKey> {
   const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
@@ -2336,7 +2383,8 @@ function dedupeClosed(): number {
     return false;
   };
   for (const c of all) {
-    const k = [c.sym, c.broker, c.qty, Math.round(c.sell), c.sellDate].join('|');
+    // A broker statement's trades are each a real sale, even two alike on one day: never merged.
+    const k = c.src === 'taxpnl' ? `tax|${c.id}` : [c.sym, c.broker, c.qty, Math.round(c.sell), c.sellDate].join('|');
     const o = best.get(k);
     if (!o || better(c, o)) best.set(k, c);
   }
@@ -2574,7 +2622,7 @@ async function fetchPosFile(): Promise<{ file: EncFile | null; sha: string | nul
 }
 
 const localPayload = (): PosPayload => ({
-  at: store<string>(POS_AT_KEY) || store(POS_AT_KEY, new Date().toISOString())!, positions: loadPositions(), closed: loadClosed(), rates: store(RATES_KEY) ?? {}, start: store<number>(START_KEY) ?? 0, ledgers: store<Record<string, LedgerSummary>>(LEDGER_KEY) ?? {},
+  at: store<string>(POS_AT_KEY) || store(POS_AT_KEY, new Date().toISOString())!, positions: loadPositions(), closed: loadClosed(), rates: store(RATES_KEY) ?? {}, start: store<number>(START_KEY) ?? 0, ledgers: store<Record<string, LedgerSummary>>(LEDGER_KEY) ?? {}, taxpnl: store<Record<string, unknown>>(TAX_KEY) ?? {},
 });
 
 function applyPayload(p: PosPayload) {
@@ -2583,6 +2631,7 @@ function applyPayload(p: PosPayload) {
   store(RATES_KEY, p.rates ?? {});
   store(START_KEY, p.start ?? 0);
   store(LEDGER_KEY, p.ledgers ?? {});
+  store(TAX_KEY, p.taxpnl ?? {});
   store(POS_AT_KEY, p.at);
 }
 
@@ -2811,7 +2860,7 @@ function closedViewHTML(): string {
     return `<article class="pr cl">
       <div class="pr-line"><span class="pr-sym">${esc(x.sym)}</span><span class="pr-pnl ${x.pnl >= 0 ? 'up' : 'down'}">${sign(x.pnl)}${inr(Math.abs(x.pnl)).replace('−', '')}</span></div>
       <div class="pr-line pr-meta"><span>${BROKER_SHORT[x.broker]} ${round1(x.lev)}×, ${x.qty.toLocaleString('en-IN')} bought ${rupeeShort(x.buy)}, sold ${rupeeShort(x.sell)}${x.est ? ' (last price; broker sync)' : ''}</span><span class="cl-ret"><b>${sign(x.pnl)}${Math.abs((x.pnl / (x.qty * x.buy)) * 100).toFixed(1)}% on total</b>${x.own ? `<small>${sign(x.pnl)}${Math.abs((x.pnl / x.own) * 100).toFixed(1)}% on own money</small>` : ''}</span></div>
-      <div class="pr-day">${shortDate(x.buyDate)} to ${shortDate(x.sellDate)}, ${days} day${days === 1 ? '' : 's'}. Charges ${inr(x.charges)}, interest ${inr(x.interest)}</div>
+      <div class="pr-day">${shortDate(x.buyDate)} to ${shortDate(x.sellDate)}, ${days} day${days === 1 ? '' : 's'}. Charges ${inr(x.charges)}, interest ${inr(x.interest)}${x.src === 'taxpnl' ? `<span class="cl-src">From ${BROKER_SHORT[x.broker]}'s tax P&amp;L${x.levAssumed ? `; interest at ${round1(x.lev)}× assumed` : ''}</span>` : ''}</div>
       <div class="pr-actions">${x.est ? `<button class="pr-remove" data-closed-undo="${esc(x.id)}" title="Booked at the last price without a sell from the broker. If you still hold it, put it back in Open">Undo sale, still held</button>` : ''}<button class="pr-remove" data-closed-del="${esc(x.id)}">Delete record</button></div>
     </article>`;
   });
@@ -4247,9 +4296,10 @@ function bind() {
       const opt = (t as HTMLSelectElement).selectedOptions[0];
       const lev = document.getElementById('pos-lev') as HTMLInputElement | null;
       if (opt && lev) lev.value = opt.dataset.lev ?? lev.value;
-    } else if (t.classList.contains('ledger-import')) {
+    } else if (t.classList.contains('taxpnl-import')) {
       const files = [...((t as HTMLInputElement).files ?? [])];
-      if (files.length) importLedgers(files);
+      (t as HTMLInputElement).value = '';
+      if (files.length) importTaxPnl(files);
     } else if (t.id === 'pos-import') {
       const f = (t as HTMLInputElement).files?.[0];
       if (f) importPositions(f);
