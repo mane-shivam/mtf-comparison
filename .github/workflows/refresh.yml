@@ -98,10 +98,10 @@ jobs:
         run: python scrapers/events.py
         continue-on-error: true
 
-      # Headlines for the watchlist from business channels, papers and Google News: hourly, with the full refresh.
+      # Headlines for the watchlist: Telegram flashes (RedBox India, Moneycontrol) and the channels' feeds every
+      # 15 minutes; Google News added in the full hourly run.
       - name: Watchlist news
-        if: steps.mode.outputs.full == 'true'
-        run: python scrapers/news.py
+        run: python scrapers/news.py ${{ steps.mode.outputs.full == 'true' && ' ' || '--fast' }}
         continue-on-error: true
 
       - name: Prices, exchange margin, F&O OI, delivery, deals, pledges

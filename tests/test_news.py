@@ -41,3 +41,33 @@ def test_google_news_title_drops_the_source_suffix():
            "<item><title>No date</title><link>https://n.example/b</link></item></channel></rss>")
     (it,) = news.parse_rss(xml)
     assert it["t"] == "Coforge shares rally" and it["src"] == "The Economic Times"
+
+
+def test_telegram_posts_become_headlines_back_to_the_last_run():
+    from datetime import timedelta
+
+    def page(posts):
+        return "".join(
+            f'<div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message" data-post="Ch/{n}">'
+            f'<div class="tgme_widget_message_text js-message_text" dir="auto">{t}<br/>More detail</div>'
+            f'<a class="tgme_widget_message_date"><time datetime="{at}" class="time"></time></a></div></div>' for n, t, at in posts)
+
+    pages = {
+        "https://t.me/s/Ch": page([(10, "TMC TRANSFORMERS: CO RECEIVES ₹106 CR LOI", "2026-12-17T12:20:00+00:00"),
+                                   (11, "SHAILY ENGINEERING PLASTICS: CO SIGNS PACT &amp; MORE", "2026-12-17T12:25:00+00:00")]),
+        "https://t.me/s/Ch?before=10": page([(8, "OLD: NOT NEEDED", "2026-12-17T10:00:00+00:00"),
+                                              (9, "PIDILITE INDUSTRIES: CO TO HOLD INVESTOR MEET", "2026-12-17T12:05:00+00:00")]),
+    }
+
+    class S:
+        def get(self, url):
+            return type("R", (), {"text": pages.get(url, "")})()
+
+    since = datetime(2026, 12, 17, 12, 0, tzinfo=timezone.utc)
+    got = news.read_telegram(S(), "Ch", "RedBox India", since)
+    assert sorted(g["t"] for g in got) == ["PIDILITE INDUSTRIES: CO TO HOLD INVESTOR MEET", "SHAILY ENGINEERING PLASTICS: CO SIGNS PACT & MORE",
+                                           "TMC TRANSFORMERS: CO RECEIVES ₹106 CR LOI"]  # older page read; nothing before `since`
+    assert {g["url"] for g in got} >= {"https://t.me/Ch/11"} and all(g["src"] == "RedBox India" for g in got)
+    st = {"SHAILY": news.names_for("SHAILY", "Shaily Engineering Plastics Limited", set())}
+    assert list(news.match(got, st)) == ["SHAILY"]
+    assert since - timedelta(hours=1) < got[0]["at"]

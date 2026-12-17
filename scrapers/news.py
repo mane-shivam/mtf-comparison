@@ -3,8 +3,13 @@
 Sources, all free RSS that answers GitHub Actions:
 - Google News search (India edition), stock names in batches of BATCH per query, last 2 days. It carries the
   channels and papers (ET, Moneycontrol, Business Standard, Mint, CNBC-TV18, NDTV Profit, ...).
-- The market feeds of ET, Moneycontrol, Business Standard, Mint and CNBC-TV18, read directly.
-X (Twitter) has no free way in (its API is paid, the public mirrors are gone), so it isn't covered.
+- The feeds of ET, Moneycontrol, Business Standard, Mint, CNBC-TV18 (markets and latest) and NDTV Profit.
+- Telegram channels with a public web preview (t.me/s/...): RedBox India's flashes (the same feed as its X
+  account, @REDBOXINDIA) and Moneycontrol. Read back page by page to the last run, so a busy hour isn't cut.
+X itself has no free way in (its API is paid, the public mirrors are gone); RedBox comes through its Telegram.
+
+`--fast` (the 15-minute light refreshes) reads the Telegram channels and the feeds only; the full hourly run
+adds the Google News searches.
 
 A headline counts for a stock only when its title names the company: its name (without Limited, (India)),
 a shorter form when that can't be another company, a brand from ALIASES, or the symbol when the symbol can't be
@@ -43,7 +48,12 @@ FEEDS = {
     "Business Standard": "https://www.business-standard.com/rss/markets-106.rss",
     "Mint": "https://www.livemint.com/rss/markets",
     "CNBC-TV18": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/market.xml",
+    "CNBC-TV18 ": "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/latest.xml",
+    "NDTV Profit": "https://feeds.feedburner.com/ndtvprofit-latest",
 }
+# Telegram channels: source name -> channel. Their public preview (t.me/s/<channel>) needs no account.
+TELEGRAM = {"RedBox India": "Indiaredboxglobal", "Moneycontrol": "moneycontrolcom"}
+TG_PAGES = 15  # at most this many pages (about 20 posts each) back per channel per run
 BATCH = 8
 DAYS = 7
 PER_STOCK = 20
@@ -137,11 +147,48 @@ def match(items: list[dict], stocks: dict[str, list[str]]) -> dict[str, list[dic
     return out
 
 
+def parse_telegram(page: str, channel: str, source: str) -> list[dict]:
+    """Posts on a t.me/s/<channel> page: the first line (or 200 characters) as the title, the post as the link."""
+    out = []
+    for block in re.split(r'(?=<div class="tgme_widget_message_wrap)', page)[1:]:
+        post = re.search(r'data-post="([^"]+/\d+)"', block)
+        text = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        when = re.search(r'<time[^>]*datetime="([^"]+)"', block)
+        if not (post and text and when):
+            continue
+        body = html.unescape(re.sub(r"<br\s*/?>", "\n", text.group(1)))
+        body = re.sub(r"<[^>]+>", "", body).strip()
+        first = body.split("\n")[0].strip() or body
+        try:
+            at = datetime.fromisoformat(when.group(1)).astimezone(timezone.utc)
+        except ValueError:
+            continue
+        out.append({"t": first[:200], "src": source, "url": f"https://t.me/{post.group(1)}", "at": at,
+                    "n": int(post.group(1).rsplit("/", 1)[1])})
+    return out
+
+
+def read_telegram(s, channel: str, source: str, since: datetime) -> list[dict]:
+    """A channel's posts back to `since`, following its "older posts" pages."""
+    got: list[dict] = []
+    url = f"https://t.me/s/{channel}"
+    for _ in range(TG_PAGES):
+        posts = parse_telegram(s.get(url).text, channel, source)
+        if not posts:
+            break
+        got += posts
+        oldest = min(posts, key=lambda p: p["n"])
+        if oldest["at"] <= since:
+            break
+        url = f"https://t.me/s/{channel}?before={oldest['n']}"
+    return [{k: v for k, v in p.items() if k != "n"} for p in got if p["at"] > since]
+
+
 def item_id(title: str) -> str:
     return hashlib.sha1(norm(title).encode()).hexdigest()[:12]
 
 
-def main(now: datetime | None = None) -> int:
+def main(now: datetime | None = None, fast: bool = False) -> int:
     now = now or datetime.now(timezone.utc)
     pins = (json.loads(PINS.read_text()) if PINS.exists() else {}).get("pins", [])
     names = {r["symbol"]: r["name"] for r in json.loads(MASTER.read_text())} if MASTER.exists() else {}
@@ -158,7 +205,18 @@ def main(now: datetime | None = None) -> int:
         except Exception as e:  # noqa: BLE001 - one feed down doesn't stop the rest
             failed += 1
             print(f"[news] {src}: {type(e).__name__}")
-    syms = [x for x in pins if stocks.get(x)]
+    prev = json.loads(OUT.read_text()) if OUT.exists() else None
+    # Telegram back to the last run (a little overlap), or the last few hours on a first run.
+    last = datetime.fromisoformat(prev["fetchedAt"].replace("Z", "+00:00")) if prev and prev.get("fetchedAt") else None
+    since = (last - timedelta(minutes=10)) if last else now - timedelta(hours=FRESH_HOURS)
+    since = max(since, now - timedelta(days=1))
+    for src, ch in TELEGRAM.items():
+        try:
+            items += read_telegram(s, ch, src, since)
+        except Exception as e:  # noqa: BLE001
+            failed += 1
+            print(f"[news] Telegram {src}: {type(e).__name__}")
+    syms = [x for x in pins if stocks.get(x)] if not fast else []
     for i in range(0, len(syms), BATCH):
         q = " OR ".join(f'"{stocks[x][0]}"' for x in syms[i:i + BATCH])
         try:
@@ -166,14 +224,13 @@ def main(now: datetime | None = None) -> int:
         except Exception as e:  # noqa: BLE001
             failed += 1
             print(f"[news] Google News batch {i // BATCH + 1}: {type(e).__name__}")
-    prev = json.loads(OUT.read_text()) if OUT.exists() else None
     seen = {x["id"] for v in (prev or {}).get("stocks", {}).values() for x in v}
     keep_from = now - timedelta(days=DAYS)
     out: dict[str, list[dict]] = {}
     for sym, its in match(items, stocks).items():
         for it in its:
             if it["at"] >= keep_from:
-                out.setdefault(sym, []).append({"id": item_id(it["t"]), "t": it["t"], "src": it["src"], "url": it["url"],
+                out.setdefault(sym, []).append({"id": item_id(it["t"]), "t": it["t"], "src": it["src"].strip(), "url": it["url"],
                                                 "at": it["at"].isoformat().replace("+00:00", "Z")})
     # Earlier headlines still inside the window stay, so a quiet hour doesn't empty a stock.
     for sym, old in ((prev or {}).get("stocks") or {}).items():
@@ -189,7 +246,7 @@ def main(now: datetime | None = None) -> int:
     NEW.unlink(missing_ok=True)
     if prev is not None and new:
         NEW.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n")
-    total = len(FEEDS) + (len(syms) + BATCH - 1) // BATCH
+    total = len(FEEDS) + len(TELEGRAM) + (len(syms) + BATCH - 1) // BATCH
     if failed == total:
         print("[news] every source failed: keeping the last news")
         return 1
@@ -201,4 +258,4 @@ def main(now: datetime | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(fast="--fast" in sys.argv))
