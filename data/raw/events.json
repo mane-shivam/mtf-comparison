@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T09:45:36Z",
+"fetchedAt": "2026-12-18T10:00:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T09:45:31Z",
+"fetchedAt": "2026-12-18T10:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T09:45:32Z",
+"fetchedAt": "2026-12-18T10:00:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T09:45:36Z",
-"count": 257,
+"fetchedAt": "2026-12-18T10:00:36Z",
+"count": 258,
 "error": null
 }
 },
@@ -2575,6 +2575,15 @@
 "title": "Credit rating update",
 "detail": "Gala Precision Engineering Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/GALAPRE_16122026135726_Credit_ratingintimation.pdf"
+},
+{
+"symbol": "GANGOTRI",
+"date": "2026-12-18",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Gangotri Textiles Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/GANGOTRI_18122026153020_LET_055_NSE_LOC.pdf"
 },
 {
 "symbol": "GEEKAYWIRE",
