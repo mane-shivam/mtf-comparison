@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T06:15:31Z",
+"fetchedAt": "2026-12-18T06:34:16Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T06:15:26Z",
+"fetchedAt": "2026-12-18T06:34:10Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T06:15:27Z",
+"fetchedAt": "2026-12-18T06:34:11Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T06:15:31Z",
-"count": 237,
+"fetchedAt": "2026-12-18T06:34:16Z",
+"count": 240,
 "error": null
 }
 },
@@ -1940,6 +1940,14 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=813GS2045"
 },
 {
+"symbol": "923GS2043",
+"date": "2026-12-22",
+"kind": "action",
+"title": "Interest payment",
+"detail": "Interest Payment",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=923GS2043"
+},
+{
 "symbol": "AAATECH",
 "date": "2026-12-17",
 "kind": "news",
@@ -2113,6 +2121,15 @@
 "title": "Regulatory/tax order",
 "detail": "Bharat Forge Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_16122026183051_SEIntimationKdriveOrder_sd.pdf"
+},
+{
+"symbol": "BHARTIARTL",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf"
 },
 {
 "symbol": "BILVYAPAR",
@@ -2360,6 +2377,15 @@
 "title": "Regulatory/tax order",
 "detail": "DCM Limited has informed the Exchange about Administrative warning letter received from SEBI.",
 "link": "https://nsearchives.nseindia.in/corporate/DCMCS_16122026172428_SE_Intimation_SD.pdf"
+},
+{
+"symbol": "DEN",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Reliance Industries Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_18122026114914_Dis8.pdf"
 },
 {
 "symbol": "DEVX",
