@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T13:45:31Z",
+"fetchedAt": "2026-12-18T14:00:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T13:45:26Z",
+"fetchedAt": "2026-12-18T14:00:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T13:45:27Z",
+"fetchedAt": "2026-12-18T14:00:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T13:45:31Z",
-"count": 282,
+"fetchedAt": "2026-12-18T14:00:36Z",
+"count": 284,
 "error": null
 }
 },
@@ -2807,6 +2807,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HATSUN_16122026145951_Credit_rating_intimationsd.pdf"
 },
 {
+"symbol": "HCC",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Hindustan Construction Company Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/HCC_18122026192621_Exchange.pdf"
+},
+{
 "symbol": "HDBFS",
 "date": "2026-12-16",
 "kind": "meeting",
@@ -4343,6 +4352,15 @@
 "title": "Credit rating update",
 "detail": "Waaree Renewable Technologies Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_15122026191242_Intimation-s.pdf"
+},
+{
+"symbol": "WIPRO",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Wipro Limited has informed the Exchange that Wipro Business Solutions GmbH (step-down subsidiary) has merged with and into Wipro Technologies GmbH (step-down subsidiary) with effect from December 18, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_18122026192619_Merg.pdf"
 },
 {
 "symbol": "YATRA",
