@@ -1,93 +1,5 @@
 [
 {
-"symbol": "AMBER",
-"name": "Amber Enterprises India Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 3.6× → 3.3×: you need more margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "ANANDRATHI",
-"name": "Anand Rathi Wealth Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 4.7× → 4.4×: you need more margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "ATHERENERG",
-"name": "Ather Energy Limited",
-"level": "alert",
-"text": "Dropped from Rupeezy MTF (was 3.4×). Convert or close an existing position.",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "ATHERENERG",
-"name": "Ather Energy Limited",
-"level": "alert",
-"text": "Exchange margin 22% → 100%: a broker leverage cut may follow",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "AZAD",
-"name": "Azad Engineering Limited",
-"level": "info",
-"text": "Volume 11.9× the 20-day average",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "BSE",
-"name": "BSE Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 3.6× → 3.4×: you need more margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "CGPOWER",
-"name": "CG Power and Industrial Solutions Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 4.0× → 3.7×: you need more margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "CGPOWER",
-"name": "CG Power and Industrial Solutions Limited",
-"level": "watch",
-"text": "Director/KMP resigned (17 Nov)",
-"link": "https://nsearchives.nseindia.in/corporate/CGPOWER_ROID_104989_KMP_Doc.zip",
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "GVT&D",
-"name": "GE Vernova T&D India Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 3.5× → 3.3×: you need more margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "GROWW",
-"name": "Billionbrains Garage Ventures Limited",
-"level": "good",
-"text": "Kotak Neo leverage up 3.0× → 3.1×: you need less margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
-"symbol": "GROWW",
-"name": "Billionbrains Garage Ventures Limited",
-"level": "good",
-"text": "Rupeezy leverage up 3.0× → 3.1×: you need less margin",
-"link": null,
-"at": "2026-11-18T11:33:07Z"
-},
-{
 "symbol": "GROWW",
 "name": "Billionbrains Garage Ventures Limited",
 "level": "watch",
@@ -4798,5 +4710,93 @@
 "text": "Kotak Neo leverage up 2.8× → 2.9×: you need less margin",
 "link": null,
 "at": "2026-12-18T03:36:14Z"
+},
+{
+"symbol": "ANANDRATHI",
+"name": "Anand Rathi Wealth Limited",
+"level": "good",
+"text": "At a 52-week high (₹2,507.90)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "NAVINFLUOR",
+"name": "Navin Fluorine International Limited",
+"level": "good",
+"text": "At a 52-week high (₹11,919.00)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "CENTUM",
+"name": "Centum Electronics Limited",
+"level": "good",
+"text": "At a 52-week high (₹5,005.00)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "PGIL",
+"name": "Pearl Global Industries Limited",
+"level": "good",
+"text": "At a 52-week high (₹1,663.90)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "SHADOWFAX",
+"name": "Shadowfax Technologies Limited",
+"level": "good",
+"text": "At a 52-week high (₹335.20)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "INDGN",
+"name": "Indegene Limited",
+"level": "good",
+"text": "At a 52-week high (₹713.00)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "RUBICON",
+"name": "Rubicon Research Limited",
+"level": "good",
+"text": "At a 52-week high (₹2,176.70)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "good",
+"text": "At a 52-week high (₹386.35)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "EMUDHRA",
+"name": "eMudhra Limited",
+"level": "alert",
+"text": "At or near the lower circuit (5% band): selling may not fill",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "UNIMECH",
+"name": "Unimech Aerospace and Manufacturing Limited",
+"level": "info",
+"text": "Up 11.5% today at ₹1,999.40",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
+},
+{
+"symbol": "UNIMECH",
+"name": "Unimech Aerospace and Manufacturing Limited",
+"level": "info",
+"text": "At or near the upper circuit (10% band)",
+"link": null,
+"at": "2026-12-18T03:46:27Z"
 }
 ]
