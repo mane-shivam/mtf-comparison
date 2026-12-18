@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T08:45:34Z",
+"fetchedAt": "2026-12-18T09:00:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T08:45:29Z",
+"fetchedAt": "2026-12-18T09:00:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T08:45:30Z",
+"fetchedAt": "2026-12-18T09:00:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T08:45:34Z",
-"count": 248,
+"fetchedAt": "2026-12-18T09:00:46Z",
+"count": 250,
 "error": null
 }
 },
@@ -2114,6 +2114,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BALKRISIND_15122026175514_Credit_Rating_Signed.pdf"
 },
 {
+"symbol": "BASF",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from BASF India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was",
+"link": "https://nsearchives.nseindia.in/corporate/BASFIL_18122026124508_SELetter18122026.pdf"
+},
+{
 "symbol": "BELRISE",
 "date": "2026-12-16",
 "kind": "news",
@@ -2447,6 +2455,15 @@
 "title": "Regulatory/tax order",
 "detail": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/GNGNSE_15122026135147_Reg_30_Intimation.pdf"
+},
+{
+"symbol": "EDELWEISS",
+"date": "2026-12-18",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Edelweiss Financial Services Limited has informed the Exchange about receipt of registration as an Investment Adviser",
+"link": "https://nsearchives.nseindia.in/corporate/EDELWEISS_18122026142913_EFSL_-_Exchange_Intimation_IA_registration.pdf"
 },
 {
 "symbol": "EIEL",
