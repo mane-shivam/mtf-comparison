@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-18T01:34:02Z",
+"fetchedAt": "2026-12-18T01:45:37Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 452,
-"fetchedAt": "2026-12-18T01:34:02Z",
+"fetchedAt": "2026-12-18T01:45:37Z",
 "error": null
 }
 },
@@ -766,8 +766,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "RATNAVEER",
@@ -1226,8 +1226,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "BPLPHARMA",
@@ -1266,8 +1266,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "EMUDHRA",
@@ -1286,8 +1286,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "GREAVESCOT",
@@ -1356,8 +1356,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "LAXMICOT",
@@ -1436,8 +1436,8 @@
 "term": "short",
 "stage": "II",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "RAMANEWS",
@@ -1486,8 +1486,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "SHRIKRISH",
@@ -1516,8 +1516,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "SYNCOMF",
@@ -2456,8 +2456,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "AFFORDABLE",
@@ -4226,8 +4226,8 @@
 "term": null,
 "stage": "I",
 "desc": "ESM Stage I and GSM Stage 0",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "TEJA",
@@ -4476,8 +4476,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-18",
-"exact": true
+"exact": true,
+"since": "2026-12-18"
 },
 {
 "symbol": "VISAKAIND",
