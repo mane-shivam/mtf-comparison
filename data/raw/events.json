@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T14:44:18Z",
+"fetchedAt": "2026-12-18T15:00:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:44:14Z",
+"fetchedAt": "2026-12-18T15:00:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:44:14Z",
+"fetchedAt": "2026-12-18T15:00:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:44:18Z",
-"count": 286,
+"fetchedAt": "2026-12-18T15:00:37Z",
+"count": 289,
 "error": null
 }
 },
@@ -3811,6 +3811,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/SAGCEM_16122026200753_SCLUnsecuredCreditors16122026.pdf"
 },
 {
+"symbol": "SAMBHV",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Sambhv Steel Tubes Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24650_20261218_202701493_WEB.html"
+},
+{
 "symbol": "SANOFI",
 "date": "2026-12-18",
 "kind": "news",
@@ -3844,6 +3852,15 @@
 "title": "Fund raising",
 "detail": "SBC Exports Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20202_20261210_181434802_WEB.html"
+},
+{
+"symbol": "SCHAEFFLER",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Schaeffler India Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SCHAEFFLERUSER1_18122026202703_SIL_Reg30_Intimation_Dec182026.pdf"
 },
 {
 "symbol": "SCHNEIDER",
@@ -3947,6 +3964,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf"
+},
+{
+"symbol": "SMARTLINK",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Smartlink Holdings Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SMARTLINK_18122026202722_SmartlinkIntimationDRIIntimation18122026.pdf"
 },
 {
 "symbol": "SMT",
