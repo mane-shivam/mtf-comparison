@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T13:33:55Z",
+"fetchedAt": "2026-12-18T13:45:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T13:33:49Z",
+"fetchedAt": "2026-12-18T13:45:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T13:33:49Z",
+"fetchedAt": "2026-12-18T13:45:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T13:33:55Z",
-"count": 281,
+"fetchedAt": "2026-12-18T13:45:31Z",
+"count": 282,
 "error": null
 }
 },
@@ -4160,6 +4160,15 @@
 "title": "Regulatory/tax order",
 "detail": "Updater Services Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/COMPLIANCEOFFICERUDS_17122026184030_UDS-Madhya_Pradesh_Order_Intimation_Sd.pdf"
+},
+{
+"symbol": "UGROCAP",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Pronouncement of the NCLT order approving the Scheme of Amalgamation between Profectus Capital Private Limited with Ugro Capital Limited",
+"link": "https://nsearchives.nseindia.in/corporate/UGROCAP_18122026190347_UGROPronouncementoftheorder.pdf"
 },
 {
 "symbol": "UGROCAP",
