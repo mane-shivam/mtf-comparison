@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T15:00:37Z",
+"fetchedAt": "2026-12-18T15:15:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T15:00:32Z",
+"fetchedAt": "2026-12-18T15:15:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T15:00:33Z",
+"fetchedAt": "2026-12-18T15:15:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T15:00:37Z",
-"count": 289,
+"fetchedAt": "2026-12-18T15:15:37Z",
+"count": 291,
 "error": null
 }
 },
@@ -3041,6 +3041,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/IOB_17122026153918_GST_DISLCOSURE.pdf"
 },
 {
+"symbol": "IOB",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Indian Overseas Bank has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/IOB_18122026203356_AUDIT.pdf"
+},
+{
 "symbol": "IOC",
 "date": "2026-12-23",
 "kind": "meeting",
@@ -3074,6 +3083,15 @@
 "title": "Credit rating update",
 "detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/JGEL2025_15122026232302_2026_12_15-_Reg_30-_Credit_Rating-ICRA-_Gamma_One.pdf"
+},
+{
+"symbol": "JNPR",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JGEL2025_18122026203746_2026_12_18-_Reg_30-_Credit_Rating-Spark_Four.pdf"
 },
 {
 "symbol": "JSWCEMENT",
