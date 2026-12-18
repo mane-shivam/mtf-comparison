@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T08:33:52Z",
+"fetchedAt": "2026-12-18T08:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T08:33:47Z",
+"fetchedAt": "2026-12-18T08:45:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T08:33:48Z",
+"fetchedAt": "2026-12-18T08:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T08:33:52Z",
-"count": 246,
+"fetchedAt": "2026-12-18T08:45:34Z",
+"count": 248,
 "error": null
 }
 },
@@ -2042,6 +2042,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ARMANFIN_17122026123612_Arman_Credit_Rating_Intimation_Acuite.pdf"
 },
 {
+"symbol": "ARSHIYA",
+"date": "2026-12-18",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Prior intimation of Notice of 21st Committee of Creditors ( COC ) Meeting scheduled to be held on Friday 18th December, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ARSHIYA_18122026141123_21st_Intimation_COC_Meeting.pdf"
+},
+{
 "symbol": "ATALREAL",
 "date": "2026-12-15",
 "kind": "news",
@@ -3138,6 +3147,14 @@
 "title": "Director/KMP resigned",
 "detail": "Motilal Oswal Financial Services Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/MOTILALOFS_ROID_105975_KMP_Doc.zip"
+},
+{
+"symbol": "MSTCLTD",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Mstc Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requi",
+"link": "https://nsearchives.nseindia.in/corporate/MSTCLTD_18122026121321_NSE793.pdf"
 },
 {
 "symbol": "MTNL",
