@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T07:49:42Z",
+"fetchedAt": "2026-12-18T08:00:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T07:49:36Z",
+"fetchedAt": "2026-12-18T08:00:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T07:49:37Z",
+"fetchedAt": "2026-12-18T08:00:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T07:49:42Z",
-"count": 244,
+"fetchedAt": "2026-12-18T08:00:35Z",
+"count": 246,
 "error": null
 }
 },
@@ -1974,6 +1974,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_15122026091528_Letters.pdf"
 },
 {
+"symbol": "AHLUCONT",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Ahluwalia Contracts (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abov",
+"link": "https://nsearchives.nseindia.in/corporate/532811_18122026113320_NSE_Reply.pdf"
+},
+{
 "symbol": "AKSHARCHEM",
 "date": "2026-12-17",
 "kind": "news",
@@ -3843,6 +3851,15 @@
 "title": "Regulatory/tax order",
 "detail": "Updater Services Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/COMPLIANCEOFFICERUDS_17122026184030_UDS-Madhya_Pradesh_Order_Intimation_Sd.pdf"
+},
+{
+"symbol": "UGROCAP",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ugro Capital Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/UGROCAP_18122026132016_Cover_letterCreditRating18122026.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
