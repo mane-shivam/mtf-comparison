@@ -813,6 +813,34 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('news on a held stock: the phone link opens its News tab, and the bell lists it with Read', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));
+    const at = (h) => new Date(clock() - h * 3_600_000).toISOString();
+    const lot = { id: 'c', sym: 'CDSL', broker: 'kotak', qty: 10, price: 1300, date: daysAgo(5), lev: 4 };
+    const p = await page({ gh, storage: { 'mtf.positions': [lot], 'mtf.view': 'pinned' } });
+    await p.route(`**${BASE}data/news.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ stocks: {
+      CDSL: [{ id: 'a', t: 'CDSL Price Movement Clarification', src: 'Kalkine India', url: 'https://example.com/cdsl', at: at(1) }],
+      ENTERO: [{ id: 'b', t: 'Entero Healthcare wins tender', src: 'ET', url: 'https://example.com/e', at: at(2) }],
+    } }) }));
+    await p.goto(`${url}#news=CDSL`);
+    await p.waitForSelector('#sheet[open] .news-list');
+    assert.match(await text(p, '.sheet-panel'), /^CDSL Price Movement Clarification Kalkine India · 1 h ago/);
+    assert.equal(await p.evaluate(() => location.hash), '', 'the link is used once');
+    await p.keyboard.press('Escape');
+    // The bell: the held stock's headline is an alert with a Read link; a stock you don't hold isn't.
+    await p.click('#bell');
+    await p.waitForSelector('.al-sheet');
+    const sheet = await text(p, '.al-sheet');
+    assert.match(sheet, /News CDSL Price Movement Clarification \(Kalkine India\) Read/);
+    assert.doesNotMatch(sheet, /Entero Healthcare wins tender/);
+    assert.equal(await p.getAttribute('.al-line.is-news .al-link', 'href'), 'https://example.com/cdsl');
+    await p.click('[data-alert-level="news"]');
+    assert.equal(await p.$$eval('.al-line', (e) => e.length), 1);
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
   await scenario('the watchlist link opens the Watchlist; Share list and Download CSV', async () => {
     const gh = new FakeGitHub();
     gh.put('data/pins.json', JSON.stringify({ pins: ['ENTERO', 'CDSL'] }));

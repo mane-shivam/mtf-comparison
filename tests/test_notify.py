@@ -64,5 +64,23 @@ def test_news_is_sent_only_for_stocks_you_hold(tmp_path, monkeypatch):
         {"symbol": "NAVINFLUOR", "t": "Navin Fluorine announces share split", "src": "Mint", "at": "2026-12-17T05:00:00Z"},
         {"symbol": "TCS", "t": "TCS wins a deal", "src": "ET", "at": "2026-12-17T06:00:00Z"},
     ]))
-    (m,) = notify.messages()
-    assert m[0] == "News on NAVINFLUOR" and m[1] == "📰 NAVINFLUOR: Navin Fluorine announces share split (Mint)" and m[2] == "high"
+    (m,) = notify.messages("https://x.github.io/mtf/")
+    assert m[0] == "News on NAVINFLUOR" and m[1] == "📰 Navin Fluorine announces share split (Mint)" and m[2] == "high"
+    assert m[3] == "https://x.github.io/mtf/#news=NAVINFLUOR"  # tapping it opens the stock's News tab
+
+
+def test_news_on_several_held_stocks_is_one_message_each_with_its_own_link(tmp_path, monkeypatch):
+    import json
+
+    for name in ("NEW", "PRIVATE", "SUMMARY", "SIGNIN", "HELD", "HEALTH", "NEWS"):
+        monkeypatch.setattr(notify, name, tmp_path / name)
+    syms = ["BAJAJHCARE", "POLICYBZR", "CDSL", "HAL", "BEL", "M&M"]
+    (tmp_path / "HELD").write_text(json.dumps({s: ["kotak"] for s in syms}))
+    (tmp_path / "NEWS").write_text(json.dumps([
+        {"symbol": s, "t": f"{s} headline", "src": "ET", "at": f"2026-12-18T0{i}:00:00Z"} for i, s in enumerate(syms)]
+        + [{"symbol": "POLICYBZR", "t": "PB Fintech second", "src": "Mint", "at": "2026-12-18T09:00:00Z"}]))
+    msgs = notify.messages("https://s/")
+    assert [(m[0], m[3]) for m in msgs] == [
+        ("News on POLICYBZR (2)", "https://s/#news=POLICYBZR"), ("News on M&M", "https://s/#news=M%26M"),
+        ("News on BEL", "https://s/#news=BEL"), ("News on HAL", "https://s/#news=HAL"),
+        ("News on 2 more of your stocks", "https://s/#news")]

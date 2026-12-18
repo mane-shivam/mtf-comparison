@@ -96,6 +96,7 @@ interface WatchAlert {
   level: 'alert' | 'watch' | 'info' | 'good';
   text: string;
   link: string | null;
+  news?: boolean; // a headline on a stock you hold (from data/news.json), not a change
 }
 
 interface SurvSource {
@@ -522,6 +523,9 @@ function loadExtras() {
     .then((n) => {
       state.news = n.stocks ?? {};
       render();
+      renderBell();
+      openNewsFromLink();
+      if ($<HTMLDialogElement>('#sheet').open && state.sheetSym && sheetTab === 'news') openSheet(state.sheetSym);
     })
     .catch(() => {});
   // Events and the F&O ban list are extra too.
@@ -703,7 +707,11 @@ function flagsHTML(sym: string, max = Infinity): string {
     .match(/<span class="flag[^"]*"[^>]*>.*?<\/span>/g) ?? [];
   const sorted = all.map((h, i) => [PILL_RANK(h), i, h] as const).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
   if (sorted.length <= max) return sorted.join('');
-  return sorted.slice(0, max).join('') + `<span class="flag more" title="Open the stock for all ${sorted.length} flags">+${sorted.length - max}</span>`;
+  // Today's news is always on the row: it takes the last place shown rather than hiding behind "+N".
+  const news = sorted.find((h) => h.includes(' news'));
+  const shown = sorted.slice(0, max);
+  if (news && !shown.includes(news)) shown[max - 1] = news;
+  return shown.join('') + `<span class="flag more" title="Open the stock for all ${sorted.length} flags">+${sorted.length - max}</span>`;
 }
 
 function setData(stocks: Stock[], meta: Meta) {
@@ -1135,9 +1143,35 @@ function setType(type: 'equity' | 'etf') {
 
 const SEEN_KEY = 'mtf.alertsSeen';
 
+// A phone notification about news links to the site with #news=SYM: that stock opens on its News tab (once the
+// headlines have loaded). Without a symbol (#news), the alerts open on News.
+function openNewsFromLink() {
+  const m = /^#news(?:=([A-Z0-9&_-]+))?$/i.exec(decodeURIComponent(location.hash));
+  if (!m || !state.stocks.length) return;
+  history.replaceState(null, '', location.pathname + location.search);
+  if (m[1]) void openSheet(m[1].toUpperCase(), 'news');
+  else {
+    store(ALERT_LEVEL_KEY, 'news');
+    openAlerts();
+  }
+}
+window.addEventListener('hashchange', () => { if (/^#news/.test(location.hash)) openNewsFromLink(); });
+
+// News on the stocks you hold joins the alerts, the same headlines your phone gets, each with a Read link.
+function newsAlerts(): WatchAlert[] {
+  const out: WatchAlert[] = [];
+  for (const sym of heldBrokers().keys()) {
+    for (const n of state.news[sym] ?? []) {
+      out.push({ at: n.at, symbol: sym, name: state.bySymbol.get(sym)?.name ?? sym, level: 'info', text: n.src ? `${n.t} (${n.src})` : n.t, link: n.url, news: true });
+    }
+  }
+  return out;
+}
+const allAlerts = (): WatchAlert[] => [...state.alerts, ...newsAlerts()];
+
 function unseenAlerts(): WatchAlert[] {
   const seen = store<string>(SEEN_KEY) ?? '';
-  return state.alerts.filter((a) => a.at > seen);
+  return allAlerts().filter((a) => a.at > seen);
 }
 
 function renderBell() {
@@ -1179,14 +1213,17 @@ function openAlerts(switching = false) {
   const held = heldBrokers();
   const portfolio = store<string>(ALERT_FILTER_KEY) === 'portfolio';
   const mine = (a: WatchAlert) => alertIsMine(a, held);
-  const shown = portfolio ? state.alerts.filter(mine) : state.alerts;
-  const heldCount = state.alerts.filter(mine).length;
+  const every = allAlerts();
+  const shown = portfolio ? every.filter(mine) : every;
+  const heldCount = every.filter(mine).length;
   const heldNew = [...fresh].filter(mine).length;
   // Level filter: tap a count to see only serious, watch, good or info changes.
-  const LEVELS: [WatchAlert['level'], string][] = [['alert', 'Serious'], ['watch', 'Watch'], ['good', 'Good'], ['info', 'Info']];
+  type Level = WatchAlert['level'] | 'news';
+  const LEVELS: [Level, string][] = [['alert', 'Serious'], ['watch', 'Watch'], ['good', 'Good'], ['info', 'Info'], ['news', 'News']];
   const lvl = store<string>(ALERT_LEVEL_KEY);
-  const level = LEVELS.some(([k]) => k === lvl) ? (lvl as WatchAlert['level']) : null;
-  const listed = level ? shown.filter((a) => a.level === level) : shown;
+  const level = LEVELS.some(([k]) => k === lvl) ? (lvl as Level) : null;
+  const levelOf = (a: WatchAlert): Level => (a.news ? 'news' : a.level);
+  const listed = level ? shown.filter((a) => levelOf(a) === level) : shown;
   const today = localISO();
   const yesterday = localISO(new Date(Date.now() - 86_400_000));
   const byDay = new Map<string, WatchAlert[]>();
@@ -1219,14 +1256,14 @@ function openAlerts(switching = false) {
               <div class="al-meta">${isNew ? '<span class="al-new">New</span>' : ''}<time>${time(g[0].at)}</time></div>
             </header>
             <ul class="al-lines">${g
-              .map((a) => `<li class="al-line is-${a.level}"><span class="al-tag">${LEVELS.find(([k]) => k === a.level)![1]}</span><span class="al-text">${esc(a.text)}${a.link ? ` <a class="al-link" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">Read filing</a>` : ''}</span></li>`)
+              .map((a) => `<li class="al-line is-${levelOf(a)}"><span class="al-tag">${LEVELS.find(([k]) => k === levelOf(a))![1]}</span><span class="al-text">${esc(a.text)}${a.link ? ` <a class="al-link" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">${a.news ? 'Read' : 'Read filing'}</a>` : ''}</span></li>`)
               .join('')}</ul>
           </article>`;
         })
         .join('')}</div>`,
     )
     .join('');
-  const counts = Object.fromEntries(LEVELS.map(([k]) => [k, shown.filter((a) => a.level === k).length]));
+  const counts = Object.fromEntries(LEVELS.map(([k]) => [k, shown.filter((a) => levelOf(a) === k).length]));
   const levelChips = shown.length
     ? `<div class="al-levels">${LEVELS.filter(([k]) => counts[k] || level === k)
         .map(([k, label]) => `<button class="al-chip is-${k}${level === k ? ' on' : ''}" data-alert-level="${level === k ? '' : k}" aria-pressed="${level === k}">${label}<b>${counts[k]}</b></button>`)
@@ -1235,11 +1272,11 @@ function openAlerts(switching = false) {
   sheet.innerHTML = `
     <div class="sheet-inner al-sheet">
       <div class="sheet-head">
-        <div><div class="sym big">Alerts</div><div class="name">What changed for your pinned stocks, last 30 days</div></div>
+        <div><div class="sym big">Alerts</div><div class="name">What changed for your pinned stocks, last 30 days, and news on the stocks you hold</div></div>
         <div class="sheet-actions"><button class="icon-btn" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
       </div>
       <div class="seg alert-filter" role="tablist" aria-label="Which alerts">
-        <button role="tab" data-alert-filter="all" aria-selected="${!portfolio}">All watchlist <span class="count">${state.alerts.length || ''}</span></button>
+        <button role="tab" data-alert-filter="all" aria-selected="${!portfolio}">All watchlist <span class="count">${every.length || ''}</span></button>
         <button role="tab" data-alert-filter="portfolio" aria-selected="${portfolio}">Portfolio only <span class="count${heldNew ? ' warn-count' : ''}">${heldNew ? `${heldNew} new` : heldCount || ''}</span></button>
       </div>
       ${levelChips}
@@ -1254,7 +1291,7 @@ function openAlerts(switching = false) {
   if (!sheet.open) sheet.showModal();
   state.sheetSym = null;
   // Opening the panel marks everything as seen on this device.
-  const latest = state.alerts.reduce((m, a) => (a.at > m ? a.at : m), '');
+  const latest = every.reduce((m, a) => (a.at > m ? a.at : m), '');
   if (latest) store(SEEN_KEY, latest);
   renderBell();
 }

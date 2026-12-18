@@ -6153,3 +6153,6 @@ span.run-failed a {
 .news-list .news-also a { display: inline; padding: 0; border: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
 
 .wl-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+
+/* News on a held stock in the alerts: same blue as the News tag on rows; the headline reads in full colour. */
+.is-news { --al-c: #8ab4ff; --al-bg: rgba(138, 180, 255, 0.13); }

@@ -10,6 +10,7 @@ SITE_URL is the dashboard link added to each message. With no channel configured
 from __future__ import annotations
 
 import json
+from urllib.parse import quote
 import os
 import re
 from datetime import datetime, timedelta, timezone
@@ -49,6 +50,7 @@ def surveillance_up(alert: dict) -> bool:
 ICON = {"alert": "🔴", "watch": "🟠", "info": "🔵", "good": "🟢"}
 ORDER = {"alert": 0, "watch": 1, "good": 2, "info": 3}
 MAX_LINES = 40
+NEWS_EACH = 4  # stocks with their own news message per run
 
 
 # Site wording explains itself ("…: you need more margin"); a notification only needs the change.
@@ -134,14 +136,23 @@ def messages(site: str | None = None) -> list[tuple]:
     if others:
         title, body = compose(others)
         out.append((title, body, PRIORITY_NORMAL))
-    # News: only on stocks you hold (the rest is on the site), one message, newest first.
+    # News: only on stocks you hold (the rest is on the site). One message per stock, newest first, and tapping it
+    # opens that stock's News tab on the site (#news=SYM) with every headline and its Read link; past
+    # NEWS_EACH stocks, one more message for the rest, opening the alerts on News.
     news = [n for n in (json.loads(NEWS.read_text()) if NEWS.exists() else []) if n["symbol"] in held]
     if news:
         news.sort(key=lambda n: n["at"], reverse=True)
-        lines = [f"📰 {n['symbol']}: {n['t']}" + (f" ({n['src']})" if n.get("src") else "") for n in news[:MAX_LINES]]
-        syms = sorted({n["symbol"] for n in news})
-        out.append((f"News on {', '.join(syms[:4])}{' +' + str(len(syms) - 4) if len(syms) > 4 else ''}", "\n".join(lines),
-                    PRIORITY_PORTFOLIO))
+        line = lambda n: f"📰 {n['t']}" + (f" ({n['src']})" if n.get("src") else "")  # noqa: E731
+        syms = list(dict.fromkeys(n["symbol"] for n in news))
+        for sym in syms[:NEWS_EACH]:
+            its = [n for n in news if n["symbol"] == sym]
+            out.append((f"News on {sym}" + (f" ({len(its)})" if len(its) > 1 else ""), "\n".join(line(n) for n in its[:MAX_LINES]),
+                        PRIORITY_PORTFOLIO, f"{site}#news={quote(sym)}" if site else (its[0].get("url") or None)))
+        rest = [n for n in news if n["symbol"] in syms[NEWS_EACH:]]
+        if rest:
+            out.append((f"News on {len(syms) - NEWS_EACH} more of your stocks",
+                        "\n".join(f"📰 {n['symbol']}: {n['t']}" for n in rest[:MAX_LINES]), PRIORITY_PORTFOLIO,
+                        f"{site}#news" if site else None))
     if SUMMARY.exists():
         s = json.loads(SUMMARY.read_text())
         out.append((s["title"], "\n".join(s["lines"]), PRIORITY_NORMAL))
