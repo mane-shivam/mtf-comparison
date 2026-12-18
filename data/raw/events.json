@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T15:38:28Z",
+"fetchedAt": "2026-12-18T15:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T15:38:22Z",
+"fetchedAt": "2026-12-18T15:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T15:38:24Z",
+"fetchedAt": "2026-12-18T15:45:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T15:38:28Z",
-"count": 291,
+"fetchedAt": "2026-12-18T15:45:34Z",
+"count": 292,
 "error": null
 }
 },
@@ -2458,7 +2458,7 @@
 "level": "watch",
 "title": "Regulatory/tax order",
 "detail": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/Crompton123_18122026161431_LODR-GST-Order.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/Crompton123_18122026211010_LODR-GST-Order.pdf"
 },
 {
 "symbol": "CUB",
@@ -2703,6 +2703,15 @@
 "title": "Credit rating update",
 "detail": "Gala Precision Engineering Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/GALAPRE_16122026135726_Credit_ratingintimation.pdf"
+},
+{
+"symbol": "GALAPREC",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Gala Precision Engineering Limited has informed the Exchange about Credit Rating- Others",
+"link": "https://nsearchives.nseindia.in/corporate/GALAPRE_18122026210815_Credit_ratingintimation_-_New.pdf"
 },
 {
 "symbol": "GANGOTRI",
