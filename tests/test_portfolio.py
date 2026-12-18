@@ -224,3 +224,46 @@ def test_health_reports_redbox_within_the_hour(tmp_path, monkeypatch):
     health.main(noon)
     got = json.loads((tmp_path / "OUT").read_text())
     assert [g["name"] for g in got] == ["RedBox India news"] and got[0]["error"] == "ValueError"
+
+
+def test_stocks_the_broker_holds_count_as_held_for_an_asm_entry(tmp_path, monkeypatch):
+    """Bought since the site last saved: still held, so an ASM entry on it is sent at the top priority."""
+    import notify
+    from portfolio import broker_held
+
+    now = datetime(2026, 12, 18, 2, 0, tzinfo=timezone.utc)
+    snap = {"brokers": {
+        "kotak": {"ok": True, "at": "2026-12-18T01:30:00Z",
+                  "raw": {"holdings": {"data": [{"symbol": "CDSL", "quantity": 10, "exchangeSegment": "nse_cm"}]}},
+                  "fills": [{"d": "2026-12-17", "sym": "BAJAJHCARE", "side": "B", "qty": 50, "px": 400},  # not settled yet
+                            {"d": "2026-12-17", "sym": "SWIGGY", "side": "B", "qty": 5, "px": 400},
+                            {"d": "2026-12-17", "sym": "SWIGGY", "side": "S", "qty": 5, "px": 410}]},  # bought and sold
+        "rupeezy": {"ok": True, "at": "2026-12-18T01:30:00Z", "raw": {"positions": {"data": {"net": [
+            {"symbol": "ENTERO", "exchange": "NSE_EQ", "product": "MTF", "quantity": 20, "option_type": "XX"},
+            {"symbol": "SUNPHARMA", "exchange": "NSE_FO", "product": "NRML", "quantity": 350},  # futures
+            {"symbol": "HAL", "exchange": "NSE_EQ", "product": "INTRADAY", "quantity": 5}]}}}},
+        "old": {"ok": True, "at": "2026-12-15T01:30:00Z", "raw": {"holdings": {"data": [{"symbol": "TCS", "quantity": 1}]}}},
+    }}
+    held = broker_held(snap, now)
+    assert {k: sorted(v) for k, v in held.items()} == {"CDSL": ["kotak"], "BAJAJHCARE": ["kotak"], "ENTERO": ["rupeezy"]}
+
+    for name in ("NEW", "PRIVATE", "SUMMARY", "SIGNIN", "HEALTH", "NEWS", "HELD"):
+        monkeypatch.setattr(notify, name, tmp_path / name)
+    (tmp_path / "HELD").write_text(json.dumps({k: sorted(v) for k, v in held.items()}))
+    (tmp_path / "NEW").write_text(json.dumps([
+        {"symbol": "BAJAJHCARE", "name": "Bajaj Healthcare", "level": "watch", "text": "Entered ST-ASM I", "at": "x"}]))
+    (m,) = notify.messages()
+    assert m[0].startswith("BAJAJHCARE (you hold it): Entered ST-ASM I") and m[2] == "urgent"
+
+
+def test_the_broker_sync_puts_held_stocks_on_the_watchlist(tmp_path, monkeypatch):
+    import brokers
+
+    monkeypatch.setattr(brokers, "PINS", tmp_path / "pins.json")
+    (tmp_path / "pins.json").write_text(json.dumps({"pins": ["CDSL"]}))
+    at = datetime.now(timezone.utc).isoformat()
+    snap = {"brokers": {"kotak": {"ok": True, "at": at, "raw": {"holdings": {"data": [
+        {"symbol": "CDSL", "quantity": 10}, {"symbol": "BAJAJHCARE-EQ", "quantity": 50}]}}},
+        "rupeezy": {"ok": False, "at": at, "raw": {"positions": {"data": {"net": [{"symbol": "HAL", "exchange": "NSE_EQ", "quantity": 1}]}}}}}}
+    assert brokers.pin_held(snap) == ["BAJAJHCARE"]  # a failed sync's old rows don't add anything
+    assert json.loads((tmp_path / "pins.json").read_text())["pins"] == ["CDSL", "BAJAJHCARE"]

@@ -442,6 +442,30 @@ BROKERS = {
 }
 
 
+PINS = ROOT / "data" / "pins.json"
+
+
+def pin_held(snapshot: dict) -> list[str]:
+    """Stocks the brokers say you hold join the watchlist here too (the site does the same when opened), so
+    this run's alerts already cover a stock bought since: an ASM/GSM entry on it is caught the same day."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from portfolio import broker_held
+
+    fresh = {"brokers": {b: x for b, x in (snapshot.get("brokers") or {}).items() if (x or {}).get("ok")}}
+    held = broker_held(fresh, datetime.now(timezone.utc))
+    try:
+        data = json.loads(PINS.read_text()) if PINS.exists() else {"pins": []}
+    except ValueError:
+        return []
+    pins = data.get("pins") or []
+    added = sorted(s for s in held if s not in pins)
+    if added:
+        data["pins"] = pins + added
+        PINS.write_text(json.dumps(data, indent=1) + "\n")
+        print(f"[brokers] held stocks added to the watchlist")
+    return added
+
+
 def signin_notice(snapshot: dict, env: dict, now: datetime | None = None) -> bool:
     """Rupeezy's sessions end overnight and only its own sign-in page makes a new one. When the sync finds
     it signed out, leave a notice for scripts/notify.py, once a day (the hourly refresh sets NOTIFY_SIGNIN;
@@ -522,6 +546,7 @@ def main(env: dict | None = None) -> int:
             print(f"[brokers] {name}: failed: {msg}")
     OUT.write_text(json.dumps(encrypt(passphrase, snapshot)) + "\n")
     signin_notice(snapshot, env)
+    pin_held(snapshot)
     return 0 if any(b["ok"] for b in snapshot["brokers"].values()) else 1
 
 

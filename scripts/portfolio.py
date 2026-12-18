@@ -142,6 +142,54 @@ def broker_avail(snapshot: dict | None, now: datetime) -> dict:
     return out
 
 
+def broker_held(snapshot: dict | None, now: datetime) -> dict[str, set[str]]:
+    """Stocks each broker says you hold in its latest sync (read at the start of every refresh), so a stock is
+    known as held even before the site saves your positions: Kotak's holdings plus its last two days' net buys
+    (its holdings list only settled shares), and Rupeezy's delivery/MTF positions and holdings. Syncs older
+    than 26 hours are ignored."""
+    sym = lambda v: re.sub(r"-(EQ|BE|BZ|SM|ST)$", "", str(v or "").upper()).strip()  # noqa: E731
+    num = lambda v: float(str(v).replace(",", "")) if str(v or "").strip() else 0.0  # noqa: E731
+    out: dict[str, set[str]] = {}
+    for b, x in ((snapshot or {}).get("brokers") or {}).items():
+        x = x or {}
+        raw = x.get("raw") or {}
+        try:
+            if not x.get("at") or now - datetime.fromisoformat(str(x["at"]).replace("Z", "+00:00")) > timedelta(hours=26):
+                continue
+        except ValueError:
+            continue
+        rows: list[dict] = []
+        for part in ("holdings", "positions"):
+            d = (raw.get(part) or {}).get("data") if isinstance(raw.get(part), dict) else None
+            rows += d if isinstance(d, list) else (d.get("net") or []) if isinstance(d, dict) else []
+        have: dict[str, float] = {}
+        for r in rows:
+            if not isinstance(r, dict):
+                continue
+            seg = str(r.get("exchangeSegment") or r.get("exchange") or r.get("exSeg") or "").upper()
+            if re.search(r"INTRADAY|MIS", str(r.get("product") or r.get("prod") or "").upper()):
+                continue
+            if "FO" in seg.replace("FOR", "") or str(r.get("option_type") or "").upper() in ("CE", "PE") \
+                    or re.search(r"FUT|OPT", str(r.get("instrument_type") or r.get("instrument") or "").upper()):
+                continue
+            q = num(r.get("quantity") if r.get("quantity") is not None else r.get("qty") or r.get("netQty") or 0)
+            s_ = sym(r.get("symbol") or r.get("displaySymbol") or r.get("trdSym"))
+            if s_ and q > 0:
+                have[s_] = max(have.get(s_, 0), q)
+        # Recent buys not yet in a settled holdings list.
+        since = (now.astimezone(IST).date() - timedelta(days=4)).isoformat()
+        net: dict[str, float] = {}
+        for f in x.get("fills") or []:
+            if f.get("d", "") >= since:
+                net[f["sym"]] = net.get(f["sym"], 0) + (f["qty"] if f.get("side") == "B" else -f["qty"])
+        for s_, q in net.items():
+            if q > 0:
+                have[s_] = have.get(s_, 0) + q
+        for s_ in have:
+            out.setdefault(s_, set()).add(b)
+    return out
+
+
 def accounts(positions: list[dict], prices: dict, rates: dict, today: date, mtf: dict | None = None,
              reported: dict | None = None) -> list[dict]:
     """Margin per broker account, as brokers check it: a gain on one stock covers a loss on another.
@@ -282,9 +330,12 @@ def main(now: datetime | None = None) -> int:
 
     payload = None
     reported: dict = {}
+    from_broker: dict[str, set[str]] = {}
     if passphrase and BROKER.exists():
         try:
-            reported = broker_avail(decrypt(passphrase, json.loads(BROKER.read_text())), now)
+            snap = decrypt(passphrase, json.loads(BROKER.read_text()))
+            reported = broker_avail(snap, now)
+            from_broker = broker_held(snap, now)
         except Exception as e:  # noqa: BLE001
             print(f"[portfolio] broker figures unavailable: {type(e).__name__}")
     if passphrase and ENC.exists():
@@ -295,11 +346,14 @@ def main(now: datetime | None = None) -> int:
     elif not passphrase:
         print("[portfolio] POSITIONS_PASSPHRASE not set: no top-up warnings")
 
-    if payload is not None:
-        holding: dict[str, set[str]] = {}
-        for p in payload.get("positions") or []:
-            holding.setdefault(p["sym"], set()).add(p["broker"])
+    # Held = your positions on the site, plus what the brokers' own sync says you hold (a stock bought since the
+    # site last saved still counts), so an ASM/GSM entry on it is sent at the top priority.
+    holding: dict[str, set[str]] = {k: set(v) for k, v in from_broker.items()}
+    for p in (payload or {}).get("positions") or []:
+        holding.setdefault(p["sym"], set()).add(p["broker"])
+    if holding:
         HELD.write_text(json.dumps({k: sorted(v) for k, v in holding.items()}) + "\n")
+    if payload is not None:
         fresh, sent = [], set(seen.get("sent") or [])
         day = today.isoformat()
         for w in warnings(payload.get("positions") or [], prices, payload.get("rates") or {}, today, mtf, reported):
