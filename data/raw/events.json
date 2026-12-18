@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T06:56:15Z",
+"fetchedAt": "2026-12-18T07:15:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T06:56:08Z",
+"fetchedAt": "2026-12-18T07:15:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T06:56:10Z",
+"fetchedAt": "2026-12-18T07:15:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T06:56:15Z",
-"count": 243,
+"fetchedAt": "2026-12-18T07:15:36Z",
+"count": 244,
 "error": null
 }
 },
@@ -2601,6 +2601,15 @@
 "title": "Fund raising",
 "detail": "GP Petroleums Limited has informed the Exchange about Board Meeting to be held on 15-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2235_20261210_183307119_WEB.html"
+},
+{
+"symbol": "GVKPIL",
+"date": "2026-12-18",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "GVK Power & Infrastructure Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/GVKPIL_18122026123324_Intimation_to_SEfinallist_of_PRAs18122026.pdf"
 },
 {
 "symbol": "HALDER",
