@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T14:00:36Z",
+"fetchedAt": "2026-12-18T14:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:00:30Z",
+"fetchedAt": "2026-12-18T14:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:00:31Z",
+"fetchedAt": "2026-12-18T14:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:00:36Z",
-"count": 284,
+"fetchedAt": "2026-12-18T14:15:34Z",
+"count": 285,
 "error": null
 }
 },
@@ -2546,6 +2546,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Shah Parth Naimeshbhai,Rushit Shah,Umesh Uttamchandani has submitted to the Exchange a copy of Disclosure under Regulation 31 of the SEBI (SAST) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_15122026190120_DEVX.pdf"
+},
+{
+"symbol": "DHANUKA",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dhanuka Agritech Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DHANUKA_18122026193610_Gstdemandorder__002_.pdf"
 },
 {
 "symbol": "DNAMEDIA",
