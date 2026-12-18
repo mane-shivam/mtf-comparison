@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T10:15:30Z",
+"fetchedAt": "2026-12-18T10:34:08Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T10:15:25Z",
+"fetchedAt": "2026-12-18T10:34:03Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T10:15:26Z",
+"fetchedAt": "2026-12-18T10:34:04Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T10:15:30Z",
-"count": 259,
+"fetchedAt": "2026-12-18T10:34:08Z",
+"count": 262,
 "error": null
 }
 },
@@ -2820,12 +2820,29 @@
 "link": "https://nsearchives.nseindia.in/corporate/IKS2006_16122026112005_MergerSEDisclosure16Dec026SEUpload.pdf"
 },
 {
+"symbol": "IL&FSENGG",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from IL&FS Engineering and Construction Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. O",
+"link": "https://nsearchives.nseindia.in/corporate/IL_FSENGG_18122026151357_4Clarificationletter.pdf"
+},
+{
 "symbol": "INA",
 "date": "2026-12-18",
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Insolation Energy Limited has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27673_20261215_153405387_WEB.html"
+},
+{
+"symbol": "INDHOTEL",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "The Indian Hotels Company Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/bakhtawar_irani_tajhotels_com_18122026155619_Reg_30_Disclosure_Litigation.pdf"
 },
 {
 "symbol": "INDIACEM",
@@ -3139,6 +3156,14 @@
 "title": "Results",
 "detail": "MASTEK LIMITED has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_158_20261217_151354435_WEB.html"
+},
+{
+"symbol": "MATANGI",
+"date": "2026-12-24",
+"kind": "meeting",
+"title": "Results",
+"detail": "MATANGI RUBBER LIMITED has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28631_20261218_155722468_WEB.html"
 },
 {
 "symbol": "MAXHEALTH",
