@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T05:15:32Z",
+"fetchedAt": "2026-12-18T05:34:10Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T05:15:27Z",
+"fetchedAt": "2026-12-18T05:34:04Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T05:15:28Z",
+"fetchedAt": "2026-12-18T05:34:05Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T05:15:32Z",
-"count": 234,
+"fetchedAt": "2026-12-18T05:34:10Z",
+"count": 237,
 "error": null
 }
 },
@@ -2208,6 +2208,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/CANBK_16122026125526_crisilratings.pdf"
 },
 {
+"symbol": "CANDC",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from C & C Constructions Limited for the quarter ended 31-Dec-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "https://nsearchives.nseindia.in/corporate/CANDC_09122026174810_Clarification-December_2025-S.pdf"
+},
+{
 "symbol": "CANFINHOME",
 "date": "2026-12-22",
 "kind": "meeting",
@@ -2995,6 +3003,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/kunjalparekh_16122026172251_MICL.pdf"
 },
 {
+"symbol": "MANINFRA",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Man Infraconstruction Limited has informed the Exchange about post Buyback Public Announcement",
+"link": "https://nsearchives.nseindia.in/corporate/kunjalparekh_18122026104640_MICL.pdf"
+},
+{
 "symbol": "MARKOLINES",
 "date": "2026-12-17",
 "kind": "news",
@@ -3449,6 +3466,15 @@
 "title": "Merger",
 "detail": "Sagar Cements Limited has informed the Exchange about Notice convening the meeting of the Unsecured Creditors of Sagar Cements Limited pursuant to the order dated November 30, 2026, passed by the Hon'ble National Company Law Tribunal, Hyder",
 "link": "https://nsearchives.nseindia.in/corporate/SAGCEM_16122026200753_SCLUnsecuredCreditors16122026.pdf"
+},
+{
+"symbol": "SANOFI",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sanofi India Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Show Cause Notice received from GST Authorities dated 28th Septemb",
+"link": "https://nsearchives.nseindia.in/corporate/COSECSANOFI_18122026110224_Disclosure_under_Regulation_30_for_Show_Cause_Notice-signed.pdf"
 },
 {
 "symbol": "SAPPHIRE",
