@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T09:34:37Z",
+"fetchedAt": "2026-12-18T09:45:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T09:34:32Z",
+"fetchedAt": "2026-12-18T09:45:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T09:34:33Z",
+"fetchedAt": "2026-12-18T09:45:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T09:34:37Z",
-"count": 256,
+"fetchedAt": "2026-12-18T09:45:36Z",
+"count": 257,
 "error": null
 }
 },
@@ -2005,6 +2005,14 @@
 "title": "Results",
 "detail": "ANSAL PROPERTIES & INFRASTRUCTURE LIMITED has informed the Exchange about Board Meeting to be held on 18-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261217_172144463_WEB.html"
+},
+{
+"symbol": "APOLLOHOSP",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Apollo Hospitals Enterprise Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abov",
+"link": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_10122026165725_NSE-LISTING.pdf"
 },
 {
 "symbol": "APOLLOTYRE",
