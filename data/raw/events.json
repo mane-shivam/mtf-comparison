@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T12:00:41Z",
+"fetchedAt": "2026-12-18T12:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T12:00:34Z",
+"fetchedAt": "2026-12-18T12:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T12:00:35Z",
+"fetchedAt": "2026-12-18T12:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T12:00:41Z",
-"count": 274,
+"fetchedAt": "2026-12-18T12:15:34Z",
+"count": 275,
 "error": null
 }
 },
@@ -3871,6 +3871,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of an order for Vascular Concepts Limited ( VCL , merged with the Company) from the Office of the Commissioner of Central Tax, Appeals-II Commissionerate, Benga",
 "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_15122026111348_26_GST_Appeal_Order_VCL_JC.pdf"
+},
+{
+"symbol": "SOLARINDS",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Solar Industries India Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SOLARINDS_18122026174139_CreditRating.pdf"
 },
 {
 "symbol": "SPECIALITY",
