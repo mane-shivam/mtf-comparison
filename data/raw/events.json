@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-18T06:45:49Z",
+"fetchedAt": "2026-12-18T06:56:15Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-18T06:34:10Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-18T06:56:08Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-18T06:34:11Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-18T06:56:10Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-18T06:34:16Z",
-"count": 240,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-18T06:56:15Z",
+"count": 243,
+"error": null
 }
 },
 "ban": {
@@ -3264,6 +3264,14 @@
 "link": "-"
 },
 {
+"symbol": "OMINFRAL",
+"date": "2026-12-18",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from OM INFRA LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was r",
+"link": "https://nsearchives.nseindia.in/corporate/OMINFRAL_17122026172901_ilovepdf_merged-5.pdf"
+},
+{
 "symbol": "ONELIFECAP",
 "date": "2026-12-17",
 "kind": "meeting",
@@ -3475,6 +3483,15 @@
 "title": "Regulatory/tax order",
 "detail": "Shree Renuka Sugars Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/RENUKA_15122026235633_Reg30ITPenalty.pdf"
+},
+{
+"symbol": "RKFORGE",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ramkrishna Forgings Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/RKFORGE_18122026120411_CreditRating18Dec26.pdf"
 },
 {
 "symbol": "RUSTOMJEE",
@@ -3834,6 +3851,15 @@
 "title": "Director/KMP resigned",
 "detail": "Uniparts India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/UNIPARTS_ROID_105962_KMP_Doc.zip"
+},
+{
+"symbol": "UTLSOLAR",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Fujiyama Power Systems Limited has informed the Exchange about Credit Rating- Others",
+"link": "https://nsearchives.nseindia.in/corporate/UTLSOLAR2024_18122026121007_NSE_BSE_IntimationRatingsUpdatefinal.pdf"
 },
 {
 "symbol": "V2RETAIL",
