@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T14:15:34Z",
+"fetchedAt": "2026-12-18T14:33:24Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:15:27Z",
+"fetchedAt": "2026-12-18T14:33:18Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:15:28Z",
+"fetchedAt": "2026-12-18T14:33:19Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T14:15:34Z",
-"count": 285,
+"fetchedAt": "2026-12-18T14:33:24Z",
+"count": 286,
 "error": null
 }
 },
@@ -4041,6 +4041,15 @@
 "title": "Credit rating update",
 "detail": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+},
+{
+"symbol": "SUNPHARMA",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
 },
 {
 "symbol": "SUPERSPIN",
