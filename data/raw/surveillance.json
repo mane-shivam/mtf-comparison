@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-18T02:34:10Z",
+"fetchedAt": "2026-12-18T02:45:27Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 452,
-"fetchedAt": "2026-12-18T02:34:10Z",
+"fetchedAt": "2026-12-18T02:45:27Z",
 "error": null
 }
 },
@@ -2285,7 +2285,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "LTASM Stage I and GSM Stage 0",
+"desc": "ESM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2025-07-14"
 },
