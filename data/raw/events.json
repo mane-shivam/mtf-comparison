@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-18T10:00:36Z",
+"fetchedAt": "2026-12-18T10:15:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-18T10:00:29Z",
+"fetchedAt": "2026-12-18T10:15:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-18T10:00:31Z",
+"fetchedAt": "2026-12-18T10:15:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-18T10:00:36Z",
-"count": 258,
+"fetchedAt": "2026-12-18T10:15:30Z",
+"count": 259,
 "error": null
 }
 },
@@ -2418,6 +2418,15 @@
 "title": "Regulatory/tax order",
 "detail": "DCM Limited has informed the Exchange about Administrative warning letter received from SEBI.",
 "link": "https://nsearchives.nseindia.in/corporate/DCMCS_16122026172428_SE_Intimation_SD.pdf"
+},
+{
+"symbol": "DCMSHRIRAM",
+"date": "2026-12-18",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "DCM Shriram Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/DCMSHRIRAM_18122026154145_DCMUpdateMaterialtaxLiti18DEC2026SIGNED.pdf"
 },
 {
 "symbol": "DEN",
