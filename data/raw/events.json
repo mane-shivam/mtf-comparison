@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T13:41:14Z",
+"fetchedAt": "2026-12-19T14:00:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T13:41:09Z",
+"fetchedAt": "2026-12-19T14:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T13:41:10Z",
+"fetchedAt": "2026-12-19T14:00:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T13:41:14Z",
-"count": 256,
+"fetchedAt": "2026-12-19T14:00:34Z",
+"count": 258,
 "error": null
 }
 },
@@ -2143,6 +2143,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ARSHIYA_18122026141123_21st_Intimation_COC_Meeting.pdf"
 },
 {
+"symbol": "ARSHIYA",
+"date": "2026-12-19",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Arshiya Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/ARSHIYA_19122026191651_21ST_MEETING__COC_outcome_FINAL.pdf"
+},
+{
 "symbol": "ASTRON",
 "date": "2026-12-19",
 "kind": "news",
@@ -3543,6 +3552,15 @@
 "title": "Litigation",
 "detail": "PTL Enterprises Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/meenakshi_cs13_gmail_com_16122026214904_Final_SEBI_Disclosure_under_regulation_30_of_DRT_order_16_Dec_2026_.pdf"
+},
+{
+"symbol": "RAMANEWS",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Shree Rama Newsprint Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RAMANEWS_19122026192018_Shree_Rama_Newsprint_-_Reg_30_Disclosure.pdf"
 },
 {
 "symbol": "RANEHOLDIN",
