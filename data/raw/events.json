@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T08:15:33Z",
+"fetchedAt": "2026-12-19T08:33:27Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T08:15:28Z",
+"fetchedAt": "2026-12-19T08:33:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T08:15:29Z",
+"fetchedAt": "2026-12-19T08:33:23Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T08:15:33Z",
-"count": 238,
+"fetchedAt": "2026-12-19T08:33:27Z",
+"count": 239,
 "error": null
 }
 },
@@ -2647,6 +2647,15 @@
 "title": "Fund raising",
 "detail": "Gradiente Infotainment Limited has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider and approve Increase in authorised capital/Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26912_20261214_161438907_WEB.html"
+},
+{
+"symbol": "GSFC",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Gujarat State Fertilizers & Chemicals Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/GSFC_19122026134608_CreditRating19122026.pdf"
 },
 {
 "symbol": "GUJAPOLLO",

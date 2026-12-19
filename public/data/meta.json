@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-19T08:16:32Z",
+  "generatedAt": "2026-12-19T08:34:51Z",
   "surveillance": {
-    "fetchedAt": "2026-12-19T08:15:28Z",
+    "fetchedAt": "2026-12-19T08:33:21Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 452,
-        "fetchedAt": "2026-12-19T08:15:28Z",
+        "fetchedAt": "2026-12-19T08:33:21Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-19T08:15:33Z",
+    "fetchedAt": "2026-12-19T08:33:27Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T08:15:28Z",
+        "fetchedAt": "2026-12-19T08:33:22Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T08:15:29Z",
+        "fetchedAt": "2026-12-19T08:33:23Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T08:15:33Z",
-        "count": 238,
+        "fetchedAt": "2026-12-19T08:33:27Z",
+        "count": 239,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-19T08:16:32Z",
+    "fetchedAt": "2026-12-19T08:34:51Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T08:16:32Z",
+        "fetchedAt": "2026-12-19T08:34:45Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T07:37:01Z",
+        "fetchedAt": "2026-12-19T08:34:47Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T07:37:02Z",
+        "fetchedAt": "2026-12-19T08:34:48Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T07:37:02Z",
+        "fetchedAt": "2026-12-19T08:34:48Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T07:37:03Z",
+        "fetchedAt": "2026-12-19T08:34:49Z",
         "error": null
       },
       "pledge": {
         "status": "ok",
-        "fetchedAt": "2026-12-19T07:37:05Z",
+        "fetchedAt": "2026-12-19T08:34:51Z",
         "error": null
       }
     }
@@ -72,11 +72,11 @@
       "fetchedAt": "2026-12-19T04:33:36Z",
       "count": 1757,
       "status": "stale",
-      "error": "502 for https://www.kotakneo.com/margin-requirement/margin-trading/1/?v=606003894",
+      "error": "502 for https://www.kotakneo.com/margin-requirement/margin-trading/94/?v=31622076",
       "matched": 1757
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-19T07:35:31Z",
+      "fetchedAt": "2026-12-19T08:33:17Z",
       "count": 2249,
       "status": "ok",
       "error": null,
