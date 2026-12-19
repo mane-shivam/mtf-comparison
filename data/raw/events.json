@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T09:15:35Z",
+"fetchedAt": "2026-12-19T09:35:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T09:15:29Z",
+"fetchedAt": "2026-12-19T09:35:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T09:15:29Z",
+"fetchedAt": "2026-12-19T09:35:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T09:15:35Z",
-"count": 240,
+"fetchedAt": "2026-12-19T09:35:36Z",
+"count": 242,
 "error": null
 }
 },
@@ -2134,6 +2134,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ARSHIYA_18122026141123_21st_Intimation_COC_Meeting.pdf"
 },
 {
+"symbol": "ASTRON",
+"date": "2026-12-19",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Intimation regarding replacement of RP and appointment of new RP in the matter of Astron Paper & Board Mills Limited- Under Corporate Insolvency Resolution Process ( Corporate Debtor )",
+"link": "https://nsearchives.nseindia.in/corporate/ASTRON_19122026145518_Intimation_of_Change_of_RP_to_NSE_BSE.pdf"
+},
+{
 "symbol": "AXISBANK",
 "date": "2026-12-16",
 "kind": "news",
@@ -3527,6 +3536,15 @@
 "title": "Fund raising",
 "detail": "SBC Exports Limited has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20202_20261210_181434802_WEB.html"
+},
+{
+"symbol": "SBIN",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "State Bank Of India has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SBIN1_19122026145548_NSE_BSE_RATINGS_18122026_dsc.pdf"
 },
 {
 "symbol": "SCHAEFFLER",
