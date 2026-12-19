@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T04:15:35Z",
+"fetchedAt": "2026-12-19T04:34:08Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T04:15:31Z",
+"fetchedAt": "2026-12-19T04:34:03Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T04:15:31Z",
+"fetchedAt": "2026-12-19T04:34:04Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T04:15:35Z",
-"count": 230,
+"fetchedAt": "2026-12-19T04:34:08Z",
+"count": 231,
 "error": null
 }
 },
@@ -2671,6 +2671,15 @@
 "title": "Fund raising",
 "detail": "HDB FINANCIAL SERVICES LTD has informed the Exchange about Board Meeting to be held on 16-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24797_20261211_131905056_WEB.html"
+},
+{
+"symbol": "HFCL",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "HFCL Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/AHMED_19122026093654_HFCL_STX_Intimation_Credit_Rating__19122026.pdf"
 },
 {
 "symbol": "HGINFRA",
