@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T09:35:36Z",
+"fetchedAt": "2026-12-19T09:45:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T09:35:29Z",
+"fetchedAt": "2026-12-19T09:45:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T09:35:30Z",
+"fetchedAt": "2026-12-19T09:45:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T09:35:36Z",
-"count": 242,
+"fetchedAt": "2026-12-19T09:45:36Z",
+"count": 243,
 "error": null
 }
 },
@@ -2338,6 +2338,15 @@
 "title": "Dividend",
 "detail": "CAN FIN HOMES LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_760_20261211_190358370_WEB.html"
+},
+{
+"symbol": "CCAVENUE",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "AvenuesAI Limited has informed the Exchange about First motion order passed by Hon'ble NCLT, Ahmedabad Bench in relation to the Scheme of Amalgamation.",
+"link": "https://nsearchives.nseindia.in/corporate/INFIBEAM_19122026150716_IntimationFirstMotionOrder.pdf"
 },
 {
 "symbol": "CGCL",
