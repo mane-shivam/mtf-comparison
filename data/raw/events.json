@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T11:00:37Z",
+"fetchedAt": "2026-12-19T11:15:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T11:00:32Z",
+"fetchedAt": "2026-12-19T11:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T11:00:33Z",
+"fetchedAt": "2026-12-19T11:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T11:00:37Z",
-"count": 246,
+"fetchedAt": "2026-12-19T11:15:32Z",
+"count": 247,
 "error": null
 }
 },
@@ -3794,6 +3794,15 @@
 "title": "Regulatory/tax order",
 "detail": "With reference to the captioned subject, we would like to inform you that the Company has received a demand order from the Office of Assistant Commissioner of State, S.A.S. Nagar, Excise & Taxation Bhavan, Sector-69, S.A.S. Nagar (Mohali), ",
 "link": "https://nsearchives.nseindia.in/corporate/SWARAJENG_17122026182825_SELSEIntimation17122026.pdf"
+},
+{
+"symbol": "TARC",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "TARC Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TARC_19122026164026_CreditRatingDec2026.pdf"
 },
 {
 "symbol": "TATASTEEL",
