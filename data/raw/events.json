@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T10:15:32Z",
+"fetchedAt": "2026-12-19T10:36:54Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T10:15:27Z",
+"fetchedAt": "2026-12-19T10:36:49Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T10:15:28Z",
+"fetchedAt": "2026-12-19T10:36:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T10:15:32Z",
-"count": 243,
+"fetchedAt": "2026-12-19T10:36:54Z",
+"count": 244,
 "error": null
 }
 },
@@ -3751,6 +3751,15 @@
 "title": "Board meeting",
 "detail": "To consider and approve the conversion of warrants into equity shares of the Company, in accordance with the applicable provisions of the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, and other applicable laws.",
 "link": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_16122026180507_Intimation_Letter.pdf"
+},
+{
+"symbol": "SWARA",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Swara Baby Products Limited has informed the Exchange about the upgrade in the credit ratings issued by CRISIL Ratings Limited",
+"link": "https://nsearchives.nseindia.in/corporate/SWARABABY_19122026154600_Intimationtoexchangeratingupdationsigned.pdf"
 },
 {
 "symbol": "SWARA",
