@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T11:15:32Z",
+"fetchedAt": "2026-12-19T11:34:51Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T11:15:27Z",
+"fetchedAt": "2026-12-19T11:34:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T11:15:28Z",
+"fetchedAt": "2026-12-19T11:34:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T11:15:32Z",
-"count": 247,
+"fetchedAt": "2026-12-19T11:34:51Z",
+"count": 248,
 "error": null
 }
 },
@@ -2203,6 +2203,14 @@
 "title": "Credit rating update",
 "detail": "Belrise Industries Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/BELRISE_16122026162836_BELRISE_Submission_of_Credit_Ratings16122026Signed.pdf"
+},
+{
+"symbol": "BELRISE",
+"date": "2026-12-19",
+"kind": "result",
+"title": "Results out",
+"detail": "Board comments on fine levied by the Exchange",
+"link": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf"
 },
 {
 "symbol": "BFUTILITIE",
