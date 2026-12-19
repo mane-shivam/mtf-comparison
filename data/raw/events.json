@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T13:00:34Z",
+"fetchedAt": "2026-12-19T13:15:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T13:00:29Z",
+"fetchedAt": "2026-12-19T13:15:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T13:00:30Z",
+"fetchedAt": "2026-12-19T13:15:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T13:00:34Z",
-"count": 253,
+"fetchedAt": "2026-12-19T13:15:31Z",
+"count": 255,
 "error": null
 }
 },
@@ -2600,6 +2600,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/EUROPANEL_19122026174747_Rating_report_F.pdf"
 },
 {
+"symbol": "FCL",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "FINEOTEX CHEMICAL LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Increase in authorised capital.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11332_20261219_184439651_WEB.html"
+},
+{
 "symbol": "FUSIONCX",
 "date": "2026-12-16",
 "kind": "news",
@@ -3683,6 +3691,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from S H Kelkar and Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "https://nsearchives.nseindia.in/corporate/aditya_joshi_keva_co_in_18122026160302_SHKNSEClarificationStandaloneFinancialsV1FinalSigned.pdf"
+},
+{
+"symbol": "SHRENIK",
+"date": "2026-12-19",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shrenik Limited has informed the Exchange about Outcome of the 5th (Fifth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP).",
+"link": "https://nsearchives.nseindia.in/corporate/SHRENIK_19122026183910_Outcome_5th_CoC_Meeting__1_.pdf"
 },
 {
 "symbol": "SHRIRAMFIN",
