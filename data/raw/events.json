@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T05:00:33Z",
+"fetchedAt": "2026-12-19T05:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T05:00:28Z",
+"fetchedAt": "2026-12-19T05:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T05:00:29Z",
+"fetchedAt": "2026-12-19T05:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T05:00:33Z",
-"count": 231,
+"fetchedAt": "2026-12-19T05:15:34Z",
+"count": 232,
 "error": null
 }
 },
@@ -2184,6 +2184,15 @@
 "title": "Regulatory/tax order",
 "detail": "Bharat Forge Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_16122026183051_SEIntimationKdriveOrder_sd.pdf"
+},
+{
+"symbol": "BHARATRAS",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bharat Rasayan Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BHARATRAS_19122026103114_Intimation_Letter_19_12_2026__BHARATRAS.pdf"
 },
 {
 "symbol": "BHARTIARTL",
