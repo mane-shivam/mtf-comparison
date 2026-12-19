@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T14:15:50Z",
+"fetchedAt": "2026-12-19T14:34:16Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T14:15:44Z",
+"fetchedAt": "2026-12-19T14:34:10Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T14:15:45Z",
+"fetchedAt": "2026-12-19T14:34:11Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T14:15:50Z",
-"count": 258,
+"fetchedAt": "2026-12-19T14:34:16Z",
+"count": 259,
 "error": null
 }
 },
@@ -3760,6 +3760,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from SIGMA ADVANCED SYSTEMS LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
 "link": "https://nsearchives.nseindia.in/corporate/MEGASOFT_08122026141407_Clarification_to_NSE.pdf"
+},
+{
+"symbol": "SIMBHALS",
+"date": "2026-12-19",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Simbhaoli Sugars Limited has informed the Exchange about Post Facto Intimation of 7th Committee of Creditors Meeting.",
+"link": "https://nsearchives.nseindia.in/corporate/SIMBHALS_19122026200053_7th_COC_Meeting_Post_Facto_Intimation_Ok.pdf"
 },
 {
 "symbol": "SMARTLINK",
