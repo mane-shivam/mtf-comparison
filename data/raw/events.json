@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T10:36:54Z",
+"fetchedAt": "2026-12-19T10:45:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T10:36:49Z",
+"fetchedAt": "2026-12-19T10:45:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T10:36:50Z",
+"fetchedAt": "2026-12-19T10:45:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T10:36:54Z",
-"count": 244,
+"fetchedAt": "2026-12-19T10:45:30Z",
+"count": 246,
 "error": null
 }
 },
@@ -1980,6 +1980,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=923GS2043"
 },
 {
+"symbol": "A2ZINFRA",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "A2Z Infra Engineering Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/A2ZINFRA_19122026160402_Disclosure_under_Reg_30_GST_Demand.pdf"
+},
+{
 "symbol": "AAATECH",
 "date": "2026-12-17",
 "kind": "news",
@@ -3220,6 +3229,14 @@
 "title": "Results",
 "detail": "NAGARJUNA FERTILIZERS AND CHEMICALS LIMITED has informed the Exchange about Board Meeting to be held on 19-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13915_20261216_184913248_WEB.html"
+},
+{
+"symbol": "NAGAFERT",
+"date": "2026-12-19",
+"kind": "result",
+"title": "Results out",
+"detail": "Nagarjuna Fertilizers and Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/NAGAFERT_19122026160532_Disclosure.pdf"
 },
 {
 "symbol": "NAHARINDUS",
