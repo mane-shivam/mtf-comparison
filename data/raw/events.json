@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-19T12:34:05Z",
+"fetchedAt": "2026-12-19T12:45:38Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-19T12:15:33Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-19T12:45:33Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-19T12:15:34Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-19T12:45:34Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-19T12:15:39Z",
-"count": 250,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-19T12:45:38Z",
+"count": 252,
+"error": null
 }
 },
 "ban": {
@@ -2591,6 +2591,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/EMSLIMITED_17122026172436_Intimation_Tender_Cancellation.pdf"
 },
 {
+"symbol": "EUROBOND",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Euro Panel Products Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/EUROPANEL_19122026174747_Rating_report_F.pdf"
+},
+{
 "symbol": "FUSIONCX",
 "date": "2026-12-16",
 "kind": "news",
@@ -3201,8 +3210,8 @@
 "date": "2026-12-30",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/MILESTONE_19122026173236_BMIntimation30122026.pdf"
+"detail": "MILESTONE GEARS LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27332_20261219_175620726_WEB.html"
 },
 {
 "symbol": "MONTEIL",
@@ -3277,6 +3286,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from N. B. I. Industrial Finance Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
 "link": "https://nsearchives.nseindia.in/corporate/NBIFIN_15122026111708_NBI_reply_Dec2026.pdf"
+},
+{
+"symbol": "NECCLTD",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Bonus \u00b7 Split",
+"detail": "NORTH EASTERN CARRYING CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider and approve Bonus/Stock split/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_13506_WebXMLFile_20261219_175358271.xml"
 },
 {
 "symbol": "NELCAST",
