@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T12:00:34Z",
+"fetchedAt": "2026-12-19T12:15:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T12:00:27Z",
+"fetchedAt": "2026-12-19T12:15:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T12:00:28Z",
+"fetchedAt": "2026-12-19T12:15:34Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T12:00:34Z",
-"count": 248,
+"fetchedAt": "2026-12-19T12:15:39Z",
+"count": 250,
 "error": null
 }
 },
@@ -3197,6 +3197,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf"
 },
 {
+"symbol": "MILEGEARS",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended September 30, 2026 and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/MILESTONE_19122026173236_BMIntimation30122026.pdf"
+},
+{
 "symbol": "MONTEIL",
 "date": "2026-12-17",
 "kind": "result",
@@ -3562,6 +3570,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sanofi India Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Show Cause Notice received from GST Authorities dated 28th Septemb",
 "link": "https://nsearchives.nseindia.in/corporate/COSECSANOFI_18122026110224_Disclosure_under_Regulation_30_for_Show_Cause_Notice-signed.pdf"
+},
+{
+"symbol": "SAPPHIRE",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_19122026174501_NSE.pdf"
 },
 {
 "symbol": "SBC",
