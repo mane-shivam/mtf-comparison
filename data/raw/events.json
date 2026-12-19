@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-19T12:45:38Z",
+"fetchedAt": "2026-12-19T13:00:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-19T12:45:33Z",
+"fetchedAt": "2026-12-19T13:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-19T12:45:34Z",
+"fetchedAt": "2026-12-19T13:00:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-19T12:45:38Z",
-"count": 252,
+"fetchedAt": "2026-12-19T13:00:34Z",
+"count": 253,
 "error": null
 }
 },
@@ -2941,6 +2941,15 @@
 "title": "Regulatory/tax order",
 "detail": "NSE has levied a fine on the Company for delayed compliance with Regulation 33 of the SEBI (LODR) Regulations, 2015.",
 "link": "https://nsearchives.nseindia.in/corporate/JHS_16122026194210_Covering_NSE.pdf"
+},
+{
+"symbol": "JLHL",
+"date": "2026-12-19",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Receipt of Order of the Hon ble National Company Law Tribunal, Mumbai Bench, sanctioning the Scheme of Amalgamation",
+"link": "https://nsearchives.nseindia.in/corporate/JUPITER2023_19122026182401_JLHL_Merger_Intimation.pdf"
 },
 {
 "symbol": "JMFINANCIL",
