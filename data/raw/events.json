@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-20T12:45:42Z",
+"fetchedAt": "2026-12-20T13:00:55Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-20T12:34:10Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-20T13:00:49Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-20T12:34:12Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-20T13:00:51Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-20T12:34:16Z",
-"count": 184,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-20T13:00:55Z",
+"count": 185,
+"error": null
 }
 },
 "ban": {
@@ -2287,6 +2287,15 @@
 "title": "Merger",
 "detail": "AvenuesAI Limited has informed the Exchange about First motion order passed by Hon'ble NCLT, Ahmedabad Bench in relation to the Scheme of Amalgamation.",
 "link": "https://nsearchives.nseindia.in/corporate/INFIBEAM_19122026150716_IntimationFirstMotionOrder.pdf"
+},
+{
+"symbol": "CEIGALL",
+"date": "2026-12-20",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Ceigall India Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ceigall_20122026182126_Intimation_GST_inspection_201226.pdf"
 },
 {
 "symbol": "CGCL",
