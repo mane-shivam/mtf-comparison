@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-20T04:15:45Z",
+"fetchedAt": "2026-12-20T04:34:05Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-20T04:00:38Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-20T04:34:00Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-20T04:00:39Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-20T04:34:01Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-20T04:00:45Z",
+"status": "ok",
+"fetchedAt": "2026-12-20T04:34:05Z",
 "count": 184,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"error": null
 }
 },
 "ban": {
@@ -1995,7 +1995,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Aeroflex Industries Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21862_20261218_182038275_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21862_20261218_171841250_WEB.html"
 },
 {
 "symbol": "AFIL",
@@ -2253,7 +2253,7 @@
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "BPL LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1043_20261214_151952006_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1043_20261214_152000324_WEB.html"
 },
 {
 "symbol": "CAMLINFINE",
@@ -2800,7 +2800,7 @@
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "MEDICAMEN BIOTECH LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143320181_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143522336_WEB.html"
 },
 {
 "symbol": "MEDICO",
@@ -2960,7 +2960,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "ONELIFE CAPITAL ADVISORS LIMITED has informed the Exchange about Board Meeting to be held on 17-Dec-2026 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5295_20261214_163352165_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_5295_20261214_165145928_WEB.html"
 },
 {
 "symbol": "ONELIFECAP",
@@ -3090,7 +3090,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Sambhv Steel Tubes Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24650_20261218_202115803_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24650_20261218_202701493_WEB.html"
 },
 {
 "symbol": "SANOFI",
@@ -3306,7 +3306,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "SWARA BABY PRODUCTS LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28885_20261216_164813559_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28885_20261216_165005602_WEB.html"
 },
 {
 "symbol": "SWARAJENG",
@@ -3480,7 +3480,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Vineet Laboratories Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145230112_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145301174_WEB.html"
 },
 {
 "symbol": "VISL",

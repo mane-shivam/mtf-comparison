@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-20T04:16:44Z",
+  "generatedAt": "2026-12-20T04:35:32Z",
   "surveillance": {
-    "fetchedAt": "2026-12-20T04:00:38Z",
+    "fetchedAt": "2026-12-20T04:33:59Z",
     "sources": {
       "NSE": {
-        "status": "stale",
+        "status": "ok",
         "count": 452,
-        "fetchedAt": "2026-12-20T04:00:38Z",
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/reports/asm"
+        "fetchedAt": "2026-12-20T04:33:59Z",
+        "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-20T04:15:45Z",
+    "fetchedAt": "2026-12-20T04:34:05Z",
     "sources": {
       "ban": {
-        "status": "stale",
-        "fetchedAt": "2026-12-20T04:00:38Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-20T04:34:00Z",
+        "error": null
       },
       "bands": {
-        "status": "stale",
-        "fetchedAt": "2026-12-20T04:00:39Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-20T04:34:01Z",
+        "error": null
       },
       "events": {
-        "status": "stale",
-        "fetchedAt": "2026-12-20T04:00:45Z",
+        "status": "ok",
+        "fetchedAt": "2026-12-20T04:34:05Z",
         "count": 184,
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+        "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-20T04:16:43Z",
+    "fetchedAt": "2026-12-20T04:35:32Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-20T04:16:43Z",
+        "fetchedAt": "2026-12-20T04:35:23Z",
         "error": null
       },
       "var": {
         "status": "ok",
-        "fetchedAt": "2026-12-20T03:36:01Z",
+        "fetchedAt": "2026-12-20T04:35:28Z",
         "error": null
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-20T03:36:03Z",
+        "fetchedAt": "2026-12-20T04:35:29Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-20T03:36:03Z",
+        "fetchedAt": "2026-12-20T04:35:29Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-20T03:36:04Z",
+        "fetchedAt": "2026-12-20T04:35:30Z",
         "error": null
       },
       "pledge": {
@@ -69,14 +69,14 @@
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-12-20T03:34:08Z",
+      "fetchedAt": "2026-12-20T04:33:33Z",
       "count": 1757,
       "status": "ok",
       "error": null,
       "matched": 1757
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-20T03:34:30Z",
+      "fetchedAt": "2026-12-20T04:33:56Z",
       "count": 2249,
       "status": "ok",
       "error": null,
