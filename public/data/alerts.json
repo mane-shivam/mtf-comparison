@@ -1,21 +1,5 @@
 [
 {
-"symbol": "KRN",
-"name": "KRN Heat Exchanger and Refrigeration Limited",
-"level": "info",
-"text": "At or near the upper circuit (5% band)",
-"link": null,
-"at": "2026-11-25T09:32:57Z"
-},
-{
-"symbol": "JUBLPHARMA",
-"name": "Jubilant Pharmova Limited",
-"level": "info",
-"text": "Delivery 70% vs 46% average",
-"link": null,
-"at": "2026-11-25T11:33:10Z"
-},
-{
 "symbol": "KFINTECH",
 "name": "Kfin Technologies Limited",
 "level": "watch",
@@ -4798,5 +4782,21 @@
 "text": "Credit rating update (19 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/SBIN1_19122026145548_NSE_BSE_RATINGS_18122026_dsc.pdf",
 "at": "2026-12-19T09:37:02Z"
+},
+{
+"symbol": "JUBLPHARMA",
+"name": "Jubilant Pharmova Limited",
+"level": "good",
+"text": "Rupeezy leverage up 3.2× → 3.3×: you need less margin",
+"link": null,
+"at": "2026-12-20T01:36:02Z"
+},
+{
+"symbol": "URBANCO",
+"name": "Urban Company Limited",
+"level": "watch",
+"text": "Rupeezy leverage cut 2.9× → 2.8×: you need more margin",
+"link": null,
+"at": "2026-12-20T01:36:02Z"
 }
 ]
