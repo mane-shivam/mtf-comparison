@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T12:45:36Z",
+"fetchedAt": "2026-12-21T13:00:47Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:45:31Z",
+"fetchedAt": "2026-12-21T13:00:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:45:32Z",
+"fetchedAt": "2026-12-21T13:00:43Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:45:36Z",
-"count": 178,
+"fetchedAt": "2026-12-21T13:00:47Z",
+"count": 181,
 "error": null
 }
 },
@@ -161,6 +161,10 @@
 "band": 5,
 "series": "EQ"
 },
+"ACSTECH": {
+"band": 5,
+"series": "EQ"
+},
 "ADROITINFO": {
 "band": 5,
 "series": "BE"
@@ -277,10 +281,6 @@
 "band": 5,
 "series": "BE"
 },
-"BGLOBAL": {
-"band": 5,
-"series": "BZ"
-},
 "BGRENERGY": {
 "band": 5,
 "series": "BE"
@@ -337,17 +337,9 @@
 "band": 5,
 "series": "EQ"
 },
-"CEREBRAINT": {
-"band": 5,
-"series": "BZ"
-},
 "CLCIND": {
 "band": 5,
 "series": "BE"
-},
-"CMICABLES": {
-"band": 5,
-"series": "BZ"
 },
 "COMFINTE": {
 "band": 5,
@@ -424,10 +416,6 @@
 "EBIX": {
 "band": 5,
 "series": "EQ"
-},
-"EDUCOMP": {
-"band": 5,
-"series": "BZ"
 },
 "ELCIDIN": {
 "band": 5,
@@ -557,10 +545,6 @@
 "band": 5,
 "series": "BE"
 },
-"HITECHCORP": {
-"band": 5,
-"series": "BE"
-},
 "HITECHGEAR": {
 "band": 5,
 "series": "BE"
@@ -649,10 +633,6 @@
 "band": 5,
 "series": "BE"
 },
-"LASA": {
-"band": 5,
-"series": "BE"
-},
 "LCCINFOTEC": {
 "band": 5,
 "series": "EQ"
@@ -730,10 +710,6 @@
 "series": "EQ"
 },
 "MANUGRAPH": {
-"band": 5,
-"series": "BE"
-},
-"MATANGI": {
 "band": 5,
 "series": "BE"
 },
@@ -893,6 +869,10 @@
 "band": 5,
 "series": "EQ"
 },
+"PERMAGN": {
+"band": 5,
+"series": "BE"
+},
 "PKTEA": {
 "band": 5,
 "series": "BE"
@@ -936,10 +916,6 @@
 "RAJTV": {
 "band": 5,
 "series": "BE"
-},
-"RAJVIR": {
-"band": 5,
-"series": "BZ"
 },
 "RAMBHAJO": {
 "band": 5,
@@ -1005,10 +981,6 @@
 "band": 5,
 "series": "EQ"
 },
-"SELMC": {
-"band": 5,
-"series": "BE"
-},
 "SETL": {
 "band": 5,
 "series": "EQ"
@@ -1057,10 +1029,6 @@
 "band": 5,
 "series": "EQ"
 },
-"SKIL": {
-"band": 5,
-"series": "BZ"
-},
 "SMLT": {
 "band": 5,
 "series": "BE"
@@ -1098,6 +1066,10 @@
 "series": "BE"
 },
 "STLTECH": {
+"band": 5,
+"series": "BE"
+},
+"SUMEETINDS": {
 "band": 5,
 "series": "BE"
 },
@@ -1209,10 +1181,6 @@
 "band": 5,
 "series": "BE"
 },
-"UNIVAFOODS": {
-"band": 5,
-"series": "BE"
-},
 "UNIVPHOTO": {
 "band": 5,
 "series": "BE"
@@ -1265,10 +1233,6 @@
 "band": 5,
 "series": "EQ"
 },
-"WARDINMOBI": {
-"band": 5,
-"series": "BZ"
-},
 "WEL": {
 "band": 5,
 "series": "EQ"
@@ -1294,10 +1258,6 @@
 "series": "EQ"
 },
 "ABMINTLLTD": {
-"band": 10,
-"series": "EQ"
-},
-"ACSTECH": {
 "band": 10,
 "series": "EQ"
 },
@@ -1414,6 +1374,10 @@
 "series": "EQ"
 },
 "DHOOTTRANS": {
+"band": 10,
+"series": "EQ"
+},
+"DHRUV": {
 "band": 10,
 "series": "EQ"
 },
@@ -1641,6 +1605,10 @@
 "band": 10,
 "series": "EQ"
 },
+"MANAKALUCO": {
+"band": 10,
+"series": "EQ"
+},
 "MANAKSIA": {
 "band": 10,
 "series": "EQ"
@@ -1842,10 +1810,6 @@
 "series": "EQ"
 },
 "SUDEEPPHRM": {
-"band": 10,
-"series": "EQ"
-},
-"SUMEETINDS": {
 "band": 10,
 "series": "EQ"
 },
@@ -2393,6 +2357,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CUPID_18122026160113_NSE_Clarification_and_BM_Outcome_11112026_Revised.pdf"
 },
 {
+"symbol": "DBSTOCKBRO",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Shiv Narayan Daga has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_21122026145707_Dis15.pdf"
+},
+{
 "symbol": "DCMSHRIRAM",
 "date": "2026-12-18",
 "kind": "news",
@@ -2644,6 +2617,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/INDOAMINES_21122026165447_Intimation_Permanent_Revocation.pdf"
 },
 {
+"symbol": "INDTERRAIN",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Indian Terrain Fashions Limited has informed the Exchange about Credit Rating- Revision (Re-affirmed) for the Company from CRISIL Ratings Limited on various Bank facilities availed by the Company",
+"link": "https://nsearchives.nseindia.in/corporate/INDTERRAIN_21122026182018_CreditRatingRevisionIntimationSD.pdf"
+},
+{
 "symbol": "INFOBEAN",
 "date": "2026-12-21",
 "kind": "result",
@@ -2752,6 +2734,15 @@
 "title": "Regulatory/tax order",
 "detail": "Kalpataru Projects International Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_18122026150246_SEintimation18122026.pdf"
+},
+{
+"symbol": "LAXMICOT",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Laxmi Cotspin Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/LAXMICOT_ROID_106151_KMP_Doc.zip"
 },
 {
 "symbol": "LIKHITHA",
