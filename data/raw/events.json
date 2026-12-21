@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T10:45:35Z",
+"fetchedAt": "2026-12-21T11:00:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T10:45:30Z",
+"fetchedAt": "2026-12-21T11:00:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T10:45:31Z",
+"fetchedAt": "2026-12-21T11:00:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T10:45:35Z",
-"count": 155,
+"fetchedAt": "2026-12-21T11:00:36Z",
+"count": 156,
 "error": null
 }
 },
@@ -2150,6 +2150,14 @@
 "title": "Stake/pledge disclosure",
 "detail": "Bannari Amman Spinning Mills Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_21122026125909_dIS121.pdf"
+},
+{
+"symbol": "BEDMUTHA",
+"date": "2026-12-24",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "BEDMUTHA INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_3634_20261221_161756423_WEB.html"
 },
 {
 "symbol": "BELDING",
