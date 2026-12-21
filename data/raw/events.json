@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T11:15:33Z",
+"fetchedAt": "2026-12-21T11:34:22Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:15:27Z",
+"fetchedAt": "2026-12-21T11:34:16Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:15:29Z",
+"fetchedAt": "2026-12-21T11:34:17Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:15:33Z",
-"count": 157,
+"fetchedAt": "2026-12-21T11:34:22Z",
+"count": 161,
 "error": null
 }
 },
@@ -2387,6 +2387,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DHANUKA_18122026193610_Gstdemandorder__002_.pdf"
 },
 {
+"symbol": "DIGJAMLMTD",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
+"link": "https://nsearchives.nseindia.in/corporate/DIGJAMLMTD_21122026165542_Final_Submission.pdf"
+},
+{
 "symbol": "DSSL",
 "date": "2026-12-21",
 "kind": "result",
@@ -2525,6 +2534,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/HCC_18122026192621_Exchange.pdf"
 },
 {
+"symbol": "HDFCBANK",
+"date": "2027-01-16",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_21122026170013_SEIntimationBoardmeeting.pdf"
+},
+{
 "symbol": "HFCL",
 "date": "2026-12-19",
 "kind": "news",
@@ -2574,6 +2591,15 @@
 "title": "Auditor change",
 "detail": "Indian Bank has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/INDIANB_21122026132315_SCAappoinment21122026.pdf"
+},
+{
+"symbol": "INDOAMIN",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Indo Amines Limited has informed the Exchange about Action(s) taken or orders passed by GPCB for the Vadodara plant. The GPCB has passed final Permanent revocation order for Baroda Plant.",
+"link": "https://nsearchives.nseindia.in/corporate/INDOAMINES_21122026165447_Intimation_Permanent_Revocation.pdf"
 },
 {
 "symbol": "INFY",
@@ -3010,6 +3036,14 @@
 "title": "Credit rating update",
 "detail": "Shipping Corporation Of India Limited has informed the Exchange about Credit Rating- New",
 "link": "https://nsearchives.nseindia.in/corporate/SCI1_18122026143203_Finalsd.pdf"
+},
+{
+"symbol": "SHAREINDIA",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Share India Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf"
 },
 {
 "symbol": "SHK",
