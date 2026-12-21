@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T15:15:34Z",
+"fetchedAt": "2026-12-21T15:33:17Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T15:15:29Z",
+"fetchedAt": "2026-12-21T15:33:11Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T15:15:30Z",
+"fetchedAt": "2026-12-21T15:33:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T15:15:34Z",
-"count": 193,
+"fetchedAt": "2026-12-21T15:33:17Z",
+"count": 195,
 "error": null
 }
 },
@@ -2573,6 +2573,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GSFC_19122026134608_CreditRating19122026.pdf"
 },
 {
+"symbol": "GTLINFRA",
+"date": "2026-12-21",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "GTL Infrastructure Limited has informed the Exchange about filing of application by Indian Bank under Section 7 of the Insolvency and Bankruptcy Code, 2016",
+"link": "https://nsearchives.nseindia.in/corporate/GTLINFRA1_21122026205207_GILSEReg30CIRP21122026.pdf"
+},
+{
 "symbol": "GVKPIL",
 "date": "2026-12-18",
 "kind": "news",
@@ -2904,6 +2913,15 @@
 "title": "Results",
 "detail": "MILESTONE GEARS LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27332_20261219_175620726_WEB.html"
+},
+{
+"symbol": "MONOMARK",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Monomark Engineering (India) Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MONOMARK_21122026204724_Credit_Rating.pdf"
 },
 {
 "symbol": "MSTCLTD",
