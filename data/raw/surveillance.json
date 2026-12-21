@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-21T02:34:15Z",
+"fetchedAt": "2026-12-21T02:45:28Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 429,
-"fetchedAt": "2026-12-21T02:34:15Z",
+"fetchedAt": "2026-12-21T02:45:28Z",
 "error": null
 }
 },
@@ -2024,10 +2024,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "I",
-"desc": "GSM stage I and Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip",
-"exact": true,
-"since": "2026-12-14"
+"stage": "0",
+"desc": "ASM IBC Stage I and GSM Stage 0",
+"since": "2026-12-21",
+"exact": true
 },
 {
 "symbol": "ORTINGLOBE",
@@ -2115,7 +2115,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "ESM Stage II and GSM Stage 0",
+"desc": "ESM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2026-12-14"
 },
