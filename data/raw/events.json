@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T10:15:33Z",
+"fetchedAt": "2026-12-21T10:34:03Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T10:15:27Z",
+"fetchedAt": "2026-12-21T10:33:58Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T10:15:28Z",
+"fetchedAt": "2026-12-21T10:33:59Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T10:15:33Z",
-"count": 153,
+"fetchedAt": "2026-12-21T10:34:03Z",
+"count": 155,
 "error": null
 }
 },
@@ -2302,6 +2302,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ceigall_20122026182126_Intimation_GST_inspection_201226.pdf"
 },
 {
+"symbol": "CEIGALL",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Ceigall India Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ceigall_21122026154604_CEIGALL.pdf"
+},
+{
 "symbol": "CHOICEIN",
 "date": "2026-12-18",
 "kind": "action",
@@ -3232,6 +3241,14 @@
 "title": "Results out",
 "detail": "Viviana Power Tech Limited has submitted to the Exchange, the revised financial results for the period ended September 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/VIVIANA_18122026224256_OUTCOME_OF_BM_REVISED.pdf"
+},
+{
+"symbol": "VRLLOG",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from VRL Logistics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf"
 },
 {
 "symbol": "WEBELSOLAR",
