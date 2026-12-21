@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2026-12-21T07:33:45Z",
+"fetchedAt": "2026-12-21T07:39:57Z",
 "count": 1757,
 "rows": [
 {
@@ -1106,7 +1106,7 @@
 "symbol": "AXISBANK",
 "name": "Axis Bank Limited",
 "exchange": "NSE",
-"lev": 4.93,
+"lev": 4.9,
 "maxExposureCr": 75.0
 },
 {
@@ -1526,7 +1526,7 @@
 "symbol": "BHEL",
 "name": "Bharat Heavy Electricals Limited",
 "exchange": "NSE",
-"lev": 3.89,
+"lev": 3.91,
 "maxExposureCr": 25.0
 },
 {
@@ -1540,7 +1540,7 @@
 "symbol": "BPCL",
 "name": "Bharat Petroleum Corporation Limited",
 "exchange": "NSE",
-"lev": 4.55,
+"lev": 4.57,
 "maxExposureCr": 50.0
 },
 {
@@ -1797,7 +1797,7 @@
 },
 {
 "symbol": "BOSCHLTD",
-"name": "Bosch Limited(Fresh Mtf Buying Is Not Allowed)",
+"name": "Bosch Limited",
 "exchange": "NSE",
 "lev": 4.57,
 "maxExposureCr": 50.0
@@ -1806,7 +1806,7 @@
 "symbol": "FIRSTCRY",
 "name": "Brainbees Solutions Ltd",
 "exchange": "NSE",
-"lev": 2.88,
+"lev": 2.87,
 "maxExposureCr": 10.0
 },
 {
@@ -1855,7 +1855,7 @@
 "symbol": "MAPMYINDIA",
 "name": "C.E. Info Systems Limited",
 "exchange": "NSE",
-"lev": 2.82,
+"lev": 2.83,
 "maxExposureCr": 2.0
 },
 {
@@ -1890,7 +1890,7 @@
 "symbol": "CANBK",
 "name": "Canara Bank",
 "exchange": "NSE",
-"lev": 4.41,
+"lev": 4.42,
 "maxExposureCr": 50.0
 },
 {
@@ -2254,14 +2254,14 @@
 "symbol": "COHANCE",
 "name": "Cohance Lifesciences Limited",
 "exchange": "NSE",
-"lev": 2.77,
+"lev": 2.78,
 "maxExposureCr": 5.0
 },
 {
 "symbol": "COLPAL",
 "name": "Colgate Palmolive (India) Limited",
 "exchange": "NSE",
-"lev": 4.74,
+"lev": 4.76,
 "maxExposureCr": 50.0
 },
 {
@@ -4256,14 +4256,14 @@
 "symbol": "HBLENGINE",
 "name": "Hbl Engineering Limited",
 "exchange": "NSE",
-"lev": 2.79,
+"lev": 2.8,
 "maxExposureCr": 10.0
 },
 {
 "symbol": "HCLTECH",
 "name": "Hcl Technologies Limited",
 "exchange": "NSE",
-"lev": 4.35,
+"lev": 4.37,
 "maxExposureCr": 50.0
 },
 {
@@ -4284,7 +4284,7 @@
 "symbol": "HDFCAMC",
 "name": "Hdfc Asset Management Company Limited",
 "exchange": "NSE",
-"lev": 4.35,
+"lev": 4.37,
 "maxExposureCr": 50.0
 },
 {
@@ -4564,7 +4564,7 @@
 "symbol": "HINDCOPPER",
 "name": "Hindustan Copper Limited",
 "exchange": "NSE",
-"lev": 2.73,
+"lev": 2.74,
 "maxExposureCr": 5.0
 },
 {
@@ -5614,7 +5614,7 @@
 "symbol": "JINDALSAW",
 "name": "Jindal Saw Limited",
 "exchange": "NSE",
-"lev": 2.74,
+"lev": 2.75,
 "maxExposureCr": 10.0
 },
 {
@@ -5642,7 +5642,7 @@
 "symbol": "JIOFIN",
 "name": "Jio Financial Services Limited",
 "exchange": "NSE",
-"lev": 4.63,
+"lev": 4.65,
 "maxExposureCr": 50.0
 },
 {
@@ -5656,7 +5656,7 @@
 "symbol": "JKCEMENT",
 "name": "Jk Cement Limited",
 "exchange": "NSE",
-"lev": 3.36,
+"lev": 3.37,
 "maxExposureCr": 10.0
 },
 {
@@ -7490,7 +7490,7 @@
 "symbol": "MUTHOOTFIN",
 "name": "Muthoot Finance Limited",
 "exchange": "NSE",
-"lev": 4.02,
+"lev": 4.03,
 "maxExposureCr": 50.0
 },
 {
@@ -7525,14 +7525,14 @@
 "symbol": "NATCOPHARM",
 "name": "Natco Pharma Limited",
 "exchange": "NSE",
-"lev": 3.25,
+"lev": 3.23,
 "maxExposureCr": 10.0
 },
 {
 "symbol": "NATIONALUM",
 "name": "National Aluminium Company Limited",
 "exchange": "NSE",
-"lev": 3.73,
+"lev": 3.72,
 "maxExposureCr": 25.0
 },
 {
@@ -8526,7 +8526,7 @@
 "symbol": "POONAWALLA",
 "name": "Poonawalla Fincorp Limited",
 "exchange": "NSE",
-"lev": 3.09,
+"lev": 3.08,
 "maxExposureCr": 25.0
 },
 {
@@ -9352,7 +9352,7 @@
 "symbol": "SJS",
 "name": "S.J.S. Enterprises Limited",
 "exchange": "NSE",
-"lev": 2.99,
+"lev": 3.0,
 "maxExposureCr": 5.0
 },
 {
@@ -10514,7 +10514,7 @@
 "symbol": "SUNTV",
 "name": "Sun Tv Network Limited",
 "exchange": "NSE",
-"lev": 3.02,
+"lev": 3.03,
 "maxExposureCr": 5.0
 },
 {
@@ -11557,7 +11557,7 @@
 "symbol": "USHAMART",
 "name": "Usha Martin Limited",
 "exchange": "NSE",
-"lev": 3.21,
+"lev": 3.19,
 "maxExposureCr": 5.0
 },
 {
@@ -11809,7 +11809,7 @@
 "symbol": "VENUSPIPES",
 "name": "Venus Pipes & Tubes Limited",
 "exchange": "NSE",
-"lev": 2.79,
+"lev": 2.78,
 "maxExposureCr": 2.0
 },
 {
@@ -11844,7 +11844,7 @@
 "symbol": "VIKRAMSOLR",
 "name": "Vikram Solar Limited",
 "exchange": "NSE",
-"lev": 2.9,
+"lev": 2.91,
 "maxExposureCr": 5.0
 },
 {
@@ -12187,7 +12187,7 @@
 "symbol": "ZAGGLE",
 "name": "Zaggle Prepaid Ocean Services Ltd",
 "exchange": "NSE",
-"lev": 2.47,
+"lev": 2.46,
 "maxExposureCr": 5.0
 },
 {
@@ -12299,7 +12299,7 @@
 "symbol": "ZYDUSWELL",
 "name": "Zydus Wellness Limited",
 "exchange": "NSE",
-"lev": 3.15,
+"lev": 3.14,
 "maxExposureCr": 5.0
 }
 ]

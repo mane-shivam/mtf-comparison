@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T07:34:17Z",
+"fetchedAt": "2026-12-21T07:40:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T07:34:12Z",
+"fetchedAt": "2026-12-21T07:40:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T07:34:13Z",
+"fetchedAt": "2026-12-21T07:40:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T07:34:17Z",
-"count": 144,
+"fetchedAt": "2026-12-21T07:40:31Z",
+"count": 146,
 "error": null
 }
 },
@@ -2015,6 +2015,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DRAGARWALS_19122026115359_C063_Receipt_Demand_cum_Penalty_sd.pdf"
 },
 {
+"symbol": "AGSTRA",
+"date": "2026-12-21",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "AGS Transact Technologies Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/AGSTRA_21122026130701_Intimation_to_BSE_And_NSE_-_20th_Coc_meeting_-_Final.pdf"
+},
+{
 "symbol": "AHLUCONT",
 "date": "2026-12-18",
 "kind": "result",
@@ -2166,6 +2175,14 @@
 "title": "Regulatory/tax order",
 "detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf"
+},
+{
+"symbol": "BIKAJI",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results \u00b7 Scheme",
+"detail": "BIKAJI FOODS INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Scheme of arr",
+"link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_20521_WebXMLFile_20261221_130925165.xml"
 },
 {
 "symbol": "BLBLIMITED",
