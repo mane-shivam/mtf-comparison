@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T09:00:33Z",
+"fetchedAt": "2026-12-21T09:15:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T09:00:28Z",
+"fetchedAt": "2026-12-21T09:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T09:00:29Z",
+"fetchedAt": "2026-12-21T09:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T09:00:33Z",
-"count": 148,
+"fetchedAt": "2026-12-21T09:15:35Z",
+"count": 149,
 "error": null
 }
 },
@@ -2642,6 +2642,15 @@
 "title": "Regulatory/tax order",
 "detail": "Kalpataru Projects International Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_18122026150246_SEintimation18122026.pdf"
+},
+{
+"symbol": "LT",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Larsen & Toubro Limited has informed the Exchange about Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+"link": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf"
 },
 {
 "symbol": "LUXIND",
