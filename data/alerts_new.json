@@ -1,10 +1,26 @@
 [
  {
-  "symbol": "ADANIENT",
-  "name": "Adani Enterprises Limited",
-  "level": "watch",
-  "text": "Down 5.2% today at ₹2,260.50",
+  "symbol": "ACUTAAS",
+  "name": "Acutaas Chemicals Limited",
+  "level": "good",
+  "text": "At a 52-week high (₹4,381.10)",
   "link": null,
-  "at": "2026-12-21T06:46:31Z"
+  "at": "2026-12-21T07:01:33Z"
+ },
+ {
+  "symbol": "SMT",
+  "name": "Sahajanand Medical Technologies Limited",
+  "level": "info",
+  "text": "Volume 3.2× the 20-day average",
+  "link": null,
+  "at": "2026-12-21T07:01:33Z"
+ },
+ {
+  "symbol": "SBCL",
+  "name": "Shivalik Bimetal Controls Limited",
+  "level": "alert",
+  "text": "At or near the lower circuit (10% band): selling may not fill",
+  "link": null,
+  "at": "2026-12-21T07:01:33Z"
  }
 ]
