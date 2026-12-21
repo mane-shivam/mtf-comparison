@@ -1,45 +1,5 @@
 [
 {
-"symbol": "NEPHROPLUS",
-"name": "Nephrocare Health Services Limited",
-"level": "watch",
-"text": "Regulatory/tax order (30 Nov)",
-"link": "https://nsearchives.nseindia.in/corporate/NEPHROCARE_30112026230637_20261130UzbTaxUpdateDisclosuresigned.pdf",
-"at": "2026-11-30T23:33:40Z"
-},
-{
-"symbol": "VENUSPIPES",
-"name": "Venus Pipes & Tubes Limited",
-"level": "good",
-"text": "Rupeezy leverage up 2.7× → 2.8×: you need less margin",
-"link": null,
-"at": "2026-12-01T01:32:11Z"
-},
-{
-"symbol": "DIVISLAB",
-"name": "Divi's Laboratories Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 4.2× → 4.1×: you need more margin",
-"link": null,
-"at": "2026-12-01T01:32:11Z"
-},
-{
-"symbol": "SONACOMS",
-"name": "Sona BLW Precision Forgings Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 3.9× → 3.8×: you need more margin",
-"link": null,
-"at": "2026-12-01T01:32:11Z"
-},
-{
-"symbol": "SMT",
-"name": "Sahajanand Medical Technologies Limited",
-"level": "good",
-"text": "Now funded by Rupeezy at 1.6×",
-"link": null,
-"at": "2026-12-01T01:32:11Z"
-},
-{
 "symbol": "MTARTECH",
 "name": "Mtar Technologies Limited",
 "level": "info",
@@ -4798,5 +4758,45 @@
 "text": "At a 52-week high (₹3,312.50)",
 "link": null,
 "at": "2026-12-21T08:16:33Z"
+},
+{
+"symbol": "AARTIPHARM",
+"name": "Aarti Pharmalabs Limited",
+"level": "watch",
+"text": "Down 5.0% today at ₹1,177.50",
+"link": null,
+"at": "2026-12-21T08:35:16Z"
+},
+{
+"symbol": "ADANIENT",
+"name": "Adani Enterprises Limited",
+"level": "watch",
+"text": "Down 5.4% today at ₹2,258.00",
+"link": null,
+"at": "2026-12-21T08:35:16Z"
+},
+{
+"symbol": "IVALUE",
+"name": "Ivalue Infosolutions Limited",
+"level": "info",
+"text": "Volume 3.0× the 20-day average",
+"link": null,
+"at": "2026-12-21T08:35:16Z"
+},
+{
+"symbol": "RAYMOND",
+"name": "RAYMOND",
+"level": "alert",
+"text": "At or near the lower circuit (5% band): selling may not fill",
+"link": null,
+"at": "2026-12-21T08:35:16Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "watch",
+"text": "Down 5.0% today at ₹360.30",
+"link": null,
+"at": "2026-12-21T08:35:16Z"
 }
 ]
