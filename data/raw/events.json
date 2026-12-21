@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T07:40:31Z",
+"fetchedAt": "2026-12-21T08:00:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T07:40:25Z",
+"fetchedAt": "2026-12-21T08:00:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T07:40:27Z",
+"fetchedAt": "2026-12-21T08:00:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T07:40:31Z",
-"count": 146,
+"fetchedAt": "2026-12-21T08:00:35Z",
+"count": 147,
 "error": null
 }
 },
@@ -2531,6 +2531,15 @@
 "title": "Results",
 "detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
+},
+{
+"symbol": "INDIANB",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Indian Bank has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/INDIANB_21122026132315_SCAappoinment21122026.pdf"
 },
 {
 "symbol": "INFY",
