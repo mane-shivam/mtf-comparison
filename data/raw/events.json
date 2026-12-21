@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T08:45:37Z",
+"fetchedAt": "2026-12-21T09:00:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T08:45:31Z",
+"fetchedAt": "2026-12-21T09:00:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T08:45:32Z",
+"fetchedAt": "2026-12-21T09:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T08:45:37Z",
-"count": 147,
+"fetchedAt": "2026-12-21T09:00:33Z",
+"count": 148,
 "error": null
 }
 },
@@ -2573,6 +2573,14 @@
 "title": "Dividend",
 "detail": "INDIAN OIL CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_854_20261217_123938770_WEB.html"
+},
+{
+"symbol": "IRCON",
+"date": "2026-12-24",
+"kind": "meeting",
+"title": "Dividend",
+"detail": "IRCON INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16714_20261221_142217334_WEB.html"
 },
 {
 "symbol": "JLHL",
