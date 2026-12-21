@@ -841,6 +841,34 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('a flag card closes with its × or a tap outside, and that tap does nothing else', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));
+    const at = (h) => new Date(clock() - h * 3_600_000).toISOString();
+    const p = await page({ gh, storage: { 'mtf.view': 'pinned' } });
+    await p.route(`**${BASE}data/news.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ stocks: {
+      CDSL: [{ id: 'a', t: 'CDSL shares slip', src: 'Mint', url: 'https://example.com/a', at: at(2) }] } }) }));
+    await p.goto(url);
+    await p.waitForSelector('.row[data-sym="CDSL"] .flag.news');
+    await settle(p, 800);
+    await p.click('.row[data-sym="CDSL"] .flag.news');
+    await p.waitForSelector('#popover:not([hidden]) [data-pop-close]');
+    await p.click('#popover [data-pop-close]');
+    assert.equal(await p.isHidden('#popover'), true, '× closes it');
+    await p.click('.row[data-sym="CDSL"] .flag.news');
+    await p.waitForSelector('#popover:not([hidden])');
+    // A tap on another stock's row: closes the card, doesn't open that stock.
+    await p.click('.row[data-sym="ENTERO"]', { position: { x: 30, y: 20 } });
+    await p.waitForTimeout(300);
+    assert.equal(await p.isHidden('#popover'), true, 'a tap outside closes it');
+    assert.equal(await p.$('#sheet[open]'), null, 'and does nothing else');
+    // The next tap works as usual.
+    await p.click('.row[data-sym="ENTERO"]', { position: { x: 30, y: 20 } });
+    await p.waitForSelector('#sheet[open]');
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
   await scenario('the watchlist link opens the Watchlist; Share list and Download CSV', async () => {
     const gh = new FakeGitHub();
     gh.put('data/pins.json', JSON.stringify({ pins: ['ENTERO', 'CDSL'] }));

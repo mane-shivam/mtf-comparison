@@ -1145,17 +1145,18 @@ const SEEN_KEY = 'mtf.alertsSeen';
 
 // A phone notification about news links to the site with #news=SYM: that stock opens on its News tab (once the
 // headlines have loaded). Without a symbol (#news), the alerts open on News.
+// An event reminder links with #open=SYM: that stock opens on its overview (events, results date).
 function openNewsFromLink() {
-  const m = /^#news(?:=([A-Z0-9&_-]+))?$/i.exec(decodeURIComponent(location.hash));
+  const m = /^#(news|open)(?:=([A-Z0-9&_-]+))?$/i.exec(decodeURIComponent(location.hash));
   if (!m || !state.stocks.length) return;
   history.replaceState(null, '', location.pathname + location.search);
-  if (m[1]) void openSheet(m[1].toUpperCase(), 'news');
+  if (m[2]) void openSheet(m[2].toUpperCase(), m[1].toLowerCase() === 'news' ? 'news' : 'overview');
   else {
     store(ALERT_LEVEL_KEY, 'news');
     openAlerts();
   }
 }
-window.addEventListener('hashchange', () => { if (/^#news/.test(location.hash)) openNewsFromLink(); });
+window.addEventListener('hashchange', () => { if (/^#(news|open)/.test(location.hash)) openNewsFromLink(); });
 
 // News on the stocks you hold joins the alerts, the same headlines your phone gets, each with a Read link.
 function newsAlerts(): WatchAlert[] {
@@ -3878,7 +3879,7 @@ function showPanel(anchor: HTMLElement, html: string, wide = false) {
   const pop = $('#popover');
   const host = anchor.closest('dialog') ?? document.body;
   if (pop.parentElement !== host) host.appendChild(pop);
-  pop.innerHTML = html;
+  pop.innerHTML = `<button class="pop-x" type="button" data-pop-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>${html}`;
   pop.dataset.y = String(anchor.closest('dialog') ? anchor.closest('dialog')!.scrollTop + 100000 : window.scrollY);
   pop.classList.toggle('is-wide', wide);
   pop.hidden = false;
@@ -4568,6 +4569,29 @@ function bind() {
 
   $('#refresh').addEventListener('click', refresh);
   window.addEventListener('resize', () => ($('#popover').hidden = true));
+  // A floating card closes with its × or a tap anywhere outside it. That tap only closes the card: it doesn't also
+  // open the stock or the flag underneath. (pointerdown, so it works on phones where a tap on plain text may not
+  // send a click.)
+  let swallowClick = false;
+  document.addEventListener('pointerdown', (e) => {
+    const pop = $('#popover');
+    if (pop.hidden || pop.contains(e.target as Node)) return;
+    pop.hidden = true;
+    swallowClick = true;
+    setTimeout(() => (swallowClick = false), 700);
+  }, true);
+  document.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('[data-pop-close]')) {
+      $('#popover').hidden = true;
+      e.stopPropagation();
+      return;
+    }
+    if (!swallowClick) return;
+    swallowClick = false;
+    e.stopPropagation();
+    e.preventDefault();
+  }, true);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $('#popover').hidden = true; });
   // Close a floating card once the page has really moved, not on the tail of the scroll that led to the tap.
   const closeOnScroll = (y: number) => {
     const pop = $('#popover');

@@ -127,3 +127,13 @@ def test_ordinary_words_and_quote_pages_are_not_news():
                       item("Skipper Ltd bags ₹500 crore order")], st)
     assert {k: [x["t"].split()[0] for x in v] for k, v in got.items()} == {
         "URBANCO": ["Urban"], "PERSISTENT": ["Persistent"], "SKIPPER": ["Skipper"]}
+
+
+def test_a_global_parent_is_not_its_indian_arm():
+    st = stocks(("GVT&D", "GE Vernova T&D India Limited"), ("AZAD", "Azad Engineering Limited"),
+                ("POWERINDIA", "Hitachi Energy India Limited"))
+    got = news.match([item("AZAD ENGINEERING: CO. EXTENDS GE VERNOVA SUPPLY AGREEMENT UNTIL 2032"),
+                      item("Hitachi Energy to invest $250 million in transformers"),
+                      item("GE Vernova T&D India bags ₹500 crore order"),
+                      item("Hitachi Energy India Q3 profit doubles")], st)
+    assert {k: len(v) for k, v in got.items()} == {"AZAD": 1, "GVT&D": 1, "POWERINDIA": 1}

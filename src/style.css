@@ -6156,3 +6156,12 @@ span.run-failed a {
 
 /* News on a held stock in the alerts: same blue as the News tag on rows; the headline reads in full colour. */
 .is-news { --al-c: #8ab4ff; --al-bg: rgba(138, 180, 255, 0.13); }
+
+/* Close button on floating cards (flags, broker dots, help). */
+.popover { padding-right: 44px; }
+.popover.is-wide { padding-right: 16px; }
+.popover .pop-x { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; display: grid; place-items: center;
+  border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
+.popover .pop-x:hover, .popover .pop-x:focus-visible { background: var(--surface-3, rgba(255,255,255,.08)); color: var(--text); }
+.popover .pop-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.popover.is-wide .pop-title { padding-right: 36px; }

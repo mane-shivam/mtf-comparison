@@ -159,9 +159,59 @@ def messages(site: str | None = None) -> list[tuple]:
     return out
 
 
+EVENTS = ROOT / "public" / "data" / "events.json"
+PINS = ROOT / "data" / "pins.json"
+REMINDED = ROOT / "data" / "reminders_seen.json"  # the day the reminder was last sent (a date only, no stocks)
+REMIND_FROM_HOUR = 7
+WHEN = {"meeting": "board meeting", "action": "ex-date"}
+
+
+def _next_trading(d):
+    d += timedelta(days=1)
+    while d.weekday() >= 5:
+        d += timedelta(days=1)
+    return d
+
+
+def reminders(now: datetime, site: str | None = None) -> list[tuple]:
+    """Once a day (the first run from 7 AM IST): board meetings (results, fund raising, dividends) and ex-dates
+    (dividend, bonus, split, buyback) today and on the next trading day, for the watchlist and your holdings.
+    Your holdings get their own message at the portfolio priority; the rest of the watchlist one at normal.
+    Newly announced events are already sent the run they appear (the watchlist changes)."""
+    ist = now.astimezone(timezone(timedelta(hours=5, minutes=30)))
+    day = ist.date()
+    seen = json.loads(REMINDED.read_text()) if REMINDED.exists() else {}
+    if ist.hour < REMIND_FROM_HOUR or seen.get("date") == day.isoformat() or not EVENTS.exists():
+        return []
+    REMINDED.write_text(json.dumps({"date": day.isoformat()}) + "\n")
+    nxt = _next_trading(day)
+    held = json.loads(HELD.read_text()) if HELD.exists() else {}
+    pins = set((json.loads(PINS.read_text()) if PINS.exists() else {}).get("pins") or []) | set(held)
+    events = (json.loads(EVENTS.read_text()).get("events") or {})
+    rows = []
+    for sym in sorted(pins):
+        for e in events.get(sym) or []:
+            if e.get("kind") in WHEN and e.get("date") in (day.isoformat(), nxt.isoformat()):
+                when = "Today" if e["date"] == day.isoformat() else ("Tomorrow" if nxt == day + timedelta(days=1) else nxt.strftime("%a %-d %b"))
+                detail = (e.get("detail") or "") if e["kind"] == "action" else ""
+                what = detail if detail and len(detail) <= 60 and not detail.lower().startswith(sym.lower()) else e["title"]
+                rows.append((e["date"], sym, f"📅 {when} · {sym}: {what} ({WHEN[e['kind']]})"))
+    out = []
+    for mine in (True, False):
+        part = sorted({r for r in rows if (r[1] in held) == mine})
+        if not part:
+            continue
+        syms = list(dict.fromkeys(r[1] for r in part))
+        link = (f"{site}#open={quote(syms[0])}" if len(syms) == 1 else site) if site else None
+        title = (f"Coming up for your holdings: {', '.join(syms[:4])}" if mine
+                 else f"Coming up on your watchlist: {len(part)} event{'s' if len(part) != 1 else ''}")
+        out.append((title, "\n".join(r[2] for r in part[:MAX_LINES]), PRIORITY_PORTFOLIO if mine else PRIORITY_NORMAL, link))
+    return out
+
+
 def main() -> int:
     site = os.environ.get("SITE_URL") or None
-    msgs = messages(site)
+    msgs = messages(site) + reminders(datetime.now(timezone.utc), site)
     if not msgs:
         print("[notify] nothing to send")
         return 0

@@ -84,3 +84,34 @@ def test_news_on_several_held_stocks_is_one_message_each_with_its_own_link(tmp_p
         ("News on POLICYBZR (2)", "https://s/#news=POLICYBZR"), ("News on M&M", "https://s/#news=M%26M"),
         ("News on BEL", "https://s/#news=BEL"), ("News on HAL", "https://s/#news=HAL"),
         ("News on 2 more of your stocks", "https://s/#news")]
+
+
+def test_event_reminders_today_and_next_trading_day_once_a_day(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+
+    for name in ("HELD", "EVENTS", "PINS", "REMINDED"):
+        monkeypatch.setattr(notify, name, tmp_path / name)
+    (tmp_path / "HELD").write_text(json.dumps({"BOSCHLTD": ["kotak"]}))
+    (tmp_path / "PINS").write_text(json.dumps({"pins": ["BOSCHLTD", "AEROFLEX", "COFORGE"]}))
+    (tmp_path / "EVENTS").write_text(json.dumps({"events": {
+        "BOSCHLTD": [{"date": "2026-12-21", "kind": "action", "title": "Bonus", "detail": "Bonus 3:1"},
+                     {"date": "2027-02-03", "kind": "meeting", "title": "Results", "detail": "BOSCH LIMITED has informed..."}],
+        "AEROFLEX": [{"date": "2026-12-21", "kind": "meeting", "title": "Fund raising", "detail": "Aeroflex Industries Limited has informed"}],
+        "COFORGE": [{"date": "2026-12-22", "kind": "meeting", "title": "Results", "detail": "COFORGE LIMITED has informed"},
+                    {"date": "2026-12-21", "kind": "result", "title": "Results out"}],  # already sent when filed
+        "TCS": [{"date": "2026-12-21", "kind": "meeting", "title": "Results"}],  # not on the watchlist
+    }}))
+    early = datetime(2026, 12, 21, 1, 0, tzinfo=timezone.utc)  # 6:30 AM IST: before the reminder time
+    assert notify.reminders(early, "https://s/") == []
+    morning = datetime(2026, 12, 21, 1, 35, tzinfo=timezone.utc)  # Monday 7:05 AM IST
+    mine, rest = notify.reminders(morning, "https://s/")
+    assert mine == ("Coming up for your holdings: BOSCHLTD", "📅 Today · BOSCHLTD: Bonus 3:1 (ex-date)", "high", "https://s/#open=BOSCHLTD")
+    assert rest[0] == "Coming up on your watchlist: 2 events" and rest[2] == "default"
+    assert rest[1] == "📅 Today · AEROFLEX: Fund raising (board meeting)\n📅 Tomorrow · COFORGE: Results (board meeting)"
+    assert notify.reminders(morning.replace(hour=5), "https://s/") == []  # once a day
+    # Friday: the next trading day is Monday.
+    monkeypatch.setattr(notify, "REMINDED", tmp_path / "R2")
+    (tmp_path / "EVENTS").write_text(json.dumps({"events": {"COFORGE": [{"date": "2026-12-21", "kind": "meeting", "title": "Results"}]}}))
+    (only,) = notify.reminders(datetime(2026, 12, 18, 2, 0, tzinfo=timezone.utc), None)
+    assert only[1] == "📅 Mon 21 Dec · COFORGE: Results (board meeting)"
