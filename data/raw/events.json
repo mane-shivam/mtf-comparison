@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T11:34:22Z",
+"fetchedAt": "2026-12-21T11:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:34:16Z",
+"fetchedAt": "2026-12-21T11:45:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:34:17Z",
+"fetchedAt": "2026-12-21T11:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:34:22Z",
-"count": 161,
+"fetchedAt": "2026-12-21T11:45:34Z",
+"count": 163,
 "error": null
 }
 },
@@ -2117,6 +2117,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ASTRON_19122026145518_Intimation_of_Change_of_RP_to_NSE_BSE.pdf"
 },
 {
+"symbol": "ATOMBERG",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Atomberg Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ATOMBERG_ROID_106137_KMP_Doc.zip"
+},
+{
 "symbol": "AYMSYNTEX",
 "date": "2026-12-19",
 "kind": "news",
@@ -2538,8 +2547,8 @@
 "date": "2027-01-16",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_21122026170013_SEIntimationBoardmeeting.pdf"
+"detail": "HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_797_20261221_170750800_WEB.html"
 },
 {
 "symbol": "HFCL",
@@ -2965,6 +2974,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Keystone Realtors Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "https://nsearchives.nseindia.in/corporate/RUSTOMJEE_09122026182512_Resubmission.pdf"
+},
+{
+"symbol": "RVNL",
+"date": "2026-12-24",
+"kind": "meeting",
+"title": "Dividend",
+"detail": "Rail Vikas Nigam Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17412_20261221_171439646_WEB.html"
 },
 {
 "symbol": "SAMBHV",
