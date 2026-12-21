@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2026-12-21T03:33:49Z",
+"fetchedAt": "2026-12-21T04:34:42Z",
 "count": 1757,
 "rows": [
 {
@@ -385,7 +385,7 @@
 "symbol": "AFFLE",
 "name": "Affle (India) Limited",
 "exchange": "NSE",
-"lev": 3.14,
+"lev": 3.15,
 "maxExposureCr": 10.0
 },
 {
@@ -399,7 +399,7 @@
 "symbol": "AGI",
 "name": "Agi Greenpac Limited",
 "exchange": "NSE",
-"lev": 2.85,
+"lev": 2.86,
 "maxExposureCr": 2.0
 },
 {
@@ -931,7 +931,7 @@
 "symbol": "ASTEC",
 "name": "Astec Lifesciences Limited",
 "exchange": "NSE",
-"lev": 2.44,
+"lev": 2.45,
 "maxExposureCr": 1.0
 },
 {
@@ -1106,7 +1106,7 @@
 "symbol": "AXISBANK",
 "name": "Axis Bank Limited",
 "exchange": "NSE",
-"lev": 4.93,
+"lev": 4.9,
 "maxExposureCr": 75.0
 },
 {
@@ -1797,7 +1797,7 @@
 },
 {
 "symbol": "BOSCHLTD",
-"name": "Bosch Limited",
+"name": "Bosch Limited(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 4.57,
 "maxExposureCr": 50.0
@@ -1806,7 +1806,7 @@
 "symbol": "FIRSTCRY",
 "name": "Brainbees Solutions Ltd",
 "exchange": "NSE",
-"lev": 2.87,
+"lev": 2.88,
 "maxExposureCr": 10.0
 },
 {
@@ -1855,7 +1855,7 @@
 "symbol": "MAPMYINDIA",
 "name": "C.E. Info Systems Limited",
 "exchange": "NSE",
-"lev": 2.83,
+"lev": 2.82,
 "maxExposureCr": 2.0
 },
 {
@@ -1890,7 +1890,7 @@
 "symbol": "CANBK",
 "name": "Canara Bank",
 "exchange": "NSE",
-"lev": 4.42,
+"lev": 4.41,
 "maxExposureCr": 50.0
 },
 {
@@ -2009,7 +2009,7 @@
 "symbol": "CEATLTD",
 "name": "Ceat Limited",
 "exchange": "NSE",
-"lev": 3.16,
+"lev": 3.17,
 "maxExposureCr": 10.0
 },
 {
@@ -2030,14 +2030,14 @@
 "symbol": "CELLO",
 "name": "Cello World Ltd",
 "exchange": "NSE",
-"lev": 3.17,
+"lev": 3.16,
 "maxExposureCr": 5.0
 },
 {
 "symbol": "CEMPRO",
 "name": "Cemindia Projects Limited",
 "exchange": "NSE",
-"lev": 2.67,
+"lev": 2.66,
 "maxExposureCr": 2.0
 },
 {
@@ -2254,14 +2254,14 @@
 "symbol": "COHANCE",
 "name": "Cohance Lifesciences Limited",
 "exchange": "NSE",
-"lev": 2.77,
+"lev": 2.78,
 "maxExposureCr": 5.0
 },
 {
 "symbol": "COLPAL",
 "name": "Colgate Palmolive (India) Limited",
 "exchange": "NSE",
-"lev": 4.74,
+"lev": 4.76,
 "maxExposureCr": 50.0
 },
 {
@@ -2394,7 +2394,7 @@
 "symbol": "CROMPTON",
 "name": "Crompton Greaves Consumer Electricals Limited",
 "exchange": "NSE",
-"lev": 4.2,
+"lev": 4.18,
 "maxExposureCr": 50.0
 },
 {
@@ -2408,7 +2408,7 @@
 "symbol": "CUMMINSIND",
 "name": "Cummins India Limited",
 "exchange": "NSE",
-"lev": 4.22,
+"lev": 4.24,
 "maxExposureCr": 50.0
 },
 {
@@ -3633,7 +3633,7 @@
 "symbol": "GENESYS",
 "name": "Genesys International Corporation Ltd",
 "exchange": "NSE",
-"lev": 2.12,
+"lev": 2.13,
 "maxExposureCr": 1.0
 },
 {
@@ -3913,7 +3913,7 @@
 "symbol": "GRAPHITE",
 "name": "Graphite India Limited",
 "exchange": "NSE",
-"lev": 2.9,
+"lev": 2.87,
 "maxExposureCr": 10.0
 },
 {
@@ -3934,14 +3934,14 @@
 "symbol": "GRAVITA",
 "name": "Gravita India Limited",
 "exchange": "NSE",
-"lev": 3.04,
+"lev": 3.05,
 "maxExposureCr": 10.0
 },
 {
 "symbol": "GREAVESCOT",
 "name": "Greaves Cotton Limited",
 "exchange": "NSE",
-"lev": 2.0,
+"lev": 2.6,
 "maxExposureCr": 5.0
 },
 {
@@ -3983,7 +3983,7 @@
 "symbol": "GRMOVER",
 "name": "Grm Overseas Limited",
 "exchange": "NSE",
-"lev": 2.74,
+"lev": 2.7,
 "maxExposureCr": 2.0
 },
 {
@@ -4564,7 +4564,7 @@
 "symbol": "HINDCOPPER",
 "name": "Hindustan Copper Limited",
 "exchange": "NSE",
-"lev": 2.73,
+"lev": 2.74,
 "maxExposureCr": 5.0
 },
 {
@@ -6706,7 +6706,7 @@
 "symbol": "M&M",
 "name": "Mahindra & Mahindra Limited",
 "exchange": "NSE",
-"lev": 4.61,
+"lev": 4.63,
 "maxExposureCr": 50.0
 },
 {
@@ -8967,7 +8967,7 @@
 "symbol": "RKFORGE",
 "name": "Ramkrishna Forgings Limited",
 "exchange": "NSE",
-"lev": 2.98,
+"lev": 2.99,
 "maxExposureCr": 5.0
 },
 {
@@ -9009,7 +9009,7 @@
 "symbol": "RATEGAIN",
 "name": "Rategain Travel Technologies Limited",
 "exchange": "NSE",
-"lev": 2.82,
+"lev": 2.8,
 "maxExposureCr": 2.0
 },
 {
