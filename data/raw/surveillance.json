@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-21T01:34:40Z",
+"fetchedAt": "2026-12-21T01:45:25Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 429,
-"fetchedAt": "2026-12-21T01:34:40Z",
+"fetchedAt": "2026-12-21T01:45:25Z",
 "error": null
 }
 },
@@ -336,8 +336,8 @@
 "term": "long",
 "stage": "II",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "HIGREEN",
@@ -376,8 +376,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "ICIL",
@@ -546,8 +546,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "MODISONLTD",
@@ -1056,8 +1056,8 @@
 "term": "long",
 "stage": "II",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "UNIVASTU",
@@ -1216,8 +1216,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "HPL",
@@ -1286,8 +1286,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "MARINETRAN",
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "MIRZAINT",
@@ -1416,8 +1416,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "SHKSIL",
@@ -1426,8 +1426,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "SHREESIDHI",
@@ -1456,8 +1456,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "SUVIDHAA",
@@ -2416,8 +2416,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "AGOL",
@@ -3156,8 +3156,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "ISFT",
@@ -3216,8 +3216,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "KKJEWELS",
@@ -3366,8 +3366,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "MLKFOOD",
@@ -3506,8 +3506,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "PATILAUTOM",
@@ -3536,8 +3536,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "PHANTOMFX",
@@ -3556,8 +3556,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "POSITRON",
@@ -3726,8 +3726,8 @@
 "term": null,
 "stage": "I",
 "desc": "ESM Stage I and GSM Stage 0",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "ROXHITECH",
@@ -3916,8 +3916,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "SUNREST",
@@ -4236,8 +4236,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-21",
-"exact": true
+"exact": true,
+"since": "2026-12-21"
 },
 {
 "symbol": "VINYLINDIA",
