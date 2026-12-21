@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T12:00:39Z",
+"fetchedAt": "2026-12-21T12:15:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:00:34Z",
+"fetchedAt": "2026-12-21T12:15:38Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:00:34Z",
+"fetchedAt": "2026-12-21T12:15:39Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:00:39Z",
-"count": 169,
+"fetchedAt": "2026-12-21T12:15:43Z",
+"count": 172,
 "error": null
 }
 },
@@ -2352,6 +2352,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2213_20261205_103609865_WEB.html"
 },
 {
+"symbol": "CREDITACC",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from CREDITACCESS GRAMEEN LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf"
+},
+{
 "symbol": "CROMPTON",
 "date": "2026-12-18",
 "kind": "news",
@@ -2975,6 +2983,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/RCF_19122026123107_SE.pdf"
 },
 {
+"symbol": "RCOM",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Reliance Communications Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/RCOM_21122026174019_Changein_managementereg30.pdf"
+},
+{
 "symbol": "RENUKA",
 "date": "2026-12-18",
 "kind": "news",
@@ -3162,6 +3179,14 @@
 "title": "Credit rating update",
 "detail": "Solar Industries India Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/SOLARINDS_18122026174139_CreditRating.pdf"
+},
+{
+"symbol": "SUDARSCHEM",
+"date": "2026-12-24",
+"kind": "meeting",
+"title": "Buyback",
+"detail": "Sudarshan Chemical Industries Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Buyback.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1219_20261221_174007830_WEB.html"
 },
 {
 "symbol": "SUNPHARMA",
