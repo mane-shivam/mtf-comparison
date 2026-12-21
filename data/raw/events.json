@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T05:34:41Z",
+"fetchedAt": "2026-12-21T05:45:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T05:34:36Z",
+"fetchedAt": "2026-12-21T05:45:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T05:34:37Z",
+"fetchedAt": "2026-12-21T05:45:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T05:34:41Z",
-"count": 137,
+"fetchedAt": "2026-12-21T05:45:35Z",
+"count": 140,
 "error": null
 }
 },
@@ -2152,6 +2152,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf"
 },
 {
+"symbol": "BLBLIMITED",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from BLB Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requir",
+"link": "https://nsearchives.nseindia.in/corporate/BLBLIMITED_10122026115320_ReplyNSE.pdf"
+},
+{
 "symbol": "BLS",
 "date": "2026-12-22",
 "kind": "meeting",
@@ -2745,6 +2753,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PDMJEPAPER_ROID_106064_KMP_Doc.zip"
 },
 {
+"symbol": "PRAXIS",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Praxis Home Retail Limited has informed the Exchange regarding announcement under Regulation 30(LODR)",
+"link": "https://nsearchives.nseindia.in/corporate/PRAXIS_21122026110456_20261221_Koncepts_SEintimation_sg.pdf"
+},
+{
 "symbol": "RAMANEWS",
 "date": "2026-12-19",
 "kind": "news",
@@ -2979,6 +2996,14 @@
 "title": "Credit rating update",
 "detail": "TARC Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/TARC_19122026164026_CreditRatingDec2026.pdf"
+},
+{
+"symbol": "TIJARIA",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Tijaria Polypipes Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf"
 },
 {
 "symbol": "TIRUMALCHM",
