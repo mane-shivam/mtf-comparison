@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T12:34:36Z",
+"fetchedAt": "2026-12-21T12:45:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:34:31Z",
+"fetchedAt": "2026-12-21T12:45:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:34:31Z",
+"fetchedAt": "2026-12-21T12:45:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T12:34:36Z",
-"count": 177,
+"fetchedAt": "2026-12-21T12:45:36Z",
+"count": 178,
 "error": null
 }
 },
@@ -2752,6 +2752,15 @@
 "title": "Regulatory/tax order",
 "detail": "Kalpataru Projects International Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_18122026150246_SEintimation18122026.pdf"
+},
+{
+"symbol": "LIKHITHA",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Likhitha Infrastructure Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/LIKHITHA_21122026180739_Regulation_30-_Litigation.pdf"
 },
 {
 "symbol": "LT",
