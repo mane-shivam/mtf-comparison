@@ -1,13 +1,5 @@
 [
 {
-"symbol": "PTCIL",
-"name": "PTC Industries Limited",
-"level": "good",
-"text": "At a 52-week high (₹27,475.00)",
-"link": null,
-"at": "2026-12-03T06:32:11Z"
-},
-{
 "symbol": "BHARTIARTL",
 "name": "Bharti Airtel Limited",
 "level": "watch",
@@ -4798,5 +4790,13 @@
 "text": "Volume 5.2× the 20-day average",
 "link": null,
 "at": "2026-12-21T14:01:32Z"
+},
+{
+"symbol": "ENDURANCE",
+"name": "Endurance Technologies Limited",
+"level": "alert",
+"text": "Default (21 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/ENDURANCE_21122026194631_Intimation.pdf",
+"at": "2026-12-21T14:35:42Z"
 }
 ]
