@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T14:45:38Z",
+"fetchedAt": "2026-12-21T15:00:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T14:45:33Z",
+"fetchedAt": "2026-12-21T15:00:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T14:45:34Z",
+"fetchedAt": "2026-12-21T15:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T14:45:38Z",
-"count": 192,
+"fetchedAt": "2026-12-21T15:00:32Z",
+"count": 193,
 "error": null
 }
 },
@@ -3101,6 +3101,15 @@
 "title": "Credit rating update",
 "detail": "Ramkrishna Forgings Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/RKFORGE_18122026120411_CreditRating18Dec26.pdf"
+},
+{
+"symbol": "RUNWALENTR",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+"link": "https://nsearchives.nseindia.in/corporate/RUNWAL1978_21122026201821_Reg_30DisclosureGSTOrder.pdf"
 },
 {
 "symbol": "RUSTOMJEE",
