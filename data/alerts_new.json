@@ -1,1 +1,74 @@
-[]
+[
+ {
+  "symbol": "BAJAJHCARE",
+  "name": "Bajaj Healthcare Limited",
+  "level": "watch",
+  "text": "Rupeezy leverage cut 2.7× → 1.6×: you need more margin",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "BAJAJHCARE",
+  "name": "Bajaj Healthcare Limited",
+  "level": "alert",
+  "text": "Exchange margin 24% → 50%: a broker leverage cut may follow",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "IVALUE",
+  "name": "Ivalue Infosolutions Limited",
+  "level": "good",
+  "text": "Rupeezy leverage up 1.6× → 2.7×: you need less margin",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "IVALUE",
+  "name": "Ivalue Infosolutions Limited",
+  "level": "good",
+  "text": "Exited ST-ASM I",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "IVALUE",
+  "name": "Ivalue Infosolutions Limited",
+  "level": "good",
+  "text": "Exchange margin 50% → 23%",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "MILKYMIST",
+  "name": "Milky Mist Dairy Food Limited",
+  "level": "good",
+  "text": "LT-ASM stage II → I",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "GREAVESCOT",
+  "name": "Greaves Cotton Limited",
+  "level": "good",
+  "text": "Rupeezy leverage up 1.6× → 2.6×: you need less margin",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "GREAVESCOT",
+  "name": "Greaves Cotton Limited",
+  "level": "good",
+  "text": "Exited ST-ASM I",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ },
+ {
+  "symbol": "GREAVESCOT",
+  "name": "Greaves Cotton Limited",
+  "level": "good",
+  "text": "Exchange margin 50% → 24%",
+  "link": null,
+  "at": "2026-12-21T01:36:14Z"
+ }
+]

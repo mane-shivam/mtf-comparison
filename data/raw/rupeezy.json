@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-20T16:34:28Z",
+"fetchedAt": "2026-12-21T01:34:36Z",
 "count": 2249,
 "rows": [
 {
@@ -1435,18 +1435,18 @@
 "ownPct": 20.0
 },
 {
-"symbol": "FARBEES",
-"name": "Nippon India CRISIL-IBX FAR Gilt ETF",
-"isin": "INF204KC1HS1",
+"symbol": "GSEC10IETF",
+"name": "ICICI Prudential Nifty 10 yr Benchmark G-Sec ETF",
+"isin": "INF109KC18O0",
 "exchange": "NSE",
 "type": "equity",
 "lev": 5.0,
 "ownPct": 20.0
 },
 {
-"symbol": "GSEC10IETF",
-"name": "ICICI Prudential Nifty 10 yr Benchmark G-Sec ETF",
-"isin": "INF109KC18O0",
+"symbol": "FARBEES",
+"name": "Nippon India CRISIL-IBX FAR Gilt ETF",
+"isin": "INF204KC1HS1",
 "exchange": "NSE",
 "type": "equity",
 "lev": 5.0,
@@ -7996,6 +7996,15 @@
 "ownPct": 31.15
 },
 {
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.21,
+"ownPct": 31.15
+},
+{
 "symbol": "BELRISE",
 "name": "BELRISE INDUSTRIES LTD",
 "isin": "INE894V01022",
@@ -8098,15 +8107,6 @@
 "symbol": "CREST",
 "name": "CREST VENTURES LIMITED",
 "isin": "INE559D01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.21,
-"ownPct": 31.15
-},
-{
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.21,
@@ -9895,15 +9895,6 @@
 "ownPct": 32.57
 },
 {
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.07,
-"ownPct": 32.57
-},
-{
 "symbol": "HAPPYFORGE",
 "name": "HAPPY FORGINGS LIMITED",
 "isin": "INE330T01021",
@@ -9970,6 +9961,15 @@
 "symbol": "EXPLEOSOL",
 "name": "EXPLEO SOLUTIONS LIMITED",
 "isin": "INE201K01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.07,
+"ownPct": 32.57
+},
+{
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.07,
@@ -10165,15 +10165,6 @@
 "ownPct": 32.79
 },
 {
-"symbol": "NAVA",
-"name": "NAVA LIMITED",
-"isin": "INE725A01030",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.05,
-"ownPct": 32.79
-},
-{
 "symbol": "FIEMIND",
 "name": "FIEM INDUSTRIES LIMITED",
 "isin": "INE737H01014",
@@ -10357,6 +10348,15 @@
 "symbol": "ARTEMISMED",
 "name": "ARTEMIS MED SERVICE LTD",
 "isin": "INE025R01021",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.04,
+"ownPct": 32.89
+},
+{
+"symbol": "NAVA",
+"name": "NAVA LIMITED",
+"isin": "INE725A01030",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.04,
@@ -11506,6 +11506,15 @@
 "ownPct": 33.56
 },
 {
+"symbol": "MUKKA",
+"name": "MUKKA PROTEINS LIMITED",
+"isin": "INE0CG401037",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.98,
+"ownPct": 33.56
+},
+{
 "symbol": "RENUKA",
 "name": "SHREE RENUKA SUGARS LTD",
 "isin": "INE087H01022",
@@ -11902,15 +11911,6 @@
 "ownPct": 33.9
 },
 {
-"symbol": "COSMOFIRST",
-"name": "COSMO FIRST LIMITED",
-"isin": "INE757A01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.95,
-"ownPct": 33.9
-},
-{
 "symbol": "MUFTI",
 "name": "CREDO BRANDS MARKETING L",
 "isin": "INE220Q01020",
@@ -12004,6 +12004,15 @@
 "symbol": "SURYODAY",
 "name": "SURYODAY SMALL FIN BK LTD",
 "isin": "INE428Q01011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.94,
+"ownPct": 34.01
+},
+{
+"symbol": "COSMOFIRST",
+"name": "COSMO FIRST LIMITED",
+"isin": "INE757A01017",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.94,
@@ -14656,6 +14665,15 @@
 "ownPct": 36.1
 },
 {
+"symbol": "ESDS",
+"name": "ESDS SOFTWARE SOLUTION L",
+"isin": "INE0DRI01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.77,
+"ownPct": 36.1
+},
+{
 "symbol": "FUSION",
 "name": "FUSION FINANCE LIMITED",
 "isin": "INE139R01012",
@@ -14812,15 +14830,6 @@
 "symbol": "ARIHANTCAP",
 "name": "ARIHANT CAPITAL MKTS LTD",
 "isin": "INE420B01036",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.76,
-"ownPct": 36.23
-},
-{
-"symbol": "LIBERTSHOE",
-"name": "LIBERTY SHOES LTD",
-"isin": "INE557B01019",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.76,
@@ -15448,6 +15457,15 @@
 "ownPct": 36.76
 },
 {
+"symbol": "MEDICAMEQ",
+"name": "MEDICAMEN BIOTECH LIMITED",
+"isin": "INE646B01010",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.72,
+"ownPct": 36.76
+},
+{
 "symbol": "TATSILV",
 "name": "Tata Silver Exchange Traded Fund",
 "isin": "INF277KA1984",
@@ -15793,6 +15811,15 @@
 "symbol": "HDFCSILVER",
 "name": "HDFC Silver ETF",
 "isin": "INF179KC1DI2",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.69,
+"ownPct": 37.17
+},
+{
+"symbol": "IVALUE",
+"name": "IVALUE INFOSOLUTIONS LTD",
+"isin": "INE056801025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.69,
@@ -16402,15 +16429,6 @@
 "ownPct": 37.59
 },
 {
-"symbol": "BAJAJHCARE",
-"name": "BAJAJ HEALTHCARE LIMITED",
-"isin": "INE411U01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.65,
-"ownPct": 37.74
-},
-{
 "symbol": "SHAILY",
 "name": "SHAILY ENG PLASTICS LTD",
 "isin": "INE151G01028",
@@ -16468,15 +16486,6 @@
 "symbol": "ADSL",
 "name": "ALLIED DIGITAL SERV. LTD",
 "isin": "INE102I01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.65,
-"ownPct": 37.74
-},
-{
-"symbol": "SUYOG",
-"name": "SUYOG TELEMATICS LIMITED",
-"isin": "INE442P01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.65,
@@ -16798,6 +16807,15 @@
 "ownPct": 38.02
 },
 {
+"symbol": "RADHIKAJWE",
+"name": "RADHIKA JEWELTECH LIMITED",
+"isin": "INE583V01021",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.63,
+"ownPct": 38.02
+},
+{
 "symbol": "SPMLINFRA",
 "name": "SPML INFRA LIMITED",
 "isin": "INE937A01023",
@@ -17032,6 +17050,15 @@
 "ownPct": 38.46
 },
 {
+"symbol": "GREAVESCOT",
+"name": "GREAVES COTTON LTD.",
+"isin": "INE224A01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.6,
+"ownPct": 38.46
+},
+{
 "symbol": "THOMASCOOK",
 "name": "THOMAS COOK (INDIA) LTD",
 "isin": "INE332A01027",
@@ -17125,6 +17152,15 @@
 "symbol": "PAUSHAKLTD",
 "name": "PAUSHAK LIMITED",
 "isin": "INE111F01024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.6,
+"ownPct": 38.46
+},
+{
+"symbol": "SIKKO",
+"name": "SIKKO INDUSTRIES LIMITED",
+"isin": "INE112X01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.6,
@@ -17287,6 +17323,15 @@
 "symbol": "XPROINDIA",
 "name": "XPRO INDIA LIMITED",
 "isin": "INE445C01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.58,
+"ownPct": 38.76
+},
+{
+"symbol": "CYIENTDLM",
+"name": "CYIENT DLM LIMITED",
+"isin": "INE055S01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.58,
@@ -18850,15 +18895,6 @@
 "ownPct": 41.67
 },
 {
-"symbol": "KITEX",
-"name": "KITEX GARMENTS LTD",
-"isin": "INE602G01020",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.39,
-"ownPct": 41.84
-},
-{
 "symbol": "YATRA",
 "name": "YATRA ONLINE LIMITED",
 "isin": "INE0JR601024",
@@ -19066,6 +19102,15 @@
 "ownPct": 43.29
 },
 {
+"symbol": "ATALREAL",
+"name": "ATAL REALTECH LIMITED",
+"isin": "INE0ALR01029",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.31,
+"ownPct": 43.29
+},
+{
 "symbol": "PVP",
 "name": "PVP VENTURES LIMITED",
 "isin": "INE362A01016",
@@ -19118,6 +19163,15 @@
 "type": "equity",
 "lev": 2.27,
 "ownPct": 44.05
+},
+{
+"symbol": "ANTELOPUS",
+"name": "ANTELOPUS SELAN ENRGY LTD",
+"isin": "INE818A01017",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.26,
+"ownPct": 44.25
 },
 {
 "symbol": "RMC",
@@ -19471,18 +19525,18 @@
 "ownPct": 64.1
 },
 {
-"symbol": "GREAVESCOT",
-"name": "GREAVES COTTON LTD.",
-"isin": "INE224A01026",
+"symbol": "BAJAJHCARE",
+"name": "BAJAJ HEALTHCARE LIMITED",
+"isin": "INE411U01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.56,
 "ownPct": 64.1
 },
 {
-"symbol": "IVALUE",
-"name": "IVALUE INFOSOLUTIONS LTD",
-"isin": "INE056801025",
+"symbol": "KITEX",
+"name": "KITEX GARMENTS LTD",
+"isin": "INE602G01020",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.56,
@@ -19546,6 +19600,15 @@
 "symbol": "INTENTECH",
 "name": "INTENSE TECHNOLOGIES LTD",
 "isin": "INE781A01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.56,
+"ownPct": 64.1
+},
+{
+"symbol": "SUYOG",
+"name": "SUYOG TELEMATICS LIMITED",
+"isin": "INE442P01014",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.56,
@@ -19822,15 +19885,6 @@
 "ownPct": 100.0
 },
 {
-"symbol": "ATALREAL",
-"name": "ATAL REALTECH LIMITED",
-"isin": "INE0ALR01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
 "symbol": "EMUDHRA",
 "name": "EMUDHRA LIMITED",
 "isin": "INE01QM01018",
@@ -19930,15 +19984,6 @@
 "ownPct": 100.0
 },
 {
-"symbol": "ESDS",
-"name": "ESDS SOFTWARE SOLUTION L",
-"isin": "INE0DRI01029",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
 "symbol": "SBCL",
 "name": "SHIVALIK BIMETAL CON. LTD",
 "isin": "INE386D01027",
@@ -20011,15 +20056,6 @@
 "ownPct": 100.0
 },
 {
-"symbol": "CYIENTDLM",
-"name": "CYIENT DLM LIMITED",
-"isin": "INE055S01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
 "symbol": "TURTLEMINT",
 "name": "TURTLEMINT FINTECH SOLS L",
 "isin": "INE0OC301013",
@@ -20083,15 +20119,6 @@
 "ownPct": 100.0
 },
 {
-"symbol": "ANTELOPUS",
-"name": "ANTELOPUS SELAN ENRGY LTD",
-"isin": "INE818A01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
 "symbol": "SAKAR",
 "name": "SAKAR HEALTHCARE LIMITED",
 "isin": "INE732S01012",
@@ -20140,6 +20167,15 @@
 "symbol": "AVADHSUGAR",
 "name": "AVADH SUG & ENERGY LTD",
 "isin": "INE349W01017",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.0,
+"ownPct": 100.0
+},
+{
+"symbol": "LIBERTSHOE",
+"name": "LIBERTY SHOES LTD",
+"isin": "INE557B01019",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
@@ -20203,42 +20239,6 @@
 "symbol": "RUBYMILLS",
 "name": "THE RUBY MILLS LTD",
 "isin": "INE301D01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
-"symbol": "SIKKO",
-"name": "SIKKO INDUSTRIES LIMITED",
-"isin": "INE112X01025",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
-"symbol": "MUKKA",
-"name": "MUKKA PROTEINS LIMITED",
-"isin": "INE0CG401037",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
-"symbol": "RADHIKAJWE",
-"name": "RADHIKA JEWELTECH LIMITED",
-"isin": "INE583V01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
-"symbol": "MEDICAMEQ",
-"name": "MEDICAMEN BIOTECH LIMITED",
-"isin": "INE646B01010",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,

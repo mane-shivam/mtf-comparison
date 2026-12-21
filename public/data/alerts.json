@@ -1,77 +1,5 @@
 [
 {
-"symbol": "KFINTECH",
-"name": "Kfin Technologies Limited",
-"level": "watch",
-"text": "Regulatory/tax order (25 Nov)",
-"link": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_25112026230044_Intimation.pdf",
-"at": "2026-11-25T20:04:51Z"
-},
-{
-"symbol": "CENTUM",
-"name": "Centum Electronics Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 2.6× → 2.5×: you need more margin",
-"link": null,
-"at": "2026-11-26T03:32:55Z"
-},
-{
-"symbol": "ACE",
-"name": "Action Construction Equipment Limited",
-"level": "info",
-"text": "Up 5.4% today at ₹1,254.35",
-"link": null,
-"at": "2026-11-26T04:32:58Z"
-},
-{
-"symbol": "LAURUSLABS",
-"name": "Laurus Labs Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,494.00)",
-"link": null,
-"at": "2026-11-26T04:32:58Z"
-},
-{
-"symbol": "MANINDS",
-"name": "Man Industries (India) Limited",
-"level": "good",
-"text": "Kotak Neo leverage up 2.3× → 2.4×: you need less margin",
-"link": null,
-"at": "2026-11-26T05:33:12Z"
-},
-{
-"symbol": "ACE",
-"name": "Action Construction Equipment Limited",
-"level": "good",
-"text": "At a 52-week high (₹1,261.75)",
-"link": null,
-"at": "2026-11-26T05:33:12Z"
-},
-{
-"symbol": "ACE",
-"name": "Action Construction Equipment Limited",
-"level": "info",
-"text": "Volume 3.5× the 20-day average",
-"link": null,
-"at": "2026-11-26T05:33:12Z"
-},
-{
-"symbol": "ACUTAAS",
-"name": "Acutaas Chemicals Limited",
-"level": "good",
-"text": "Kotak Neo leverage up 2.7× → 2.9×: you need less margin",
-"link": null,
-"at": "2026-11-26T05:33:12Z"
-},
-{
-"symbol": "KFINTECH",
-"name": "Kfin Technologies Limited",
-"level": "info",
-"text": "Up 6.2% today at ₹992.30",
-"link": null,
-"at": "2026-11-26T05:33:12Z"
-},
-{
 "symbol": "MCX",
 "name": "Multi Commodity Exchange of India Limited",
 "level": "info",
@@ -4798,5 +4726,77 @@
 "text": "Rupeezy leverage cut 2.9× → 2.8×: you need more margin",
 "link": null,
 "at": "2026-12-20T01:36:02Z"
+},
+{
+"symbol": "BAJAJHCARE",
+"name": "Bajaj Healthcare Limited",
+"level": "watch",
+"text": "Rupeezy leverage cut 2.7× → 1.6×: you need more margin",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "BAJAJHCARE",
+"name": "Bajaj Healthcare Limited",
+"level": "alert",
+"text": "Exchange margin 24% → 50%: a broker leverage cut may follow",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "IVALUE",
+"name": "Ivalue Infosolutions Limited",
+"level": "good",
+"text": "Rupeezy leverage up 1.6× → 2.7×: you need less margin",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "IVALUE",
+"name": "Ivalue Infosolutions Limited",
+"level": "good",
+"text": "Exited ST-ASM I",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "IVALUE",
+"name": "Ivalue Infosolutions Limited",
+"level": "good",
+"text": "Exchange margin 50% → 23%",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "MILKYMIST",
+"name": "Milky Mist Dairy Food Limited",
+"level": "good",
+"text": "LT-ASM stage II → I",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "good",
+"text": "Rupeezy leverage up 1.6× → 2.6×: you need less margin",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "good",
+"text": "Exited ST-ASM I",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "good",
+"text": "Exchange margin 50% → 24%",
+"link": null,
+"at": "2026-12-21T01:36:14Z"
 }
 ]
