@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T09:45:30Z",
+"fetchedAt": "2026-12-21T10:00:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T09:45:25Z",
+"fetchedAt": "2026-12-21T10:00:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T09:45:26Z",
+"fetchedAt": "2026-12-21T10:00:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T09:45:30Z",
-"count": 150,
+"fetchedAt": "2026-12-21T10:00:36Z",
+"count": 151,
 "error": null
 }
 },
@@ -3080,6 +3080,15 @@
 "title": "Credit rating update",
 "detail": "TARC Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/TARC_19122026164026_CreditRatingDec2026.pdf"
+},
+{
+"symbol": "TEAMLEASE",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Change in hearing date in respect of Writ Petition filed on June 12, 2026, before the Hon ble High Court of Karnataka.",
+"link": "https://nsearchives.nseindia.in/corporate/TEAMLEASE_21122026152320_TeamLeaseIntimationonhearingwithrespecttoWritPetition.pdf"
 },
 {
 "symbol": "TIJARIA",
