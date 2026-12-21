@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T04:35:13Z",
+"fetchedAt": "2026-12-21T04:45:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T04:35:08Z",
+"fetchedAt": "2026-12-21T04:45:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T04:35:09Z",
+"fetchedAt": "2026-12-21T04:45:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T04:35:13Z",
-"count": 134,
+"fetchedAt": "2026-12-21T04:45:31Z",
+"count": 135,
 "error": null
 }
 },
@@ -2302,6 +2302,14 @@
 "title": "Regulatory/tax order",
 "detail": "Dhanuka Agritech Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/DHANUKA_18122026193610_Gstdemandorder__002_.pdf"
+},
+{
+"symbol": "DSSL",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Dynacons Systems & Solutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "https://nsearchives.nseindia.in/corporate/DSSL_19122026192321_CLARIFICATIONLETTERDSSLRESULTSNSESEPT2026.pdf"
 },
 {
 "symbol": "EBGNG",
