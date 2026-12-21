@@ -79,6 +79,10 @@
 "exact": true,
 "since": "2026-11-23"
 },
+"AKI|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
+},
 "ALKALI|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -111,9 +115,9 @@
 "exact": true,
 "since": "2026-11-20"
 },
-"APSISAERO|ESM|None|I": {
+"APSISAERO|ESM|None|II": {
 "exact": true,
-"since": "2026-11-23"
+"since": "2026-12-22"
 },
 "AQYLON|GSM|None|0": {
 "exact": true,
@@ -303,10 +307,6 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"CHEMPLASTS|ASM|short|I": {
-"exact": true,
-"since": "2026-12-14"
-},
 "CKKRETAIL|ESM|None|I": {
 "exact": true,
 "since": "2026-12-14"
@@ -395,10 +395,6 @@
 "exact": true,
 "since": "2026-12-14"
 },
-"DIVINEHIRA|ASM|short|I": {
-"exact": true,
-"since": "2026-12-14"
-},
 "DIVYADHAN|ASM|short|I": {
 "exact": true,
 "since": "2026-12-18"
@@ -422,6 +418,10 @@
 "EBGNG|ASM|long|I": {
 "exact": true,
 "since": "2026-11-06"
+},
+"EBIX|ASM|long|I": {
+"exact": true,
+"since": "2026-12-22"
 },
 "EDUCOMP|GSM|None|0": {
 "exact": true,
@@ -546,6 +546,10 @@
 "GRANDOAK|ASM|short|I": {
 "exact": true,
 "since": "2026-12-18"
+},
+"GREAVESCOT|ASM|long|I": {
+"exact": true,
+"since": "2026-12-22"
 },
 "GSLSU|ESM|None|I": {
 "exact": false,
@@ -675,6 +679,10 @@
 "exact": true,
 "since": "2026-12-08"
 },
+"JAINIK|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
+},
 "JALAN|GSM|None|0": {
 "exact": false,
 "since": "2026-11-04"
@@ -787,9 +795,13 @@
 "exact": true,
 "since": "2026-11-12"
 },
-"MANAKSIA|ASM|short|I": {
+"MANAKALUCO|ASM|short|I": {
 "exact": true,
-"since": "2026-12-21"
+"since": "2026-12-22"
+},
+"MANAKSIA|ESM|None|I": {
+"exact": true,
+"since": "2026-12-22"
 },
 "MANAKSTEEL|ASM|long|I": {
 "exact": true,
@@ -839,6 +851,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"MEGATHERM|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
+},
 "MENONBE|ASM|long|I": {
 "exact": true,
 "since": "2026-11-23"
@@ -859,9 +875,9 @@
 "exact": true,
 "since": "2026-12-21"
 },
-"MIRZAINT|ASM|short|I": {
+"MIRZAINT|ASM|long|I": {
 "exact": true,
-"since": "2026-12-16"
+"since": "2026-12-22"
 },
 "MLKFOOD|ESM|None|I": {
 "exact": true,
@@ -939,6 +955,10 @@
 "exact": true,
 "since": "2026-12-09"
 },
+"NIRAJISPAT|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
+},
 "NRL|ASM|long|I": {
 "exact": true,
 "since": "2026-11-18"
@@ -946,10 +966,6 @@
 "NURECA|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
-},
-"OCCLLTD|ASM|short|I": {
-"exact": true,
-"since": "2026-11-30"
 },
 "OLIL|ESM|None|I": {
 "exact": true,
@@ -986,6 +1002,10 @@
 "ORTINGLOBE|GSM|None|0": {
 "exact": true,
 "since": "2024-02-09"
+},
+"OWAIS|ASM|long|I": {
+"exact": true,
+"since": "2026-12-22"
 },
 "PAISALO|ASM|long|I": {
 "exact": true,
@@ -1051,6 +1071,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"PRIMECAB|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
+},
 "PRIORITY|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -1110,10 +1134,6 @@
 "RAJVIR|GSM|None|0": {
 "exact": true,
 "since": "2021-03-19"
-},
-"RAMANEWS|ASM|short|I": {
-"exact": true,
-"since": "2026-12-14"
 },
 "RATNAVEER|ASM|long|I": {
 "exact": true,
@@ -1278,10 +1298,6 @@
 "SHRENIK|GSM|None|0": {
 "exact": false,
 "since": "2026-11-04"
-},
-"SHRIKRISH|ASM|short|I": {
-"exact": true,
-"since": "2026-12-14"
 },
 "SHUKRAMED|ASM|long|I": {
 "exact": true,
@@ -1527,10 +1543,6 @@
 "exact": true,
 "since": "2026-11-18"
 },
-"TRIGYN|ASM|short|I": {
-"exact": true,
-"since": "2026-12-14"
-},
 "TRU|ESM|None|I": {
 "exact": true,
 "since": "2026-12-10"
@@ -1655,10 +1667,6 @@
 "exact": true,
 "since": "2024-06-28"
 },
-"VMARCIND|ASM|short|I": {
-"exact": true,
-"since": "2026-12-14"
-},
 "VMOBILE|ESM|None|I": {
 "exact": true,
 "since": "2026-12-07"
@@ -1671,6 +1679,10 @@
 "exact": true,
 "since": "2026-12-15"
 },
+"WALPAR|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
+},
 "WELCORP|ASM|long|I": {
 "exact": true,
 "since": "2026-08-24"
@@ -1682,6 +1694,10 @@
 "WINNY|GSM|None|0": {
 "exact": false,
 "since": "2026-11-04"
+},
+"WOL3D|ASM|short|I": {
+"exact": true,
+"since": "2026-12-22"
 },
 "WOMANCART|ASM|short|I": {
 "exact": true,
