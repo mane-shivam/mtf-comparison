@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-21T11:00:36Z",
+"fetchedAt": "2026-12-21T11:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:00:31Z",
+"fetchedAt": "2026-12-21T11:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:00:32Z",
+"fetchedAt": "2026-12-21T11:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T11:00:36Z",
-"count": 156,
+"fetchedAt": "2026-12-21T11:15:33Z",
+"count": 157,
 "error": null
 }
 },
@@ -2703,6 +2703,14 @@
 "title": "Litigation",
 "detail": "Mahindra Logistics Limited has informed the Exchange about intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. Detailed intimation in this regard is attached.",
 "link": "https://nsearchives.nseindia.in/corporate/MAHLOG18_18122026231454_SEintimationforpenaltyunderreg30_Punjab18122026Signed.pdf"
+},
+{
+"symbol": "MANBA",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Manba Finance Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf"
 },
 {
 "symbol": "MANINFRA",
