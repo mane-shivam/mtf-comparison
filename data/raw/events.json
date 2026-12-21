@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-21T13:00:47Z",
+"fetchedAt": "2026-12-21T13:15:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-21T13:00:42Z",
+"fetchedAt": "2026-12-21T13:15:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-21T13:00:43Z",
+"fetchedAt": "2026-12-21T13:15:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-21T13:00:47Z",
-"count": 181,
+"fetchedAt": "2026-12-21T13:15:31Z",
+"count": 185,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-21",
+"date": "2026-12-22",
 "symbols": [
 "AMBUJACEM",
 "BANDHANBNK",
@@ -2308,6 +2308,14 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=CHOICEIN"
 },
 {
+"symbol": "CIPLA",
+"date": "2027-01-22",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/CIPLA_21122026183423_Cipla_BM_Prior_20270122_vFSigned.pdf"
+},
+{
 "symbol": "COALINDIA",
 "date": "2026-12-21",
 "kind": "result",
@@ -2514,6 +2522,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/GANGOTRI_18122026153020_LET_055_NSE_LOC.pdf"
 },
 {
+"symbol": "GNA",
+"date": "2026-12-21",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from GNA Axles Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was ",
+"link": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf"
+},
+{
 "symbol": "GRADIENTE",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -2710,6 +2726,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22603_20261215_195233972_WEB.html"
 },
 {
+"symbol": "KEC",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and SEBI Circular dated January 30, 2026, details of the Order received from Assistant Commissioner, State GST Officer, Delhi are encl",
+"link": "https://nsearchives.nseindia.in/corporate/KEC_21122026183021_SE_Intimation_penalty.pdf"
+},
+{
 "symbol": "KOLTEPATIL",
 "date": "2026-12-18",
 "kind": "news",
@@ -2742,7 +2767,7 @@
 "level": "watch",
 "title": "Director/KMP resigned",
 "detail": "Laxmi Cotspin Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/LAXMICOT_ROID_106151_KMP_Doc.zip"
+"link": "https://nsearchives.nseindia.in/corporate/LAXMICOT_ROID_106152_KMP_Doc.zip"
 },
 {
 "symbol": "LIKHITHA",
@@ -2770,6 +2795,15 @@
 "title": "Director/KMP resigned",
 "detail": "Lux Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/LUXIND_ROID_106096_KMP_Doc.zip"
+},
+{
+"symbol": "MAHLIFE",
+"date": "2026-12-21",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Mahindra Lifespace Developers Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLIFE1_21122026183934_IncorporationofMahindraBloomsgd.pdf"
 },
 {
 "symbol": "MAHLOG",
