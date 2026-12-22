@@ -132,8 +132,10 @@ def test_a_day_flag_that_drops_out_for_a_run_is_not_sent_again():
     assert len(alerts.diff("SMT", s4, s5)) == 1  # the next session counts again
 
 
-def test_leverage_wobbles_are_quiet_and_each_direction_is_told_once_a_day():
+def test_leverage_wobbles_are_quiet_and_each_direction_is_told_once_a_day(monkeypatch):
     import alerts
+    day = {"d": "2026-12-21"}
+    monkeypatch.setattr(alerts, "today_ist", lambda: day["d"])
     base = {"name": "N", "surv": [], "ban": False, "band": None, "series": None, "events": {}}
     def snap(k, day="2026-12-21"):
         return {**base, "lev": {"kotak": k, "rupeezy": None}, "day": {"date": day, "flags": {}}}
@@ -152,7 +154,11 @@ def test_leverage_wobbles_are_quiet_and_each_direction_is_told_once_a_day():
     texts, last = run(2.0, 2.6, 2.0, 2.6, 2.0)
     assert texts == ["Kotak Neo leverage up 2.0× → 2.6×: you need less margin",
                      "Kotak Neo leverage cut 2.6× → 2.0×: you need more margin"]
+    # A second, deeper cut the same day is told.
+    assert run(4.0, 3.0, 2.0)[0] == ["Kotak Neo leverage cut 4.0× → 3.0×: you need more margin",
+                                     "Kotak Neo leverage cut 3.0× → 2.0×: you need more margin"]
     # Next day it can be told again.
+    day["d"] = "2026-12-22"
     nxt = snap(2.6, "2026-12-22")
     assert [a["text"] for a in alerts.diff("NEOGEN", last, nxt, {"kotak"})] == ["Kotak Neo leverage up 2.0× → 2.6×: you need less margin"]
     # Dropped from MTF is always told.

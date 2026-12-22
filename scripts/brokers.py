@@ -554,7 +554,7 @@ def main(env: dict | None = None) -> int:
             print(f"[brokers] {name}: ok; response shape (names and types only):")
             print(json.dumps(shape(raw), indent=1)[:6000])
             print(f"[brokers] {name} category labels: {json.dumps(labels(raw))}")
-        except (SyncError, requests.RequestException, KeyError, ValueError) as e:
+        except Exception as e:  # noqa: BLE001 - one broker's odd reply must not lose the other's sync
             msg = str(e) if isinstance(e, SyncError) else type(e).__name__
             last = prev.get(name) or {}
             # Keep the last good data, marked stale, so one failed login doesn't blank the site.

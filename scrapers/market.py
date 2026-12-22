@@ -246,6 +246,12 @@ def main() -> int:
                 got.update(part_)
         if pins and len(got) < len(pins) * 0.5:
             raise RuntimeError(f"prices for only {len(got)} of {len(pins)} pins")
+        # A stock whose price failed this run keeps its last one, marked stale: dropping it would leave a holding
+        # out of the margin maths (spare margin overstated).
+        old = prev.get("prices") or {}
+        for sym in pins:
+            if sym not in got and sym in old:
+                got[sym] = {**old[sym], "stale": True}
         return got
 
     ns = PoliteSession(referer="https://www.nseindia.com/")

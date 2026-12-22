@@ -97,11 +97,22 @@ def main() -> int:
         s = PoliteSession(referer=NSE_PAGE)
         s.s.headers["Accept"] = "application/json, text/plain, */*"
         s.get(NSE_PAGE)  # sets the cookies the API checks
-        entries = parse_nse_asm(s.get(NSE_ASM).json()) + parse_nse_gsm(s.get(NSE_GSM).json())
-        try:
-            entries += parse_nse_esm(s.get(NSE_ESM).json())
-        except Exception as e:  # noqa: BLE001 - ESM is optional; ASM/GSM still count
-            print(f"[surveillance] ESM failed: {e}")
+        entries, failed = [], 0
+        # A list that fails (or comes back empty when it had stocks) keeps its previous entries: otherwise every
+        # stock on it reads as "exited", then "entered" again on the next good run (urgent for a held stock).
+        for name, url, parse in (("ASM", NSE_ASM, parse_nse_asm), ("GSM", NSE_GSM, parse_nse_gsm), ("ESM", NSE_ESM, parse_nse_esm)):
+            old = [x for x in prev.get("entries", []) if x.get("ex") == "NSE" and x.get("list") == name]
+            try:
+                got = parse(s.get(url).json())
+                if not got and len(old) >= 5:
+                    raise ValueError("empty list")
+            except Exception as e:  # noqa: BLE001
+                failed += 1
+                if failed == 3:
+                    raise RuntimeError("every NSE list failed") from e
+                print(f"[surveillance] {name} failed, keeping its previous entries: {type(e).__name__}")
+                got = [{k: v for k, v in x.items() if k not in ("since", "exact")} for x in old]
+            entries += got
         if not entries:
             raise RuntimeError("NSE returned no rows")
         source = {"status": "ok", "count": len(entries), "fetchedAt": now_iso(), "error": None}

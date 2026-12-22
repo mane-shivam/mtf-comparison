@@ -134,6 +134,12 @@ jobs:
           fi
           cat merge.err >&2
 
+      # What the 5-minute check sent since this run started, so the same warning or headline isn't sent twice.
+      - name: Latest records of what was sent
+        continue-on-error: true
+        run: |
+          git fetch -q --depth=1 origin "${GITHUB_REF_NAME}" && git checkout FETCH_HEAD -- data/fast_seen.json data/news_pushed.json 2>/dev/null || true
+
       # Decrypts the synced positions for top-up warnings and builds the 08:00 IST summary.
       # Only hashes and the summary date are committed; the readable output is gitignored.
       - name: Portfolio checks and morning summary

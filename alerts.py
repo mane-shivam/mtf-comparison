@@ -112,6 +112,11 @@ def _stage(s: str) -> int:
     return STAGES.index(s) if s in STAGES else 0
 
 
+def today_ist() -> str:
+    from datetime import datetime, timedelta, timezone
+    return (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).date().isoformat()
+
+
 LEV_MIN_PP = 2.0  # margin-% points a leverage change must move to be told
 
 
@@ -125,10 +130,12 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
     # Leverage: brokers' lists wobble by 0.1× and flip back within the day (NEOGEN 2.6×/2.7× five times on 21 Dec).
     # A change counts when the margin needed moves LEV_MIN_PP points from the last level told (small steps add
     # up), and each direction is told once a day per broker. Dropped or newly funded always counts.
-    day_key = (cur.get("day") or {}).get("date") or (prev.get("day") or {}).get("date")
+    # Each direction once a day per broker, unless it goes further (a second real cut is told; flipping back to
+    # a level already told isn't). Day = IST calendar date, so a cut published before the open counts as today.
+    day_key = today_ist()
     ref_prev = prev.get("levRef") or {}
     told = (prev.get("levTold") or {}) if (prev.get("levTold") or {}).get("date") == day_key else {}
-    told = {"date": day_key, **{k: list(v) for k, v in told.items() if k != "date"}}
+    told = {"date": day_key, **{k: dict(v) for k, v in told.items() if k != "date" and isinstance(v, dict)}}
     ref_cur: dict = {}
     for b, label in BROKER_LABEL.items():
         p, c = prev.get("lev", {}).get(b), cur["lev"].get(b)
@@ -144,8 +151,11 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
             ref = c
         elif ref and c and abs(100 / c - 100 / ref) >= LEV_MIN_PP - 1e-9:
             way = "cut" if c < ref else "up"
-            if way not in told.get(b, []):
-                told.setdefault(b, []).append(way)
+            last = told.get(b, {}).get(way)
+            further = last is None or (100 / c - 100 / last >= LEV_MIN_PP - 1e-9 if way == "cut"
+                                       else 100 / last - 100 / c >= LEV_MIN_PP - 1e-9)
+            if further:
+                told.setdefault(b, {})[way] = c
                 if way == "cut":
                     add("watch", f"{label} leverage cut {ref}× → {c}×: you need more margin")
                 else:

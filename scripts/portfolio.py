@@ -139,7 +139,11 @@ def broker_avail(snapshot: dict | None, now: datetime) -> dict:
                 (raw["funds"].get("nse") or raw["funds"].get("exchange_combined"))["net_available"])
         except (KeyError, TypeError, ValueError, AttributeError):
             continue
-        if age < timedelta(hours=26):
+        # In market hours prices move: a figure read more than 45 minutes ago (a failed read since) would hide a
+        # fall, so the computed margin is used instead. Out of hours the last figure stands.
+        ist = now.astimezone(IST)
+        trading = ist.weekday() < 5 and (9, 15) <= (ist.hour, ist.minute) <= (15, 30)
+        if age < (timedelta(minutes=45) if trading else timedelta(hours=26)):
             out[b] = v
     return out
 
@@ -423,7 +427,7 @@ def main(now: datetime | None = None) -> int:
             PRIVATE.write_text(json.dumps(fresh, ensure_ascii=False, indent=1) + "\n")
         # Only today's tags matter; older ones can't repeat.
         seen["sent"] = [k for k in sent if k in {tag(passphrase, day, b, lv) for b in LABEL for lv in ("alert", "watch")}]
-        print(f"[portfolio] {len(payload.get('positions') or [])} positions, {len(fresh)} new top-up warnings")
+        print(f"[portfolio] checked; {'new top-up warnings' if fresh else 'no new top-up warnings'}")
 
     if now.hour >= SUMMARY_HOUR and seen.get("summary") != today.isoformat():
         pins = load_json(ROOT / "data" / "pins.json", {}).get("pins") or []

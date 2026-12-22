@@ -46,3 +46,29 @@ def test_stage_of():
 def test_nse_esm():
     rows = surveillance.parse_nse_esm([{"symbol": "3IINFOLTD", "esmSurvIndicator": "Stage II", "survDesc": "ESM II"}])
     assert rows == [{"symbol": "3IINFOLTD", "ex": "NSE", "list": "ESM", "term": None, "stage": "II", "desc": "ESM II"}]
+
+
+def test_a_failed_list_keeps_its_previous_entries(tmp_path, monkeypatch):
+    import json
+    from scrapers import surveillance as sv
+    prev = {"entries": [{"symbol": "ABC", "ex": "NSE", "list": "ESM", "term": None, "stage": "I", "since": "2026-12-01", "exact": True}],
+            "sources": {}}
+    out = tmp_path / "s.json"
+    out.write_text(json.dumps(prev))
+    monkeypatch.setattr(sv, "OUT", out)
+    monkeypatch.setattr(sv, "SEEN", tmp_path / "seen.json")
+
+    class S:
+        def __init__(self, *a, **k):
+            self.s = type("x", (), {"headers": {}})()
+
+        def get(self, url):
+            if url == sv.NSE_ESM:
+                raise OSError("down")
+            return type("r", (), {"json": lambda self: {}})()
+    monkeypatch.setattr(sv, "PoliteSession", S)
+    monkeypatch.setattr(sv, "parse_nse_asm", lambda j: [{"symbol": "XYZ", "ex": "NSE", "list": "ASM", "term": "ST", "stage": "I"}])
+    monkeypatch.setattr(sv, "parse_nse_gsm", lambda j: [])
+    assert sv.main() == 0
+    syms = {(e["symbol"], e["list"]) for e in json.loads(out.read_text())["entries"]}
+    assert syms == {("XYZ", "ASM"), ("ABC", "ESM")}
