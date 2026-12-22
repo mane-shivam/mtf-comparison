@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T12:34:49Z",
+"fetchedAt": "2026-12-22T12:45:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T12:34:43Z",
+"fetchedAt": "2026-12-22T12:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T12:34:44Z",
+"fetchedAt": "2026-12-22T12:45:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T12:34:49Z",
-"count": 188,
+"fetchedAt": "2026-12-22T12:45:32Z",
+"count": 191,
 "error": null
 }
 },
@@ -105,6 +105,10 @@
 "band": 2,
 "series": "BE"
 },
+"RETAIL": {
+"band": 2,
+"series": "BE"
+},
 "SANWARIA": {
 "band": 2,
 "series": "BZ"
@@ -122,6 +126,10 @@
 "series": "BZ"
 },
 "TIKONA": {
+"band": 2,
+"series": "BE"
+},
+"UNIVPHOTO": {
 "band": 2,
 "series": "BE"
 },
@@ -235,7 +243,7 @@
 },
 "ARCOTECH": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "ARENTERP": {
 "band": 5,
@@ -387,7 +395,7 @@
 },
 "DIGJAMLMTD": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "DOLLEX": {
 "band": 5,
@@ -494,6 +502,10 @@
 "series": "BE"
 },
 "GRADIENTE": {
+"band": 5,
+"series": "EQ"
+},
+"GRANDOAK": {
 "band": 5,
 "series": "EQ"
 },
@@ -705,6 +717,10 @@
 "band": 5,
 "series": "BE"
 },
+"MANAKSIA": {
+"band": 5,
+"series": "BE"
+},
 "MANAKSTEEL": {
 "band": 5,
 "series": "EQ"
@@ -756,10 +772,6 @@
 "MODISONLTD": {
 "band": 5,
 "series": "EQ"
-},
-"MONOMARK": {
-"band": 5,
-"series": "BE"
 },
 "MONTEIL": {
 "band": 5,
@@ -933,10 +945,6 @@
 "band": 5,
 "series": "BE"
 },
-"RETAIL": {
-"band": 5,
-"series": "BE"
-},
 "RHETAN": {
 "band": 5,
 "series": "EQ"
@@ -966,6 +974,10 @@
 "series": "EQ"
 },
 "SADBHIN": {
+"band": 5,
+"series": "EQ"
+},
+"SADHNANIQ": {
 "band": 5,
 "series": "EQ"
 },
@@ -1178,10 +1190,6 @@
 "series": "EQ"
 },
 "UGARSUGAR": {
-"band": 5,
-"series": "BE"
-},
-"UNIVPHOTO": {
 "band": 5,
 "series": "BE"
 },
@@ -1437,10 +1445,6 @@
 "band": 10,
 "series": "EQ"
 },
-"GRANDOAK": {
-"band": 10,
-"series": "EQ"
-},
 "GRAVISSHO": {
 "band": 10,
 "series": "EQ"
@@ -1609,10 +1613,6 @@
 "band": 10,
 "series": "EQ"
 },
-"MANAKSIA": {
-"band": 10,
-"series": "EQ"
-},
 "MANGALAM": {
 "band": 10,
 "series": "EQ"
@@ -1701,10 +1701,6 @@
 "band": 10,
 "series": "EQ"
 },
-"SADHNANIQ": {
-"band": 10,
-"series": "EQ"
-},
 "SAKSOFT": {
 "band": 10,
 "series": "EQ"
@@ -1758,6 +1754,10 @@
 "series": "EQ"
 },
 "SIGIND": {
+"band": 10,
+"series": "EQ"
+},
+"SILLVERTON": {
 "band": 10,
 "series": "EQ"
 },
@@ -3048,6 +3048,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PSB_21122026195819_bsense21122026sca1.pdf"
 },
 {
+"symbol": "PVP",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "PVP Ventures Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/PVP_ROID_106217_KMP_Doc.zip"
+},
+{
 "symbol": "RAMANEWS",
 "date": "2026-12-19",
 "kind": "news",
@@ -3186,6 +3195,14 @@
 "title": "Litigation",
 "detail": "Shadowfax Technologies Limited has informed the Exchange regarding Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/9900590024_22122026144659_Disclosure_Reg.pdf"
+},
+{
+"symbol": "SHAHINVEST",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Shah Investor's Home Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "-"
 },
 {
 "symbol": "SHAILY",
@@ -3379,6 +3396,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Tijaria Polypipes Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf"
+},
+{
+"symbol": "TRANSWORLD",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "TRANSWORLD SHIPPING LINES LIMITED has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TRANSWORLD_22122026180455_Reg_30CreditRatingCRISILsigned.pdf"
 },
 {
 "symbol": "TRAVELPLUS",
