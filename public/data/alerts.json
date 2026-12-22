@@ -1,21 +1,5 @@
 [
 {
-"symbol": "CARTRADE",
-"name": "Cartrade Tech Limited",
-"level": "info",
-"text": "Delivery 60% vs 40% average",
-"link": null,
-"at": "2026-12-07T11:32:09Z"
-},
-{
-"symbol": "HAL",
-"name": "Hindustan Aeronautics Limited",
-"level": "good",
-"text": "Rupeezy leverage up 4.0× → 4.1×: you need less margin",
-"link": null,
-"at": "2026-12-08T01:32:17Z"
-},
-{
 "symbol": "LAURUSLABS",
 "name": "Laurus Labs Limited",
 "level": "good",
@@ -4798,5 +4782,21 @@
 "text": "Up 5.3% today at ₹607.40",
 "link": null,
 "at": "2026-12-22T07:01:39Z"
+},
+{
+"symbol": "SUVEN",
+"name": "Suven Life Sciences Limited",
+"level": "info",
+"text": "Volume 3.1× the 20-day average",
+"link": null,
+"at": "2026-12-22T07:16:41Z"
+},
+{
+"symbol": "DIACABS",
+"name": "Diamond Power Infrastructure Limited",
+"level": "alert",
+"text": "At or near the lower circuit (10% band): selling may not fill",
+"link": null,
+"at": "2026-12-22T07:16:41Z"
 }
 ]
