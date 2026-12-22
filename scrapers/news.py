@@ -78,7 +78,8 @@ MAX_ALSO = 6  # other outlets' copies kept per story
 FRESH_HOURS = 6
 # Brand names a headline uses instead of the company name.
 ALIASES = {
-    "INDIGO": ["IndiGo", "InterGlobe"], "GVT&D": ["GE Vernova T&D", "GE T&D India"],
+    "INDIGO": ["IndiGo", "InterGlobe"], "FIBE": ["Fibe"], "HINDUNILVR": ["HUL"], "INCRDFIN": ["InCred"],
+    "KIRLOSENG": ["Kirloskar Oil"], "KPIL": ["Kalpataru Projects"], "SPAL": ["SP Apparels", "S.P. Apparels"], "GVT&D": ["GE Vernova T&D", "GE T&D India"],
     "POWERINDIA": ["Hitachi Energy India"], "IGIL": ["IGI India", "International Gemological Institute (India)"], "PAYTM": ["Paytm", "One 97"], "POLICYBZR": ["PB Fintech", "Policybazaar"],
     "M&M": ["Mahindra & Mahindra", "M&M"], "BALKRISIND": ["Balkrishna Industries", "BKT"], "GROWW": ["Groww"],
     "PWL": ["PhysicsWallah", "Physics Wallah"], "LENSKART": ["Lenskart"], "URBANCO": ["Urban Company"],
@@ -92,7 +93,7 @@ ALIASES = {
 # Symbols that are also ordinary words, other companies' names or index names: never matched as a bare word.
 AMBIGUOUS = {"BSE", "NSE", "ACE", "SJS", "IGIL", "ICIL", "AZAD", "APOLLO", "INDIGO", "SOLARA", "CHALET", "AMBER",
              "DIXON", "SHAILY", "BIOCON", "GLENMARK", "SUVEN", "CENTUM", "AETHER", "CRAFTSMAN", "MANKIND", "ENTERO",
-             "NELCAST", "RUBICON", "SIGMAADV", "AKUMS", "PGIL", "HEGAM", "ZENTEC", "RAYMOND", "INDGN", "SGFIN",
+             "NELCAST", "RUBICON", "SIGMAADV", "AKUMS", "PGIL", "HEGAM", "ZENTEC", "RAYMOND", "INDGN", "SGFIN", "APEX",
              # Ordinary words: "urban development", "persistent inflation", "endurance race".
              "URBANCO", "PERSISTENT", "ENDURANCE"}
 STOP = {"limited", "ltd", "the", "co", "company", "corporation", "corp"}
@@ -110,8 +111,9 @@ def norm(s: str) -> str:
 
 
 # Indian arms of global companies: the two-word form is the global parent ("GE Vernova", "Hitachi Energy",
-# "International Gemological"), so only the full Indian name or an alias counts.
-PARENT_NAMED = {"GVT&D", "POWERINDIA", "IGIL"}
+# "International Gemological"), so only the full Indian name or an alias counts. Also names whose first two
+# words are initials ("S. P." of S. P. Apparels).
+PARENT_NAMED = {"GVT&D", "POWERINDIA", "IGIL", "SPAL"}
 
 
 def names_for(sym: str, name: str, taken: set[str]) -> list[str]:
