@@ -329,7 +329,8 @@ def test_fastcheck_run_sends_once_and_commits_only_hashes(tmp_path, monkeypatch)
     monkeypatch.setattr(pf, "SEEN", tmp_path / "seen.json")
     monkeypatch.setattr(fastcheck, "PUB", pub)
     monkeypatch.setattr(fastcheck, "FAST_SEEN", tmp_path / "fast_seen.json")
-    monkeypatch.setattr(fastcheck, "fetch_prices", lambda syms: {"CDSL": {"p": 1380, "prev": 1500}})
+    monkeypatch.setattr(fastcheck, "fetch_prices", lambda syms: {"CDSL": {"p": 1380, "prev": 1500, "date": "2026-12-23"}})
+    monkeypatch.setattr(fastcheck, "breaking_news", lambda held, now, site: ([], []))
     sent = []
     monkeypatch.setattr(fastcheck.notify, "deliver", lambda msgs, site: sent.extend(msgs))
     monkeypatch.setenv("POSITIONS_PASSPHRASE", pw)
@@ -340,6 +341,31 @@ def test_fastcheck_run_sends_once_and_commits_only_hashes(tmp_path, monkeypatch)
     assert fastcheck.main(at) == 0 and len(sent) == 1  # not again
     saved = (tmp_path / "fast_seen.json").read_text()
     assert "CDSL" not in saved and "kotak" not in saved
+    # A holiday: Yahoo's last price is from an earlier session, so nothing is told again.
+    sent.clear()
+    monkeypatch.setattr(fastcheck, "FAST_SEEN", tmp_path / "fast_seen2.json")
+    monkeypatch.setattr(fastcheck, "fetch_prices", lambda syms: {"CDSL": {"p": 1380, "prev": 1500, "date": "2026-12-24"}})
+    assert fastcheck.main(_dt(2026, 12, 25, 6, 0, tzinfo=_tz.utc)) == 0 and sent == []
+
+
+def test_breaking_news_on_held_stocks_once(monkeypatch, tmp_path):
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+    import fastcheck
+    from scrapers import news
+    now = _dt(2026, 12, 23, 6, 0, tzinfo=_tz.utc)
+    its = [{"t": "CDSL shares tank 6% after SEBI order", "src": "RedBox India", "url": "https://t.me/x/1", "at": now - _td(minutes=20)},
+           {"t": "CDSL Q1 FY26 results call on July 28", "src": "RedBox India", "url": "https://t.me/x/2", "at": now - _td(minutes=20)},
+           {"t": "Stocks to watch: CDSL, BSE, Angel One, CAMS", "src": "Moneycontrol", "url": "https://t.me/x/3", "at": now - _td(minutes=10)},
+           {"t": "CDSL old story", "src": "RedBox India", "url": "https://t.me/x/4", "at": now - _td(hours=5)}]
+    monkeypatch.setattr(news, "read_telegram", lambda s, ch, src, since: its if src == "RedBox India" else [])
+    monkeypatch.setattr(news, "FEEDS", [])
+    monkeypatch.setattr(fastcheck, "load_json", lambda p, d: [{"symbol": "CDSL", "name": "Central Depository Services (India) Limited"}] if "master" in str(p) else d)
+    msgs, ids = fastcheck.breaking_news(["CDSL"], now, "https://x/")
+    assert len(msgs) == 1 and msgs[0][0] == "News on CDSL (you hold it)"
+    assert msgs[0][1] == "📰 [Regulatory] 🔴 CDSL shares tank 6% after SEBI order (RedBox India)"
+    assert msgs[0][2] == fastcheck.notify.PRIORITY_SURVEILLANCE and msgs[0][3] == "https://x/#news=CDSL"
+    fastcheck.notify.mark_news_pushed(ids, now)
+    assert fastcheck.breaking_news(["CDSL"], now, "https://x/") == ([], [])
 
 
 def test_risk_check_before_the_open():

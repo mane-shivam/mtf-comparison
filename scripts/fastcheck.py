@@ -10,7 +10,7 @@ Only hashes of what was sent are committed (data/fast_seen.json), never stock na
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
@@ -63,6 +63,19 @@ def drift(positions: list[dict], base: dict, now: dict, mtf: dict | None) -> dic
     return out
 
 
+def today_only(fresh: dict, base: dict, day: str) -> dict:
+    """Prices from today's session only (on a holiday Yahoo still returns the last session, and its move would be
+    told again), with the previous close taken from market.json when that has it for today: the refresh
+    corrects it for Yahoo's missed bars."""
+    out = {}
+    for sym, px in fresh.items():
+        if px.get("date") != day:
+            continue
+        b = base.get(sym) or {}
+        out[sym] = {**px, "prev": b["prev"]} if b.get("date") == day and b.get("prev") else px
+    return out
+
+
 def checks(positions: list[dict], rates: dict, base: dict, fresh: dict, reported: dict, bands: dict,
            mtf: dict | None, today) -> list[dict]:
     """[{key, level, title, body, sym?}] for everything worth sounding now."""
@@ -112,8 +125,11 @@ def main(now: datetime | None = None) -> int:
     rows = load_json(PUB / "mtf.json", None)
     mtf = {r["symbol"]: r for r in rows} if isinstance(rows, list) else None
     bands = load_json(PUB / "events.json", {}).get("bands") or {}
-    fresh = fetch_prices(sorted({p["sym"] for p in positions}))
     today = now.astimezone(IST).date()
+    fresh = today_only(fetch_prices(sorted({p["sym"] for p in positions})), base, today.isoformat())
+    if not fresh:
+        print("[fastcheck] no prices from today's session (holiday?): skipped")
+        return 0
     items = checks(positions, payload.get("rates") or {}, base, fresh, reported, bands, mtf, today)
 
     day = today.isoformat()
@@ -132,10 +148,62 @@ def main(now: datetime | None = None) -> int:
         link = f"{site}#open={quote(i['sym'])}" if site and i.get("sym") else site
         msgs.append((i["title"], i["body"], prio, link))
     FAST_SEEN.write_text(json.dumps({"day": day, "sent": sorted(sent)}) + "\n")
-    print(f"[fastcheck] {len(positions)} positions, {len(fresh)} prices, {len(msgs)} new warnings")
-    if msgs:
-        notify.deliver(msgs, site)
+    news_ids: list[str] = []
+    try:
+        news_msgs, news_ids = breaking_news(sorted({p["sym"] for p in positions}), now, site)
+        msgs += news_msgs
+    except Exception as e:  # noqa: BLE001 - news must never stop the margin warnings
+        print(f"[fastcheck] news: {type(e).__name__}")
+    print(f"[fastcheck] {len(msgs)} new messages")
+    if msgs and notify.deliver(msgs, site) == 0 and news_ids:
+        notify.mark_news_pushed(news_ids, now)
     return 0
+
+
+NEWS_WINDOW = timedelta(minutes=90)  # how far back a headline still counts as breaking
+
+
+def breaking_news(held: list[str], now: datetime, site: str | None) -> tuple[list[tuple], list[str]]:
+    """Headlines on stocks you hold from the fast sources (channel feeds and the Telegram flashes, RedBox first),
+    in the last NEWS_WINDOW, not pushed before (by this check or the 15-minute refresh). One message per stock."""
+    from scrapers import news
+    names = {r["symbol"]: r["name"] for r in load_json(ROOT / "data" / "nse" / "master.json", [])}
+    names.update({r["symbol"]: r["name"] for r in load_json(PUB / "mtf.json", []) if isinstance(r, dict)})
+    stocks = {s: news.names_for(s, names.get(s, s), set()) for s in held}
+    stocks = {s: v for s, v in stocks.items() if v}
+    if not stocks:
+        return [], []
+    sess = news.PoliteSession(referer="https://t.me/")
+    since = now - NEWS_WINDOW
+    items: list[dict] = []
+    for src, ch in news.TELEGRAM.items():
+        try:
+            items += news.read_telegram(sess, ch, src, since)
+        except Exception as e:  # noqa: BLE001
+            print(f"[fastcheck] news {src}: {type(e).__name__}")
+    for src, url in news.FEEDS:
+        try:
+            items += news.parse_rss(sess.get(url).text, src)
+        except Exception:  # noqa: BLE001
+            pass
+    items = [it for it in items if it["at"] >= since and news.keep(it)]
+    pushed = notify.news_pushed()
+    msgs, ids = [], []
+    for sym, its in sorted(news.match(items, stocks).items()):
+        fresh = []
+        for it in sorted(its, key=lambda x: x["at"], reverse=True):
+            nid = news.item_id(it["t"])
+            lab = news.label(it["t"])
+            if nid in pushed or nid in ids or lab.get("roundup"):
+                continue
+            ids.append(nid)
+            fresh.append({"t": it["t"], "src": it["src"], **lab})
+        if fresh:
+            bad = any(f.get("tone") == "down" or f.get("kind") in ("Regulatory", "Pledge") for f in fresh)
+            msgs.append((f"News on {sym} (you hold it)", "\n".join(notify.news_line(f) for f in fresh[:6]),
+                         notify.PRIORITY_SURVEILLANCE if bad else notify.PRIORITY_PORTFOLIO,
+                         f"{site}#news={quote(sym)}" if site else None))
+    return msgs, ids
 
 
 if __name__ == "__main__":

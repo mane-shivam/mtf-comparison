@@ -42,7 +42,7 @@ NEW = ROOT / "data" / "news_new.json"
 PINS = ROOT / "data" / "pins.json"
 NAMES = ROOT / "public" / "data" / "mtf.json"
 MASTER = ROOT / "data" / "nse" / "master.json"
-GOOGLE = "https://news.google.com/rss/search?q={q}+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+GOOGLE = "https://news.google.com/rss/search?q={q}+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
 # Outlets' own feeds: (source, url). Several feeds per outlet, since each feed carries only one section.
 FEEDS = [
     ("Economic Times", "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms"),
@@ -72,7 +72,7 @@ TELEGRAM = {"RedBox India": "Indiaredboxglobal", "Moneycontrol": "moneycontrolco
 REQUIRED = {"RedBox India"}
 TG_PAGES = 15  # at most this many pages (about 20 posts each) back per channel per run
 BATCH = 8
-DAYS = 7
+DAYS = 2  # nothing older than 48 hours is kept or shown
 PER_STOCK = 20  # stories per stock
 MAX_ALSO = 6  # other outlets' copies kept per story
 FRESH_HOURS = 6
@@ -166,6 +166,120 @@ MARKET = re.compile(r" (shares?|stocks?|price|target|rating|buy|sell|hold|q[1-4]
 # Quote pages and grey-market trackers that Google News lists as headlines: not news.
 NOT_NEWS = re.compile(r"share price today|stock price live|price live nse|live nse|ipo gmp|grey market premium|"
                       r"share price news: price rise|trader analysis \| stockiq", re.I)
+
+
+# Google News also lists SEO aggregators that re-date old stories (scanx.trade's "earnings call on July 28" in
+# December, Univest's "X vs Y share: Q2 P/E" pages, MarketsMojo, Kalkine, Multibagg AI, Dailyhunt). From Google
+# News only these outlets count; the outlets' own feeds and the Telegram channels are kept as they are.
+TRUSTED = ("economic times", "economictimes", "et now", "etnow", "et markets", "moneycontrol", "business standard",
+           "mint", "cnbc", "ndtv profit", "financial express", "businessline", "the hindu", "reuters", "bloomberg",
+           "business today", "zee business", "upstox", "times of india", "hindustan times", "indian express",
+           "outlook business", "fortune india", "inc42", "entrackr", "yourstory", "news18", "bq prime", "redbox")
+
+
+def trusted(item: dict) -> bool:
+    if item.get("via") != "google":
+        return True
+    src = (item.get("src") or "").lower()
+    return any(t in src for t in TRUSTED)
+
+
+MONTHS = {m: i + 1 for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"))}
+_MON = (r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|"
+        r"nov(?:ember)?|dec(?:ember)?)\.?")
+_MD = re.compile(rf"(?<!until )(?<!till )(?<!by )(?<!upto )(?<!up to )(?<!before )(?<!through )"
+                 rf"\b(?:{_MON}\s+(\d{{1,2}})\b|(\d{{1,2}})(?:st|nd|rd|th)?\s+{_MON})(?!\s*,?\s*20\d\d)(?!\s*\d)", re.I)
+_QTR = re.compile(r"\bq([1-4])\s*(?:fy\s*'?(\d{2,4}))?\b", re.I)
+_YEAR = re.compile(r"\bin (20[12]\d)\b(?![-/])", re.I)  # "readies Sky for F1 in 2017"; not "Scheme 2023" or "FY 2022-23"
+
+
+def _fy_quarter(at: datetime) -> tuple[int, int]:
+    """(fiscal year, quarter) of a date: India's FY27 runs Apr 2026 - Mar 2027."""
+    fy = at.year + 1 if at.month >= 4 else at.year
+    return fy % 100, (at.month - 4) % 12 // 3 + 1
+
+
+def stale(title: str, at: datetime) -> bool:
+    """A headline about something well before it was dated: a past date ("call on July 28" dated December), an
+    old quarter (Q1/Q2 results in December), or only past years. Such items are old stories re-dated by a site."""
+    if at.tzinfo is None:
+        at = at.replace(tzinfo=timezone.utc)
+    for m in _MD.finditer(title):
+        mon = (m.group(1) or m.group(4) or "")[:3].lower()
+        day = int(m.group(2) or m.group(3))
+        if mon not in MONTHS or not 1 <= day <= 31:
+            continue
+        best = None
+        for y in (at.year - 1, at.year, at.year + 1):  # the reading of the date nearest the item
+            try:
+                d = datetime(y, MONTHS[mon], day, tzinfo=timezone.utc)
+            except ValueError:
+                continue
+            if best is None or abs(d - at) < abs(best - at):
+                best = d
+        if best and at - best > timedelta(days=10):
+            return True
+    fy, q = _fy_quarter(at)
+    for m in _QTR.finditer(title):
+        qn = int(m.group(1))
+        y = m.group(2)
+        qfy = (int(y) % 100) if y else (fy if qn < q else fy - 1 if qn > q else fy)
+        if qn == q and not y:
+            continue  # this quarter (an outlook, or a results date)
+        # Results for a quarter are news until about two months after it ends (its results season).
+        ends = (qfy - 1) * 4 + qn  # quarter index
+        now_idx = (fy - 1) * 4 + q
+        if now_idx - ends >= 2:
+            return True
+    years = [int(y) for y in _YEAR.findall(title)]
+    if years and max(years) < at.year - (1 if at.month <= 2 else 0):
+        return True
+    return False
+
+
+# What a story is about, for a chip on the site and the order of notifications. First match wins.
+KINDS = [
+    ("Pledge", r"\bpledg"),
+    ("Block/bulk deal", r"\b(block|bulk) deal|\bstake sale|\boffloads?\b|\bofs\b"),
+    ("Results", r"\bq[1-4]\b|results?\b|\bprofit\b|\bnet loss\b|\brevenue\b|\bebitda\b|\bmargins?\b|earnings"),
+    ("Order win", r"\border(s)? (win|worth|from|of)\b|\bbags?\b|\bwins?\b.*\b(order|contract)|\bcontract\b|\bLoA\b|letter of award"),
+    ("Deal/stake", r"\bacqui|\bmerger|\bamalgamat|\bstake\b|\bjoint venture|\bjv\b|\bbuyout|\bdemerg"),
+    ("Rating/target", r"\btarget\b|\bupgrade|\bdowngrade|\brating\b|\bbuy call|\boverweight|\bunderweight|\bbrokerage|\binitiates coverage"),
+    ("Fund raise", r"\bqip\b|\bpreferential|\brights issue|\bfund ?rais|\braises? ₹|\bncds?\b|\bipo\b|\bwarrants\b"),
+    ("Management", r"\bceo\b|\bcfo\b|\bmd\b|\bresign|\bappoint|\bchairman|\bsteps down|\bexits\b"),
+    ("Regulatory", r"\bsebi\b|\bed\b raid|\braid|\bgst\b|\btax (order|demand|notice)|\bpenalty|\busfda\b|\bwarning letter|\bobservations?\b|\bcourt\b|\bnclt\b|\bprobe\b|\bban\b|\bsuspend"),
+    ("Dividend/action", r"\bdividend|\bsplit\b|\bbonus\b|\bbuyback|\brecord date|\bex-date"),
+]
+_KINDS = [(k, re.compile(p, re.I)) for k, p in KINDS]
+GOOD = re.compile(r"\b(surges?|soars?|jumps?|rall(y|ies)|gains?|rises?|climbs?|record high|upgrade[sd]?|beats?|wins?|bags?|"
+                  r"approval|approved|higher|growth|up \d|raises target|top gainer)\b", re.I)
+BAD = re.compile(r"\b(falls?|slumps?|tanks?|plunges?|crash(es)?|drops?|slips?|declines?|downgrade[sd]?|miss(es)?|loss|"
+                 r"penalty|raid|probe|resigns?|warning letter|observations|cut[s]? target|lower circuit|default|fraud|"
+                 r"pledge|top loser|down \d)\b", re.I)
+ROUNDUP = re.compile(r"stocks? to (watch|buy)|stocks in (news|focus)|shares in focus|buzzing stocks|top (gainers|losers)|"
+                     r"among (stocks|top)|stock picks|picks for|hot stocks|trade setup|market (live|wrap|highlights)|"
+                     r"sensex|nifty (today|live|ends|closes|opens)|\bvs\b.*\bshare\b", re.I)
+
+
+def label(title: str) -> dict:
+    """{kind, tone, roundup}: a type for the story, its tone where the words make it clear, and whether it's a
+    roundup of many stocks (shown on the site, never pushed)."""
+    kind = next((k for k, r in _KINDS if r.search(title)), None)
+    g, b = bool(GOOD.search(title)), bool(BAD.search(title))
+    names = len(re.findall(r",", title))
+    out: dict = {}
+    if kind:
+        out["kind"] = kind
+    if g != b:
+        out["tone"] = "up" if g else "down"
+    if ROUNDUP.search(title) or names >= 3:
+        out["roundup"] = True
+    return out
+
+
+def keep(item: dict) -> bool:
+    at = item["at"] if isinstance(item["at"], datetime) else datetime.fromisoformat(str(item["at"]).replace("Z", "+00:00"))
+    return trusted(item) and not stale(item["t"], at)
 
 
 def match(items: list[dict], stocks: dict[str, list[str]]) -> dict[str, list[dict]]:
@@ -349,7 +463,7 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
     for i in range(0, len(syms), BATCH):
         q = " OR ".join(f'"{stocks[x][0]}"' for x in syms[i:i + BATCH])
         try:
-            items += parse_rss(s.get(GOOGLE.format(q=quote_plus(q))).text)
+            items += [{**x, "via": "google"} for x in parse_rss(s.get(GOOGLE.format(q=quote_plus(q))).text)]
         except Exception as e:  # noqa: BLE001
             failed += 1
             print(f"[news] Google News batch {i // BATCH + 1}: {type(e).__name__}")
@@ -357,16 +471,18 @@ def main(now: datetime | None = None, fast: bool = False) -> int:
             for i in [x["id"], *(a["id"] for a in x.get("also") or [])]}
     keep_from = now - timedelta(days=DAYS)
     out: dict[str, list[dict]] = {}
+    items = [it for it in items if keep(it)]
     for sym, its in match(items, stocks).items():
         for it in its:
             if it["at"] >= keep_from:
                 out.setdefault(sym, []).append({"id": item_id(it["t"]), "t": it["t"], "src": it["src"].strip(), "url": it["url"],
-                                                "at": it["at"].isoformat().replace("+00:00", "Z")})
+                                                "at": it["at"].isoformat().replace("+00:00", "Z"),
+                                                **({"via": "google"} if it.get("via") == "google" else {}), **label(it["t"])})
     # Earlier headlines still inside the window stay, so a quiet hour doesn't empty a stock.
     for sym, old in ((prev or {}).get("stocks") or {}).items():
         if sym in stocks:
             # Re-checked against today's matching rules, so a rule tightened later also clears old headlines.
-            kept = [x for x in old if x["at"] >= keep_from.isoformat().replace("+00:00", "Z")]
+            kept = [{**x, **label(x["t"])} for x in old if x["at"] >= keep_from.isoformat().replace("+00:00", "Z") and keep(x)]
             kept = [{**x, "also": [a for a in x.get("also") or [] if match([a], {sym: stocks[sym]})]}
                     for x in kept if match([x], {sym: stocks[sym]})]
             out.setdefault(sym, []).extend(kept)

@@ -137,3 +137,35 @@ def test_a_global_parent_is_not_its_indian_arm():
                       item("GE Vernova T&D India bags ₹500 crore order"),
                       item("Hitachi Energy India Q3 profit doubles")], st)
     assert {k: len(v) for k, v in got.items()} == {"AZAD": 1, "GVT&D": 1, "POWERINDIA": 1}
+
+
+def test_old_stories_redated_by_aggregators_are_dropped():
+    from datetime import datetime, timezone
+    from scrapers import news
+    at = datetime(2026, 12, 22, 10, tzinfo=timezone.utc)
+    old = ["Aeroflex Industries to host Q1FY27 earnings call on July 28", "Azad Engineering sets Sept 29 AGM to approve CEO pay hike",
+           "Tata Communications readies Sky for F1 in UHD in 2017", "TD Power Systems Reports Strong Q3FY26 Results",
+           "Block deals on Dec 2: Paytm share worth ₹2,233 crore changes hands"]
+    fresh = ["AXIS BANK: CO TO CONSIDER Q3 RESULTS ON JAN 16", "Acme Q2 FY27 results: profit up 20%",
+             "Defence stocks today, December 18: MTAR jumps, Paras Defence declines 1.97%",
+             "RAILTEL: ORDER WORTH ₹47 CRORE; EXECUTION PERIOD UNTIL DECEMBER 2",
+             "Venus Pipes gets ISO 19443:2018 certification", "KEC gets GST demand for FY 2022-23",
+             "TD Power ESOP allotment under 2019 Plan", "Acme record date December 30"]
+    assert [t for t in old if not news.stale(t, at)] == []
+    assert [t for t in fresh if news.stale(t, at)] == []
+
+
+def test_from_google_news_only_known_outlets_count():
+    from scrapers import news
+    assert news.trusted({"via": "google", "src": "The Economic Times"})
+    assert news.trusted({"via": "google", "src": "CNBC TV18"})
+    assert not news.trusted({"via": "google", "src": "scanx.trade"})
+    assert not news.trusted({"via": "google", "src": "Univest"})
+    assert news.trusted({"src": "RedBox India"})  # Telegram and outlet feeds are kept
+
+
+def test_labels():
+    from scrapers import news
+    assert news.label("Acme bags ₹500 crore order from NHAI") == {"kind": "Order win", "tone": "up"}
+    assert news.label("Acme shares tank 8% after USFDA warning letter") == {"kind": "Regulatory", "tone": "down"}
+    assert news.label("Stocks to watch: Acme, Beta, Gamma, Delta").get("roundup")

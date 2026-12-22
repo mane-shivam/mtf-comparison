@@ -15,6 +15,7 @@ import os
 import re
 from datetime import datetime, timedelta, timezone
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -51,6 +52,39 @@ ICON = {"alert": "🔴", "watch": "🟠", "info": "🔵", "good": "🟢"}
 ORDER = {"alert": 0, "watch": 1, "good": 2, "info": 3}
 MAX_LINES = 40
 NEWS_EACH = 4  # stocks with their own news message per run
+NEWS_PUSHED = ROOT / "data" / "news_pushed.json"  # HMAC tags of headlines already pushed (no titles, no stocks)
+TONE = {"up": "🟢", "down": "🔴"}
+
+
+def news_line(n: dict) -> str:
+    """📰 [Results] 🔴 Title (Source): the story's type and tone first, so the phone shows what it is at a glance."""
+    kind = f"[{n['kind']}] " if n.get("kind") else ""
+    return f"📰 {kind}{TONE.get(n.get('tone'), '')}{' ' if n.get('tone') in TONE else ''}{n['t']}" + (f" ({n['src']})" if n.get("src") else "")
+
+
+def _news_tag(news_id: str) -> str:
+    import hashlib
+    import hmac
+    key = os.environ.get("POSITIONS_PASSPHRASE", "").strip() or "-"
+    return hmac.new(key.encode(), f"news|{news_id}".encode(), hashlib.sha256).hexdigest()[:16]
+
+
+def news_pushed() -> set[str]:
+    """Ids of headlines pushed in the last two days, read back from their tags."""
+    tags = set((json.loads(NEWS_PUSHED.read_text()) if NEWS_PUSHED.exists() else {}).get("tags") or [])
+    class _In:
+        def __contains__(self, news_id: str) -> bool:
+            return _news_tag(news_id) in tags
+    return _In()  # type: ignore[return-value]
+
+
+def mark_news_pushed(ids: list[str], now: datetime | None = None) -> None:
+    now = now or datetime.now(timezone.utc)
+    d = json.loads(NEWS_PUSHED.read_text()) if NEWS_PUSHED.exists() else {}
+    day = now.date().isoformat()
+    days = {k: v for k, v in (d.get("days") or {}).items() if k >= (now.date() - timedelta(days=2)).isoformat()}
+    days[day] = sorted(set(days.get(day, [])) | {_news_tag(i) for i in ids})
+    NEWS_PUSHED.write_text(json.dumps({"days": days, "tags": sorted({t for v in days.values() for t in v})}) + "\n")
 
 
 # Site wording explains itself ("…: you need more margin"); a notification only needs the change.
@@ -97,8 +131,34 @@ def send_ntfy(topic: str, title: str, body: str, site: str | None, priority: str
     headers = {"Title": title.encode("utf-8"), "Tags": tags, "Priority": priority}
     if site:
         headers["Click"] = site
-    r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), headers=headers, timeout=20)
+    r = requests.post(f"https://ntfy.sh/{topic}", data=fit(body).encode("utf-8"), headers=headers, timeout=20)
     r.raise_for_status()
+
+
+NTFY_MAX = 3900  # ntfy turns a longer body into a file attachment
+
+
+def fit(body: str, limit: int = NTFY_MAX) -> str:
+    """The body cut at a line under `limit` bytes, with "+N more" for the lines left out."""
+    if len(body.encode("utf-8")) <= limit:
+        return body
+    lines, out = body.split("\n"), []
+    for i, ln in enumerate(lines):
+        if len("\n".join(out + [ln, f"+{len(lines)} more"]).encode("utf-8")) > limit:
+            return "\n".join(out + [f"+{len(lines) - i} more on the site"])
+        out.append(ln)
+    return "\n".join(out)
+
+
+def _retry(fn, *args) -> None:
+    """Three tries, 2 s then 6 s apart: one 5xx or timeout mustn't lose a top-up warning."""
+    for attempt in range(3):
+        try:
+            return fn(*args)
+        except Exception:  # noqa: BLE001
+            if attempt == 2:
+                raise
+            time.sleep(2 + attempt * 4)
 
 
 def messages(site: str | None = None) -> list[tuple]:
@@ -154,10 +214,15 @@ def messages(site: str | None = None) -> list[tuple]:
     # News: only on stocks you hold (the rest is on the site). One message per stock, newest first, and tapping it
     # opens that stock's News tab on the site (#news=SYM) with every headline and its Read link; past
     # NEWS_EACH stocks, one more message for the rest, opening the alerts on News.
-    news = [n for n in (json.loads(NEWS.read_text()) if NEWS.exists() else []) if n["symbol"] in held]
+    # Roundups ("stocks to watch: A, B, C ...") stay on the site; headlines already pushed by the 5-minute check
+    # (scripts/fastcheck.py) aren't sent again.
+    pushed = news_pushed()
+    news = [n for n in (json.loads(NEWS.read_text()) if NEWS.exists() else [])
+            if n["symbol"] in held and not n.get("roundup") and not (n.get("id") and n["id"] in pushed)]
     if news:
+        PENDING_NEWS.extend(n["id"] for n in news if n.get("id"))
         news.sort(key=lambda n: n["at"], reverse=True)
-        line = lambda n: f"📰 {n['t']}" + (f" ({n['src']})" if n.get("src") else "")  # noqa: E731
+        line = news_line  # noqa: E731
         syms = list(dict.fromkeys(n["symbol"] for n in news))
         for sym in syms[:NEWS_EACH]:
             its = [n for n in news if n["symbol"] == sym]
@@ -274,7 +339,13 @@ def main() -> int:
     if not msgs:
         print("[notify] nothing to send")
         return 0
-    return deliver(msgs, site)
+    rc = deliver(msgs, site)
+    if rc == 0 and PENDING_NEWS:
+        mark_news_pushed(PENDING_NEWS)
+    return rc
+
+
+PENDING_NEWS: list[str] = []  # headline ids in this run's messages, recorded once they're sent
 
 
 def deliver(msgs: list[tuple], site: str | None) -> int:
@@ -285,13 +356,13 @@ def deliver(msgs: list[tuple], site: str | None) -> int:
         url = (link[0] if link else None) or site
         if token and chat:
             try:
-                send_telegram(token, chat, title, body, url)
+                _retry(send_telegram, token, chat, title, body, url)
                 sent.append("Telegram")
             except Exception as e:  # noqa: BLE001
                 failed.append(f"Telegram: {e}")
         if topic:
             try:
-                send_ntfy(topic, title, body, url, priority)
+                _retry(send_ntfy, topic, title, body, url, priority)
                 sent.append("ntfy")
             except Exception as e:  # noqa: BLE001
                 failed.append(f"ntfy: {e}")
