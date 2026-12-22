@@ -115,3 +115,18 @@ def test_old_snapshot_format_is_only_a_baseline():
     market = {"deals": {"AAA": [{"date": "2026-11-09", "kind": "bulk", "client": "X", "side": "SELL", "qty": 1.0, "price": 1.0}]}}
     _, _, fresh = alerts.run(["AAA"], rows, BROKERS, {}, {}, market, old_state, [], "2026-11-10T10:00:00Z")
     assert fresh == []
+
+
+def test_a_day_flag_that_drops_out_for_a_run_is_not_sent_again():
+    import alerts
+    base = {"name": "S", "lev": {}, "surv": [], "ban": False, "band": None, "series": None, "events": {}}
+    vol = {"vol3": "Volume 7.4× the 20-day average"}
+    s1 = {**base, "day": {"date": "2026-12-22", "flags": {}}}
+    s2 = {**base, "day": {"date": "2026-12-22", "flags": dict(vol)}}
+    assert len(alerts.diff("SMT", s1, s2)) == 1
+    s3 = {**base, "day": {"date": "2026-12-22", "flags": {}}}  # Yahoo missed the volume this run
+    assert alerts.diff("SMT", s2, s3) == []
+    s4 = {**base, "day": {"date": "2026-12-22", "flags": {"vol3": "Volume 7.9× the 20-day average"}}}
+    assert alerts.diff("SMT", s3, s4) == []  # back again, same day: not news
+    s5 = {**base, "day": {"date": "2026-12-23", "flags": dict(vol)}}
+    assert len(alerts.diff("SMT", s4, s5)) == 1  # the next session counts again

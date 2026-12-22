@@ -216,7 +216,14 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
         add("watch" if d.get("side") == "SELL" else "info", f"{d['kind'].title()} deal: {d['client']} {what} {qty} shares{price}{value}")
 
     pd, cd = prev.get("day") or {}, cur.get("day") or {}
-    seen = set((pd.get("flags") or {}) if pd.get("date") == cd.get("date") else ())
+    # Once per session: every flag already sent today is remembered ("sent"), not just the last run's. A source
+    # can miss a field for one run (Yahoo's volume), and the flag's return isn't news (SMT, 22 Dec: three times).
+    if cd.get("date") is None and pd.get("date"):
+        cd["date"] = pd["date"]
+    same = pd.get("date") == cd.get("date")
+    seen = (set(pd.get("sent") or ()) | set(pd.get("flags") or {})) if same else set()
+    if "day" in cur:
+        cd["sent"] = sorted(seen | set(cd.get("flags") or {}))
     levels = {"down5": "watch", "low52": "watch", "lowCircuit": "alert"}
     for k, text in (cd.get("flags") or {}).items():
         if k not in seen and not (k.startswith(("deliv|", "volDeliv|")) and k in (pd.get("flags") or {})):
