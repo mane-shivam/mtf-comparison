@@ -112,6 +112,9 @@ def _stage(s: str) -> int:
     return STAGES.index(s) if s in STAGES else 0
 
 
+LEV_MIN_PP = 2.0  # margin-% points a leverage change must move to be told
+
+
 def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) -> list[dict]:
     """Alerts for one stock. level: alert (bad), watch (worth a look), info (neutral), good."""
     out: list[dict] = []
@@ -119,19 +122,38 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
     def add(level: str, text: str, link: str | None = None):
         out.append({"symbol": sym, "name": cur["name"], "level": level, "text": text, "link": link})
 
+    # Leverage: brokers' lists wobble by 0.1× and flip back within the day (NEOGEN 2.6×/2.7× five times on 21 Dec).
+    # A change counts when the margin needed moves LEV_MIN_PP points from the last level told (small steps add
+    # up), and each direction is told once a day per broker. Dropped or newly funded always counts.
+    day_key = (cur.get("day") or {}).get("date") or (prev.get("day") or {}).get("date")
+    ref_prev = prev.get("levRef") or {}
+    told = (prev.get("levTold") or {}) if (prev.get("levTold") or {}).get("date") == day_key else {}
+    told = {"date": day_key, **{k: list(v) for k, v in told.items() if k != "date"}}
+    ref_cur: dict = {}
     for b, label in BROKER_LABEL.items():
-        if live_brokers is not None and b not in live_brokers:
-            continue  # no data from this broker this run: don't read it as "dropped"
         p, c = prev.get("lev", {}).get(b), cur["lev"].get(b)
+        ref = ref_prev.get(b) or p
+        if live_brokers is not None and b not in live_brokers:
+            if ref:
+                ref_cur[b] = ref
+            continue  # no data from this broker this run: don't read it as "dropped"
         if p and not c:
             add("alert", f"Dropped from {label} MTF (was {p}×). Convert or close an existing position.")
         elif c and not p:
             add("good", f"Now funded by {label} at {c}×")
-        elif p and c and abs(c - p) >= 0.1 - 1e-9:
-            if c < p:
-                add("watch", f"{label} leverage cut {p}× → {c}×: you need more margin")
-            else:
-                add("good", f"{label} leverage up {p}× → {c}×: you need less margin")
+            ref = c
+        elif ref and c and abs(100 / c - 100 / ref) >= LEV_MIN_PP - 1e-9:
+            way = "cut" if c < ref else "up"
+            if way not in told.get(b, []):
+                told.setdefault(b, []).append(way)
+                if way == "cut":
+                    add("watch", f"{label} leverage cut {ref}× → {c}×: you need more margin")
+                else:
+                    add("good", f"{label} leverage up {ref}× → {c}×: you need less margin")
+            ref = c
+        if c:
+            ref_cur[b] = ref or c
+    cur["levRef"], cur["levTold"] = ref_cur, told
 
     before, after = set(prev.get("surv", [])), set(cur["surv"])
     # Pair a stage change on the same list (LT-ASM I -> LT-ASM II) into one alert.

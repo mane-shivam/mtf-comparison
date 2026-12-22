@@ -130,3 +130,30 @@ def test_a_day_flag_that_drops_out_for_a_run_is_not_sent_again():
     assert alerts.diff("SMT", s3, s4) == []  # back again, same day: not news
     s5 = {**base, "day": {"date": "2026-12-23", "flags": dict(vol)}}
     assert len(alerts.diff("SMT", s4, s5)) == 1  # the next session counts again
+
+
+def test_leverage_wobbles_are_quiet_and_each_direction_is_told_once_a_day():
+    import alerts
+    base = {"name": "N", "surv": [], "ban": False, "band": None, "series": None, "events": {}}
+    def snap(k, day="2026-12-21"):
+        return {**base, "lev": {"kotak": k, "rupeezy": None}, "day": {"date": day, "flags": {}}}
+    def run(*levs, day="2026-12-21"):
+        out, prev = [], snap(levs[0], day)
+        for k in levs[1:]:
+            cur = snap(k, day)
+            out += [a["text"] for a in alerts.diff("NEOGEN", prev, cur, {"kotak"})]
+            prev = cur
+        return out, prev
+    # 2.6x <-> 2.7x is 1.4 margin points: never told.
+    assert run(2.6, 2.7, 2.6, 2.7, 2.6, 2.7)[0] == []
+    # Small steps add up: 3.4 -> 3.3 -> 3.2 -> 3.1 is one cut, told when it reaches 2 points.
+    assert run(3.4, 3.3, 3.2, 3.1)[0] == ["Kotak Neo leverage cut 3.4× → 3.1×: you need more margin"]
+    # A real flip-flop (2.0x <-> 2.6x): the rise and the cut once each that day.
+    texts, last = run(2.0, 2.6, 2.0, 2.6, 2.0)
+    assert texts == ["Kotak Neo leverage up 2.0× → 2.6×: you need less margin",
+                     "Kotak Neo leverage cut 2.6× → 2.0×: you need more margin"]
+    # Next day it can be told again.
+    nxt = snap(2.6, "2026-12-22")
+    assert [a["text"] for a in alerts.diff("NEOGEN", last, nxt, {"kotak"})] == ["Kotak Neo leverage up 2.0× → 2.6×: you need less margin"]
+    # Dropped from MTF is always told.
+    assert [a["level"] for a in alerts.diff("NEOGEN", last, {**snap(None), "lev": {"kotak": None, "rupeezy": None}}, {"kotak"})] == ["alert"]
