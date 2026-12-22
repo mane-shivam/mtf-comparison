@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T05:15:42Z",
+"fetchedAt": "2026-12-22T05:35:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:15:36Z",
+"fetchedAt": "2026-12-22T05:35:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:15:38Z",
+"fetchedAt": "2026-12-22T05:35:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:15:42Z",
-"count": 143,
+"fetchedAt": "2026-12-22T05:35:35Z",
+"count": 147,
 "error": null
 }
 },
@@ -2324,6 +2324,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ENDURANCE_ROID_106123_KMP_Doc.zip"
 },
 {
+"symbol": "ESDS",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from ESDS Software Solution Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "https://nsearchives.nseindia.in/corporate/ESDS_10122026130719_Clarification-Q2_Results_NSE.pdf"
+},
+{
 "symbol": "EUROBOND",
 "date": "2026-12-19",
 "kind": "news",
@@ -2604,6 +2612,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/LUXIND_ROID_106096_KMP_Doc.zip"
 },
 {
+"symbol": "LXCHEM",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Laxmi Organic Industries Limited has Submitted an Update on the Credit Ratings obtained by the Company from India Ratings & Research Private Limited dated December 21, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/LXCHEM_22122026105243_Intimation_about_Credit_Rating_-_Dec_2026_-_India_Ratings.pdf"
+},
+{
 "symbol": "MAHLIFE",
 "date": "2026-12-21",
 "kind": "news",
@@ -2651,6 +2668,14 @@
 "title": "Results",
 "detail": "MILESTONE GEARS LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27332_20261219_175620726_WEB.html"
+},
+{
+"symbol": "MOBIKWIK",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from One Mobikwik Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
+"link": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf"
 },
 {
 "symbol": "MONOMARK",
@@ -2759,6 +2784,15 @@
 "title": "Regulatory/tax order",
 "detail": "Praxis Home Retail Limited has informed the Exchange regarding announcement under Regulation 30(LODR)",
 "link": "https://nsearchives.nseindia.in/corporate/PRAXIS_21122026110456_20261221_Koncepts_SEintimation_sg.pdf"
+},
+{
+"symbol": "PRIVISCL",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Privi Speciality Chemicals Limited has informed the Exchange about Credit Rating- upgradtion",
+"link": "https://nsearchives.nseindia.in/corporate/FAIRCHEMDP_22122026110100_LettertoNSEandBSECrisilRatingsigned.pdf"
 },
 {
 "symbol": "PSB",
@@ -3011,8 +3045,8 @@
 "date": "2027-01-13",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/TTLNSE_22122026104349_BMintimationQ3FY27.pdf"
+"detail": "TATA TECHNOLOGIES LIMITED has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21749_20261222_104836402_WEB.html"
 },
 {
 "symbol": "TEAMLEASE",
