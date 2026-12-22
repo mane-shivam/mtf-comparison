@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T05:35:35Z",
+"fetchedAt": "2026-12-22T05:45:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:35:28Z",
+"fetchedAt": "2026-12-22T05:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:35:29Z",
+"fetchedAt": "2026-12-22T05:45:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:35:35Z",
-"count": 147,
+"fetchedAt": "2026-12-22T05:45:33Z",
+"count": 148,
 "error": null
 }
 },
@@ -2322,6 +2322,15 @@
 "title": "Director/KMP resigned",
 "detail": "Endurance Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/ENDURANCE_ROID_106123_KMP_Doc.zip"
+},
+{
+"symbol": "ENDURANCE",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Varsha Jain has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_22122026110729_Dis3.pdf"
 },
 {
 "symbol": "ESDS",
