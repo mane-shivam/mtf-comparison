@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-21T22:54:15Z",
+"fetchedAt": "2026-12-22T01:34:10Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 433,
-"fetchedAt": "2026-12-21T22:54:15Z",
+"fetchedAt": "2026-12-22T01:34:10Z",
 "error": null
 }
 },
@@ -266,8 +266,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "ELITECON",
@@ -336,8 +336,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "GSTL",
@@ -576,8 +576,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "MODISONLTD",
@@ -686,8 +686,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "PAISALO",
@@ -1186,8 +1186,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "BAJAJHCARE",
@@ -1286,8 +1286,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "KALYANIFRG",
@@ -1326,8 +1326,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "MARINETRAN",
@@ -1356,8 +1356,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "MINALIND",
@@ -1396,8 +1396,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "PRIMECAB",
@@ -1406,8 +1406,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "PSRAJ",
@@ -1576,8 +1576,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "WOL3D",
@@ -1586,8 +1586,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "WOMANCART",
@@ -2566,8 +2566,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "ARABIAN",
@@ -3346,8 +3346,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-22",
-"exact": true
+"exact": true,
+"since": "2026-12-22"
 },
 {
 "symbol": "MANAV",
