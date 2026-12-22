@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T11:34:11Z",
+"fetchedAt": "2026-12-22T11:45:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T11:34:06Z",
+"fetchedAt": "2026-12-22T11:45:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T11:34:06Z",
+"fetchedAt": "2026-12-22T11:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T11:34:11Z",
-"count": 181,
+"fetchedAt": "2026-12-22T11:45:35Z",
+"count": 183,
 "error": null
 }
 },
@@ -2483,6 +2483,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26912_20261214_161438907_WEB.html"
 },
 {
+"symbol": "GRASIM",
+"date": "2026-12-25",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Grasim Industries Limited has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1234_20261222_171437986_WEB.html"
+},
+{
 "symbol": "GSFC",
 "date": "2026-12-19",
 "kind": "news",
@@ -2790,6 +2798,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf"
 },
 {
+"symbol": "MANINFRA",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Man Infraconstruction Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/vishaladhav_22122026170245_MICL.pdf"
+},
+{
 "symbol": "MANOMAY",
 "date": "2027-01-18",
 "kind": "meeting",
@@ -3048,7 +3065,7 @@
 "level": "watch",
 "title": "Litigation",
 "detail": "Rail Vikas Nigam Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/RVNL_22122026165838_Coveringletter22122026.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/RVNL_22122026170536_Coveringletter-final.pdf"
 },
 {
 "symbol": "RVNL",
