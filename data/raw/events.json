@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T13:00:34Z",
+"fetchedAt": "2026-12-22T13:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T13:00:28Z",
+"fetchedAt": "2026-12-22T13:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T13:00:29Z",
+"fetchedAt": "2026-12-22T13:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T13:00:34Z",
-"count": 194,
+"fetchedAt": "2026-12-22T13:15:34Z",
+"count": 196,
 "error": null
 }
 },
@@ -2916,6 +2916,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14059_20261222_175522040_WEB.html"
 },
 {
+"symbol": "MMP",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "MMP INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve Increase in authorised capital/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_16079_WebXMLFile_20261222_183936653.xml"
+},
+{
 "symbol": "MOBIKWIK",
 "date": "2026-12-22",
 "kind": "result",
@@ -3091,6 +3099,15 @@
 "title": "Regulatory/tax order",
 "detail": "Shree Rama Newsprint Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/RAMANEWS_19122026192018_Shree_Rama_Newsprint_-_Reg_30_Disclosure.pdf"
+},
+{
+"symbol": "RBA",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Restaurant Brands Asia Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/RBA_ROID_106222_KMP_Doc.zip"
 },
 {
 "symbol": "RCF",
