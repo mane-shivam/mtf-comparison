@@ -165,6 +165,7 @@ def kotak(env: dict) -> dict:
     base = (v.get("baseUrl") or "").rstrip("/")
     if not v.get("token") or not base:
         raise SyncError("Kotak MPIN: no session in the response (check the MPIN)")
+    save_feed(env, v)
     auth = {"Sid": v.get("sid", ""), "Auth": v["token"], "neo-fin-key": "neotradeapi", "accept": "application/json"}
     form = {**auth, "Content-Type": "application/x-www-form-urlencoded"}
     every = {"jData": json.dumps({"seg": "ALL", "exch": "ALL", "prod": "ALL"})}
@@ -175,6 +176,23 @@ def kotak(env: dict) -> dict:
         "limits": lambda: _json(s.post(f"{base}/quick/user/limits", headers=form, data=every, timeout=TIMEOUT),
                                 "Kotak limits"),
     })
+
+
+# Live prices on the site: Kotak's market-data websocket (data.feedUrl of the MPIN step) takes the client code
+# and the session id. Only those and the feed address are saved, encrypted: never the session token the REST
+# API needs, so the file can't be used for anything but quotes. Each sync's login replaces it.
+FEED_FILE = ROOT / "data" / "kotak_feed.enc.json"
+
+
+def save_feed(env: dict, validated: dict) -> None:
+    feed, sid = (validated.get("feedUrl") or "").strip(), validated.get("sid")
+    if not (feed and sid):
+        return
+    if feed.startswith("https://"):
+        feed = "wss://" + feed[len("https://"):]
+    at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    FEED_FILE.write_text(json.dumps(encrypt(env["POSITIONS_PASSPHRASE"],
+                                            {"url": feed, "user": env["KOTAK_UCC"], "sid": sid, "at": at})) + "\n")
 
 
 # ---------- fills log ----------

@@ -6198,3 +6198,22 @@ span.run-failed a {
 .popover.is-sheet .pop-x { top: 12px; right: 10px; }
 @keyframes pop-sheet-in { from { transform: translateY(24px); opacity: 0.6; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .popover.is-sheet { animation: none; } }
+
+/* Live prices: a small pill before "Updated". Green and breathing while ticks flow. */
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 9px 2px 7px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--muted) 14%, transparent);
+}
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.live-pill.is-live { color: var(--best); background: color-mix(in srgb, var(--best) 14%, transparent); }
+.live-pill.is-live .live-dot { animation: live-breathe 2s ease-in-out infinite; }
+.live-pill.is-refused, .live-pill.is-error { color: var(--warn); background: color-mix(in srgb, var(--warn) 14%, transparent); }
+@keyframes live-breathe { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .live-pill.is-live .live-dot { animation: none; } }

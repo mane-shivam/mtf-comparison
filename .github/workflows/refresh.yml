@@ -81,6 +81,11 @@ jobs:
         if: steps.mode.outputs.full == 'true'
         run: python scrapers/nse.py
         continue-on-error: true
+      - name: NSE scrip numbers for live prices
+        if: steps.mode.outputs.full == 'true'
+        continue-on-error: true
+        run: python scrapers/feed_tokens.py
+
       - name: Kotak Neo
         if: steps.mode.outputs.full == 'true'
         run: python scrapers/kotak.py

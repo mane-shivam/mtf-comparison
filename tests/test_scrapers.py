@@ -55,3 +55,15 @@ def test_kotak_page_after_the_nov_2026_redesign():
     assert total == 118 and len(rows) == 15
     assert rows[0] == {"symbol": "ASHIANA", "name": "Ashiana Housing Limited", "exchange": "NSE", "lev": 1.0, "maxExposureCr": 0.1}
     assert rows[2]["symbol"] == "GOLD360" and rows[2]["lev"] == 3.33
+
+
+def test_feed_tokens_keep_cash_series_and_prefer_eq():
+    from scrapers import feed_tokens
+    text = ("token,exchange,symbol,instrument_name,series\n"
+            "2885,NSE_EQ,RELIANCE,EQUITIES,EQ\n"
+            "999,NSE_EQ,RELIANCE,EQUITIES,BE\n"
+            "1,NSE_FO,RELIANCE,FUTSTK,XX\n"
+            "21174,NSE_EQ,CDSL,EQUITIES,EQ\n"
+            "5,NSE_EQ,SOMEGS,GSEC,GS\n"
+            "777,NSE_EQ,SMEONE,EQUITIES,SM\n")
+    assert feed_tokens.parse(text) == {"CDSL": 21174, "RELIANCE": 2885, "SMEONE": 777}

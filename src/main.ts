@@ -2,6 +2,7 @@ import './style.css';
 import { computeCosts, STATUTORY, type BrokerRates, type CostBreakdown } from './calc';
 import { type LedgerSummary } from './ledger';
 import { CHARGE_KINDS, parseTaxPnl, type TaxDebit, type TaxReport } from './taxpnl';
+import { dividersFrom, parseFrame, type KTick } from './kfeed';
 
 type BrokerKey = 'kotak' | 'rupeezy';
 
@@ -858,7 +859,7 @@ function renderStatus() {
     const dot = info.status !== 'ok' ? info.status : acct === 'attention' ? 'stale' : 'ok';
     return `<button class="dot-btn" data-broker="${b}" aria-label="${BROKER_NAME[b]}: ${dot}"><span class="dot ${dot}"></span>${BROKER_SHORT[b]}${age}</button>`;
   }).join('');
-  $('#status').innerHTML = `${tokenBannerHTML()}<span class="updated">Updated ${fmtTime(m.generatedAt)}</span>${runHTML()}<span class="dots">${dots}</span>`;
+  $('#status').innerHTML = `${tokenBannerHTML()}${liveHTML()}<span class="updated">Updated ${fmtTime(m.generatedAt)}</span>${runHTML()}<span class="dots">${dots}</span>`;
 }
 
 /* ---------- live refresh status ----------
@@ -4252,6 +4253,188 @@ async function reloadMarketLive() {
   render();
 }
 
+/* ---------- live prices (Kotak's market-data websocket) ----------
+   The refresh job signs in to Kotak every 15 minutes with the stored TOTP key and saves the feed address,
+   client code and session id, encrypted (data/kotak_feed.enc.json): no sign-in on the site. While the page
+   is open in market hours, prices, the day's range and volume of watchlist and held stocks tick live; the
+   rest of the data (delivery, news, surveillance) still comes with the 15-minute refresh. */
+
+interface FeedSession { url: string; user: string; sid: string; at: string }
+type LiveStatus = 'off' | 'connecting' | 'live' | 'refused' | 'error';
+const live = {
+  status: 'off' as LiveStatus, ws: null as WebSocket | null, session: null as FeedSession | null,
+  tokens: null as Record<string, number> | null, bySym: new Map<number, string>(), dividers: new Map<number, number>(),
+  subscribed: new Set<string>(), retry: 0, timer: 0, renderAt: 0, renderTimer: 0, ticks: 0, lastTick: 0,
+};
+
+function inMarketHours(now = Date.now()): boolean {
+  const ist = new Date(now + 5.5 * 3600_000);
+  const day = ist.getUTCDay();
+  const min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
+  return day >= 1 && day <= 5 && min >= 9 * 60 && min <= 15 * 60 + 35; // pre-open to just after the close
+}
+
+async function readEncrypted<T>(path: string): Promise<T | null> {
+  const pass = store<string>(POS_PASS_KEY);
+  if (!SYNC_ON || !pass) return null;
+  let file: EncFile | null = null;
+  if (store<string>(GH_TOKEN_KEY)) {
+    const r = await fetch(`https://api.github.com/repos/${GH_REPO}/contents/${path}?ref=${encodeURIComponent(GH_REF)}`, { headers: ghHeaders(), cache: 'no-store' });
+    if (r.ok) file = JSON.parse(b64decode((await r.json()).content));
+  }
+  if (!file) {
+    const r = await fetch(`https://raw.githubusercontent.com/${GH_REPO}/${GH_REF}/${path}?t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) return null;
+    file = await r.json();
+  }
+  return (await decryptPayload(pass, file!)) as unknown as T;
+}
+
+// The stocks to stream: the watchlist and everything held (Kotak allows 3000 per connection).
+function liveSymbols(): string[] {
+  const syms = new Set([...state.pins, ...loadPositions().map((p) => p.sym)]);
+  return [...syms].filter((s) => live.tokens?.[s] != null).slice(0, 2500);
+}
+
+function setLive(status: LiveStatus) {
+  if (live.status === status) return;
+  live.status = status;
+  renderStatus();
+}
+
+function stopLive() {
+  clearTimeout(live.timer);
+  const ws = live.ws;
+  live.ws = null;
+  if (ws) { ws.onclose = null; ws.close(); }
+  live.subscribed.clear();
+  setLive('off');
+}
+
+// Starts or stops the stream to match the page: visible, signed in, market open.
+async function syncLive() {
+  const want = SYNC_ON && !!store<string>(POS_PASS_KEY) && document.visibilityState === 'visible' && inMarketHours();
+  if (!want) { stopLive(); return; }
+  if (live.ws) { subscribeLive(); return; }
+  try {
+    if (!live.tokens) {
+      const f = await getJSON<{ t: Record<string, number> }>('data/feed_tokens.json');
+      live.tokens = f.t;
+      live.bySym = new Map(Object.entries(f.t).map(([s, t]) => [t, s]));
+    }
+    // A session older than the last sync has been replaced: read the file again on every (re)connect.
+    live.session = await readEncrypted<FeedSession>('data/kotak_feed.enc.json');
+  } catch {
+    live.session = null;
+  }
+  if (!live.session?.url || live.ws) { if (!live.ws) setLive('off'); return; }
+  connectLive(live.session);
+}
+
+function connectLive(sess: FeedSession) {
+  setLive('connecting');
+  let ws: WebSocket;
+  try { ws = new WebSocket(sess.url); } catch { scheduleLive('error'); return; }
+  live.ws = ws;
+  ws.binaryType = 'arraybuffer';
+  let authed = false;
+  ws.onopen = () => ws.send(JSON.stringify({ user: sess.user, auth: sess.sid, format: 'native_batch', source: 'NEOTRADEAPI', sdk_version: 1.1, sdk_date: '2026-12-22' }));
+  ws.onmessage = (e) => {
+    if (typeof e.data !== 'string') {
+      const ticks = parseFrame(e.data as ArrayBuffer, live.dividers);
+      if (ticks.length) applyTicks(ticks);
+      return;
+    }
+    let msg: { message_code?: number; exchanges?: Record<string, { divider?: number }>; format?: string };
+    try { msg = JSON.parse(e.data); } catch { return; }
+    if (msg.message_code === 1117 || msg.message_code === 1119) {
+      const d = dividersFrom(msg.exchanges);
+      if (d.size) live.dividers = d;
+    }
+    if (msg.message_code === 1117 && !authed) {
+      authed = true;
+      live.retry = 0;
+      live.subscribed.clear();
+      setLive('live');
+      subscribeLive();
+    } else if (msg.message_code === 1120) {
+      setLive('refused'); // an old session: the next sync (within 15 minutes) saves a new one
+    }
+  };
+  ws.onclose = () => { if (live.ws === ws) { live.ws = null; scheduleLive(live.status === 'refused' ? 'refused' : 'error'); } };
+}
+
+function scheduleLive(status: LiveStatus) {
+  setLive(status);
+  clearTimeout(live.timer);
+  // 5 s, 10 s, 20 s … up to 2 minutes; a refused session waits for the next sync.
+  const wait = status === 'refused' ? 120_000 : Math.min(120_000, 5000 * 2 ** live.retry++);
+  live.timer = window.setTimeout(syncLive, wait);
+}
+
+function subscribeLive() {
+  const ws = live.ws;
+  if (!ws || ws.readyState !== WebSocket.OPEN || live.status !== 'live') return;
+  const add = liveSymbols().filter((s) => !live.subscribed.has(s));
+  for (let i = 0; i < add.length; i += 100) {
+    const part = add.slice(i, i + 100);
+    ws.send(JSON.stringify({ event: 'subscribeScrips', inputtoken: part.map((s) => `nse_cm|${live.tokens![s]}`).join(',') }));
+    part.forEach((s) => live.subscribed.add(s));
+  }
+}
+
+function applyTicks(ticks: KTick[]) {
+  const m = state.market;
+  if (!m) return;
+  const now = Date.now();
+  const today = new Date(now + 5.5 * 3600_000).toISOString().slice(0, 10);
+  for (const t of ticks) {
+    if (t.exch !== 1 || !(t.ltp > 0)) continue; // no trade yet (pre-open)
+    const sym = live.bySym.get(t.token);
+    if (!sym) continue;
+    const px = m.prices[sym] ?? (m.prices[sym] = { p: t.ltp, prev: null, chg: null, dayHi: null, dayLo: null, hi52: null, lo52: null, vol: null, avgVol: null, date: today, t: 0, closes: [] } as unknown as MarketFile['prices'][string]);
+    // The previous close: the file's own while it's already today's; before the first refresh of the day its
+    // price is yesterday's close. Kotak's close is the fallback.
+    const prev = px.date === today ? px.prev : px.p;
+    px.prev = prev || t.close || null;
+    px.p = t.ltp;
+    px.chg = px.prev ? ((t.ltp - px.prev) / px.prev) * 100 : t.chgPct ?? px.chg;
+    if (t.high) px.dayHi = t.high;
+    if (t.low) px.dayLo = t.low;
+    if (t.volume != null) px.vol = t.volume;
+    if (t.hi52) px.hi52 = Math.max(px.hi52 ?? 0, t.hi52);
+    if (t.lo52) px.lo52 = px.lo52 ? Math.min(px.lo52, t.lo52) : t.lo52;
+    px.date = today;
+    px.t = Math.floor(now / 1000);
+    live.ticks++;
+  }
+  live.lastTick = now;
+  scheduleLiveRender();
+}
+
+// Redraws at most every 2 seconds, and not while a card or the stock sheet is open (they'd lose their place).
+function scheduleLiveRender() {
+  if (live.renderTimer) return;
+  const wait = Math.max(0, live.renderAt + 2000 - Date.now());
+  live.renderTimer = window.setTimeout(() => {
+    live.renderTimer = 0;
+    const busy = !$('#popover').hidden || $<HTMLDialogElement>('#sheet').open;
+    if (busy) { live.renderAt = Date.now(); scheduleLiveRender(); return; }
+    live.renderAt = Date.now();
+    renderAll();
+  }, wait);
+}
+
+const LIVE_LABEL: Record<LiveStatus, string> = {
+  off: '', connecting: 'Connecting to live prices…', live: 'Live prices from Kotak',
+  refused: 'Kotak refused the saved session; the next refresh (within 15 minutes) brings a new one',
+  error: 'Live prices disconnected; reconnecting',
+};
+function liveHTML(): string {
+  if (live.status === 'off') return '';
+  return `<span class="live-pill is-${live.status}" title="${esc(LIVE_LABEL[live.status])}" role="status"><span class="live-dot"></span>${live.status === 'live' ? 'Live' : live.status === 'connecting' ? 'Live…' : 'Live off'}</span>`;
+}
+
 async function pollForUpdate() {
   const before = state.meta?.generatedAt;
   const start = Date.now();
@@ -4683,6 +4866,10 @@ async function boot() {
     loadBrokerSnapshot();
     checkRun();
   });
+  // Live prices: follow the page's visibility and the market clock.
+  document.addEventListener('visibilitychange', () => { syncLive(); });
+  setInterval(syncLive, 60_000);
+  syncLive();
   pullPins();
   pullPositions();
   loadBrokerSnapshot();

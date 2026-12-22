@@ -267,3 +267,23 @@ def test_rupeezy_reports_are_optional(monkeypatch):
     assert out["fy"] == "2026-04-01" and out["tradesMtf"] == {"status": "success", "data": []}
     assert set(errors) == {"report.pnl", "report.interest"} and "not enabled" in errors["report.pnl"]
     assert "/reports/trades/MTF?from_date=2026-09-19&to_date=2026-11-18" in seen
+
+
+def test_kotak_feed_session_is_saved_encrypted_without_the_rest_token(tmp_path, monkeypatch):
+    class WithFeed(FakeSession):
+        def _hit(self, method, url, **kw):
+            if url.endswith("tradeApiValidate"):
+                FakeSession.calls.append((method, url))
+                return Resp({"data": {"token": "edit-token", "sid": "s2", "baseUrl": "https://e21.kotaksecurities.com/",
+                                      "feedUrl": "https://feed.kotaksecurities.com/apifeed"}})
+            return super()._hit(method, url, **kw)
+
+    monkeypatch.setattr(brokers, "OUT", tmp_path / "broker.enc.json")
+    monkeypatch.setattr(brokers, "FEED_FILE", tmp_path / "kotak_feed.enc.json")
+    monkeypatch.setattr(brokers.requests, "Session", WithFeed)
+    assert brokers.main(KOTAK) == 0
+    text = (tmp_path / "kotak_feed.enc.json").read_text()
+    assert "s2" not in text and "ABC12" not in text
+    feed = portfolio.decrypt(PASS, json.loads(text))
+    assert {k: feed[k] for k in ("url", "user", "sid")} == {"url": "wss://feed.kotaksecurities.com/apifeed", "user": "ABC12", "sid": "s2"}
+    assert "edit-token" not in json.dumps(feed)

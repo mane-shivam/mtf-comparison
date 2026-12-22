@@ -872,6 +872,45 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('live prices: Kotak websocket sign-in, subscription and ticks', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));
+    gh.put('data/kotak_feed.enc.json', await encrypt({ url: 'wss://feed.test/apifeed', user: 'ABC12', sid: 's2', at: new Date(clock()).toISOString() }));
+    const p = await page({ gh, storage: { 'mtf.view': 'pinned' } });
+    const seen = { auth: null, subs: [] };
+    // A market picture (level 4) for one stock, laid out as Kotak's guide documents it.
+    const picture = (token, ltp, vol) => {
+      const b = Buffer.alloc(144);
+      b.writeUInt16LE(144, 0); b.writeUInt16LE(7208, 2); b.writeInt8(1, 4); b.writeUInt8(4, 5);
+      b.writeUInt32LE(token, 9); b.writeBigUInt64LE(BigInt(vol), 29);
+      for (const [o, v] of [[53, ltp], [57, ltp], [61, ltp + 500], [65, ltp - 500], [69, ltp]]) b.writeUInt32LE(v, o);
+      return b;
+    };
+    await p.routeWebSocket('wss://feed.test/**', (ws) => {
+      ws.onMessage((m) => {
+        const j = JSON.parse(String(m));
+        if (j.user) {
+          seen.auth = j;
+          ws.send(JSON.stringify({ message_code: 1117, format: 'native_batch', exchanges: { nse_cm: { divider: 100 } } }));
+        } else if (j.event === 'subscribeScrips') {
+          seen.subs.push(j.inputtoken);
+          ws.send(Buffer.concat([picture(21174, 160055, 4321000), Buffer.from([1])])); // plus a stray byte: ignored
+        }
+      });
+    });
+    await p.goto(url);
+    await p.waitForSelector('.live-pill.is-live', { timeout: 15000 });
+    assert.deepEqual([seen.auth.user, seen.auth.auth, seen.auth.format, seen.auth.source], ['ABC12', 's2', 'native_batch', 'NEOTRADEAPI']);
+    assert.ok(seen.subs.join(',').split(',').includes('nse_cm|21174'), seen.subs.join(','));
+    await settle(p, 2500); // ticks redraw at most every 2 s
+    await p.click('.row[data-sym="CDSL"]', { position: { x: 30, y: 20 } });
+    await p.waitForSelector('#sheet[open]');
+    await p.click('[data-sheet-tab="market"]');
+    assert.match(await text(p, '#sheet'), /Price ₹1,600\.55/);
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
   await scenario('volume with delivery: the row tag, the popover and the stock tiles', async () => {
     const gh = new FakeGitHub();
     gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));
