@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T05:00:38Z",
+"fetchedAt": "2026-12-22T05:15:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:00:33Z",
+"fetchedAt": "2026-12-22T05:15:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:00:34Z",
+"fetchedAt": "2026-12-22T05:15:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T05:00:38Z",
-"count": 140,
+"fetchedAt": "2026-12-22T05:15:42Z",
+"count": 143,
 "error": null
 }
 },
@@ -1961,6 +1961,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21862_20261218_171841250_WEB.html"
 },
 {
+"symbol": "AEROPLANE",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Amir Chand Jagdish Kumar (Exports) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis ",
+"link": "https://nsearchives.nseindia.in/corporate/ACJKEL12_11122026133827_Amir_Chand_Reply_to_NSE_Query_signed.pdf"
+},
+{
 "symbol": "AFIL",
 "date": "2026-12-19",
 "kind": "news",
@@ -2874,6 +2882,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf"
 },
 {
+"symbol": "SHANTIGOLD",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Shanti Gold International Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above ",
+"link": "https://nsearchives.nseindia.in/corporate/SHANTIGOLD_09122026111707_FS_Clarification_Letter_SGIL.pdf"
+},
+{
 "symbol": "SHAREINDIA",
 "date": "2026-12-21",
 "kind": "result",
@@ -2989,6 +3005,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
 "link": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf"
+},
+{
+"symbol": "TATATECH",
+"date": "2027-01-13",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/TTLNSE_22122026104349_BMintimationQ3FY27.pdf"
 },
 {
 "symbol": "TEAMLEASE",
