@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T08:15:36Z",
+"fetchedAt": "2026-12-22T08:34:22Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T08:15:30Z",
+"fetchedAt": "2026-12-22T08:34:16Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T08:15:31Z",
+"fetchedAt": "2026-12-22T08:34:18Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T08:15:36Z",
-"count": 157,
+"fetchedAt": "2026-12-22T08:34:22Z",
+"count": 159,
 "error": null
 }
 },
@@ -2510,6 +2510,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/INDIANB_21122026132315_SCAappoinment21122026.pdf"
 },
 {
+"symbol": "INDIGO",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_22122026134702_Disclosure_Customs.pdf"
+},
+{
 "symbol": "INDOAMIN",
 "date": "2026-12-21",
 "kind": "news",
@@ -3215,6 +3224,14 @@
 "title": "Regulatory/tax order",
 "detail": "Please find enclosed intimation.",
 "link": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_22122026121049_StockExchangeIntimationsigned.pdf"
+},
+{
+"symbol": "VIVIMEDLAB",
+"date": "2026-12-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
 },
 {
 "symbol": "VRLLOG",
