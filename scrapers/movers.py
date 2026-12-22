@@ -21,7 +21,8 @@ IST = timezone(timedelta(hours=5, minutes=30))
 
 def in_session(now: datetime) -> bool:
     t = now.astimezone(IST)
-    return t.weekday() < 5 and (9, 20) <= (t.hour, t.minute) <= (15, 45)
+    from scrapers.holidays import is_trading_day
+    return is_trading_day(t.date()) and (9, 20) <= (t.hour, t.minute) <= (15, 45)
 
 
 def parse(payload: dict, index: str) -> list[dict]:

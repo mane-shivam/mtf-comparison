@@ -25,6 +25,8 @@ import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # scrapers.holidays
+from scrapers.holidays import is_trading_day  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ENC = ROOT / "data" / "positions.enc.json"
@@ -142,7 +144,7 @@ def broker_avail(snapshot: dict | None, now: datetime) -> dict:
         # In market hours prices move: a figure read more than 45 minutes ago (a failed read since) would hide a
         # fall, so the computed margin is used instead. Out of hours the last figure stands.
         ist = now.astimezone(IST)
-        trading = ist.weekday() < 5 and (9, 15) <= (ist.hour, ist.minute) <= (15, 30)
+        trading = is_trading_day(ist.date()) and (9, 15) <= (ist.hour, ist.minute) <= (15, 30)
         if age < (timedelta(minutes=45) if trading else timedelta(hours=26)):
             out[b] = v
     return out
@@ -442,7 +444,7 @@ def main(now: datetime | None = None) -> int:
         print("[portfolio] morning summary ready")
 
     hm = (now.hour, now.minute)
-    if (payload is not None or holding) and now.weekday() < 5 and RISK_FROM <= hm <= RISK_UNTIL and seen.get("risk") != today.isoformat():
+    if (payload is not None or holding) and is_trading_day(now.astimezone(IST).date()) and RISK_FROM <= hm <= RISK_UNTIL and seen.get("risk") != today.isoformat():
         ev = load_json(PUB / "events.json", {})
         news = load_json(PUB / "news.json", {}).get("stocks") or {}
         surv = load_json(PUB / "surveillance.json", {})

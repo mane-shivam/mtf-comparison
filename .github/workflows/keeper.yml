@@ -25,9 +25,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: scripts/keeper.py
+          sparse-checkout: |
+            scripts/keeper.py
+            public/data/holidays.json
           sparse-checkout-cone-mode: false
       - name: Start each refresh on time
         run: python3 scripts/keeper.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          # The heartbeat: one message when the checks stop, one when they're back.
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/

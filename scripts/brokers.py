@@ -27,6 +27,7 @@ import time
 import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # scrapers.holidays
 
 import requests
 
@@ -218,20 +219,17 @@ def _num(v) -> float:
 
 
 def _prev_trading(d: date) -> date:
-    d -= timedelta(days=1)
-    while d.weekday() >= 5:
-        d -= timedelta(days=1)
-    return d
+    from scrapers.holidays import prev_trading
+    return prev_trading(d)
 
 
 def session_day(t: datetime) -> str:
     """The latest session that had opened by t (IST): before 09:15 or at a weekend, an earlier day."""
     i = t.astimezone(IST)
     d = i.date()
-    if d.weekday() >= 5 or i.hour * 60 + i.minute < 9 * 60 + 15:
+    from scrapers.holidays import is_trading_day
+    if not is_trading_day(d) or i.hour * 60 + i.minute < 9 * 60 + 15:
         d = _prev_trading(d)
-        while d.weekday() >= 5:
-            d = _prev_trading(d)
     return d.isoformat()
 
 

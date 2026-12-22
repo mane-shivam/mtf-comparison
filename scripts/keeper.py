@@ -18,6 +18,7 @@ import sys
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 # Refresh slots in UTC (hour, minute): every 15 minutes 07:00-22:00 IST, none overnight (Kotak's funds API
 # is down for maintenance and the Rupeezy session has ended by then). The :30 slot (the hour in IST) is a
@@ -30,6 +31,22 @@ FAST_SLOTS = [(h, m) for h in range(3, 10) for m in range(5, 60, 5)
 FULL_MINUTE = 30
 BUDGET = timedelta(hours=5, minutes=30)  # hand over before the 6-hour job limit
 RECENT = timedelta(minutes=10)  # a refresh started this recently covers the slot
+HOLIDAYS = Path(__file__).resolve().parent.parent / "public" / "data" / "holidays.json"
+IST = timezone(timedelta(hours=5, minutes=30))
+# Heartbeat: the longest gap allowed since the last finished run before you're told the checks have stopped.
+FAST_GAP = timedelta(minutes=15)     # the 5-minute check, in market hours
+REFRESH_GAP = timedelta(minutes=40)  # the 15-minute refresh, 07:00-22:00 IST
+
+
+def holidays() -> set[str]:
+    try:
+        return set((json.loads(HOLIDAYS.read_text()).get("days") or {}).keys())
+    except (OSError, ValueError):
+        return set()
+
+
+def trading_day(d) -> bool:
+    return d.weekday() < 5 and d.isoformat() not in holidays()
 
 
 def next_slot(after: datetime) -> datetime:
@@ -37,7 +54,8 @@ def next_slot(after: datetime) -> datetime:
     day = after.replace(second=0, microsecond=0)
     for d in range(3):
         base = (day + timedelta(days=d)).replace(hour=0, minute=0)
-        fast = FAST_SLOTS if base.weekday() < 5 else []
+        # Slots are UTC; 03:50-09:55 UTC is the same IST date.
+        fast = FAST_SLOTS if trading_day(base.date()) else []
         for h, m in sorted(SLOTS + fast):
             t = base.replace(hour=h, minute=m)
             if t > after:
@@ -65,6 +83,78 @@ def recent_refresh(now: datetime) -> bool:
     return False
 
 
+def last_finished(workflow: str) -> datetime | None:
+    """When the workflow's latest successful run finished."""
+    runs = api("GET", f"/actions/workflows/{workflow}/runs?per_page=10&status=success").get("workflow_runs", [])
+    times = [datetime.fromisoformat(r["updated_at"].replace("Z", "+00:00")) for r in runs if r.get("updated_at")]
+    return max(times) if times else None
+
+
+def stalled(now: datetime) -> str | None:
+    """What has stopped, in words, or None. Only while it should be running: the 5-minute check in market hours
+    on trading days (from 09:35, after its first runs), the refresh 07:30-22:00 IST."""
+    ist = now.astimezone(IST)
+    hm = (ist.hour, ist.minute)
+    if trading_day(ist.date()) and (9, 35) <= hm <= (15, 30):
+        last = last_finished("fastcheck.yml")
+        if last is None or now - last > FAST_GAP:
+            return f"The 5-minute margin and news check last finished {ago(last, now)}."
+    if (7, 30) <= hm <= (22, 0):
+        last = last_finished("refresh.yml")
+        if last is None or now - last > REFRESH_GAP:
+            return f"The data refresh (broker sync, alerts) last finished {ago(last, now)}."
+    return None
+
+
+def ago(t: datetime | None, now: datetime) -> str:
+    if t is None:
+        return "not recently"
+    return f"at {t.astimezone(IST):%I:%M %p} IST ({int((now - t).total_seconds() // 60)} min ago)"
+
+
+def tell(title: str, body: str, urgent: bool) -> None:
+    """ntfy and/or Telegram, if their secrets are set (the same channels as scripts/notify.py)."""
+    site = os.environ.get("SITE_URL") or ""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if os.environ.get("DRY_RUN"):
+        print(f"[keeper] would tell: {title}")
+        return
+    try:
+        if topic:
+            headers = {"Title": title.encode("utf-8"), "Priority": "urgent" if urgent else "default",
+                       "Tags": "warning" if urgent else "white_check_mark", **({"Click": site} if site else {})}
+            urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"),
+                                                          headers=headers, method="POST"), timeout=20).read()
+        if token and chat:
+            data = json.dumps({"chat_id": chat, "text": f"{title}\n{body}" + (f"\n{site}" if site else "")}).encode()
+            urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data,
+                                                          headers={"Content-Type": "application/json"}), timeout=20).read()
+        print("[keeper] heartbeat message sent")
+    except Exception as e:  # noqa: BLE001
+        print(f"[keeper] heartbeat message failed: {type(e).__name__}")
+
+
+class Heartbeat:
+    """Tells you once when a check stops, and once when it's back: silence means everything ran."""
+
+    def __init__(self) -> None:
+        self.down: str | None = None
+
+    def check(self, now: datetime) -> None:
+        try:
+            what = stalled(now)
+        except Exception as e:  # noqa: BLE001
+            print(f"[keeper] heartbeat check failed: {type(e).__name__}")
+            return
+        if what and not self.down:
+            tell("Checks have stopped: margin warnings may not reach you",
+                 f"{what} Open the site (it alarms on its own while open) and keep an eye on your broker app.", True)
+        elif not what and self.down:
+            tell("Checks are running again", "Margin warnings and news are reaching you again.", False)
+        self.down = what
+
+
 def dispatch(workflow: str, inputs: dict | None = None) -> None:
     if os.environ.get("DRY_RUN"):
         print(f"[keeper] would start {workflow} {inputs or ''}")
@@ -75,6 +165,7 @@ def dispatch(workflow: str, inputs: dict | None = None) -> None:
 
 def main() -> int:
     start = datetime.now(timezone.utc)
+    beat = Heartbeat()
     while True:
         now = datetime.now(timezone.utc)
         slot = next_slot(now)
@@ -98,6 +189,7 @@ def main() -> int:
                 dispatch("refresh.yml", {"full": "true" if slot.minute == FULL_MINUTE else "false"})
         except Exception as e:  # noqa: BLE001 - one failed call must not end the chain
             print(f"[keeper] could not start the refresh: {e}")
+        beat.check(now)
     for attempt in range(4):  # continue in a fresh run; the backup schedule restarts the chain if this fails
         try:
             dispatch("keeper.yml")

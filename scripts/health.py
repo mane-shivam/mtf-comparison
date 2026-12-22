@@ -36,6 +36,9 @@ NAMES = {"kotak": "Kotak MTF list", "rupeezy": "Rupeezy MTF list", "NSE": "NSE A
          "mwpl": "F&O open interest", "deliv": "delivery data", "deals": "bulk/block deals", "pledge": "promoter pledges"}
 
 
+HOLIDAYS = Path(__file__).resolve().parent.parent / "public" / "data" / "holidays.json"
+
+
 def _ts(v) -> datetime | None:
     try:
         return datetime.fromisoformat(str(v).replace("Z", "+00:00"))
@@ -90,6 +93,9 @@ def main(now: datetime | None = None) -> int:
     items = sources(json.loads(META.read_text())) if META.exists() else []
     if NEWS.exists():
         items += news(json.loads(NEWS.read_text()))
+    # The trading-holiday list (fetched daily): a few days without it means NSE changed its reply.
+    if HOLIDAYS.exists():
+        items.append(("NSE holiday list", _ts(json.loads(HOLIDAYS.read_text()).get("at")), None, timedelta(days=3)))
     passphrase = os.environ.get("POSITIONS_PASSPHRASE", "").strip()
     if passphrase and BROKER.exists():
         try:

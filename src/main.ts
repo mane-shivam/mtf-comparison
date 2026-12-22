@@ -504,6 +504,9 @@ async function loadData() {
 
 // Alerts, events and surveillance load after the main table; the page works without them.
 function loadExtras() {
+  getJSON<{ days?: Record<string, string> }>('data/holidays.json')
+    .then((h) => { HOLIDAYS = new Set(Object.keys(h.days ?? {})); void syncLive(); })
+    .catch(() => {});
   getJSON<MarketFile>('data/market.json')
     .then((m) => {
       state.market = keepLivePrices(m);
@@ -591,20 +594,25 @@ function localISO(d = new Date()): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-// Trading days in IST (weekends skipped; exchange holidays aren't known here).
+// Trading days in IST: weekends and NSE's trading holidays (data/holidays.json, the same list every job uses).
+let HOLIDAYS = new Set<string>();
+const isTradingISO = (iso: string) => {
+  const dow = new Date(`${iso}T00:00:00Z`).getUTCDay();
+  return dow !== 0 && dow !== 6 && !HOLIDAYS.has(iso);
+};
 const istParts = (t: number) => {
   const d = new Date(t + 330 * 60000);
   return { iso: d.toISOString().slice(0, 10), mins: d.getUTCHours() * 60 + d.getUTCMinutes(), dow: d.getUTCDay() };
 };
 function prevTradingDay(iso: string): string {
   const d = new Date(`${iso}T00:00:00Z`);
-  do d.setUTCDate(d.getUTCDate() - 1); while (d.getUTCDay() === 0 || d.getUTCDay() === 6);
+  do d.setUTCDate(d.getUTCDate() - 1); while (!isTradingISO(d.toISOString().slice(0, 10)));
   return d.toISOString().slice(0, 10);
 }
 // The latest session that had opened by time t: before 09:15 IST, or on a weekend, it's an earlier day.
 function sessionDay(t: number): string {
   const p = istParts(t);
-  return p.dow === 0 || p.dow === 6 || p.mins < 9 * 60 + 15 ? prevTradingDay(p.iso) : p.iso;
+  return !isTradingISO(p.iso) || p.mins < 9 * 60 + 15 ? prevTradingDay(p.iso) : p.iso;
 }
 
 function daysAgoISO(n: number): string {
@@ -4392,16 +4400,14 @@ const live = {
 
 function inMarketHours(now = Date.now()): boolean {
   const ist = new Date(now + 5.5 * 3600_000);
-  const day = ist.getUTCDay();
   const min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
-  return day >= 1 && day <= 5 && min >= 9 * 60 && min <= 15 * 60 + 35; // pre-open to just after the close
+  return isTradingISO(ist.toISOString().slice(0, 10)) && min >= 9 * 60 && min <= 15 * 60 + 35; // pre-open to just after the close
 }
 
 function inTradingHours(now = Date.now()): boolean {
   const ist = new Date(now + 5.5 * 3600_000);
-  const day = ist.getUTCDay();
   const min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
-  return day >= 1 && day <= 5 && min >= 9 * 60 + 16 && min <= 15 * 60 + 29;
+  return isTradingISO(ist.toISOString().slice(0, 10)) && min >= 9 * 60 + 16 && min <= 15 * 60 + 29;
 }
 
 async function readEncrypted<T>(path: string): Promise<T | null> {

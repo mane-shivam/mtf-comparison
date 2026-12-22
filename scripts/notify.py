@@ -17,6 +17,7 @@ from datetime import datetime, timedelta, timezone
 import sys
 import time
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # scrapers.holidays
 
 import requests
 
@@ -250,10 +251,8 @@ WHEN = {"meeting": "board meeting", "action": "ex-date"}
 
 
 def _next_trading(d):
-    d += timedelta(days=1)
-    while d.weekday() >= 5:
-        d += timedelta(days=1)
-    return d
+    from scrapers.holidays import next_trading
+    return next_trading(d)
 
 
 def reminders(now: datetime, site: str | None = None) -> list[tuple]:

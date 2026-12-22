@@ -81,3 +81,16 @@ def test_movers_parse_skips_the_index_row_and_ranks():
     t = movers.top(rows, 1)
     assert [r["sym"] for r in t["gainers"]] == ["TCS"] and [r["sym"] for r in t["losers"]] == ["CIPLA"]
     assert movers.symbols({"indices": {"NIFTY 50": t, "NIFTY 500": t}}) == ["TCS", "CIPLA"]
+
+
+def test_nse_holidays_parse_and_trading_days(monkeypatch):
+    from datetime import date
+    from scrapers import holidays as h
+    j = {"CM": [{"tradingDate": "25-Dec-2026", "weekDay": "Friday", "description": "Christmas", "Sr_no": 1},
+                {"tradingDate": "26-Jan-2027", "description": "Republic Day"}],
+         "FO": [{"tradingDate": "01-Jan-2027", "description": "only F&O"}]}
+    assert h.parse(j) == {"2026-12-25": "Christmas", "2027-01-26": "Republic Day"}
+    monkeypatch.setattr(h, "_cache", {"2026-12-25": "Christmas"})
+    assert not h.is_trading_day(date(2026, 12, 25)) and h.is_trading_day(date(2026, 12, 24))
+    assert h.next_trading(date(2026, 12, 24)) == date(2026, 12, 28)  # past the holiday and the weekend
+    assert h.prev_trading(date(2026, 12, 28)) == date(2026, 12, 24)

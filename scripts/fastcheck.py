@@ -28,7 +28,8 @@ DROPS = ((10, 3), (7, 2), (4, 1))  # % down on the day -> level
 
 def in_market(now: datetime) -> bool:
     t = now.astimezone(IST)
-    return t.weekday() < 5 and (9, 15) <= (t.hour, t.minute) <= (15, 30)
+    from scrapers.holidays import is_trading_day
+    return is_trading_day(t.date()) and (9, 15) <= (t.hour, t.minute) <= (15, 30)
 
 
 def fetch_prices(syms: list[str]) -> dict:

@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # restart the keeper if it stopped
 
 concurrency:
   group: refresh
@@ -105,6 +106,11 @@ jobs:
 
       # Headlines for the watchlist: Telegram flashes (RedBox India, Moneycontrol) and the channels' feeds every
       # 15 minutes; Google News added in the full hourly run.
+      - name: NSE trading holidays
+        if: steps.mode.outputs.full == 'true'
+        continue-on-error: true
+        run: python scrapers/holidays.py
+
       - name: Top Nifty 50 / Nifty 500 movers
         if: steps.mode.outputs.full == 'true'
         continue-on-error: true
@@ -196,6 +202,25 @@ jobs:
             git push && exit 0
             git pull --rebase --autostash -X theirs && sleep $((i * 5))
           done
+
+      # The keeper starts the refreshes and the 5-minute checks and sends the heartbeat. If it stopped (this run
+      # then came from GitHub's own backup schedule), start it again.
+      - name: Keeper running
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          live=0
+          for st in in_progress queued waiting pending; do
+            n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/keeper.yml/runs?status=${st}&per_page=1" --jq '.total_count')
+            live=$((live + n))
+          done
+          if [ "$live" -eq 0 ]; then
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/keeper.yml/dispatches" -f ref="${GITHUB_REF_NAME}" && echo "Keeper restarted"
+          else
+            echo "Keeper running"
+          fi
 
       - name: Fail if the tests or the merge failed
         if: steps.tests.outcome == 'failure' || steps.merge.outcome == 'failure'

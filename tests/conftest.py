@@ -16,4 +16,6 @@ def _isolated_state(tmp_path, monkeypatch):
         if hasattr(notify, name):
             monkeypatch.setattr(notify, name, tmp_path / f"{name.lower()}.json")
     monkeypatch.setattr(notify, "PENDING_NEWS", [])
+    import health
+    monkeypatch.setattr(health, "HOLIDAYS", tmp_path / "holidays.json")
     yield
