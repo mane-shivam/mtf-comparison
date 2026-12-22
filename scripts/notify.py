@@ -58,6 +58,10 @@ TRIM = (": you need more margin", ": you need less margin", ": a broker leverage
         ". Convert or close an existing position.", ": selling may not fill", ": read the filing")
 
 
+def is_deal(alert: dict) -> bool:
+    return alert["text"].startswith(("Bulk deal:", "Block deal:"))
+
+
 def short(text: str) -> str:
     for t in TRIM:
         text = text.replace(t, "")
@@ -122,6 +126,17 @@ def messages(site: str | None = None) -> list[tuple]:
                                                          for s in stuck) + "\nThe site shows the last good data meanwhile.", PRIORITY_PORTFOLIO))
     alerts = json.loads(NEW.read_text()) if NEW.exists() else []
     held = json.loads(HELD.read_text()) if HELD.exists() else {}
+    # Bulk and block deals on any watchlist stock: their own message (only real deals reach here, see
+    # merge.deal_noise), high priority when one is on a stock you hold.
+    deals = [a for a in alerts if is_deal(a)]
+    alerts = [a for a in alerts if not is_deal(a)]
+    if deals:
+        deals.sort(key=lambda a: (a["symbol"] not in held, a["symbol"]))
+        body = [f"{'💼 ' if a['symbol'] in held else ''}{a['symbol']}: {a['text'].split(': ', 1)[-1]}" for a in deals[:MAX_LINES]]
+        if len(deals) > MAX_LINES:
+            body.append(f"+{len(deals) - MAX_LINES} more")
+        out.append((f"Bulk/block deals: {len(deals)} on your watchlist" if len(deals) > 1 else f"{deals[0]['text'].split(':')[0]} in {deals[0]['symbol']}",
+                    "\n".join(body), PRIORITY_PORTFOLIO if any(a["symbol"] in held for a in deals) else PRIORITY_NORMAL))
     mine = [a for a in alerts if is_held(a, held)]
     others = [a for a in alerts if a not in mine]
     # A held stock into ASM/GSM/ESM: its own message, at the top priority, so it isn't lost in a list.
@@ -209,9 +224,49 @@ def reminders(now: datetime, site: str | None = None) -> list[tuple]:
     return out
 
 
+MOVERS = ROOT / "public" / "data" / "movers.json"  # scrapers/movers.py, hourly in market hours
+NEWS_ALL = ROOT / "public" / "data" / "news.json"
+MOVERS_SEEN = ROOT / "data" / "movers_seen.json"  # the list last sent, so each hour's goes once
+
+
+def movers(site: str | None = None) -> list[tuple]:
+    """The hour's top Nifty 50 and Nifty 500 gainers and losers, each with its newest headline of the last day."""
+    try:
+        m = json.loads(MOVERS.read_text())
+    except (OSError, ValueError):
+        return []
+    sent = json.loads(MOVERS_SEEN.read_text()).get("at") if MOVERS_SEEN.exists() else None
+    if not m.get("at") or m["at"] == sent:
+        return []
+    MOVERS_SEEN.write_text(json.dumps({"at": m["at"]}) + "\n")
+    try:
+        news = json.loads(NEWS_ALL.read_text()).get("stocks") or {}
+    except (OSError, ValueError):
+        news = {}
+    held = json.loads(HELD.read_text()) if HELD.exists() else {}
+    since = (datetime.fromisoformat(m["at"].replace("Z", "+00:00")) - timedelta(hours=24)).isoformat().replace("+00:00", "Z")
+    lines, listed = [], set()
+    for ix, sides in (m.get("indices") or {}).items():
+        for side, arrow in (("gainers", "▲"), ("losers", "▼")):
+            rows = [r for r in sides.get(side, []) if r["sym"] not in listed]
+            if not rows:
+                continue
+            lines.append(f"{ix} {side}:")
+            for r in rows:
+                listed.add(r["sym"])
+                top = next((n for n in sorted(news.get(r["sym"], []), key=lambda n: n["at"], reverse=True) if n["at"] >= since), None)
+                why = f"📰 {top['t']} ({top['src']})" if top else "no news found"
+                lines.append(f"{arrow} {r['sym']}{' 💼' if r['sym'] in held else ''} {r['chg']:+.1f}%: {why}")
+    if not lines:
+        return []
+    at = datetime.fromisoformat(m["at"].replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=5, minutes=30)))
+    return [(f"Top Nifty movers, {at:%-I:%M %p}", "\n".join(lines),
+             PRIORITY_PORTFOLIO if listed & set(held) else PRIORITY_NORMAL, f"{site}#movers" if site else None)]
+
+
 def main() -> int:
     site = os.environ.get("SITE_URL") or None
-    msgs = messages(site) + reminders(datetime.now(timezone.utc), site)
+    msgs = messages(site) + movers(site) + reminders(datetime.now(timezone.utc), site)
     if not msgs:
         print("[notify] nothing to send")
         return 0

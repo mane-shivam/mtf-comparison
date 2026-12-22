@@ -84,3 +84,40 @@ def test_market_delivery_rows_with_close(tmp_path, monkeypatch):
     data, _ = merge.build_market(m, {"ABB"}, ["ABB"])
     assert data["deliv"]["ABB"]["d"] == 80.0 and data["deliv"]["ABB"]["date"] == "2026-11-13"
     assert data["deliv"]["ABB"]["avg"] == round(sum(40.0 + d for d in range(3, 13)) / 10, 1)
+
+
+def test_deal_noise_round_trips_and_trading_desks():
+    import merge
+    deals = [
+        {"symbol": "A", "date": "2026-12-22", "client": "SBI MUTUAL FUND", "side": "BUY"},
+        {"symbol": "A", "date": "2026-12-22", "client": "Ramesh Jain ", "side": "BUY"},
+        {"symbol": "A", "date": "2026-12-22", "client": "RAMESH JAIN", "side": "SELL"},
+        {"symbol": "A", "date": "2026-12-22", "client": "MICROCURVES TRADING PRIVATE LIMITED", "side": "BUY"},
+        {"symbol": "A", "date": "2026-12-22", "client": "QE SECURITIES LLP", "side": "SELL"},
+        {"symbol": "A", "date": "2026-12-22", "client": "MORGAN STANLEY ASIA SINGAPORE PTE", "side": "BUY"},
+    ]
+    trips = merge.round_trips(deals)
+    assert [merge.deal_noise(d, trips) for d in deals] == [None, "round trip", "round trip", "trading firm", "trading firm", None]
+
+
+def test_notify_sends_real_deals_for_the_whole_watchlist(tmp_path, monkeypatch):
+    import json as _json
+    sys_path = str(Path(__file__).resolve().parent.parent / "scripts")
+    import sys
+    sys.path.insert(0, sys_path)
+    import notify
+    new, held = tmp_path / "new.json", tmp_path / "held.json"
+    new.write_text(_json.dumps([
+        {"symbol": "CRISIL", "level": "info", "text": "Bulk deal: SBI MUTUAL FUND bought 50,000 shares at ₹5,000.00 (₹25.0 Cr)"},
+        {"symbol": "CDSL", "level": "watch", "text": "Block deal: PROMOTER LLP sold 10,000 shares"},
+        {"symbol": "CDSL", "level": "watch", "text": "Down 6.1% today"},
+    ]))
+    held.write_text(_json.dumps({"CDSL": ["kotak"]}))
+    for k, v in {"NEW": new, "HELD": held, "SIGNIN": tmp_path / "x", "PRIVATE": tmp_path / "x", "HEALTH": tmp_path / "x",
+                 "NEWS": tmp_path / "x", "SUMMARY": tmp_path / "x"}.items():
+        monkeypatch.setattr(notify, k, v)
+    msgs = notify.messages(None)
+    deal = [m for m in msgs if m[0].startswith("Bulk/block deals")]
+    assert deal and deal[0][2] == notify.PRIORITY_PORTFOLIO  # one held stock among them
+    assert deal[0][1].splitlines() == ["💼 CDSL: PROMOTER LLP sold 10,000 shares", "CRISIL: SBI MUTUAL FUND bought 50,000 shares at ₹5,000.00 (₹25.0 Cr)"]
+    assert not any("deal" in m[1] for m in msgs if m is not deal[0])

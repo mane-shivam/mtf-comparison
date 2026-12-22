@@ -278,9 +278,24 @@ def item_id(title: str) -> str:
     return hashlib.sha1(norm(title).encode()).hexdigest()[:12]
 
 
+MOVERS = ROOT / "public" / "data" / "movers.json"
+
+
+def recent_movers(now: datetime) -> list[str]:
+    try:
+        m = json.loads(MOVERS.read_text())
+        if now - datetime.fromisoformat(m["at"].replace("Z", "+00:00")) > timedelta(hours=2):
+            return []
+        return list(dict.fromkeys(r["sym"] for ix in m["indices"].values() for side in ("gainers", "losers") for r in ix[side]))
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+
+
 def main(now: datetime | None = None, fast: bool = False) -> int:
     now = now or datetime.now(timezone.utc)
     pins = (json.loads(PINS.read_text()) if PINS.exists() else {}).get("pins", [])
+    # The hour's top Nifty movers get their news looked up too, watchlist or not (scrapers/movers.py).
+    pins = list(dict.fromkeys(pins + recent_movers(now)))
     names = {r["symbol"]: r["name"] for r in json.loads(MASTER.read_text())} if MASTER.exists() else {}
     names.update({r["symbol"]: r["name"] for r in (json.loads(NAMES.read_text()) if NAMES.exists() else [])})
     first2 = [" ".join([w for w in re.sub(r"\(.*?\)", " ", names.get(s, s)).split() if w.lower() not in STOP][:2]).lower() for s in pins]

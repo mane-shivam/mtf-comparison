@@ -97,7 +97,7 @@ def test_exchange_margin_mwpl_exposure_pledge():
 
 def test_deals_and_day_flags_once_per_day():
     deal = {"deals": {"TST": [{"date": "2026-11-09", "kind": "bulk", "client": "X LLP", "side": "SELL", "qty": 100000.0, "price": 94.27}]}}
-    assert mtexts(msnap(), msnap(**deal)) == [("watch", "Bulk deal: X LLP sold 100,000 shares at ₹94.27")]
+    assert mtexts(msnap(), msnap(**deal)) == [("watch", "Bulk deal: X LLP sold 100,000 shares at ₹94.27 (₹0.9 Cr)")]
     px = lambda chg, date="2026-11-10": {"prices": {"TST": {"p": 95.0, "prev": 100.0, "chg": chg, "lo52": 50, "hi52": 200,  # noqa: E731
                                                             "vol": 10, "avgVol": 10, "date": date}}}
     first = mtexts(msnap(**px(-5.0)), msnap(**px(-6.0)))

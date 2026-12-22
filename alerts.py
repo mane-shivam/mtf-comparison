@@ -87,7 +87,9 @@ def snapshot(sym: str, row: dict | None, brokers: list[str], surv: list[dict], b
         "mwplPct": pct,
         "maxExp": kotak.get("maxExposureCr"),
         "pledge": round(pledge["pct"], 1) if pledge.get("pct") is not None else None,
-        "deals": {f"{d['date']}|{d['kind']}|{d['client']}|{d['side']}|{d['qty']}": d for d in (m.get("deals") or {}).get(sym, [])},
+        # Real deals only: round trips and trading desks (merge.deal_noise) never make an alert.
+        "deals": {f"{d['date']}|{d['kind']}|{d['client']}|{d['side']}|{d['qty']}": d
+                  for d in (m.get("deals") or {}).get(sym, []) if not d.get("noise")},
         "day": day_flags((m.get("prices") or {}).get(sym), band, (m.get("deliv") or {}).get(sym)),
         "name": (row or {}).get("name") or sym,
         "lev": lev,
@@ -209,8 +211,9 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
             continue
         qty = f"{d['qty']:,.0f}" if d.get("qty") else "?"
         price = f" at ₹{d['price']:,.2f}" if d.get("price") else ""
+        value = f" (₹{d['qty'] * d['price'] / 1e7:,.1f} Cr)" if d.get("qty") and d.get("price") else ""
         what = "sold" if d.get("side") == "SELL" else "bought"
-        add("watch" if d.get("side") == "SELL" else "info", f"{d['kind'].title()} deal: {d['client']} {what} {qty} shares{price}")
+        add("watch" if d.get("side") == "SELL" else "info", f"{d['kind'].title()} deal: {d['client']} {what} {qty} shares{price}{value}")
 
     pd, cd = prev.get("day") or {}, cur.get("day") or {}
     seen = set((pd.get("flags") or {}) if pd.get("date") == cd.get("date") else ())

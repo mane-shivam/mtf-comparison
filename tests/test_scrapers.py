@@ -67,3 +67,17 @@ def test_feed_tokens_keep_cash_series_and_prefer_eq():
             "5,NSE_EQ,SOMEGS,GSEC,GS\n"
             "777,NSE_EQ,SMEONE,EQUITIES,SM\n")
     assert feed_tokens.parse(text) == {"CDSL": 21174, "RELIANCE": 2885, "SMEONE": 777}
+
+
+def test_movers_parse_skips_the_index_row_and_ranks():
+    from scrapers import movers
+    payload = {"data": [{"symbol": "NIFTY 50", "priority": 1, "pChange": 0.4, "lastPrice": 26000},
+                        {"symbol": "TCS", "pChange": 4.12, "lastPrice": 3500, "meta": {"companyName": "Tata Consultancy"}},
+                        {"symbol": "CIPLA", "pChange": -3.2, "lastPrice": 1500},
+                        {"symbol": "ITC", "pChange": 0.5, "lastPrice": 400},
+                        {"symbol": "BAD", "pChange": None, "lastPrice": 1}]}
+    rows = movers.parse(payload, "NIFTY 50")
+    assert [r["sym"] for r in rows] == ["TCS", "CIPLA", "ITC"] and rows[0]["name"] == "Tata Consultancy"
+    t = movers.top(rows, 1)
+    assert [r["sym"] for r in t["gainers"]] == ["TCS"] and [r["sym"] for r in t["losers"]] == ["CIPLA"]
+    assert movers.symbols({"indices": {"NIFTY 50": t, "NIFTY 500": t}}) == ["TCS", "CIPLA"]

@@ -79,6 +79,7 @@ interface Deal {
   side: string;
   qty: number | null;
   price: number | null;
+  noise?: 'round trip' | 'trading firm'; // merge.deal_noise: listed only as a count
 }
 
 interface MarketFile {
@@ -505,6 +506,7 @@ function loadExtras() {
   getJSON<MarketFile>('data/market.json')
     .then((m) => {
       state.market = m;
+      liveBase.clear();
       migrateLotDates();
       migrateLotCash();
       reconcileFromBrokers();
@@ -515,15 +517,30 @@ function loadExtras() {
   // Watchlist change alerts drive the bell.
   getJSON<WatchAlert[]>('data/alerts.json')
     .then((a) => {
-      state.alerts = a;
+      // Deals live only under the stock's Market tab (and in their own notification), not in the bell.
+      state.alerts = a.filter((x) => !/^(Bulk|Block) deal:/.test(x.text));
       renderBell();
     })
     .catch(() => {});
   // Watchlist news (hourly): headlines that name the stock, from business channels, papers and Google News.
+  getJSON<NonNullable<typeof moversFile>>('data/movers.json')
+    .then((m) => {
+      moversFile = m;
+      renderStatus();
+      if (location.hash === '#movers') {
+        history.replaceState(null, '', location.pathname + location.search);
+        const btn = document.querySelector<HTMLElement>('[data-movers]');
+        if (btn) showMovers(btn);
+      }
+    })
+    .catch(() => {});
   getJSON<{ stocks: Record<string, NewsItem[]> }>('data/news.json')
     .then((n) => {
       state.news = n.stocks ?? {};
       render();
+      // The movers card may have opened (from #movers) before the news arrived.
+      const mvBtn = document.querySelector<HTMLElement>('[data-movers]');
+      if (mvBtn && !$('#popover').hidden && $('#popover').dataset.for === 'movers') showMovers(mvBtn);
       renderBell();
       openNewsFromLink();
       if ($<HTMLDialogElement>('#sheet').open && state.sheetSym && sheetTab === 'news') openSheet(state.sheetSym);
@@ -859,7 +876,7 @@ function renderStatus() {
     const dot = info.status !== 'ok' ? info.status : acct === 'attention' ? 'stale' : 'ok';
     return `<button class="dot-btn" data-broker="${b}" aria-label="${BROKER_NAME[b]}: ${dot}"><span class="dot ${dot}"></span>${BROKER_SHORT[b]}${age}</button>`;
   }).join('');
-  $('#status').innerHTML = `${tokenBannerHTML()}${liveHTML()}<span class="updated">Updated ${fmtTime(m.generatedAt)}</span>${runHTML()}<span class="dots">${dots}</span>`;
+  $('#status').innerHTML = `${tokenBannerHTML()}${liveHTML()}${moversBtnHTML()}<span class="updated">Updated ${fmtTime(m.generatedAt)}</span>${runHTML()}<span class="dots">${dots}</span>`;
 }
 
 /* ---------- live refresh status ----------
@@ -1164,6 +1181,40 @@ const SEEN_KEY = 'mtf.alertsSeen';
 // A phone notification about news links to the site with #news=SYM: that stock opens on its News tab (once the
 // headlines have loaded). Without a symbol (#news), the alerts open on News.
 // An event reminder links with #open=SYM: that stock opens on its overview (events, results date).
+/* ---------- top Nifty movers ----------
+   The hour's top Nifty 50 and Nifty 500 gainers and losers (scrapers/movers.py), each with its newest headline,
+   watchlist or not. The hourly notification opens this with #movers. */
+interface Mover { sym: string; name: string; p: number; chg: number }
+let moversFile: { at: string; indices: Record<string, { gainers: Mover[]; losers: Mover[] }> } | null = null;
+
+function moversBtnHTML(): string {
+  if (!moversFile || Date.now() - Date.parse(moversFile.at) > 20 * 3600_000) return '';
+  return `<button class="movers-btn" type="button" data-movers aria-label="Top Nifty movers">▲▼ Movers</button>`;
+}
+
+function showMovers(anchor: HTMLElement) {
+  if (!moversFile) return;
+  const dayAgo = Date.parse(moversFile.at) - 86_400_000;
+  const listed = new Set<string>();
+  const sections = Object.entries(moversFile.indices).map(([ix, sides]) => {
+    const block = (['gainers', 'losers'] as const).map((side) => {
+      const rows = sides[side].filter((r) => !listed.has(r.sym));
+      rows.forEach((r) => listed.add(r.sym));
+      if (!rows.length) return '';
+      return `<p class="pop-sec">${esc(titleCase(ix))} ${side}</p><ul class="movers">${rows.map((r) => {
+        const n = (state.news[r.sym] ?? []).filter((x) => Date.parse(x.at) >= dayAgo).sort((a, b) => b.at.localeCompare(a.at))[0];
+        return `<li><div class="mv-head"><a href="#news=${encodeURIComponent(r.sym)}" class="mv-sym">${esc(r.sym)}</a>${heldBrokers().has(r.sym) ? '<span class="flag">Held</span>' : ''}<span class="${r.chg >= 0 ? 'pos' : 'neg'}">${r.chg >= 0 ? '▲ +' : '▼ '}${r.chg.toFixed(1)}%</span></div>
+          <div class="tl-detail">${esc(r.name)}</div>
+          ${n ? `<div class="mv-news">${esc(n.t)} <span class="muted">${esc(n.src)}, ${fmtAge(n.at)}</span> <a href="${esc(n.url)}" target="_blank" rel="noopener">Read</a></div>` : '<div class="mv-news muted">No news found</div>'}</li>`;
+      }).join('')}</ul>`;
+    }).join('');
+    return block;
+  }).join('');
+  const pop = $('#popover');
+  pop.dataset.for = 'movers';
+  showPanel(anchor, `<div class="pop-title">Top Nifty movers <span class="muted small">${fmtTime(moversFile.at)}</span></div>${sections}`, true);
+}
+
 function openNewsFromLink() {
   const m = /^#(news|open)(?:=([A-Z0-9&_-]+))?$/i.exec(decodeURIComponent(location.hash));
   if (!m || !state.stocks.length) return;
@@ -1175,6 +1226,12 @@ function openNewsFromLink() {
   }
 }
 window.addEventListener('hashchange', () => { if (/^#(news|open)/.test(location.hash)) openNewsFromLink(); });
+window.addEventListener('hashchange', () => {
+  const btn = document.querySelector<HTMLElement>('[data-movers]');
+  if (location.hash !== '#movers' || !btn) return;
+  history.replaceState(null, '', location.pathname + location.search);
+  showMovers(btn);
+});
 
 // News on the stocks you hold joins the alerts, the same headlines your phone gets, each with a Read link.
 function newsAlerts(): WatchAlert[] {
@@ -1457,7 +1514,16 @@ function accounts(list = loadPositions()): Account[] {
     const needed = ms.reduce((t, m) => t + (m.value! * m.marginPct) / 100, 0);
     const lots = ms.reduce((t, m) => t + m.value! - m.debt - m.interest, 0);
     const reported = brokerAvail(broker);
-    const off = reported ? lots - needed - reported.avail : 0;
+    // The broker's own figure is as of its sync, at that refresh's prices; live ticks since then move it by
+    // each lot's change in value net of the margin that value needs.
+    const drift = list.filter((p) => p.broker === broker).reduce((t, p) => {
+      const base = liveBase.get(p.sym);
+      const now = state.market?.prices[p.sym]?.p;
+      if (base == null || now == null) return t;
+      const mp = posMetrics(p).marginPct;
+      return t + p.qty * (now - base) * (1 - mp / 100);
+    }, 0);
+    const off = reported ? lots - needed - (reported.avail + drift) : 0;
     const equity = lots - off;
     const spare = equity - needed;
     const sens = value - needed; // equity lost per 100% fall, net of the lower margin needed
@@ -3576,13 +3642,17 @@ function marketSectionHTML(sym: string, s: Stock): string {
   const sr = sinceResults(sym);
   if (sr) tiles.push(tile('Since results', `<span class="${sr.move >= 0 ? 'pos' : 'neg'}">${sr.move >= 0 ? '+' : ''}${sr.move.toFixed(1)}%</span>`, `From the close on ${shortDate(sr.date)}`));
 
-  const deals = (m.deals[sym] ?? []).sort((a, b) => b.date.localeCompare(a.date));
+  const every = (m.deals[sym] ?? []).sort((a, b) => b.date.localeCompare(a.date));
+  const deals = every.filter((d) => !d.noise);
+  const hidden = every.length - deals.length;
   const dealList = deals
     .map((d) => `<li class="deal"><span class="tl-date">${shortDate(d.date)}</span><div><span class="${d.side === 'SELL' ? 'neg' : 'pos'}">${d.side === 'SELL' ? 'Sold' : 'Bought'}</span> ${d.qty ? compact(d.qty) : '?'} shares${d.price ? ` at ${rupee(d.price)}` : ''}<div class="tl-detail">${esc(titleCase(d.client))}, ${d.kind} deal</div></div></li>`)
     .join('');
-  if (!tiles.length && !dealList) return '';
+  if (!tiles.length && !dealList && !hidden) return '';
   return `${tiles.length ? `<div class="tiles">${tiles.join('')}</div>` : ''}
-    ${dealList ? `<h3>Big deals this week</h3><ul class="deals">${dealList}</ul>` : ''}`;
+    ${dealList || hidden ? `<details class="deals-box"><summary>Bulk &amp; block deals${deals.length ? ` <span class="count">${deals.length}</span>` : ''}</summary>
+      ${dealList ? `<ul class="deals">${dealList}</ul>` : '<p class="muted small">No real deals this week.</p>'}
+      ${hidden ? `<p class="muted small">${hidden} more left out: round trips (bought and sold the same day) and trading desks.</p>` : ''}</details>` : ''}`;
 }
 
 function survSectionHTML(sym: string): string {
@@ -4250,6 +4320,7 @@ async function reloadMarketLive() {
   });
   if (!r.ok) return;
   state.market = await r.json();
+  liveBase.clear();
   render();
 }
 
@@ -4258,6 +4329,10 @@ async function reloadMarketLive() {
    client code and session id, encrypted (data/kotak_feed.enc.json): no sign-in on the site. While the page
    is open in market hours, prices, the day's range and volume of watchlist and held stocks tick live; the
    rest of the data (delivery, news, surveillance) still comes with the 15-minute refresh. */
+
+// Each stock's price in the loaded market file before live ticks changed it: what the broker's reported
+// margin was measured against (the same refresh run).
+const liveBase = new Map<string, number>();
 
 interface FeedSession { url: string; user: string; sid: string; at: string }
 type LiveStatus = 'off' | 'connecting' | 'live' | 'refused' | 'error';
@@ -4392,6 +4467,7 @@ function applyTicks(ticks: KTick[]) {
     if (t.exch !== 1 || !(t.ltp > 0)) continue; // no trade yet (pre-open)
     const sym = live.bySym.get(t.token);
     if (!sym) continue;
+    if (!liveBase.has(sym) && m.prices[sym]) liveBase.set(sym, m.prices[sym].p);
     const px = m.prices[sym] ?? (m.prices[sym] = { p: t.ltp, prev: null, chg: null, dayHi: null, dayLo: null, hi52: null, lo52: null, vol: null, avgVol: null, date: today, t: 0, closes: [] } as unknown as MarketFile['prices'][string]);
     // The previous close: the file's own while it's already today's; before the first refresh of the day its
     // price is yesterday's close. Kotak's close is the fallback.
@@ -4409,6 +4485,7 @@ function applyTicks(ticks: KTick[]) {
     live.ticks++;
   }
   live.lastTick = now;
+  checkAlarm();
   scheduleLiveRender();
 }
 
@@ -4422,7 +4499,83 @@ function scheduleLiveRender() {
     if (busy) { live.renderAt = Date.now(); scheduleLiveRender(); return; }
     live.renderAt = Date.now();
     renderAll();
+    checkAlarm();
   }, wait);
+}
+
+/* ---------- margin alarm ----------
+   While prices are live, every tick re-checks each account and each held stock. A condition that appears or
+   gets worse sounds at once: a phone notification (when allowed), vibration, and a red bar at the top that
+   stays while it lasts. Each condition sounds once per level per day. With the site closed, the 15-minute
+   refresh's push notifications still cover it. */
+interface AlarmItem { key: string; level: 1 | 2 | 3; title: string; body: string; sym?: string }
+const ALARM_KEY = 'mtf.alarmSeen';
+
+function alarmItems(): AlarmItem[] {
+  const out: AlarmItem[] = [];
+  for (const a of accounts()) {
+    const name = BROKER_NAME[a.broker];
+    const key = `acct:${a.broker}`;
+    if (a.spare < 0) out.push({ key, level: 3, title: `${name}: margin short by ${inr(-a.spare)}`, body: 'Add funds or sell now, before the broker squares off.' });
+    else if (a.fall != null && a.fall < 1.5) out.push({ key, level: 2, title: `${name}: ${a.fall.toFixed(1)}% from a margin call`, body: `${inr(a.spare)} spare. A ${a.fall.toFixed(1)}% fall in your holdings there means a top-up.` });
+    else if (a.fall != null && a.fall < CALL_WARN) out.push({ key, level: 1, title: `${name}: ${a.fall.toFixed(1)}% from a margin call`, body: `${inr(a.spare)} spare.` });
+  }
+  for (const sym of heldBrokers().keys()) {
+    const px = state.market?.prices[sym];
+    if (!px?.prev || !px.p) continue;
+    const band = state.bands[sym]?.band;
+    if (band && px.p <= px.prev * (1 - band / 100) * 1.015) {
+      out.push({ key: `lc:${sym}`, level: 3, sym, title: `${sym} at its lower circuit`, body: `${rupee(px.p)}: selling may not fill. Check your position.` });
+      continue;
+    }
+    const chg = ((px.p - px.prev) / px.prev) * 100;
+    const level = chg <= -10 ? 3 : chg <= -7 ? 2 : chg <= -4 ? 1 : 0;
+    if (level) out.push({ key: `drop:${sym}`, level, sym, title: `${sym} ${chg.toFixed(1)}% today`, body: `${rupee(px.p)}, down from ${rupee(px.prev)}.` });
+  }
+  return out.sort((a, b) => b.level - a.level);
+}
+
+function checkAlarm() {
+  const items = live.status === 'live' ? alarmItems() : [];
+  renderAlarm(items);
+  if (!items.length) return;
+  const today = new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
+  const seen = store<{ day: string; keys: Record<string, number> }>(ALARM_KEY);
+  const marks = seen?.day === today ? seen.keys : {};
+  const fresh = items.filter((i) => (marks[i.key] ?? 0) < i.level);
+  if (!fresh.length) return;
+  fresh.forEach((i) => { marks[i.key] = i.level; });
+  store(ALARM_KEY, { day: today, keys: marks });
+  void soundAlarm(fresh);
+}
+
+async function soundAlarm(items: AlarmItem[]) {
+  try { navigator.vibrate?.(items[0].level >= 2 ? [400, 120, 400, 120, 800] : [250, 100, 250]); } catch { /* not supported */ }
+  if (!('Notification' in window) || Notification.permission !== 'granted') return;
+  const reg = await navigator.serviceWorker?.getRegistration().catch(() => undefined);
+  const base = location.href.split('#')[0];
+  for (const i of items.slice(0, 4)) {
+    const opts = { body: i.body, tag: i.key, renotify: true, requireInteraction: i.level >= 2, data: { url: i.sym ? `${base}#open=${encodeURIComponent(i.sym)}` : base } } as NotificationOptions;
+    try {
+      if (reg) await reg.showNotification(i.title, opts);
+      else new Notification(i.title, opts);
+    } catch { /* blocked */ }
+  }
+}
+
+function renderAlarm(items: AlarmItem[]) {
+  let bar = document.getElementById('alarm');
+  if (!items.length) { bar?.remove(); return; }
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.id = 'alarm';
+    bar.setAttribute('role', 'alert');
+    document.body.prepend(bar);
+  }
+  const ask = 'Notification' in window && Notification.permission === 'default'
+    ? '<button class="btn btn-sm" type="button" data-alarm-allow>Allow alerts on this phone</button>' : '';
+  bar.className = `alarm is-l${items[0].level}`;
+  bar.innerHTML = `<ul>${items.slice(0, 4).map((i) => `<li>${i.sym ? `<a href="#open=${encodeURIComponent(i.sym)}">` : ''}<b>${esc(i.title)}</b> <span>${esc(i.body)}</span>${i.sym ? '</a>' : ''}</li>`).join('')}</ul>${items.length > 4 ? `<span class="alarm-more">+${items.length - 4} more</span>` : ''}${ask}`;
 }
 
 const LIVE_LABEL: Record<LiveStatus, string> = {
@@ -4493,6 +4646,16 @@ function bind() {
   document.addEventListener('click', (e) => {
     const t = e.target as HTMLElement;
     const pop = $('#popover');
+    if (t.closest('[data-alarm-allow]')) {
+      void Notification.requestPermission().then(() => checkAlarm());
+      return;
+    }
+    const mv = t.closest<HTMLElement>('[data-movers]');
+    if (mv) {
+      if (!pop.hidden && pop.dataset.for === 'movers') pop.hidden = true;
+      else showMovers(mv);
+      return;
+    }
     const dot = t.closest<HTMLElement>('.dot-btn');
     if (dot) {
       const b = dot.dataset.broker as BrokerKey;
@@ -4868,6 +5031,7 @@ async function boot() {
   });
   // Live prices: follow the page's visibility and the market clock.
   document.addEventListener('visibilitychange', () => { syncLive(); });
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   setInterval(syncLive, 60_000);
   syncLive();
   pullPins();

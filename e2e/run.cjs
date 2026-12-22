@@ -911,6 +911,41 @@ async function run() {
     await p.context().close();
   });
 
+  await scenario('margin alarm: a live fall in a held stock sounds once and stays up top', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/kotak_feed.enc.json', await encrypt({ url: 'wss://feed.test/apifeed', user: 'ABC12', sid: 's2', at: new Date(clock()).toISOString() }));
+    const p = await page({ gh, storage: { 'mtf.positions': MANUAL } });
+    const prev = PRICES.CDSL * 0.99; // the fixture's previous close
+    const drop = Math.round(prev * 0.92 * 100); // 8% down, in paise
+    const picture = (token, ltp) => {
+      const b = Buffer.alloc(144);
+      b.writeUInt16LE(144, 0); b.writeUInt16LE(7208, 2); b.writeInt8(1, 4); b.writeUInt8(4, 5);
+      b.writeUInt32LE(token, 9); b.writeBigUInt64LE(1000n, 29);
+      for (const o of [53, 57, 61, 65, 69]) b.writeUInt32LE(ltp, o);
+      return b;
+    };
+    let socket;
+    await p.routeWebSocket('wss://feed.test/**', (ws) => {
+      socket = ws;
+      ws.onMessage((m) => {
+        const j = JSON.parse(String(m));
+        if (j.user) ws.send(JSON.stringify({ message_code: 1117, exchanges: { nse_cm: { divider: 100 } } }));
+        else if (j.event === 'subscribeScrips') ws.send(picture(21174, drop));
+      });
+    });
+    await p.goto(url);
+    await p.waitForSelector('#alarm', { timeout: 15000 });
+    assert.match(await text(p, '#alarm'), /CDSL −?-?8\.0% today/);
+    assert.equal(await p.$eval('#alarm', (e) => e.className), 'alarm is-l2');
+    const marks = await p.evaluate(() => JSON.parse(localStorage.getItem('mtf.alarmSeen')).keys);
+    assert.equal(marks['drop:CDSL'], 2);
+    // Back up: the bar goes away.
+    socket.send(picture(21174, Math.round(prev * 100)));
+    await p.waitForSelector('#alarm', { state: 'detached', timeout: 8000 });
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
   await scenario('volume with delivery: the row tag, the popover and the stock tiles', async () => {
     const gh = new FakeGitHub();
     gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));

@@ -115,3 +115,27 @@ def test_event_reminders_today_and_next_trading_day_once_a_day(tmp_path, monkeyp
     (tmp_path / "EVENTS").write_text(json.dumps({"events": {"COFORGE": [{"date": "2026-12-21", "kind": "meeting", "title": "Results"}]}}))
     (only,) = notify.reminders(datetime(2026, 12, 18, 2, 0, tzinfo=timezone.utc), None)
     assert only[1] == "📅 Mon 21 Dec · COFORGE: Results (board meeting)"
+
+
+def test_movers_message_once_per_list_with_latest_headline(tmp_path, monkeypatch):
+    import json
+    m = tmp_path / "movers.json"
+    m.write_text(json.dumps({"at": "2026-12-22T06:00:00Z", "indices": {
+        "NIFTY 50": {"gainers": [{"sym": "TCS", "chg": 4.1}], "losers": [{"sym": "CIPLA", "chg": -3.2}]},
+        "NIFTY 500": {"gainers": [{"sym": "TCS", "chg": 4.1}, {"sym": "RATEGAIN", "chg": 9.8}], "losers": []}}}))
+    news = tmp_path / "news.json"
+    news.write_text(json.dumps({"stocks": {"TCS": [
+        {"t": "Old story", "src": "Mint", "at": "2026-12-20T06:00:00Z"},
+        {"t": "TCS wins a big deal", "src": "ET", "at": "2026-12-22T05:10:00Z"}]}}))
+    held = tmp_path / "held.json"
+    held.write_text(json.dumps({"CIPLA": ["kotak"]}))
+    monkeypatch.setattr(notify, "MOVERS", m)
+    monkeypatch.setattr(notify, "NEWS_ALL", news)
+    monkeypatch.setattr(notify, "HELD", held)
+    monkeypatch.setattr(notify, "MOVERS_SEEN", tmp_path / "seen.json")
+    (title, body, prio, link), = notify.movers("https://x/")
+    assert title == "Top Nifty movers, 11:30 AM" and prio == notify.PRIORITY_PORTFOLIO and link == "https://x/#movers"
+    assert body.splitlines() == ["NIFTY 50 gainers:", "▲ TCS +4.1%: 📰 TCS wins a big deal (ET)",
+                                 "NIFTY 50 losers:", "▼ CIPLA 💼 -3.2%: no news found",
+                                 "NIFTY 500 gainers:", "▲ RATEGAIN +9.8%: no news found"]
+    assert notify.movers("https://x/") == []  # the same list isn't sent twice

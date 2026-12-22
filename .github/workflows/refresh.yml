@@ -105,6 +105,11 @@ jobs:
 
       # Headlines for the watchlist: Telegram flashes (RedBox India, Moneycontrol) and the channels' feeds every
       # 15 minutes; Google News added in the full hourly run.
+      - name: Top Nifty 50 / Nifty 500 movers
+        if: steps.mode.outputs.full == 'true'
+        continue-on-error: true
+        run: python scrapers/movers.py
+
       - name: Watchlist news
         run: python scrapers/news.py ${{ steps.mode.outputs.full == 'true' && ' ' || '--fast' }}
         continue-on-error: true

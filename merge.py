@@ -186,6 +186,33 @@ def broker_changes(dates: list[str], snaps: list[dict]) -> list[dict]:
     return out
 
 
+# Bulk and block deals that say nothing about a stock: the same client buying and selling it the same day (a round
+# trip), and high-frequency, prop and broking desks, which trade in and out. These stay off the alerts; the
+# site lists them only as a count under the deals.
+TRADING_FIRMS = re.compile(
+    r"\b(ALGO\w*|\w*QUANT\w*|ARBITRAGE|PROPRIETARY|BROK(?:ING|ERS?)|COMMODITIES|TRADING|FINSOL|MARKETEDGE|HITECH|"
+    r"STOCK VISION|SHARES? AND (?:FINANCE|STOCK)|CAPITAL MARKETS?|SECURITIES (?:RESEARCH|PRIVATE|PVT|LLP|& FINANCE)|"
+    r"RESEARCH (?:CAPITAL|TECH)|MICROCURVES|HRTI|JUNOMONETA|J4S FINANCIAL|IRAGE|GRAVITON|IMC INDIA|ALPHAGREP|"
+    r"TOWER RESEARCH|MATHISYS|XTX|JUMP TRADING|DOLAT|SILVERLEAF)\b")
+
+
+def round_trips(deals: list[dict]) -> set[tuple]:
+    sides: dict[tuple, set] = {}
+    for d in deals:
+        sides.setdefault((d["symbol"], d["date"], d["client"].strip().upper()), set()).add(d.get("side"))
+    return {k for k, v in sides.items() if len(v) > 1}
+
+
+def deal_noise(d: dict, trips: set[tuple]) -> str | None:
+    """Why a deal is noise ("round trip" or "trading firm"), or None for a real one."""
+    client = d["client"].strip().upper()
+    if (d["symbol"], d["date"], client) in trips:
+        return "round trip"
+    if TRADING_FIRMS.search(client):
+        return "trading firm"
+    return None
+
+
 def build_market(matcher: "Matcher", universe: set[str], pins: list[str]) -> tuple[dict, dict]:
     """Prices, exchange margin, MWPL, delivery %, pledges and deals for public/data/market.json."""
     raw = load_json(RAW / "market.json", None) or {}
@@ -209,9 +236,15 @@ def build_market(matcher: "Matcher", universe: set[str], pins: list[str]) -> tup
         if sym in keep:
             pledge[sym] = {"pct": r["pct"], "promoter": r.get("promoter"), "asOf": r.get("asOf")}
     deals: dict[str, list] = {}
-    for d in raw.get("deals") or []:
+    all_deals = raw.get("deals") or []
+    trips = round_trips(all_deals)
+    for d in all_deals:
         if d["symbol"] in keep:
-            deals.setdefault(d["symbol"], []).append({k: d[k] for k in ("date", "kind", "client", "side", "qty", "price")})
+            row = {k: d[k] for k in ("date", "kind", "client", "side", "qty", "price")}
+            why = deal_noise(d, trips)
+            if why:
+                row["noise"] = why
+            deals.setdefault(d["symbol"], []).append(row)
     var = raw.get("var") or {}
     mwpl = raw.get("mwpl") or {}
     data = {
