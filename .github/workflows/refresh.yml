@@ -181,7 +181,7 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          git add data/reminders_seen.json data/movers_seen.json data/news_pushed.json 2>/dev/null || true
+          for f in data/reminders_seen.json data/movers_seen.json data/news_pushed.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git config user.name "mtf-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
