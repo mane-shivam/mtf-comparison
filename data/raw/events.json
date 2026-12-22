@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T15:45:31Z",
+"fetchedAt": "2026-12-22T16:00:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:45:25Z",
+"fetchedAt": "2026-12-22T16:00:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:45:27Z",
+"fetchedAt": "2026-12-22T16:00:34Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:45:31Z",
-"count": 203,
+"fetchedAt": "2026-12-22T16:00:38Z",
+"count": 204,
 "error": null
 }
 },
@@ -2906,6 +2906,14 @@
 "title": "Board meeting",
 "detail": "MEDICAMEN BIOTECH LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143522336_WEB.html"
+},
+{
+"symbol": "MEHTAHITEC",
+"date": "2026-12-25",
+"kind": "meeting",
+"title": "Results",
+"detail": "MEHTA HITECH INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27603_20261222_212451416_WEB.html"
 },
 {
 "symbol": "MILEGEARS",
