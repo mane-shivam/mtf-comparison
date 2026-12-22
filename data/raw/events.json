@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T06:00:28Z",
+"fetchedAt": "2026-12-22T06:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:00:23Z",
+"fetchedAt": "2026-12-22T06:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:00:24Z",
+"fetchedAt": "2026-12-22T06:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:00:28Z",
-"count": 148,
+"fetchedAt": "2026-12-22T06:15:34Z",
+"count": 151,
 "error": null
 }
 },
@@ -2399,6 +2399,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GNA_21122026141812_NSEREPLYDEC212026.pdf"
 },
 {
+"symbol": "GPIL",
+"date": "2026-12-22",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Godawari Power and Ispat limited has informed the Exchange about Receipt of Consent to Operate for enhanced capacity of 6.0 MTPA Iron Ore Crushing, Screening, Grinding and Beneficiation Plant situated at Village Kachche, Tehsil- Bhanupratap",
+"link": "https://nsearchives.nseindia.in/corporate/GPIL_22122026113456_GPILNSEBSEARIDONGRI22122026.pdf"
+},
+{
 "symbol": "GRADIENTE",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -2628,6 +2637,14 @@
 "title": "Credit rating update",
 "detail": "Laxmi Organic Industries Limited has Submitted an Update on the Credit Ratings obtained by the Company from India Ratings & Research Private Limited dated December 21, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/LXCHEM_22122026105243_Intimation_about_Credit_Rating_-_Dec_2026_-_India_Ratings.pdf"
+},
+{
+"symbol": "M&M",
+"date": "2027-02-02",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/ferozebaria_22122026114021_SEIntimationBoardMeeting02022027.pdf"
 },
 {
 "symbol": "MAHLIFE",
@@ -2948,6 +2965,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Shrenik Limited has informed the Exchange about Outcome of the 5th (Fifth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP).",
 "link": "https://nsearchives.nseindia.in/corporate/SHRENIK_19122026183910_Outcome_5th_CoC_Meeting__1_.pdf"
+},
+{
+"symbol": "SHRIRAMFIN",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Shriram Finance Limited has informed the Exchange about Action(s) taken or orders passed by Office of the Deputy Commissioner - C Business Audit, Wing II, Rajasthan.",
+"link": "https://nsearchives.nseindia.in/corporate/Mathew_22122026114341_NSEBSEReg30PenaltyDec222026.pdf"
 },
 {
 "symbol": "SHUKRAMED",
