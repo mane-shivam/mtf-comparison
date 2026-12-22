@@ -790,7 +790,7 @@ async function run() {
       CDSL: [
         { id: 'a', t: 'CDSL shares slip after SEBI circular on demat fees', src: 'Mint', url: 'https://www.livemint.com/a', at: at(2),
           also: [{ id: 'c', t: 'CDSL falls as SEBI demat fee circular hits', src: 'Economic Times', url: 'https://economictimes.indiatimes.com/c', at: at(1) }] },
-        { id: 'b', t: 'CDSL Q2 results: profit up 18%', src: 'Moneycontrol', url: 'https://www.moneycontrol.com/b', at: at(50) },
+        { id: 'b', t: 'CDSL Q2 results: profit up 18%', src: 'Moneycontrol', url: 'https://www.moneycontrol.com/b', at: at(30) },
       ],
     } }) }));
     await p.goto(url);

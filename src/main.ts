@@ -382,7 +382,7 @@ async function pushPins(retry = true): Promise<void> {
       // Another device saved first: take its list, re-apply ours, try once more.
       sync.sha = null;
       sync.busy = false;
-      return pushPins(false);
+      return await pushPins(false);
     }
     if (r.status === 401 || r.status === 403) {
       setSync('local');
@@ -435,7 +435,7 @@ function connectGitHub() {
   tokenBad = '';
   renderStatus();
   pullPins();
-  checkToken().then(() => { if (!tokenBad) { toast('GitHub connected'); pullPositions(); loadBrokerSnapshot(); } });
+  checkToken().then(() => { if (!tokenBad) { toast('GitHub connected'); void pullThenSnapshot(); } });
 }
 
 function togglePin(sym: string) {
@@ -499,13 +499,14 @@ async function loadData() {
   const [stocks, meta] = await Promise.all([getJSON<Stock[]>('/data/mtf.json'), getJSON<Meta>('/data/meta.json')]);
   setData(stocks, meta);
   loadExtras();
+  openNewsFromLink(); // #open= / #news= from a notification: don't wait for the news file
 }
 
 // Alerts, events and surveillance load after the main table; the page works without them.
 function loadExtras() {
   getJSON<MarketFile>('data/market.json')
     .then((m) => {
-      state.market = m;
+      state.market = keepLivePrices(m);
       liveBase.clear();
       migrateLotDates();
       migrateLotCash();
@@ -709,9 +710,11 @@ function volDeliv(sym: string): { x: number; d: number; avg: number; date: strin
 const PILL_RANK = (html: string) =>
   html.includes('severe') ? 0 : html.includes(' past') ? 4 : html.includes(' good') ? 3 : html.includes(' event') ? 2 : 1;
 
-interface NewsItem { id: string; t: string; src: string; url: string; at: string; also?: NewsItem[] }
+interface NewsItem { id: string; t: string; src: string; url: string; at: string; also?: NewsItem[]; kind?: string; tone?: 'up' | 'down'; roundup?: boolean }
+const NEWS_MAX_MS = 48 * 3_600_000; // nothing older than 48 hours is shown
+const newsOf = (sym: string) => (state.news[sym] ?? []).filter((n) => Date.now() - Date.parse(n.at) < NEWS_MAX_MS);
 // Stories from the last 24 hours, newest first. Each story is its earliest headline; other outlets' copies are under `also`.
-const newsToday = (sym: string) => (state.news[sym] ?? []).filter((n) => Date.now() - Date.parse(n.at) < 86_400_000);
+const newsToday = (sym: string) => newsOf(sym).filter((n) => !n.roundup && Date.now() - Date.parse(n.at) < 86_400_000);
 const newsFlagHTML = (sym: string) => {
   const n = newsToday(sym).length;
   return n ? `<span class="flag event news" title="${n} stor${n === 1 ? 'y' : 'ies'} in the last day">News ${n}</span>` : '';
@@ -722,13 +725,17 @@ const agoText = (iso: string) => {
 };
 
 function newsSectionHTML(sym: string): string {
-  const items = state.news[sym] ?? [];
-  if (!items.length) return '<p class="muted small">No headlines naming this company in the last 7 days. News is checked every 15 minutes from business channels and papers.</p>';
+  // The company's own stories first, then roundups that only list it among others.
+  const all = newsOf(sym);
+  const items = [...all.filter((n) => !n.roundup), ...all.filter((n) => n.roundup)];
+  if (!items.length) return '<p class="muted small">No headlines naming this company in the last 48 hours. News is checked every 15 minutes from business channels and papers (every 5 minutes for stocks you hold).</p>';
+  const chip = (n: NewsItem) => (n.kind ? `<span class="news-kind${n.tone ? ` is-${n.tone}` : ''}">${esc(n.kind)}</span>` : n.tone ? `<span class="news-kind is-${n.tone}">${n.tone === 'up' ? 'Positive' : 'Negative'}</span>` : '')
+    + (n.roundup ? '<span class="news-kind is-roundup">Roundup</span>' : '');
   const also = (n: NewsItem) => n.also?.length
     ? `<span class="news-also">Also on ${n.also.map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener" title="${esc(a.t)}">${esc(a.src || 'another site')}</a>`).join(', ')}</span>`
     : '';
-  return `<ul class="news-list">${items.map((n) => `<li><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener"><span class="news-t">${esc(n.t)}</span><span class="news-m">${esc(n.src)}${n.src ? ' · ' : ''}${agoText(n.at)}${n.also?.length ? ` · ${n.also.length + 1} sources` : ''}</span></a>${also(n)}</li>`).join('')}</ul>
-    <p class="muted small">Stories naming the company, last 7 days. The same story from several outlets shows once, under whoever had it first. RedBox, NDTV Profit, CNBC-TV18, ET, Moneycontrol, Business Standard and Mint are checked every 15 minutes (7 AM–10 PM), Google News every hour. News on stocks you hold also comes to your phone.</p>`;
+  return `<ul class="news-list">${items.map((n) => `<li><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener"><span class="news-t">${chip(n)}${esc(n.t)}</span><span class="news-m">${esc(n.src)}${n.src ? ' · ' : ''}${agoText(n.at)}${n.also?.length ? ` · ${n.also.length + 1} sources` : ''}</span></a>${also(n)}</li>`).join('')}</ul>
+    <p class="muted small">Stories naming the company, last 48 hours. The same story from several outlets shows once, under whoever had it first. RedBox, NDTV Profit, CNBC-TV18, ET, Moneycontrol, Business Standard and Mint are checked every 15 minutes (7 AM–10 PM), and every 5 minutes in market hours for stocks you hold; Google News every hour, from known outlets only. Old stories re-dated by aggregator sites are left out. News on stocks you hold comes to your phone.</p>`;
 }
 
 // Every flag for a stock, most serious first. Rows show the first `max` and a quiet "+N".
@@ -955,6 +962,8 @@ async function checkRun(): Promise<void> {
         run.status = 'idle';
       }
       if (was === 'running' && run.status !== 'running') await reloadAfterRun();
+      // A run that started and finished while the tab was hidden: compare the data's own time instead.
+      else if (run.status === 'idle') await reloadAfterRun(false);
       renderStatus();
       updateRefreshCooldown();
     }
@@ -1202,10 +1211,10 @@ function showMovers(anchor: HTMLElement) {
       rows.forEach((r) => listed.add(r.sym));
       if (!rows.length) return '';
       return `<p class="pop-sec">${esc(titleCase(ix))} ${side}</p><ul class="movers">${rows.map((r) => {
-        const n = (state.news[r.sym] ?? []).filter((x) => Date.parse(x.at) >= dayAgo).sort((a, b) => b.at.localeCompare(a.at))[0];
+        const n = newsOf(r.sym).filter((x) => Date.parse(x.at) >= dayAgo).sort((a, b) => b.at.localeCompare(a.at))[0];
         return `<li><div class="mv-head"><a href="#news=${encodeURIComponent(r.sym)}" class="mv-sym">${esc(r.sym)}</a>${heldBrokers().has(r.sym) ? '<span class="flag">Held</span>' : ''}<span class="${r.chg >= 0 ? 'pos' : 'neg'}">${r.chg >= 0 ? '▲ +' : '▼ '}${r.chg.toFixed(1)}%</span></div>
           <div class="tl-detail">${esc(r.name)}</div>
-          ${n ? `<div class="mv-news">${esc(n.t)} <span class="muted">${esc(n.src)}, ${fmtAge(n.at)}</span> <a href="${esc(n.url)}" target="_blank" rel="noopener">Read</a></div>` : '<div class="mv-news muted">No news found</div>'}</li>`;
+          ${n ? `<div class="mv-news">${esc(n.t)} <span class="muted">${esc(n.src)}, ${fmtAge(n.at)}</span> <a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener">Read</a></div>` : '<div class="mv-news muted">No news found</div>'}</li>`;
       }).join('')}</ul>`;
     }).join('');
     return block;
@@ -1237,7 +1246,7 @@ window.addEventListener('hashchange', () => {
 function newsAlerts(): WatchAlert[] {
   const out: WatchAlert[] = [];
   for (const sym of heldBrokers().keys()) {
-    for (const n of state.news[sym] ?? []) {
+    for (const n of newsOf(sym).filter((x) => !x.roundup)) {
       out.push({ at: n.at, symbol: sym, name: state.bySymbol.get(sym)?.name ?? sym, level: 'info', text: n.src ? `${n.t} (${n.src})` : n.t, link: n.url, news: true });
     }
   }
@@ -1519,7 +1528,7 @@ function accounts(list = loadPositions()): Account[] {
     const drift = list.filter((p) => p.broker === broker).reduce((t, p) => {
       const base = liveBase.get(p.sym);
       const now = state.market?.prices[p.sym]?.p;
-      if (base == null || now == null) return t;
+      if (base == null || now == null || (p.lev ?? 1) <= 1) return t; // a delivery (1×) holding doesn't move MTF margin
       const mp = posMetrics(p).marginPct;
       return t + p.qty * (now - base) * (1 - mp / 100);
     }, 0);
@@ -1528,7 +1537,7 @@ function accounts(list = loadPositions()): Account[] {
     const spare = equity - needed;
     const sens = value - needed; // equity lost per 100% fall, net of the lower margin needed
     return { broker, n: ms.length, value, needed, equity, spare, fall: sens > 0 ? (spare / sens) * 100 : null, off, reported };
-  }).filter((a) => a.n);
+  }).filter((a) => a.n || (a.reported && list.some((p) => p.broker === a.broker)));
 }
 
 // Your money in the MTF accounts: the cash in the lots, corrected to what the brokers report.
@@ -1983,12 +1992,19 @@ async function importTaxPnl(files: File[]) {
 
 function applyTaxPnl(rep: TaxReport): string {
   const b = rep.broker;
-  const to = rep.to && rep.to < localISO() ? rep.to : localISO();
-  const inRange = (c: ClosedTrade) => c.broker === b && c.sellDate >= rep.from && c.sellDate <= to;
+  // The statement can't have today's sales yet: up to yesterday at most (as taxCovered), or today's sale booked
+  // here from a fill would be deleted and never booked again.
+  const today = localISO();
+  const yesterday = localISO(new Date(Date.parse(`${today}T12:00:00`) - 86_400_000));
+  const to = rep.to && rep.to < today ? rep.to : yesterday;
+  // A sale of a stock whose name the statement couldn't match stays: the statement's copy of it is missing.
+  const unresolved = rep.trades.some((t) => !t.sym);
+  const stmtSyms = new Set(rep.trades.map((t) => t.sym).filter(Boolean));
+  const inRange = (c: ClosedTrade) => c.broker === b && c.sellDate >= rep.from && c.sellDate <= to && (!unresolved || stmtSyms.has(c.sym));
   const before = loadClosed();
   const old = before.filter(inRange);
   const used = new Set<string>();
-  const trades = rep.trades.filter((t) => t.sym).sort((x, y) => x.sellDate.localeCompare(y.sellDate));
+  const trades = rep.trades.filter((t) => t.sym && t.sellDate <= to).sort((x, y) => x.sellDate.localeCompare(y.sellDate));
   const imported: ClosedTrade[] = trades.map((t, i) => {
     // The record this sale replaces, if one was kept here: its leverage, cash and fills carry over.
     const prev = old.find((c) => !used.has(c.id) && c.sym === t.sym && c.sellDate === t.sellDate && c.qty === t.qty)
@@ -2144,7 +2160,8 @@ function brokerAvail(b: BrokerKey): BrokerAvail | null {
   if (raw._errors?.[part] && !raw._stale?.[part]) return null;
   const at = String(raw._stale?.[part] ?? x.at);
   // A failed sync keeps the last good data; trust a reading for a day at most.
-  if (!(Date.now() - Date.parse(at) < 26 * 3_600_000)) return null;
+  // In market hours prices move: a figure over 45 minutes old (the reads since failed) would hide a fall.
+  if (!(Date.now() - Date.parse(at) < (inTradingHours() ? 45 * 60_000 : 26 * 3_600_000))) return null;
   const v = b === 'rupeezy' ? num((raw.funds?.nse ?? raw.funds?.exchange_combined)?.net_available) : num(raw.limits?.Net ?? raw.limits?.net);
   return Number.isFinite(v) ? { avail: v, at } : null;
 }
@@ -2264,6 +2281,13 @@ async function decryptPayload(pass: string, f: EncFile): Promise<PosPayload> {
 interface BrokerSnap { at: string; brokers: Record<string, { ok: boolean; at: string | null; error?: string; failedAt?: string; raw?: Record<string, unknown>; fills?: Fill[] }> }
 let brokerSnap: BrokerSnap | null = null;
 
+// The other devices' copy first, then the broker sync: reconciling the sync onto this device's older lots
+// would stamp them as newest and overwrite what another device saved.
+async function pullThenSnapshot(): Promise<void> {
+  await pullPositions().catch(() => {});
+  await loadBrokerSnapshot();
+}
+
 async function loadBrokerSnapshot(): Promise<void> {
   const pass = store<string>(POS_PASS_KEY);
   if (!SYNC_ON || !pass) return;
@@ -2279,7 +2303,10 @@ async function loadBrokerSnapshot(): Promise<void> {
       if (!r.ok) return;
       file = await r.json();
     }
+    const before = brokerSnap?.at;
     brokerSnap = (await decryptPayload(pass, file!)) as unknown as BrokerSnap;
+    // A new broker figure is at today's prices: live drift is measured from here on, not from earlier ticks.
+    if (brokerSnap?.at !== before) liveBase.clear();
     renderStatus();
     reconcileFromBrokers();
     if (state.view === 'positions' && !state.query.trim()) renderList(); // broker-reported margin and funds
@@ -2862,7 +2889,7 @@ function posSyncHTML(): string {
   return `<p class="sync ${psync.status}" id="possync"><span class="dot ${dot}"></span>${msg}.${fix} <button class="link-btn" data-possync="off">Turn off</button></p>`;
 }
 
-async function pullPositions(first = false): Promise<void> {
+async function pullPositions(first = false, retry = true): Promise<void> {
   const pass = store<string>(POS_PASS_KEY);
   if (!SYNC_ON || !pass || psync.busy) return;
   const remote = await fetchPosFile();
@@ -2895,7 +2922,7 @@ async function pullPositions(first = false): Promise<void> {
     setPsync('synced');
     render();
   } else if (localAt > p.at) {
-    return void pushPositions();
+    return void pushPositions(retry);
   } else setPsync('synced');
 }
 
@@ -2923,7 +2950,7 @@ async function pushPositions(retry = true): Promise<void> {
       // Another device saved first: the newer copy wins (pull), then save again if ours is newer.
       psync.sha = null;
       psync.busy = false;
-      await pullPositions();
+      await pullPositions(false, false); // one round only: a 422 that isn't a conflict mustn't loop
       return;
     }
     markToken(r.status);
@@ -2970,7 +2997,10 @@ function saleResult(pos: Position, qty: number, price: number, date: string): Cl
   const own = (lotCash(pos) * qty) / pos.qty; // the cash share of the part sold
   const days = Math.max(0, Math.floor((Date.parse(date) - Date.parse(pos.date)) / 86_400_000));
   const ra = { ...r, interest: avgRate(pos.broker, pos.date, date) };
-  const c = shareBuyFees(computeCosts(ra, own, lev, days, (price / pos.price - 1) * 100), r, qty / (pos.orig ?? pos.qty));
+  // Costs on the part's full margin (its value ÷ leverage): the cash share can be 0 for a lot bought from spare
+  // margin, which made the buy value, interest and STT all 0.
+  const margin = (lotMargin(pos) * qty) / pos.qty;
+  const c = shareBuyFees(computeCosts(ra, margin, lev, days, (price / pos.price - 1) * 100), r, qty / (pos.orig ?? pos.qty));
   // Charges by kind, scaled to the lot's share of the order's flat fees (shareBuyFees) so they add up to `fixed`.
   const raw: Record<string, number> = {
     Brokerage: c.brokBuy + c.brokSell, STT: c.stt, 'Exchange, SEBI & stamp duty': c.txn + c.sebi + c.stamp,
@@ -3365,7 +3395,8 @@ async function importPositions(file: File) {
     const data = JSON.parse(await file.text());
     const list: Position[] = Array.isArray(data) ? data : data.positions;
     if (!Array.isArray(list) || list.some((p) => !p.sym || !p.qty || !p.price)) throw new Error('bad');
-    const byId = new Map([...loadPositions(), ...list].map((p) => [p.id, p]));
+    // A lot without an id gets one, so several of them don't collapse into one.
+    const byId = new Map([...loadPositions(), ...list.map((p) => (p.id ? p : { ...p, id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}` }))].map((p) => [p.id, p]));
     savePositions([...byId.values()]);
     ensureHeldPinned();
     render();
@@ -3747,7 +3778,7 @@ async function openSheet(sym: string, tab?: SheetTab) {
     ['overview', 'Overview', attention ? `<span class="tab-dot" title="${attention} to look at"></span>` : ''],
     ...(s.stub ? [] : ([['position', 'Position', held ? `<span class="count">${held}</span>` : ''], ['costs', 'Costs', '']] as [SheetTab, string, string][])),
     ['market', 'Market', ''],
-    ['news', 'News', (state.news[sym] ?? []).length ? `<span class="count">${(state.news[sym] ?? []).length}</span>` : ''],
+    ['news', 'News', newsOf(sym).length ? `<span class="count">${newsOf(sym).length}</span>` : ''],
   ];
   const panel =
     sheetTab === 'news' ? newsSectionHTML(sym)
@@ -4066,6 +4097,7 @@ function showFlags(anchor: HTMLElement, sym: string) {
   showPanel(anchor, `<div class="pop-title">${esc(sym)}<span class="pop-sub">${items.length} flag${items.length === 1 ? '' : 's'}</span></div>
     <ul class="att pop-list">${list || '<li class="muted small">Nothing flagged right now.</li>'}</ul>
     <button class="btn btn-ghost btn-sm pop-open" data-open="${esc(sym)}">Open ${esc(sym)}</button>`, true);
+  $('#popover').dataset.for = `flags:${sym}`;
 }
 
 // What the cushion line means, with this position's own numbers.
@@ -4324,9 +4356,20 @@ async function reloadMarketLive() {
     headers: { ...ghHeaders(), Accept: 'application/vnd.github.raw+json' }, cache: 'no-store',
   });
   if (!r.ok) return;
-  state.market = await r.json();
+  state.market = keepLivePrices(await r.json());
   liveBase.clear();
   render();
+}
+
+// A reloaded market file (up to 15 minutes old) mustn't replace prices that ticked live since it was written.
+function keepLivePrices(m: MarketFile): MarketFile {
+  const old = state.market?.prices;
+  if (!old || live.status !== 'live') return m;
+  for (const [sym, px] of Object.entries(old)) {
+    const fresh = m.prices[sym];
+    if (px.t && (!fresh || (fresh.t ?? 0) < px.t)) m.prices[sym] = px;
+  }
+  return m;
 }
 
 /* ---------- live prices (Kotak's market-data websocket) ----------
@@ -4352,6 +4395,13 @@ function inMarketHours(now = Date.now()): boolean {
   const day = ist.getUTCDay();
   const min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
   return day >= 1 && day <= 5 && min >= 9 * 60 && min <= 15 * 60 + 35; // pre-open to just after the close
+}
+
+function inTradingHours(now = Date.now()): boolean {
+  const ist = new Date(now + 5.5 * 3600_000);
+  const day = ist.getUTCDay();
+  const min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
+  return day >= 1 && day <= 5 && min >= 9 * 60 + 16 && min <= 15 * 60 + 29;
 }
 
 async function readEncrypted<T>(path: string): Promise<T | null> {
@@ -4434,11 +4484,13 @@ function connectLive(sess: FeedSession) {
     if (msg.message_code === 1117 && !authed) {
       authed = true;
       live.retry = 0;
+      live.lastTick = Date.now();
       live.subscribed.clear();
       setLive('live');
       subscribeLive();
     } else if (msg.message_code === 1120) {
       setLive('refused'); // an old session: the next sync (within 15 minutes) saves a new one
+      ws.close();
     }
   };
   ws.onclose = () => { if (live.ws === ws) { live.ws = null; scheduleLive(live.status === 'refused' ? 'refused' : 'error'); } };
@@ -4525,9 +4577,11 @@ function alarmItems(): AlarmItem[] {
     else if (a.fall != null && a.fall < 1.5) out.push({ key, level: 2, title: `${name}: ${a.fall.toFixed(1)}% from a margin call`, body: `${inr(a.spare)} spare. A ${a.fall.toFixed(1)}% fall in your holdings there means a top-up.` });
     else if (a.fall != null && a.fall < CALL_WARN) out.push({ key, level: 1, title: `${name}: ${a.fall.toFixed(1)}% from a margin call`, body: `${inr(a.spare)} spare.` });
   }
+  const today = new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
   for (const sym of heldBrokers().keys()) {
     const px = state.market?.prices[sym];
-    if (!px?.prev || !px.p) continue;
+    // Only a price from today's session: yesterday's fall must not sound (and use up today's alarm).
+    if (!px?.prev || !px.p || px.date !== today) continue;
     const band = state.bands[sym]?.band;
     if (band && px.p <= px.prev * (1 - band / 100) * 1.015) {
       out.push({ key: `lc:${sym}`, level: 3, sym, title: `${sym} at its lower circuit`, body: `${rupee(px.p)}: selling may not fill. Check your position.` });
@@ -4541,7 +4595,8 @@ function alarmItems(): AlarmItem[] {
 }
 
 function checkAlarm() {
-  const items = live.status === 'live' ? alarmItems() : [];
+  // While the market is open, from live ticks or, without them, the 15-minute file and the broker's figure.
+  const items = live.status === 'live' || inTradingHours() ? alarmItems() : [];
   renderAlarm(items);
   if (!items.length) return;
   const today = new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
@@ -4570,7 +4625,7 @@ async function soundAlarm(items: AlarmItem[]) {
 
 function renderAlarm(items: AlarmItem[]) {
   let bar = document.getElementById('alarm');
-  if (!items.length) { bar?.remove(); return; }
+  if (!items.length) { bar?.remove(); document.body.classList.remove('has-alarm'); return; }
   if (!bar) {
     bar = document.createElement('div');
     bar.id = 'alarm';
@@ -4580,6 +4635,18 @@ function renderAlarm(items: AlarmItem[]) {
   const ask = 'Notification' in window && Notification.permission === 'default'
     ? '<button class="btn btn-sm" type="button" data-alarm-allow>Allow alerts on this phone</button>' : '';
   bar.className = `alarm is-l${items[0].level}`;
+  document.body.classList.add('has-alarm');
+  // Same alarms as shown: update the words in place, so a tap in progress isn't lost to a rebuilt node.
+  const sig = items.slice(0, 4).map((i) => `${i.key}:${i.level}`).join('|') + `|${items.length}|${ask ? 1 : 0}`;
+  if (bar.dataset.sig === sig) {
+    bar.querySelectorAll('li').forEach((li, k) => {
+      const i = items[k];
+      li.querySelector('b')!.textContent = i.title;
+      li.querySelector('span')!.textContent = i.body;
+    });
+    return;
+  }
+  bar.dataset.sig = sig;
   bar.innerHTML = `<ul>${items.slice(0, 4).map((i) => `<li>${i.sym ? `<a href="#open=${encodeURIComponent(i.sym)}">` : ''}<b>${esc(i.title)}</b> <span>${esc(i.body)}</span>${i.sym ? '</a>' : ''}</li>`).join('')}</ul>${items.length > 4 ? `<span class="alarm-more">+${items.length - 4} more</span>` : ''}${ask}`;
 }
 
@@ -4996,9 +5063,12 @@ async function boot() {
   const fromUrl = new URLSearchParams(location.search).get('pins');
   const saved = store<string[]>(PIN_KEY);
   if (fromUrl !== null) {
-    state.pins = [...new Set(fromUrl.split(',').map((p) => p.trim().toUpperCase()).filter(Boolean))];
+    const linked = [...new Set(fromUrl.split(',').map((p) => p.trim().toUpperCase()).filter(Boolean))];
+    // With sync on, a pin link only adds: an old link mustn't remove what was pinned since on every device.
+    state.pins = SYNC_ON ? [...new Set([...(saved ?? []), ...linked])] : linked;
+    if (SYNC_ON) store(DIRTY_KEY, true);
     savePins();
-    history.replaceState(null, '', location.pathname);
+    history.replaceState(null, '', location.pathname + location.hash);
   } else {
     state.pins = saved ?? DEFAULT_PINS.slice();
     // First run with sync on a device that already had pins: nothing it added may be lost,
@@ -5030,18 +5100,22 @@ async function boot() {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState !== 'visible') return;
     if (!sync.busy) pullPins();
-    pullPositions();
-    loadBrokerSnapshot();
+    void pullThenSnapshot();
     checkRun();
   });
   // Live prices: follow the page's visibility and the market clock.
   document.addEventListener('visibilitychange', () => { syncLive(); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   setInterval(syncLive, 60_000);
+  // A half-open socket (Wi-Fi to 4G) keeps showing "Live" with frozen prices: no tick for 90 seconds while the
+  // market trades means reconnect.
+  setInterval(() => {
+    if (live.status !== 'live' || !live.ws || !inTradingHours()) return;
+    if (Date.now() - live.lastTick > 90_000) live.ws.close();
+  }, 20_000);
   syncLive();
   pullPins();
-  pullPositions();
-  loadBrokerSnapshot();
+  void pullThenSnapshot();
   checkToken();
   const rzAuth = new URLSearchParams(location.search).get('auth');
   if (rzAuth) finishRupeezyLogin(rzAuth);
