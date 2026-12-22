@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T14:15:32Z",
+"fetchedAt": "2026-12-22T14:45:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T14:15:27Z",
+"fetchedAt": "2026-12-22T14:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T14:15:29Z",
+"fetchedAt": "2026-12-22T14:45:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T14:15:32Z",
-"count": 200,
+"fetchedAt": "2026-12-22T14:45:32Z",
+"count": 201,
 "error": null
 }
 },
@@ -3054,7 +3054,7 @@
 "level": "watch",
 "title": "Auditor change",
 "detail": "Punjab National Bank has informed the Exchange regarding Change in Auditors of the company.",
-"link": "https://nsearchives.nseindia.in/corporate/pnb2_22122026191448_Intimation_SCA_Appointment_22122026_DS.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/pnb2_22122026195344_Intimation_SCA_Appointment_22122026_Revised_DS.pdf"
 },
 {
 "symbol": "PRAXIS",
@@ -3465,8 +3465,8 @@
 "date": "2026-12-30",
 "kind": "meeting",
 "title": "Board meeting",
-"detail": "To consider other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/TECILCHEM_22122026193422_intimationregardingboardmeeting22122026.pdf"
+"detail": "TECIL CHEMICALS AND HYDRO POWER LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve Reduction of capital/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_578_20261222_194608937_WEB.html"
 },
 {
 "symbol": "TIJARIA",
@@ -3583,6 +3583,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from VRL Logistics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf"
+},
+{
+"symbol": "WCIL",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Western Carriers (India) Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/WCIL_22122026200230_CreditRating2026WCIL.pdf"
 },
 {
 "symbol": "WEBELSOLAR",
