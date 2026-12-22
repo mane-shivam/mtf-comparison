@@ -20,6 +20,8 @@ import io
 import json
 import sys
 import zipfile
+
+import requests
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote
 
@@ -33,6 +35,7 @@ HIST = ROOT / "data" / "market_hist.json"
 PINS = ROOT / "data" / "pins.json"
 
 YAHOO = "https://query{n}.finance.yahoo.com/v8/finance/chart/{sym}.NS?range=3mo&interval=1d"
+YAHOO_BSE = YAHOO.replace(".NS?", ".BO?")  # stocks listed only on BSE (NSDL; NSE itself)
 VAR = "https://nsearchives.nseindia.com/archives/nsccl/var/C_VAR1_{d}_{v}.DAT"
 MWPL = "https://nsearchives.nseindia.com/archives/nsccl/mwpl/combineoi_{d}.zip"
 BHAV = "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_{d}.csv"
@@ -224,7 +227,12 @@ def main() -> int:
             out = {}
             for i, sym in chunk:
                 try:
-                    r = ys.get(YAHOO.format(n=1 + i % 2, sym=quote(sym, safe="")))
+                    try:
+                        r = ys.get(YAHOO.format(n=1 + i % 2, sym=quote(sym, safe="")))
+                    except requests.HTTPError as e:
+                        if "404" not in str(e):
+                            raise
+                        r = ys.get(YAHOO_BSE.format(n=1 + i % 2, sym=quote(sym, safe="")))
                     p = parse_yahoo(r.json())
                     if p:
                         out[sym] = p

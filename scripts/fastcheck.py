@@ -33,12 +33,18 @@ def in_market(now: datetime) -> bool:
 
 def fetch_prices(syms: list[str]) -> dict:
     from scrapers.common import PoliteSession
-    from scrapers.market import YAHOO, parse_yahoo
+    from scrapers.market import YAHOO, YAHOO_BSE, parse_yahoo
     s = PoliteSession(referer="https://finance.yahoo.com/")
     out = {}
     for i, sym in enumerate(syms):
         try:
-            p = parse_yahoo(s.get(YAHOO.format(n=1 + i % 2, sym=quote(sym, safe=""))).json())
+            try:
+                r = s.get(YAHOO.format(n=1 + i % 2, sym=quote(sym, safe="")))
+            except Exception as e:  # noqa: BLE001
+                if "404" not in str(e):
+                    raise
+                r = s.get(YAHOO_BSE.format(n=1 + i % 2, sym=quote(sym, safe="")))  # BSE-only listing
+            p = parse_yahoo(r.json())
             if p:
                 out[sym] = p
         except Exception as e:  # noqa: BLE001
