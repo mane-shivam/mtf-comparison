@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T15:34:29Z",
+"fetchedAt": "2026-12-22T15:45:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:34:05Z",
+"fetchedAt": "2026-12-22T15:45:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:34:06Z",
+"fetchedAt": "2026-12-22T15:45:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:34:29Z",
-"count": 202,
+"fetchedAt": "2026-12-22T15:45:31Z",
+"count": 203,
 "error": null
 }
 },
@@ -2044,6 +2044,14 @@
 "title": "Insolvency (CIRP)",
 "detail": "Arshiya Limited has informed the Exchange about Corporate Insolvency Resolution Process",
 "link": "https://nsearchives.nseindia.in/corporate/ARSHIYA_19122026191651_21ST_MEETING__COC_outcome_FINAL.pdf"
+},
+{
+"symbol": "ASMS",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Avio Smart Market Stack Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21378_20261222_211156019_WEB.html"
 },
 {
 "symbol": "ASTRON",
