@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T12:00:34Z",
+"fetchedAt": "2026-12-22T12:15:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T12:00:28Z",
+"fetchedAt": "2026-12-22T12:15:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T12:00:29Z",
+"fetchedAt": "2026-12-22T12:15:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T12:00:34Z",
-"count": 186,
+"fetchedAt": "2026-12-22T12:15:30Z",
+"count": 187,
 "error": null
 }
 },
@@ -2348,6 +2348,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_22122026122653_Intimationof10thCoCMeeting22122026.pdf"
 },
 {
+"symbol": "DRREDDY",
+"date": "2027-01-21",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the Unaudited Standalone andConsolidated Financial Results of the Company for the quarter ending on December 31, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_22122026173521_DRL_SE_intimation_Trading_window_closure_signed.pdf"
+},
+{
 "symbol": "DSSL",
 "date": "2026-12-21",
 "kind": "result",
@@ -2564,8 +2572,8 @@
 "date": "2027-02-12",
 "kind": "meeting",
 "title": "Results",
-"detail": "To inter-alia consider and approve the Unaudited Financial results of the Company for the Quarter and nine months ending December 31, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/HINDALCOIND_22122026172621_BM_Intimation_Dec26_final_signed.pdf"
+"detail": "HINDALCO INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 12-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1230_20261222_173126439_WEB.html"
 },
 {
 "symbol": "ICICIBANK",
