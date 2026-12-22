@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T06:15:34Z",
+"fetchedAt": "2026-12-22T06:34:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:15:29Z",
+"fetchedAt": "2026-12-22T06:34:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:15:30Z",
+"fetchedAt": "2026-12-22T06:34:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:15:34Z",
-"count": 151,
+"fetchedAt": "2026-12-22T06:34:44Z",
+"count": 153,
 "error": null
 }
 },
@@ -1953,6 +1953,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ADL_12082026164745_nse_reply.pdf"
 },
 {
+"symbol": "ADL",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Archidply Decor Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "https://nsearchives.nseindia.in/corporate/ADL_22122026100840_results_revised_merged.pdf"
+},
+{
 "symbol": "AEROFLEX",
 "date": "2026-12-23",
 "kind": "meeting",
@@ -2457,6 +2465,15 @@
 "title": "Credit rating update",
 "detail": "HFCL Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/AHMED_19122026093654_HFCL_STX_Intimation_Credit_Rating__19122026.pdf"
+},
+{
+"symbol": "IMFA",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Indian Metals & Ferro Alloys Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/IMFA_22122026115606_Credit_Rating.pdf"
 },
 {
 "symbol": "INDIACEM",
