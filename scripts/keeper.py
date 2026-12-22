@@ -74,6 +74,11 @@ def main() -> int:
         now = datetime.now(timezone.utc)
         slot = next_slot(now)
         if slot - start > BUDGET:
+            # Nothing more to start in this run (overnight, the next slot is ~9 hours off): wait out the budget
+            # here, then hand over. Handing over at once started a new run every few seconds all night.
+            rest = (start + BUDGET - now).total_seconds()
+            print(f"[keeper] next refresh {slot:%Y-%m-%d %H:%M} UTC is past this run: waiting {max(0, rest) / 60:.0f} min to hand over", flush=True)
+            time.sleep(max(0, rest))
             break
         wait = (slot - now).total_seconds()
         print(f"[keeper] next refresh {slot:%Y-%m-%d %H:%M} UTC, waiting {wait / 60:.0f} min", flush=True)
