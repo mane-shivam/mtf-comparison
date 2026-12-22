@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T06:34:44Z",
+"fetchedAt": "2026-12-22T06:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:34:39Z",
+"fetchedAt": "2026-12-22T06:45:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:34:40Z",
+"fetchedAt": "2026-12-22T06:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:34:44Z",
-"count": 153,
+"fetchedAt": "2026-12-22T06:45:34Z",
+"count": 156,
 "error": null
 }
 },
@@ -2205,6 +2205,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ceigall_21122026154604_CEIGALL.pdf"
 },
 {
+"symbol": "CESC",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from CESC Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requi",
+"link": "https://nsearchives.nseindia.in/corporate/CESC_18122026183338_1.pdf"
+},
+{
 "symbol": "CIPLA",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -3018,6 +3026,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/SIMBHALS_19122026200053_7th_COC_Meeting_Post_Facto_Intimation_Ok.pdf"
 },
 {
+"symbol": "SONAMLTD",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from SONAM LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requ",
+"link": "https://nsearchives.nseindia.in/corporate/SONAMCLOCK_18122026162828_sonam_clarification.pdf"
+},
+{
 "symbol": "SPANDANA",
 "date": "2026-12-24",
 "kind": "meeting",
@@ -3181,6 +3197,15 @@
 "title": "Fund raising",
 "detail": "Vineet Laboratories Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145301174_WEB.html"
+},
+{
+"symbol": "VISL",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Please find enclosed intimation.",
+"link": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_22122026121049_StockExchangeIntimationsigned.pdf"
 },
 {
 "symbol": "VRLLOG",
