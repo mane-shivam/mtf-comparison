@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T06:45:34Z",
+"fetchedAt": "2026-12-22T07:00:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:45:29Z",
+"fetchedAt": "2026-12-22T07:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:45:30Z",
+"fetchedAt": "2026-12-22T07:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T06:45:34Z",
-"count": 156,
+"fetchedAt": "2026-12-22T07:00:34Z",
+"count": 157,
 "error": null
 }
 },
@@ -2286,6 +2286,15 @@
 "title": "Merger",
 "detail": "Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/DIGJAMLMTD_21122026165542_Final_Submission.pdf"
+},
+{
+"symbol": "DPSCLTD",
+"date": "2026-12-22",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Notice of 10th (Tenth) Meeting of the Committee of Creditors (CoC) of India Power Corporation Limited (IPCL)",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_22122026122653_Intimationof10thCoCMeeting22122026.pdf"
 },
 {
 "symbol": "DSSL",
