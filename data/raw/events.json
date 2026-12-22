@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T15:00:41Z",
+"fetchedAt": "2026-12-22T15:15:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:00:34Z",
+"fetchedAt": "2026-12-22T15:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:00:35Z",
+"fetchedAt": "2026-12-22T15:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T15:00:41Z",
-"count": 201,
+"fetchedAt": "2026-12-22T15:15:36Z",
+"count": 202,
 "error": null
 }
 },
@@ -2362,8 +2362,8 @@
 "kind": "news",
 "level": "alert",
 "title": "Insolvency (CIRP)",
-"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Notice of 10th (Tenth) Meeting of the Committee of Creditors (CoC) of India Power Corporation Limited (IPCL)",
-"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_22122026122653_Intimationof10thCoCMeeting22122026.pdf"
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Order dated 18th December, 2026 by the Hon ble Supreme Court of India",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_22122026204137_IntimationofCourtOrderunderReg30ofLODR22122026.pdf"
 },
 {
 "symbol": "DRREDDY",
@@ -3601,6 +3601,15 @@
 "title": "Credit rating update",
 "detail": "Websol Energy System Limited has informed the Exchange about Upgradation of Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/WEBELSOLAR_19122026114904_Reg_30_Credit_Rating.pdf"
+},
+{
+"symbol": "WENDT",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Wendt (India) Limited has informed the Exchange about receipt of an assessment order under Tamil Nadu Goods and Services Tax Act, 2017.",
+"link": "https://nsearchives.nseindia.in/corporate/WENDT_22122026202938_reg_30_sd.pdf"
 },
 {
 "symbol": "WILLAMAGOR",
