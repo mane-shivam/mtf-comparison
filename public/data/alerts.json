@@ -1,13 +1,5 @@
 [
 {
-"symbol": "NEOGEN",
-"name": "Neogen Chemicals Limited",
-"level": "alert",
-"text": "Dropped from Rupeezy MTF (was 2.6×). Convert or close an existing position.",
-"link": null,
-"at": "2026-12-11T01:32:08Z"
-},
-{
 "symbol": "SONACOMS",
 "name": "Sona BLW Precision Forgings Limited",
 "level": "good",
@@ -4798,5 +4790,13 @@
 "text": "Bulk deal: JUNOMONETA FINSOL PRIVATE LIMITED sold 303,648 shares at ₹325.93",
 "link": null,
 "at": "2026-12-22T13:35:50Z"
+},
+{
+"symbol": "SMT",
+"name": "Sahajanand Medical Technologies Limited",
+"level": "info",
+"text": "Volume 7.4× the 20-day average",
+"link": null,
+"at": "2026-12-22T14:16:37Z"
 }
 ]

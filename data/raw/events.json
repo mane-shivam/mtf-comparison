@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T14:01:06Z",
+"fetchedAt": "2026-12-22T14:15:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T14:00:59Z",
+"fetchedAt": "2026-12-22T14:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T14:01:00Z",
+"fetchedAt": "2026-12-22T14:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T14:01:06Z",
-"count": 199,
+"fetchedAt": "2026-12-22T14:15:32Z",
+"count": 200,
 "error": null
 }
 },
@@ -3459,6 +3459,14 @@
 "title": "Litigation",
 "detail": "Change in hearing date in respect of Writ Petition filed on June 12, 2026, before the Hon ble High Court of Karnataka.",
 "link": "https://nsearchives.nseindia.in/corporate/TEAMLEASE_21122026152320_TeamLeaseIntimationonhearingwithrespecttoWritPetition.pdf"
+},
+{
+"symbol": "TECILCHEM",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/TECILCHEM_22122026193422_intimationregardingboardmeeting22122026.pdf"
 },
 {
 "symbol": "TIJARIA",
