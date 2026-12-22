@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-22T13:15:34Z",
+"fetchedAt": "2026-12-22T13:34:11Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T13:15:29Z",
+"fetchedAt": "2026-12-22T13:34:05Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T13:15:30Z",
+"fetchedAt": "2026-12-22T13:34:07Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T13:15:34Z",
-"count": 196,
+"fetchedAt": "2026-12-22T13:34:11Z",
+"count": 198,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "symbols": [
 "AMBUJACEM",
 "BANDHANBNK",
@@ -3171,6 +3171,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17412_20261221_171439646_WEB.html"
 },
 {
+"symbol": "SAKSOFT",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Saksoft Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SAKSOFT_ROID_106226_KMP_Doc.zip"
+},
+{
 "symbol": "SAMBHV",
 "date": "2026-12-19",
 "kind": "news",
@@ -3314,6 +3323,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Simbhaoli Sugars Limited has informed the Exchange about Post Facto Intimation of 7th Committee of Creditors Meeting.",
 "link": "https://nsearchives.nseindia.in/corporate/SIMBHALS_19122026200053_7th_COC_Meeting_Post_Facto_Intimation_Ok.pdf"
+},
+{
+"symbol": "SINDHUTRAD",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Sindhu Trade Links Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_22122026184642_SINDHUTRAD.zip"
 },
 {
 "symbol": "SINTERCOM",
