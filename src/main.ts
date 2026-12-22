@@ -1655,6 +1655,11 @@ function positionsViewHTML(): string {
   if (v0.mode === 'closed') return modes + closedViewHTML();
   if (v0.mode === 'details') return modes + (list.length ? detailsViewHTML(list) : '<div class="empty"><p class="empty-title">No open positions</p></div>');
   if (!list.length) {
+    // A device that has never had the passphrase: the positions exist (encrypted in the repo), they just
+    // can't be read here yet. Say so, with the button, instead of "No positions yet".
+    if (SYNC_ON && !store<string>(POS_PASS_KEY)) {
+      return modes + `<div class="empty"><p class="empty-title">Unlock your positions on this device</p><p>Your positions are saved, encrypted, in your repository. This browser hasn't been given the passphrase yet, so it can't read them. Enter the same passphrase you use on your other devices.</p><p><button class="btn btn-primary" data-possync="on">Enter passphrase</button></p></div>`;
+    }
     return modes + `<div class="empty"><p class="empty-title">No positions yet</p><p>Paste your holdings with “Import holdings”, or open any stock and add it from its Position tab. You'll see live P&amp;L, charges, interest so far, break-even and how much cushion is left before a margin top-up. Positions stay on this device.</p></div>`;
   }
   return modes + portfolioHTML(list);
