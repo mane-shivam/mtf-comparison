@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T11:00:36Z",
+"fetchedAt": "2026-12-22T11:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T11:00:32Z",
+"fetchedAt": "2026-12-22T11:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T11:00:32Z",
+"fetchedAt": "2026-12-22T11:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T11:00:36Z",
-"count": 173,
+"fetchedAt": "2026-12-22T11:15:34Z",
+"count": 177,
 "error": null
 }
 },
@@ -2262,6 +2262,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2213_20261205_103609865_WEB.html"
 },
 {
+"symbol": "CREATIVEYE",
+"date": "2026-12-22",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Creative Eye Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+"link": "https://nsearchives.nseindia.in/corporate/CREATIVEYE_22122026161327_clarification_letter_cel.pdf"
+},
+{
 "symbol": "CREDITACC",
 "date": "2026-12-21",
 "kind": "result",
@@ -2521,8 +2529,8 @@
 "date": "2027-01-16",
 "kind": "meeting",
 "title": "Results",
-"detail": "To inter alia consider and approve the unaudited financial results (standalone and consolidated) for the quarter and nine months ending December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/ICICI2022_22122026161208_NSEBSE22122026.pdf"
+"detail": "ICICI BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1606_20261222_163840063_WEB.html"
 },
 {
 "symbol": "IMFA",
@@ -2576,6 +2584,14 @@
 "title": "Credit rating update",
 "detail": "Indian Terrain Fashions Limited has informed the Exchange about Credit Rating- Revision (Re-affirmed) for the Company from CRISIL Ratings Limited on various Bank facilities availed by the Company",
 "link": "https://nsearchives.nseindia.in/corporate/INDTERRAIN_21122026182018_CreditRatingRevisionIntimationSD.pdf"
+},
+{
+"symbol": "INDUSINDBK",
+"date": "2027-01-23",
+"kind": "meeting",
+"title": "Results",
+"detail": "INDUSIND BANK LIMITED has informed the Exchange about Board Meeting to be held on 23-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1656_20261222_164433267_WEB.html"
 },
 {
 "symbol": "INFOBEAN",
@@ -2749,12 +2765,28 @@
 "link": "https://nsearchives.nseindia.in/corporate/MAHLIFE1_21122026183934_IncorporationofMahindraBloomsgd.pdf"
 },
 {
+"symbol": "MAHLIFE",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "Mahindra Lifespace Developers Limited has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other busi",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1885_20261222_164318957_WEB.html"
+},
+{
 "symbol": "MANBA",
 "date": "2026-12-21",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Manba Finance Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf"
+},
+{
+"symbol": "MANOMAY",
+"date": "2027-01-18",
+"kind": "meeting",
+"title": "Bonus",
+"detail": "MANOMAY TEX INDIA LIMITED has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to consider and approve Bonus/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21196_20261222_163412538_WEB.html"
 },
 {
 "symbol": "MASTEK",
