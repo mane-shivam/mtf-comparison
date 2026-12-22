@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T09:00:35Z",
+"fetchedAt": "2026-12-22T09:15:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T09:00:30Z",
+"fetchedAt": "2026-12-22T09:15:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T09:00:31Z",
+"fetchedAt": "2026-12-22T09:15:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T09:00:35Z",
-"count": 159,
+"fetchedAt": "2026-12-22T09:15:31Z",
+"count": 161,
 "error": null
 }
 },
@@ -2977,6 +2977,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SCHAEFFLERUSER1_19122026204337_SIL_Reg30_Intimation_Revocation_Dec182026.pdf"
 },
 {
+"symbol": "SEPC",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "We hereby inform the Exchange that the Company has received GST Assessment Orders and Show Cause Notice. Detailed letter is enclosed.",
+"link": "https://nsearchives.nseindia.in/corporate/SHRIRAMEPC_22122026144047_Intimation_to_SE_GST_Notice_N_Demands_sd.pdf"
+},
+{
 "symbol": "SHAILY",
 "date": "2026-12-21",
 "kind": "result",
@@ -3058,6 +3067,15 @@
 "title": "Fund raising",
 "detail": "Spandana Sphoorty Financial Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17567_20261221_185532128_WEB.html"
+},
+{
+"symbol": "SUDARCOLOR",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sudarshan Colorants India Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CLNINDIA_22122026143728_SCILSEGSTORDER221226.pdf"
 },
 {
 "symbol": "SUDARSCHEM",
