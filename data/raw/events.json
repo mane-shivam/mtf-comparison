@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-22T16:00:38Z",
+"fetchedAt": "2026-12-22T16:12:03Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-22T16:00:33Z",
+"fetchedAt": "2026-12-22T16:11:58Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-22T16:00:34Z",
+"fetchedAt": "2026-12-22T16:11:59Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-22T16:00:38Z",
-"count": 204,
+"fetchedAt": "2026-12-22T16:12:03Z",
+"count": 205,
 "error": null
 }
 },
@@ -3151,6 +3151,15 @@
 "title": "Auditor change",
 "detail": "Reliance Communications Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/RCOM_21122026174019_Changein_managementereg30.pdf"
+},
+{
+"symbol": "RELIANCE",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Reliance Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
 },
 {
 "symbol": "RUNWALENTR",
