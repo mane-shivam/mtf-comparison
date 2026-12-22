@@ -267,3 +267,22 @@ def test_the_broker_sync_puts_held_stocks_on_the_watchlist(tmp_path, monkeypatch
         "rupeezy": {"ok": False, "at": at, "raw": {"positions": {"data": {"net": [{"symbol": "HAL", "exchange": "NSE_EQ", "quantity": 1}]}}}}}}
     assert brokers.pin_held(snap) == ["BAJAJHCARE"]  # a failed sync's old rows don't add anything
     assert json.loads((tmp_path / "pins.json").read_text())["pins"] == ["CDSL", "BAJAJHCARE"]
+
+
+def test_high_volume_with_high_delivery_is_one_watch_alert_per_session():
+    import alerts
+
+    price = {"p": 100, "prev": 98, "chg": 2.0, "date": "2026-12-22"}
+    dv = {"d": 68.7, "avg": 51.0, "date": "2026-12-22", "q": 230000, "qAvg": 100000}
+    f = alerts.day_flags(price, None, dv)["flags"]
+    assert f == {"volDeliv|2026-12-22": "High volume with high delivery: 2.3× usual volume, 69% delivered (usually 51%)"}
+    # High delivery on ordinary volume, or a volume spike that was traded within the day: not this alert.
+    assert not alerts.high_volume_delivery({**dv, "q": 150000})
+    assert not alerts.high_volume_delivery({**dv, "d": 55.0})
+    assert not alerts.high_volume_delivery({**dv, "d": 30.0, "avg": 20.0})  # under 35% delivered
+    base = {"name": "R", "lev": {}, "surv": [], "ban": False, "band": None, "series": None, "events": {}}
+    prev = {**base, "day": {"date": "2026-12-21", "flags": {}}}
+    cur = {**base, "day": {"date": "2026-12-22", "flags": f}}
+    (a,) = alerts.diff("RATEGAIN", prev, cur)
+    assert a["level"] == "watch" and a["text"].startswith("High volume with high delivery")
+    assert alerts.diff("RATEGAIN", cur, cur) == []  # once

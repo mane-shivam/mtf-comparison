@@ -198,7 +198,11 @@ def build_market(matcher: "Matcher", universe: set[str], pins: list[str]) -> tup
         last_day = max(days)
         cur = series[-1][0]
         base = [row[0] for row in series[-21:-1] if row[0] is not None]  # rows: [delivery %, qty, close]
-        deliv[sym] = {"d": cur, "avg": round(sum(base) / len(base), 1) if base else None, "date": last_day}
+        # Traded quantity of the same session (NSE's bhavcopy), so volume and delivery describe one day.
+        q = series[-1][1] if len(series[-1]) > 1 else None
+        qs = [row[1] for row in series[-21:-1] if len(row) > 1 and row[1]]
+        deliv[sym] = {"d": cur, "avg": round(sum(base) / len(base), 1) if base else None, "date": last_day,
+                      "q": q, "qAvg": round(sum(qs) / len(qs)) if qs else None}
     pledge = {}
     for r in raw.get("pledge") or []:
         sym = matcher.by_name.get(normalise(r["name"]))

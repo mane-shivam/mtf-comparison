@@ -6165,3 +6165,36 @@ span.run-failed a {
 .popover .pop-x:hover, .popover .pop-x:focus-visible { background: var(--surface-3, rgba(255,255,255,.08)); color: var(--text); }
 .popover .pop-x svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 .popover.is-wide .pop-title { padding-right: 36px; }
+
+/* Phone: flag and news cards open as a bottom sheet. The page behind is dimmed by the card's own shadow;
+   a tap there (or the ×, or Escape) closes it. */
+.popover.is-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: auto;
+  bottom: 0;
+  width: 100%;
+  max-height: 78vh;
+  padding: 22px 16px calc(16px + env(safe-area-inset-bottom));
+  border-radius: 18px 18px 0 0;
+  border-bottom: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.6);
+  animation: pop-sheet-in 0.2s ease-out;
+}
+.popover.is-sheet::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 36px;
+  height: 4px;
+  margin-left: -18px;
+  border-radius: 2px;
+  background: var(--border);
+}
+.popover.is-sheet .pop-x { top: 12px; right: 10px; }
+@keyframes pop-sheet-in { from { transform: translateY(24px); opacity: 0.6; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .popover.is-sheet { animation: none; } }

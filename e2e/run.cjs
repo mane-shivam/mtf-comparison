@@ -180,6 +180,8 @@ async function page({ width = 390, height = 860, storage = {}, gh, market = mark
   await ctx.clock.install({ time: clock() });
   await gh.attach(ctx);
   await ctx.route(`**${BASE}data/market.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: market }));
+  // No news unless a scenario serves its own: the live file changes every 15 minutes.
+  await ctx.route(`**${BASE}data/news.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"stocks":{}}' }));
   await ctx.addInitScript((s) => {
     if (sessionStorage.getItem('seeded')) return;
     sessionStorage.setItem('seeded', '1');
@@ -264,7 +266,8 @@ async function run() {
     assert.deepEqual(list.find((x) => x.sym === 'CDSL'), MANUAL[0]);
     const row = await text(p, '.hr[data-open-pos="NUVAMA"]');
     assert.match(row, /^NUVAMA/);
-    assert.match(row, /Kotak 3×, 50 at ₹1,900/);
+    // The leverage is Kotak's live one (public/data/mtf.json), shown to one decimal.
+    assert.match(row, new RegExp(`Kotak ${String(Math.round(lev('NUVAMA', 'kotak') * 10 + 1e-9) / 10)}×, 50 at ₹1,900`));
     // Your money: Kotak from the lots (no Kotak figure in this sync); Rupeezy from its own figure:
     // equity (margin needed − ₹5,000) − unrealised gain + interest so far.
     const pct = (sym) => { const r = MTF.find((x) => x.symbol === sym).rupeezy; return r.ownPct ?? 100 / r.lev; };
@@ -865,6 +868,35 @@ async function run() {
     // The next tap works as usual.
     await p.click('.row[data-sym="ENTERO"]', { position: { x: 30, y: 20 } });
     await p.waitForSelector('#sheet[open]');
+    assert.deepEqual(errorsOf.get(p), []);
+    await p.context().close();
+  });
+
+  await scenario('volume with delivery: the row tag, the popover and the stock tiles', async () => {
+    const gh = new FakeGitHub();
+    gh.put('data/pins.json', JSON.stringify({ pins: ['CDSL', 'ENTERO'] }));
+    const real = JSON.parse(marketFile());
+    real.deliv = { ...real.deliv,
+      CDSL: { d: 68.7, avg: 51, date: TODAY, q: 230000, qAvg: 100000 }, // 2.3× volume, 69% delivered
+      ENTERO: { d: 40, avg: 45, date: TODAY, q: 500000, qAvg: 100000 } }; // a spike traded within the day
+    real.prices.ENTERO = { ...real.prices.ENTERO, vol: 5, avgVol: 1 };
+    gh.put('public/data/market.json', JSON.stringify(real));
+    const p = await page({ gh, storage: { 'mtf.view': 'pinned' } });
+    await p.route(`**${BASE}data/market.json`, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(real) }));
+    await p.goto(url);
+    await p.waitForSelector('.row[data-sym="CDSL"] .vol-deliv');
+    assert.match(await text(p, '.row[data-sym="CDSL"] .vol-deliv'), /^Vol 2\.3× · Deliv 69%$/);
+    // Volume alone, with that session's delivery beside it: no high-delivery tag.
+    assert.match(await text(p, '.row[data-sym="ENTERO"]'), /Vol 5\.0× · Deliv 40%/);
+    assert.equal(await p.$('.row[data-sym="ENTERO"] .vol-deliv'), null);
+    await p.click('.row[data-sym="CDSL"] .vol-deliv');
+    await p.waitForSelector('#popover:not([hidden])');
+    assert.match(await text(p, '#popover'), /High volume with high delivery .*2\.3× the usual volume and 69% of it delivered, against 51% usually/);
+    await p.click('#popover [data-pop-close]');
+    await p.click('.row[data-sym="CDSL"]', { position: { x: 30, y: 20 } });
+    await p.waitForSelector('#sheet[open]');
+    await p.click('[data-sheet-tab="market"]');
+    assert.match(await text(p, '#sheet'), /Volume and delivery 2\.3× · 69%/);
     assert.deepEqual(errorsOf.get(p), []);
     await p.context().close();
   });

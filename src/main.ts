@@ -84,7 +84,7 @@ interface MarketFile {
   prices: Record<string, PriceInfo>; // pinned stocks only
   var: { date: string | null; rows: Record<string, { m: number | null; adhoc: number | null }> };
   mwpl: { date: string | null; rows: Record<string, { pct: number | null; ban: boolean }> };
-  deliv: Record<string, { d: number | null; avg: number | null; date: string }>;
+  deliv: Record<string, { d: number | null; avg: number | null; date: string; q?: number | null; qAvg?: number | null }>;
   pledge: Record<string, { pct: number; promoter: number | null; asOf: string | null }>;
   deals: Record<string, Deal[]>;
 }
@@ -667,8 +667,25 @@ function marketFlagsHTML(sym: string): string {
   }
   const vm = m.var.rows[sym]?.m;
   if (vm != null && vm >= 40) out.push(`<span class="flag${vm >= 60 ? ' severe' : ''}" title="Exchange margin (VaR + ELM + ad hoc); brokers fund at most about 100 ÷ this">Margin ${vm.toFixed(0)}%</span>`);
-  if (px?.vol && px.avgVol && px.vol >= 3 * px.avgVol) out.push(`<span class="flag event" title="Volume vs 20-day average">Vol ${(px.vol / px.avgVol).toFixed(1)}×</span>`);
+  const hv = volDeliv(sym);
+  if (hv) out.push(`<span class="flag good vol-deliv" title="${esc(`${shortDate(hv.date)}: ${hv.x.toFixed(1)}× usual volume, ${hv.d.toFixed(0)}% delivered (usually ${hv.avg.toFixed(0)}%)`)}">Vol ${hv.x.toFixed(1)}× · Deliv ${hv.d.toFixed(0)}%</span>`);
+  else if (px?.vol && px.avgVol && px.vol >= 3 * px.avgVol) {
+    const dv = m.deliv[sym];
+    const same = dv?.d != null && dv.date === px.date; // delivery is known only after the close (NSE's file)
+    out.push(`<span class="flag event" title="Volume vs 20-day average${same ? ', and the share of it delivered' : ''}">Vol ${(px.vol / px.avgVol).toFixed(1)}×${same ? ` · Deliv ${dv!.d!.toFixed(0)}%` : ''}</span>`);
+  }
   return out.join('');
+}
+
+// High volume with high delivery in one session (NSE's end-of-day file): volume at least 2× its 20-session
+// average and delivery at least 1.25× its own average and 35% or more. Same rule as the alert (alerts.py).
+function volDeliv(sym: string): { x: number; d: number; avg: number; date: string } | null {
+  const dv = state.market?.deliv[sym];
+  if (!dv || dv.d == null || !dv.avg || !dv.q || !dv.qAvg) return null;
+  const x = dv.q / dv.qAvg;
+  // Only the latest session's: an older one isn't today's signal.
+  const recent = Date.now() - Date.parse(`${dv.date}T23:59:59+05:30`) < 3 * 86_400_000;
+  return recent && x >= 2 && dv.d >= Math.max(35, 1.25 * dv.avg) ? { x, d: dv.d, avg: dv.avg, date: dv.date } : null;
 }
 
 const PILL_RANK = (html: string) =>
@@ -3532,6 +3549,12 @@ function marketSectionHTML(sym: string, s: Stock): string {
       tiles.push(tile('52-week range', `${pos.toFixed(0)}%`, `Of the way from ${rupee(Math.round(px.lo52))} to ${rupee(Math.round(px.hi52))}`, trackHTML(pos)));
     }
     if (px.vol && px.avgVol) tiles.push(tile('Volume', `${(px.vol / px.avgVol).toFixed(1)}× usual`, `${compact(px.vol)} shares today`));
+    const dq = m.deliv[sym];
+    if (dq?.q && dq.qAvg && dq.d != null) {
+      const hv = volDeliv(sym);
+      tiles.push(tile('Volume and delivery', `${(dq.q / dq.qAvg).toFixed(1)}× · ${dq.d.toFixed(0)}%`,
+        `${shortDate(dq.date)} close: ${compact(dq.q)} shares, ${compact(Math.round((dq.q * dq.d) / 100))} delivered${hv ? '. High volume with high delivery' : ''}`));
+    }
     const band = state.bands[sym]?.band;
     if (band && px.prev) tiles.push(tile('Circuit limits', `${band}% band`, `${rupee(px.prev * (1 - band / 100))} to ${rupee(px.prev * (1 + band / 100))}`));
   }
@@ -3882,7 +3905,15 @@ function showPanel(anchor: HTMLElement, html: string, wide = false) {
   pop.innerHTML = `<button class="pop-x" type="button" data-pop-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>${html}`;
   pop.dataset.y = String(anchor.closest('dialog') ? anchor.closest('dialog')!.scrollTop + 100000 : window.scrollY);
   pop.classList.toggle('is-wide', wide);
+  // On a phone, a long card (flags, news) is a bottom sheet over a dimmed page instead of a floating card.
+  const sheetMode = wide && matchMedia('(max-width: 640px)').matches;
+  pop.classList.toggle('is-sheet', sheetMode);
   pop.hidden = false;
+  if (sheetMode) {
+    pop.style.left = pop.style.top = '';
+    pop.scrollTop = 0;
+    return;
+  }
   const r = anchor.getBoundingClientRect();
   const w = pop.offsetWidth;
   const h = pop.offsetHeight;
@@ -3943,6 +3974,8 @@ function flagDetails(sym: string): { level: string; title: string; detail: strin
   if (px?.chg != null && px.chg >= 5) out.push({ level: 'good', title: `Up ${px.chg.toFixed(1)}% today`, detail: `At ${rupee(px.p)}.`, link: null });
   if (px?.prev && band && px.p >= px.prev * (1 + band / 100) * 0.99) out.push({ level: 'good', title: 'At the upper circuit', detail: 'Buy orders may not fill until sellers return.', link: null });
   if (px?.hi52 && px.p >= px.hi52 * 0.995) out.push({ level: 'good', title: 'At a 52-week high', detail: `At ${rupee(px.p)}.`, link: null });
+  const hv = volDeliv(sym);
+  if (hv) out.push({ level: 'good', title: `High volume with high delivery`, detail: `${shortDate(hv.date)}: ${hv.x.toFixed(1)}× the usual volume and ${hv.d.toFixed(0)}% of it delivered, against ${hv.avg.toFixed(0)}% usually. Buyers took the shares rather than trading them within the day.`, link: null });
   if (px?.vol && px.avgVol && px.vol >= 3 * px.avgVol) {
     out.push({ level: 'info', title: `Volume ${(px.vol / px.avgVol).toFixed(1)}× the usual`, detail: `${compact(px.vol)} shares traded against a 20-day average of ${compact(px.avgVol)}. Big volume often comes with news or a big move.`, link: null });
   }

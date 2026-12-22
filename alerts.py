@@ -29,6 +29,16 @@ def surv_label(f: dict) -> str:
     return f"{f['list']} {f['stage']}"
 
 
+VOL_X, DELIV_X, DELIV_MIN = 2.0, 1.25, 35.0
+
+
+def high_volume_delivery(dv: dict) -> bool:
+    """One session (NSE's bhavcopy) with volume at least 2x its 20-session average and delivery % at least 1.25x
+    its own average and 35% or more: shares bought to keep, not traded within the day."""
+    q, qa, d, da = dv.get("q"), dv.get("qAvg"), dv.get("d"), dv.get("avg")
+    return bool(q and qa and d is not None and da and q >= VOL_X * qa and d >= max(DELIV_MIN, DELIV_X * da))
+
+
 def day_flags(price: dict | None, band: dict | None, deliv: dict | None) -> dict:
     """Price, volume and delivery conditions for the latest session, with the numbers for the message."""
     if not price:
@@ -51,7 +61,10 @@ def day_flags(price: dict | None, band: dict | None, deliv: dict | None) -> dict
             f["upperCircuit"] = f"At or near the upper circuit ({b}% band)"
     if price.get("vol") and price.get("avgVol") and price["vol"] >= 3 * price["avgVol"]:
         f["vol3"] = f"Volume {price['vol'] / price['avgVol']:.1f}× the 20-day average"
-    if deliv and deliv.get("d") is not None and deliv.get("avg") and deliv["d"] >= max(50, deliv["avg"] * 1.5):
+    if deliv and high_volume_delivery(deliv):
+        f[f"volDeliv|{deliv.get('date')}"] = (f"High volume with high delivery: {deliv['q'] / deliv['qAvg']:.1f}× usual volume, "
+                                             f"{deliv['d']:.0f}% delivered (usually {deliv['avg']:.0f}%)")
+    elif deliv and deliv.get("d") is not None and deliv.get("avg") and deliv["d"] >= max(50, deliv["avg"] * 1.5):
         f[f"deliv|{deliv.get('date')}"] = f"Delivery {deliv['d']:.0f}% vs {deliv['avg']:.0f}% average"
     return {"date": price.get("date"), "flags": f}
 
@@ -203,8 +216,8 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
     seen = set((pd.get("flags") or {}) if pd.get("date") == cd.get("date") else ())
     levels = {"down5": "watch", "low52": "watch", "lowCircuit": "alert"}
     for k, text in (cd.get("flags") or {}).items():
-        if k not in seen and not (k.startswith("deliv|") and k in (pd.get("flags") or {})):
-            add(levels.get(k, "info" if k != "high52" else "good"), text)
+        if k not in seen and not (k.startswith(("deliv|", "volDeliv|")) and k in (pd.get("flags") or {})):
+            add("watch" if k.startswith("volDeliv|") else levels.get(k, "info" if k != "high52" else "good"), text)
     return out
 
 
