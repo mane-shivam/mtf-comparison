@@ -168,6 +168,9 @@ def messages(site: str | None = None) -> list[tuple]:
             out.append((f"News on {len(syms) - NEWS_EACH} more of your stocks",
                         "\n".join(f"📰 {n['symbol']}: {n['t']}" for n in rest[:MAX_LINES]), PRIORITY_PORTFOLIO,
                         f"{site}#news" if site else None))
+    if RISK.exists():
+        r = json.loads(RISK.read_text())
+        out.append((r["title"], "\n".join(r["lines"]), PRIORITY_PORTFOLIO if r.get("urgent") else PRIORITY_NORMAL))
     if SUMMARY.exists():
         s = json.loads(SUMMARY.read_text())
         out.append((s["title"], "\n".join(s["lines"]), PRIORITY_NORMAL))
@@ -224,6 +227,7 @@ def reminders(now: datetime, site: str | None = None) -> list[tuple]:
     return out
 
 
+RISK = ROOT / "data" / "risk_check.json"  # scripts/portfolio.py, once a day just after 09:00 IST
 MOVERS = ROOT / "public" / "data" / "movers.json"  # scrapers/movers.py, hourly in market hours
 NEWS_ALL = ROOT / "public" / "data" / "news.json"
 MOVERS_SEEN = ROOT / "data" / "movers_seen.json"  # the list last sent, so each hour's goes once
@@ -270,6 +274,11 @@ def main() -> int:
     if not msgs:
         print("[notify] nothing to send")
         return 0
+    return deliver(msgs, site)
+
+
+def deliver(msgs: list[tuple], site: str | None) -> int:
+    """Sends (title, body, priority[, link]) messages to every configured channel."""
     sent, failed = [], []
     token, chat, topic = (os.environ.get(k, "").strip() for k in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "NTFY_TOPIC"))
     for title, body, priority, *link in msgs:

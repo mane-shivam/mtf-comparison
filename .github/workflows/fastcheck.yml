@@ -1,0 +1,50 @@
+name: Margin check (5 min)
+
+# Between the 15-minute refreshes, in market hours: margin and sharp falls on what you hold, pushed at once.
+# No broker login (see scripts/fastcheck.py). Cron is UTC (IST - 5:30); GitHub often starts it a few
+# minutes late. The :00, :15, :30 and :45 minutes are left to the refresh.
+on:
+  schedule:
+    - cron: "50,55 3 * * 1-5"                     # 09:20, 09:25 IST
+    - cron: "5,10,20,25,35,40,50,55 4-9 * * 1-5"  # 09:35-15:25 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fastcheck
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check margin and falls
+        run: python scripts/fastcheck.py
+        env:
+          POSITIONS_PASSPHRASE: ${{ secrets.POSITIONS_PASSPHRASE }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      # Only the hashes of what was sent, so nothing is sent twice in a day.
+      - name: Save what was sent
+        run: |
+          git add data/fast_seen.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "mtf-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: margin check $(TZ=Asia/Kolkata date '+%H:%M IST')"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase --autostash && sleep $((i * 3))
+          done
+          exit 1

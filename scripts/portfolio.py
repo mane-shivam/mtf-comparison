@@ -32,6 +32,8 @@ BROKER = ROOT / "data" / "broker.enc.json"
 SEEN = ROOT / "data" / "portfolio_seen.json"
 PRIVATE = ROOT / "data" / "private_alerts.json"
 SUMMARY = ROOT / "data" / "summary.json"
+RISK = ROOT / "data" / "risk_check.json"  # gitignored: the 09:05 risk check, for notify.py
+RISK_FROM, RISK_UNTIL = (9, 0), (10, 30)  # IST: sent with the first run from 09:00, before the 09:15 open
 HELD = ROOT / "data" / "held.json"  # gitignored: stocks held, per broker, so notify.py can rank portfolio alerts
 PUB = ROOT / "public" / "data"
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -299,6 +301,56 @@ def summary(payload: dict | None, prices: dict, pins: list[str], events: dict, a
     return {"title": f"Morning summary, {today.strftime('%a %-d %b')}", "lines": lines}
 
 
+def risk_check(held: dict[str, set[str]], positions: list[dict], prices: dict, rates: dict, today: date,
+               events: dict, ban: dict, bands: dict, surv: dict, news: dict, mtf: dict | None,
+               reported: dict | None, now: datetime) -> dict:
+    """Before the open: what can hurt each stock you hold today. Results, board meetings or an ex-date today; in
+    the F&O ban; in ASM/GSM/ESM; a tight circuit band or trade-to-trade; a broker asking more margin than when you
+    bought; news since yesterday evening. Then each account's headroom: the gap-down that would mean a top-up."""
+    day = today.isoformat()
+    since = (now.astimezone(IST).replace(hour=18, minute=0, second=0, microsecond=0) - timedelta(days=1))
+    since_s = since.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+    lines, n = [], 0
+    for sym in sorted(held):
+        why = []
+        for e in events.get(sym, []):
+            if e.get("date") == day:
+                why.append(("📅 " + e["title"]) if e.get("kind") == "meeting" else f"📅 {e['title']} (ex-date)")
+        if sym in (ban.get("symbols") or []) and ban.get("date") == day:
+            why.append("⛔ in the F&O ban today")
+        for x in surv.get(sym) or []:
+            why.append(f"🚨 {x['list']}{(' stage ' + x['stage']) if x.get('stage') else ''}")
+        b = bands.get(sym) or {}
+        if b.get("series") in ("BE", "BZ"):
+            why.append(f"trade-to-trade ({b['series']})")
+        if b.get("band") and b["band"] <= 5:
+            why.append(f"{b['band']}% circuit band")
+        for p in positions:
+            if p["sym"] != sym:
+                continue
+            now_pct, at_buy = margin_pct(p, mtf), 100 / max(1.0, float(p["lev"]))
+            if now_pct >= at_buy + 5:
+                why.append(f"{SHORT[p['broker']]} no longer funds it: full value needed" if now_pct >= 100 else
+                           f"{SHORT[p['broker']]} now wants {now_pct:.0f}% margin (you bought at {at_buy:.0f}%)")
+                break
+        fresh = [x for x in news.get(sym) or [] if x["at"] >= since_s]
+        if fresh:
+            top = max(fresh, key=lambda x: x["at"])
+            why.append(f"📰 {top['t']}" + (f" (+{len(fresh) - 1} more)" if len(fresh) > 1 else ""))
+        if why:
+            n += 1
+            lines.append(f"{sym}: " + "; ".join(why))
+    for a in accounts(positions, prices, rates, today, mtf, reported):
+        label = SHORT[a["broker"]]
+        if a["spare"] < 0:
+            lines.append(f"💰 {label}: {rupees(-a['spare'])} short before the open: add funds or sell at 9:15")
+        elif a["fall"] is not None:
+            lines.append(f"💰 {label}: a {a['fall']:.1f}% gap-down across your holdings there means a top-up ({rupees(a['spare'])} spare)")
+    short = any(a["spare"] < 0 for a in accounts(positions, prices, rates, today, mtf, reported))
+    title = (f"Before the open: {n} of your stocks need a look" if n else "Before the open: nothing on your stocks today")
+    return {"title": title, "lines": lines or ["Nothing found for today."], "urgent": bool(n) or short}
+
+
 def is_mine(alert: dict, held: dict[str, set[str]]) -> bool:
     """An alert about a stock you hold; one about a single broker (a Rupeezy leverage cut) only if you hold
     the stock at that broker. Same rule as the site."""
@@ -319,7 +371,7 @@ def load_json(p: Path, default):
 def main(now: datetime | None = None) -> int:
     now = (now or datetime.now(timezone.utc)).astimezone(IST)
     today = now.date()
-    for p in (PRIVATE, SUMMARY, HELD):
+    for p in (PRIVATE, SUMMARY, HELD, RISK):
         p.unlink(missing_ok=True)
     seen = load_json(SEEN, {"summary": None, "sent": []})
     passphrase = os.environ.get("POSITIONS_PASSPHRASE", "").strip()
@@ -356,8 +408,14 @@ def main(now: datetime | None = None) -> int:
     if payload is not None:
         fresh, sent = [], set(seen.get("sent") or [])
         day = today.isoformat()
+        # The 5-minute check (scripts/fastcheck.py) may have sent it already.
+        fast = load_json(ROOT / "data" / "fast_seen.json", {})
+        fast_sent = set(fast.get("sent") or []) if fast.get("day") == day else set()
         for w in warnings(payload.get("positions") or [], prices, payload.get("rates") or {}, today, mtf, reported):
-            k = tag(passphrase, day, w.pop("id"), w["level"])
+            b = w.pop("id")
+            k = tag(passphrase, day, b, w["level"])
+            if tag(passphrase, day, "fast", f"{b}|{w['level']}") in fast_sent:
+                sent.add(k)
             if k not in sent:
                 fresh.append(w)
                 sent.add(k)
@@ -378,6 +436,18 @@ def main(now: datetime | None = None) -> int:
                                       indent=1) + "\n")
         seen["summary"] = today.isoformat()
         print("[portfolio] morning summary ready")
+
+    hm = (now.hour, now.minute)
+    if (payload is not None or holding) and now.weekday() < 5 and RISK_FROM <= hm <= RISK_UNTIL and seen.get("risk") != today.isoformat():
+        ev = load_json(PUB / "events.json", {})
+        news = load_json(PUB / "news.json", {}).get("stocks") or {}
+        surv = load_json(PUB / "surveillance.json", {})
+        RISK.write_text(json.dumps(risk_check(holding, (payload or {}).get("positions") or [], prices,
+                                              (payload or {}).get("rates") or {}, today, ev.get("events") or {},
+                                              ev.get("ban") or {}, ev.get("bands") or {}, surv, news, mtf, reported, now),
+                                   ensure_ascii=False, indent=1) + "\n")
+        seen["risk"] = today.isoformat()
+        print("[portfolio] risk check ready")
 
     SEEN.write_text(json.dumps(seen, indent=1) + "\n")
     return 0

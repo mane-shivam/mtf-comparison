@@ -286,3 +286,81 @@ def test_high_volume_with_high_delivery_is_one_watch_alert_per_session():
     (a,) = alerts.diff("RATEGAIN", prev, cur)
     assert a["level"] == "watch" and a["text"].startswith("High volume with high delivery")
     assert alerts.diff("RATEGAIN", cur, cur) == []  # once
+
+
+def test_fastcheck_moves_reported_margin_with_prices_and_flags_falls():
+    import sys as _s
+    _s.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    import fastcheck
+    from datetime import date as _d
+    pos = [{"id": "c", "sym": "CDSL", "broker": "kotak", "qty": 300, "price": 1300, "date": "2026-12-01", "lev": 4}]
+    base = {"CDSL": {"p": 1500, "prev": 1490}}
+    # Kotak reported ₹20,000 free at the refresh. CDSL has fallen ₹100 since: 300 × 100 × (1 - 25%) = ₹22,500 less.
+    fresh = {"CDSL": {"p": 1400, "prev": 1500}}
+    items = fastcheck.checks(pos, {}, base, fresh, {"kotak": 20000}, {}, None, _d(2026, 12, 23))
+    acct = [i for i in items if i["key"].startswith("kotak|")]
+    assert acct and acct[0]["level"] == 3 and acct[0]["title"].startswith("Top-up needed: Kotak")
+    drop = [i for i in items if i["key"].startswith("drop|CDSL")]
+    assert drop and drop[0]["level"] == 1 and "-6.7%" in drop[0]["title"]
+    # Lower circuit wins over the % fall.
+    lc = fastcheck.checks(pos, {}, base, {"CDSL": {"p": 1350, "prev": 1500}}, {}, {"CDSL": {"band": 10}}, None, _d(2026, 12, 23))
+    assert [i["key"] for i in lc] == ["lc|CDSL"]
+    # Unchanged prices: the broker's figure stands, nothing to say.
+    assert fastcheck.checks(pos, {}, base, {"CDSL": {"p": 1500, "prev": 1490}}, {"kotak": 20000}, {}, None, _d(2026, 12, 23)) == []
+
+
+def test_fastcheck_run_sends_once_and_commits_only_hashes(tmp_path, monkeypatch):
+    import json as _j
+    import sys as _s
+    from datetime import datetime as _dt, timezone as _tz
+    _s.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    import brokers
+    import fastcheck
+    import portfolio as pf
+    pw = "pw"
+    enc = tmp_path / "positions.enc.json"
+    enc.write_text(_j.dumps(brokers.encrypt(pw, {"positions": [
+        {"id": "c", "sym": "CDSL", "broker": "kotak", "qty": 300, "price": 1300, "date": "2026-12-01", "lev": 4}]})))
+    pub = tmp_path / "pub"
+    pub.mkdir()
+    (pub / "market.json").write_text(_j.dumps({"prices": {"CDSL": {"p": 1500, "prev": 1490}}}))
+    monkeypatch.setattr(pf, "ENC", enc)
+    monkeypatch.setattr(pf, "BROKER", tmp_path / "none.json")
+    monkeypatch.setattr(pf, "SEEN", tmp_path / "seen.json")
+    monkeypatch.setattr(fastcheck, "PUB", pub)
+    monkeypatch.setattr(fastcheck, "FAST_SEEN", tmp_path / "fast_seen.json")
+    monkeypatch.setattr(fastcheck, "fetch_prices", lambda syms: {"CDSL": {"p": 1380, "prev": 1500}})
+    sent = []
+    monkeypatch.setattr(fastcheck.notify, "deliver", lambda msgs, site: sent.extend(msgs))
+    monkeypatch.setenv("POSITIONS_PASSPHRASE", pw)
+    monkeypatch.setenv("SITE_URL", "https://x/")
+    at = _dt(2026, 12, 23, 6, 0, tzinfo=_tz.utc)  # 11:30 IST
+    assert fastcheck.main(at) == 0
+    assert [m[0] for m in sent] == ["CDSL (you hold it) -8.0% today"] and sent[0][3] == "https://x/#open=CDSL"
+    assert fastcheck.main(at) == 0 and len(sent) == 1  # not again
+    saved = (tmp_path / "fast_seen.json").read_text()
+    assert "CDSL" not in saved and "kotak" not in saved
+
+
+def test_risk_check_before_the_open():
+    from datetime import date as _d, datetime as _dt, timezone as _tz
+    import portfolio as pf
+    pos = [{"id": "c", "sym": "CDSL", "broker": "kotak", "qty": 300, "price": 1300, "date": "2026-12-01", "lev": 4},
+           {"id": "e", "sym": "ENTERO", "broker": "rupeezy", "qty": 100, "price": 2000, "date": "2026-12-01", "lev": 2}]
+    held = {"CDSL": {"kotak"}, "ENTERO": {"rupeezy"}, "QUIET": {"kotak"}}
+    r = pf.risk_check(
+        held, pos, {"CDSL": {"p": 1500}, "ENTERO": {"p": 2100}}, {}, _d(2026, 12, 23),
+        events={"CDSL": [{"date": "2026-12-23", "kind": "meeting", "title": "Results"}],
+                "ENTERO": [{"date": "2026-12-24", "kind": "meeting", "title": "Results"}]},
+        ban={"date": "2026-12-23", "symbols": ["ENTERO"]}, bands={"ENTERO": {"band": 5, "series": "BE"}},
+        surv={"CDSL": [{"list": "ASM", "stage": "I"}]},
+        news={"CDSL": [{"t": "CDSL Q3 preview", "at": "2026-12-22T14:00:00Z"}, {"t": "Old", "at": "2026-12-20T14:00:00Z"}]},
+        mtf={"ENTERO": {"rupeezy": {"lev": 1.25}}, "CDSL": {"kotak": {"lev": 4}}}, reported={}, now=_dt(2026, 12, 23, 3, 35, tzinfo=_tz.utc))
+    assert r["title"] == "Before the open: 2 of your stocks need a look" and r["urgent"]
+    lines = r["lines"]
+    assert lines[0] == "CDSL: 📅 Results; 🚨 ASM stage I; 📰 CDSL Q3 preview"
+    assert lines[1].startswith("ENTERO: ⛔ in the F&O ban today; trade-to-trade (BE); 5% circuit band; Rupeezy now wants 80% margin (you bought at 50%)")
+    assert any(x.startswith("💰 Kotak: a ") and "gap-down" in x for x in lines)
+    dropped = pf.risk_check({"CDSL": {"kotak"}}, pos[:1], {"CDSL": {"p": 1500}}, {}, _d(2026, 12, 23), {}, {}, {}, {}, {},
+                            {}, {}, _dt(2026, 12, 23, 3, 35, tzinfo=_tz.utc))
+    assert dropped["lines"][0] == "CDSL: Kotak no longer funds it: full value needed"
