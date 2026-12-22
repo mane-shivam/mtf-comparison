@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-22T09:45:45Z",
+"fetchedAt": "2026-12-22T10:00:37Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-22T09:34:04Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-22T10:00:32Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-22T09:34:04Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-22T10:00:33Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-22T09:34:09Z",
-"count": 163,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-22T10:00:37Z",
+"count": 166,
+"error": null
 }
 },
 "ban": {
@@ -2020,6 +2020,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_331_20261218_164921683_WEB.html"
 },
 {
+"symbol": "AQYLON",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Aqylon Nexus Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/AQYLON_ROID_106186_KMP_Doc.zip"
+},
+{
 "symbol": "ARCOTECH",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -2067,8 +2076,8 @@
 "date": "2027-01-16",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/AXISBANK1_22122026145659_SEIntimationBMQ3andTWC_Signed.pdf"
+"detail": "Axis Bank Limited has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1693_20261222_150517948_WEB.html"
 },
 {
 "symbol": "AYMSYNTEX",
@@ -2490,6 +2499,14 @@
 "title": "Credit rating update",
 "detail": "HFCL Limited has informed the Exchange about Credit Rating- Revision",
 "link": "https://nsearchives.nseindia.in/corporate/AHMED_19122026093654_HFCL_STX_Intimation_Credit_Rating__19122026.pdf"
+},
+{
+"symbol": "HIMATSEIDE",
+"date": "2026-12-28",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Himatsingka Seide Limited has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_191_20261222_152940124_WEB.html"
 },
 {
 "symbol": "IMFA",
@@ -3284,6 +3301,15 @@
 "title": "Credit rating update",
 "detail": "Websol Energy System Limited has informed the Exchange about Upgradation of Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/WEBELSOLAR_19122026114904_Reg_30_Credit_Rating.pdf"
+},
+{
+"symbol": "WILLAMAGOR",
+"date": "2026-12-22",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Williamson Magor & Company Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/WILLAMAGOR_ROID_106184_KMP_Doc.zip"
 }
 ]
 }
