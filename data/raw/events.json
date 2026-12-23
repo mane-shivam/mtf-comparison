@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T14:00:32Z",
+"fetchedAt": "2026-12-23T14:15:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T14:00:27Z",
+"fetchedAt": "2026-12-23T14:15:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T14:00:27Z",
+"fetchedAt": "2026-12-23T14:15:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T14:00:32Z",
-"count": 238,
+"fetchedAt": "2026-12-23T14:15:38Z",
+"count": 239,
 "error": null
 }
 },
@@ -2052,6 +2052,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "AGS Transact Technologies Limited has informed the Exchange about Corporate Insolvency Resolution Process",
 "link": "https://nsearchives.nseindia.in/corporate/AGSTRA_21122026130701_Intimation_to_BSE_And_NSE_-_20th_Coc_meeting_-_Final.pdf"
+},
+{
+"symbol": "AIIL",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Authum Investment & Infrastructure Limited has informed the Exchange about Administrative Warning Letter issued by SEBI vide email dated 23rd December, 2026 for violation under Reg. 9(1) of SEBI PIT Regulations 2015",
+"link": "https://nsearchives.nseindia.in/corporate/Authum123_23122026193202_Coveringletter.pdf"
 },
 {
 "symbol": "ALKALI",
