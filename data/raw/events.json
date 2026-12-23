@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T09:45:40Z",
+"fetchedAt": "2026-12-23T10:00:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:45:35Z",
+"fetchedAt": "2026-12-23T10:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:45:36Z",
+"fetchedAt": "2026-12-23T10:00:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:45:40Z",
-"count": 198,
+"fetchedAt": "2026-12-23T10:00:35Z",
+"count": 201,
 "error": null
 }
 },
@@ -2227,6 +2227,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CAPACITE_23122026133037_CreditRating.pdf"
 },
 {
+"symbol": "CEATLTD",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "CEAT Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CEATLTD_23122026151701_CEATSELetterGSTBiharFY201718signed.pdf"
+},
+{
 "symbol": "CEIGALL",
 "date": "2026-12-20",
 "kind": "news",
@@ -2585,6 +2594,15 @@
 "title": "Results",
 "detail": "HINDALCO INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 12-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1230_20261222_173126439_WEB.html"
+},
+{
+"symbol": "HITECHGEAR",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "The Hi-Tech Gears Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/HITECHGEAR_23122026152313_Stx_GST-Order_Intimation_Sd.pdf"
 },
 {
 "symbol": "ICICIBANK",
@@ -3575,6 +3593,14 @@
 "title": "Director/KMP resigned",
 "detail": "Williamson Magor & Company Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/WILLAMAGOR_ROID_106189_KMP_Doc.zip"
+},
+{
+"symbol": "XLENERGY",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from XL Energy Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was ",
+"link": "https://nsearchives.nseindia.in/corporate/XLENERGY_21122026173740_NSEReplywithCTCfinal.pdf"
 }
 ]
 }
