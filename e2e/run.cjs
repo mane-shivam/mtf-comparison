@@ -699,8 +699,9 @@ async function run() {
     await p.waitForSelector('.hero');
     await settle(p, 3000);
     // First thing on Portfolio: the sign-in.
-    assert.match(await text(p, '.rz-signin'), /^Rupeezy isn't signed in today\. Its margin is from the last sync, moved with prices\. Sign in$/);
-    assert.ok(await p.$eval('.rz-signin', (el) => el.nextElementSibling?.classList.contains('hero')), 'banner sits above the hero');
+    // No banner: a quiet chip on the Rupeezy card does the sign-in.
+    assert.equal(await p.$('.rz-signin'), null);
+    assert.equal(await text(p, '[data-acct-card="rupeezy"] .acct-chip'), 'Sign in');
     await p.evaluate(() => { document.querySelectorAll('[data-acct-toggle]').forEach((b) => (b).click()); });
     await p.screenshot({ path: path.join(SHOTS, 'rupeezy-signed-out-phone.png'), fullPage: true });
     // Refresh asks for the sign-in first (the dialog is accepted) and goes to Rupeezy instead of syncing.
@@ -719,7 +720,7 @@ async function run() {
     await r.goto(url);
     await r.waitForSelector('.hero');
     await settle(r, 3000);
-    assert.equal(await r.$('.rz-signin'), null);
+    assert.equal(await r.$('.acct-chip'), null);
     await r.context().close();
   });
 
@@ -755,9 +756,10 @@ async function run() {
     assert.match(head, /^Hourly data refresh failed, 3 runs in a row since .*Failed at "Merge"\. ValueError: too many values to unpack \(expected 2\) Open the run on GitHub$/);
     assert.equal(await p.getAttribute('.run-failed a', 'href'), 'https://x/13');
     await settle(p, 2500);
-    // Kotak's card, collapsed, says what failed and offers the fix.
-    const k = await text(p, '[data-acct-card="kotak"]');
-    assert.match(k, /^Kotak Neo Last synced .*Figures from .*, moved with prices since\. Kotak login: HTTP 401 \(Invalid TOTP\)\. Kotak secrets Sync now$/);
+    // Kotak's card, collapsed, looks like a synced one plus a quiet chip; opened, it says what failed and the fix.
+    assert.match(await text(p, '[data-acct-card="kotak"]'), /^Kotak Neo ₹[\d,]+ spare Not synced$/);
+    await p.click('[data-acct-toggle="kotak"]');
+    assert.match(await text(p, '[data-acct-card="kotak"] .acct-issue'), /^Figures from .*, moved with prices since\. Kotak login: HTTP 401 \(Invalid TOTP\)\. Kotak secrets Sync now$/);
     assert.match(await p.getAttribute('[data-acct-card="kotak"] a.link-btn', 'href'), /\/settings\/secrets\/actions$/);
     // Rupeezy, not connected: an empty card with Sign in.
     assert.match(await text(p, '.acct[data-acct="rupeezy"]'), /^Rupeezy Not connected Sign in once a day to sync Rupeezy\. Sign in$/);
@@ -776,8 +778,8 @@ async function run() {
     await p.goto(url);
     await p.waitForSelector('.accts');
     await settle(p, 3000);
-    assert.match(await text(p, '[data-acct-card="kotak"]'), /^Kotak Neo Last synced .*Figures from .*, moved with prices since\. Sync now$/);
-    await p.click('[data-acct-card="kotak"] [data-sync-now]');
+    assert.match(await text(p, '[data-acct-card="kotak"]'), /^Kotak Neo ₹[\d,]+ spare Out of date$/);
+    await p.click('[data-acct-card="kotak"] .acct-chip[data-sync-now]');
     await p.waitForTimeout(500);
     assert.ok(gh.dispatches.includes('brokers.yml'), 'Sync now starts the quick sync');
     await p.context().close();
@@ -1063,7 +1065,7 @@ async function run() {
     assert.match(href, /^https:\/\/github\.com\/settings\/personal-access-tokens\/new\?.*contents=write.*actions=write/);
     // Signing in to Rupeezy with a dead token would lose the sign-in: blocked with a reason.
     await settle(p, 2500);
-    await p.click('.rz-signin [data-connect-rupeezy]');
+    await p.click('.acct-chip[data-connect-rupeezy]');
     await p.waitForTimeout(300);
     assert.ok(!/flow\.rupeezy/.test(p.url()), 'stays on the site');
     assert.match(await text(p, '#toast'), /Replace the GitHub token first/);

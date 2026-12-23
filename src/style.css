@@ -6267,3 +6267,8 @@ span.run-failed a {
   .alarm.is-moving .tk-run + .tk-run { display: none; }
 }
 .rz-signin .link-btn, .acct-issue-act .link-btn { white-space: nowrap; flex: none; }
+
+.acct { position: relative; }
+.acct-chip { position: absolute; top: 12px; right: 38px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--faint-2); font: inherit; font-size: 11px; line-height: 16px; cursor: pointer; }
+.acct-chip:hover, .acct-chip:focus-visible { color: var(--text); border-color: var(--faint-2); }
+.acct-more .acct-issue { padding: 0; }

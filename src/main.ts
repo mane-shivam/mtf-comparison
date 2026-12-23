@@ -1772,7 +1772,7 @@ function accountCardHTML(a: Account): string {
   const open = !!(store<Record<string, boolean>>(ACCT_OPEN_KEY) ?? {})[a.broker];
   return `<div class="acct is-${st}${open ? ' is-open' : ''}" data-acct-card="${a.broker}">
       <button class="acct-top" data-acct-toggle="${a.broker}" aria-expanded="${open}" aria-label="${BROKER_NAME[a.broker]}: ${head}">
-        <span class="acct-h"><b>${BROKER_NAME[a.broker]}</b>${on && info.state !== 'ok' ? `<span class="acct-sync">${esc(sync)}</span>` : ''}<svg class="acct-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+        <span class="acct-h"><b>${BROKER_NAME[a.broker]}</b><svg class="acct-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
         <span class="acct-big">${head}</span>
         <span class="gauge" role="img" aria-label="Margin used ${used.toFixed(0)}%"><span style="width:${used.toFixed(1)}%"></span></span>
         ${(() => { const n = brokerMismatches(a.broker)?.off.length ?? 0; return n ? `<span class="acct-diff">${n} stock${n === 1 ? '' : 's'} differ from ${BROKER_SHORT[a.broker]}</span>` : ''; })()}
@@ -1782,10 +1782,20 @@ function accountCardHTML(a: Account): string {
         <span class="acct-kv"><span>Margin used</span><b>${used.toFixed(0)}%</b><span>Needs</span><b>${lakh(a.needed)}</b><span>Equity</span><b>${lakh(a.equity)}</b></span>
         <span class="acct-broker">${a.reported ? brokerFundsLine(a.broker) : x ? `Estimated from your lots: ${BROKER_SHORT[a.broker]}'s own figure isn't available right now.` : 'Estimated from your lots; connect the broker for its exact figure.'}${sync && info.state === 'ok' ? ` ${sync}.` : ''}</span>
         ${mismatchHTML(a.broker)}
+        ${syncIssueHTML(info)}
         <button class="link-btn acct-how" data-acct="${a.broker}">Account and how margin is counted</button>
       </div>
-      ${syncIssueHTML(info)}
+      ${on ? acctChipHTML(a.broker, info) : ''}
     </div>`;
+}
+
+// Not signed in or not synced: a small chip at the card's top right that does the fix (sign in / sync now).
+// The card itself looks the same as a synced one; the details (when the figures are from) are in its expanded part.
+function acctChipHTML(b: BrokerKey, info: SyncInfo): string {
+  if (info.state === 'ok') return '';
+  const signIn = b === 'rupeezy' && (rupeezyNeedsSignIn() || !brokerSnap?.brokers[b]);
+  const label = signIn ? 'Sign in' : info.state === 'stale' ? 'Out of date' : 'Not synced';
+  return `<button class="acct-chip" type="button" ${signIn ? 'data-connect-rupeezy' : 'data-sync-now'} title="${esc(info.reason)}">${label}</button>`;
 }
 
 // A broker with no holdings still gets a card while account sync is on: its status and, for Rupeezy, Connect.
@@ -2804,8 +2814,7 @@ function rupeezyNeedsSignIn(): boolean {
 }
 
 function rupeezySignInHTML(): string {
-  if (!rupeezyNeedsSignIn() || !store<string>(POS_PASS_KEY)) return '';
-  return `<div class="rz-signin" role="status"><span>Rupeezy isn't signed in today. Its margin is from the last sync, moved with prices.</span><button class="link-btn" data-connect-rupeezy>Sign in</button></div>`;
+  return ''; // the account card's chip asks for the sign-in now
 }
 
 function connectRupeezy() {
