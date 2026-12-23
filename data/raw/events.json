@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T16:34:52Z",
+"fetchedAt": "2026-12-23T21:10:26Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T16:34:45Z",
+"fetchedAt": "2026-12-23T21:10:20Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T16:34:46Z",
+"fetchedAt": "2026-12-23T21:10:21Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T16:34:52Z",
-"count": 245,
+"fetchedAt": "2026-12-23T21:10:26Z",
+"count": 246,
 "error": null
 }
 },
@@ -2138,6 +2138,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1693_20261222_150517948_WEB.html"
 },
 {
+"symbol": "BAJAJELEC",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bajaj Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026002819_SignedSEIntimation575MP23122026.pdf"
+},
+{
 "symbol": "BAJAJHIND",
 "date": "2026-12-23",
 "kind": "news",
@@ -2337,15 +2346,6 @@
 "title": "Regulatory/tax order",
 "detail": "CEAT Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/CEATLTD_23122026151701_CEATSELetterGSTBiharFY201718signed.pdf"
-},
-{
-"symbol": "CEIGALL",
-"date": "2026-12-20",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Ceigall India Limited has informed the Exchange about Action(s) initiated or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/ceigall_20122026182126_Intimation_GST_inspection_201226.pdf"
 },
 {
 "symbol": "CEIGALL",
@@ -3045,6 +3045,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/LEMONTREE_21122026225847_Intimation_settlement_of_GST.pdf"
 },
 {
+"symbol": "LEMONTREE",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Lemon Tree Hotels Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/LEMONTREE_23122026231855_Stx_Disclosure.pdf"
+},
+{
 "symbol": "LIKHITHA",
 "date": "2026-12-21",
 "kind": "news",
@@ -3351,15 +3360,6 @@
 "title": "Fund raising",
 "detail": "PARK MEDI WORLD LIMITED has informed the Exchange about Board Meeting to be held on 22-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_25783_20261217_192350917_WEB.html"
-},
-{
-"symbol": "PATANJALI",
-"date": "2026-12-20",
-"kind": "news",
-"level": "watch",
-"title": "Buyback",
-"detail": "Patanjali Foods Limited has informed the Exchange about Buyback",
-"link": "https://nsearchives.nseindia.in/corporate/RUCHI_20122026235414_Intimation.pdf"
 },
 {
 "symbol": "PATANJALI",
@@ -3680,6 +3680,15 @@
 "title": "Director/KMP resigned",
 "detail": "Sintercom India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/SINTERCOM_ROID_106206_KMP_Doc.zip"
+},
+{
+"symbol": "SMARTLINK",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Smartlink Holdings Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SMARTLINK_24122026011820_SmartlinkIntimation_GST_order_24122026.pdf"
 },
 {
 "symbol": "SMT",
