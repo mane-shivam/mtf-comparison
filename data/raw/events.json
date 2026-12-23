@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T10:00:35Z",
+"fetchedAt": "2026-12-23T10:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:00:29Z",
+"fetchedAt": "2026-12-23T10:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:00:30Z",
+"fetchedAt": "2026-12-23T10:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:00:35Z",
-"count": 201,
+"fetchedAt": "2026-12-23T10:15:34Z",
+"count": 203,
 "error": null
 }
 },
@@ -3010,6 +3010,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf"
 },
 {
+"symbol": "NEUEON",
+"date": "2026-12-26",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "NEUEON CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 26-Dec-2026 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_7462_20261223_153425417_WEB.html"
+},
+{
 "symbol": "OMNI",
 "date": "2026-12-22",
 "kind": "result",
@@ -3500,6 +3508,14 @@
 "title": "Results",
 "detail": "UltraTech Cement Limited has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2210_20261201_115717788_WEB.html"
+},
+{
+"symbol": "UNIINFO",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Uniinfo Telecom Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf"
 },
 {
 "symbol": "UTIAMC",
