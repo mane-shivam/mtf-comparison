@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T10:15:34Z",
+"fetchedAt": "2026-12-23T10:34:12Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:15:29Z",
+"fetchedAt": "2026-12-23T10:34:07Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:15:30Z",
+"fetchedAt": "2026-12-23T10:34:08Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:15:34Z",
-"count": 203,
+"fetchedAt": "2026-12-23T10:34:12Z",
+"count": 206,
 "error": null
 }
 },
@@ -2370,6 +2370,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_22122026204137_IntimationofCourtOrderunderReg30ofLODR22122026.pdf"
 },
 {
+"symbol": "DPSCLTD",
+"date": "2026-12-23",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Notice of Postponement of 10th (Tenth) Meeting of the Committee of Creditors (CoC) of India Power Corporation Limited (IPCL)",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_23122026155524_IntimationofPostponmentof10thCoCMeeting-23122026.pdf"
+},
+{
 "symbol": "DRREDDY",
 "date": "2027-01-21",
 "kind": "meeting",
@@ -3502,6 +3511,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf"
 },
 {
+"symbol": "TVTODAY",
+"date": "2027-02-05",
+"kind": "meeting",
+"title": "Results",
+"detail": "To Consider and Approve the Un-audited Financial Results for the Third Quarter and Nine Months ending on December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/TVTODAY_23122026160033_SE_Closure_of_TW_Prior_Intimation_of_BM.pdf"
+},
+{
 "symbol": "ULTRACEMCO",
 "date": "2027-01-18",
 "kind": "meeting",
@@ -3574,6 +3591,15 @@
 "title": "Results",
 "detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
+},
+{
+"symbol": "VMART",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "V-Mart Retail Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/VMART_23122026154503_OrderIntimation.pdf"
 },
 {
 "symbol": "VRLLOG",
