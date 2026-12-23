@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T11:34:21Z",
+"fetchedAt": "2026-12-23T11:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:34:15Z",
+"fetchedAt": "2026-12-23T11:45:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:34:16Z",
+"fetchedAt": "2026-12-23T11:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:34:21Z",
-"count": 216,
+"fetchedAt": "2026-12-23T11:45:34Z",
+"count": 220,
 "error": null
 }
 },
@@ -2827,6 +2827,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/EMPYREAN_10122026133455_Clarification.pdf"
 },
 {
+"symbol": "LALITHAA",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Lalithaa Jewellery Mart Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/LALITHAAJEWELLERY1985_23122026171208_Regulation_30_Disclosure_ICRA_Rating_Signed.pdf"
+},
+{
 "symbol": "LAXMICOT",
 "date": "2026-12-21",
 "kind": "news",
@@ -2996,6 +3005,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14059_20261222_175522040_WEB.html"
 },
 {
+"symbol": "MIRZAINT",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Mirza International Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "https://nsearchives.nseindia.in/corporate/MIRZAINT_23122026143132_NSE_Reply_23122026.pdf"
+},
+{
 "symbol": "MMP",
 "date": "2026-12-30",
 "kind": "meeting",
@@ -3019,6 +3036,14 @@
 "title": "Credit rating update",
 "detail": "Monomark Engineering (India) Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/MONOMARK_21122026204724_Credit_Rating.pdf"
+},
+{
+"symbol": "NAVINFLUOR",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "Navin Fluorine International Ltd has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2606_20261223_170848478_WEB.html"
 },
 {
 "symbol": "NAVKARURB",
@@ -3593,8 +3618,8 @@
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_23122026170138_CoverringLetter_BMI_TWC_Signed.pdf"
+"detail": "TTK PRESTIGE LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1328_20261223_170906851_WEB.html"
 },
 {
 "symbol": "TVTODAY",
@@ -3694,6 +3719,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from VRL Logistics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "https://nsearchives.nseindia.in/corporate/VRLLOGI_11122026123452_Clarification_with_Outcome11122026.pdf"
+},
+{
+"symbol": "WAAREEENER",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "WAAREEENER: Waaree Energies Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+"link": "https://nsearchives.nseindia.in/corporate/WAAREE_23122026170547_GSTOrder_signed.pdf"
 },
 {
 "symbol": "WCIL",
