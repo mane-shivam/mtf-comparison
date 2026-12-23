@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T13:33:53Z",
+"fetchedAt": "2026-12-23T13:45:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:33:47Z",
+"fetchedAt": "2026-12-23T13:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:33:49Z",
+"fetchedAt": "2026-12-23T13:45:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:33:53Z",
-"count": 235,
+"fetchedAt": "2026-12-23T13:45:32Z",
+"count": 236,
 "error": null
 }
 },
@@ -3315,6 +3315,15 @@
 "title": "Buyback",
 "detail": "Patanjali Foods Limited has informed the Exchange about Board Meeting to be held on 04-Jan-2027 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17681_20261221_105401437_WEB.html"
+},
+{
+"symbol": "PFIZER",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pfizer Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/PFIZER_23122026190933_SEIntimation.pdf"
 },
 {
 "symbol": "PFS",
