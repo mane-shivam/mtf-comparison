@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T11:15:37Z",
+"fetchedAt": "2026-12-23T11:34:21Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:15:32Z",
+"fetchedAt": "2026-12-23T11:34:15Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:15:32Z",
+"fetchedAt": "2026-12-23T11:34:16Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:15:37Z",
-"count": 215,
+"fetchedAt": "2026-12-23T11:34:21Z",
+"count": 216,
 "error": null
 }
 },
@@ -3587,6 +3587,14 @@
 "title": "Results out",
 "detail": "Travelstack Tech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf"
+},
+{
+"symbol": "TTKPRESTIG",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_23122026170138_CoverringLetter_BMI_TWC_Signed.pdf"
 },
 {
 "symbol": "TVTODAY",
