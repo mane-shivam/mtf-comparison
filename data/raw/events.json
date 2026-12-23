@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T05:45:34Z",
+"fetchedAt": "2026-12-23T06:00:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:45:28Z",
+"fetchedAt": "2026-12-23T06:00:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:45:29Z",
+"fetchedAt": "2026-12-23T06:00:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:45:34Z",
-"count": 177,
+"fetchedAt": "2026-12-23T06:00:30Z",
+"count": 179,
 "error": null
 }
 },
@@ -2035,6 +2035,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ATOMBERG_ROID_106137_KMP_Doc.zip"
 },
 {
+"symbol": "AURIGROW",
+"date": "2026-12-23",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Auri Grow India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/GODHA_23122026112427_3rd_CoC_Meeting_Outcome_-_Auri_Grow_India_Limited_NSE.pdf"
+},
+{
 "symbol": "AXISBANK",
 "date": "2027-01-16",
 "kind": "meeting",
@@ -2723,6 +2732,15 @@
 "title": "Results",
 "detail": "Mahindra Lifespace Developers Limited has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other busi",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1885_20261222_164318957_WEB.html"
+},
+{
+"symbol": "MAHLOG",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Mahindra Logistics Limited has informed the Exchange about the Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_23122026111927_SEintimationforpenaltyunderreg30_BiharstateSigned.pdf"
 },
 {
 "symbol": "MANBA",
