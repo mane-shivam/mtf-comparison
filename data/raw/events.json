@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T06:15:41Z",
+"fetchedAt": "2026-12-23T06:34:02Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T06:15:36Z",
+"fetchedAt": "2026-12-23T06:33:57Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T06:15:37Z",
+"fetchedAt": "2026-12-23T06:33:58Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T06:15:41Z",
-"count": 179,
+"fetchedAt": "2026-12-23T06:34:02Z",
+"count": 183,
 "error": null
 }
 },
@@ -1928,6 +1928,14 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=813GS2045"
 },
 {
+"symbol": "83GS2042",
+"date": "2026-12-30",
+"kind": "action",
+"title": "Interest payment",
+"detail": "Interest Payment",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=83GS2042"
+},
+{
 "symbol": "923GS2043",
 "date": "2026-12-22",
 "kind": "action",
@@ -2421,6 +2429,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/GLASSWALL_22122026181331_CR.pdf"
 },
 {
+"symbol": "GMBREW",
+"date": "2027-01-12",
+"kind": "meeting",
+"title": "Results",
+"detail": "GM BREWERIES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_806_20261223_120136894_WEB.html"
+},
+{
 "symbol": "GNA",
 "date": "2026-12-21",
 "kind": "result",
@@ -2510,6 +2526,15 @@
 "title": "Results",
 "detail": "ICICI BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1606_20261222_163840063_WEB.html"
+},
+{
+"symbol": "IDEA",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vodafone Idea Limited has informed the Exchange about announcement under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_23122026115930_SEIntimationGSTsigned.pdf"
 },
 {
 "symbol": "IMFA",
@@ -2619,6 +2644,15 @@
 "title": "Dividend",
 "detail": "INDIAN RAILWAY CATERING AND TOURISM CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17586_20261221_191758222_WEB.html"
+},
+{
+"symbol": "KALPATARU",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Kalpataru Limited has informed the Exchange about receipt of Order from GST Department by the wholly owned subsidiary Ananta Landmarks Private Limited",
+"link": "https://nsearchives.nseindia.in/corporate/ravi_sah_23122026114810_Reg_30_Disclosure_Order_Ananta_Landmarks.zip"
 },
 {
 "symbol": "KEC",
