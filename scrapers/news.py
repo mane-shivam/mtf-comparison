@@ -78,7 +78,7 @@ MAX_ALSO = 6  # other outlets' copies kept per story
 FRESH_HOURS = 6
 # Brand names a headline uses instead of the company name.
 ALIASES = {
-    "INDIGO": ["IndiGo", "InterGlobe"], "FIBE": ["Fibe"], "HINDUNILVR": ["HUL"], "INCRDFIN": ["InCred"],
+    "INDIGO": ["IndiGo", "InterGlobe"], "FIBE": ["Fibe"], "VINYAS": ["Vinyas Innovative", "Vinyas"], "ATHERENERG": ["Ather"], "WINDLAS": ["Windlas"], "HINDUNILVR": ["HUL"], "INCRDFIN": ["InCred"],
     "KIRLOSENG": ["Kirloskar Oil"], "KPIL": ["Kalpataru Projects"], "SPAL": ["SP Apparels", "S.P. Apparels"], "GVT&D": ["GE Vernova T&D", "GE T&D India"],
     "POWERINDIA": ["Hitachi Energy India"], "IGIL": ["IGI India", "International Gemological Institute (India)"], "PAYTM": ["Paytm", "One 97"], "POLICYBZR": ["PB Fintech", "Policybazaar"],
     "M&M": ["Mahindra & Mahindra", "M&M"], "BALKRISIND": ["Balkrishna Industries", "BKT"], "GROWW": ["Groww"],
