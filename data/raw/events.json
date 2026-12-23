@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T13:00:54Z",
+"fetchedAt": "2026-12-23T13:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:00:49Z",
+"fetchedAt": "2026-12-23T13:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:00:50Z",
+"fetchedAt": "2026-12-23T13:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:00:54Z",
-"count": 230,
+"fetchedAt": "2026-12-23T13:15:34Z",
+"count": 233,
 "error": null
 }
 },
@@ -3551,6 +3551,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SISL_10122026163632_NSE_Financialresult10122026signed.pdf"
 },
 {
+"symbol": "SHRENIK",
+"date": "2026-12-23",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shrenik Limited has informed the Exchange about Prior Intimation of the 6th (Sixth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP).",
+"link": "https://nsearchives.nseindia.in/corporate/SHRENIK_23122026184030_Intimation_of_the_6th_CoC_Meeting.pdf"
+},
+{
 "symbol": "SHRIRAMFIN",
 "date": "2026-12-22",
 "kind": "news",
@@ -3767,6 +3776,24 @@
 "title": "Results",
 "detail": "TTK PRESTIGE LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1328_20261223_170906851_WEB.html"
+},
+{
+"symbol": "TTML",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Tata Teleservices (Maharashtra) Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/TTMLCS_23122026183435_TTML532371_Disclosure_Reg30.pdf"
+},
+{
+"symbol": "TVSELECT",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "TVS Electronics Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/TVSELECT_23122026184120_Reg_30_Material_Litigation_231226_sd.pdf"
 },
 {
 "symbol": "TVTODAY",
