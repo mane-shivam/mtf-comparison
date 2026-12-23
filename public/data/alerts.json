@@ -1,13 +1,5 @@
 [
 {
-"symbol": "ICICIBANK",
-"name": "ICICI Bank Limited",
-"level": "good",
-"text": "At a 52-week high (₹1,678.40)",
-"link": null,
-"at": "2026-12-14T10:32:10Z"
-},
-{
 "symbol": "TDPOWERSYS",
 "name": "TD Power Systems Limited",
 "level": "info",
@@ -4798,5 +4790,13 @@
 "text": "At a 52-week high (₹283.49)",
 "link": null,
 "at": "2026-12-23T07:16:44Z"
+},
+{
+"symbol": "SMT",
+"name": "Sahajanand Medical Technologies Limited",
+"level": "watch",
+"text": "Regulatory/tax order (23 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_23122026125145_31_GST_Demand_order.pdf",
+"at": "2026-12-23T07:36:33Z"
 }
 ]

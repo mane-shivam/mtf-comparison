@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T07:15:34Z",
+"fetchedAt": "2026-12-23T07:34:44Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T07:15:29Z",
+"fetchedAt": "2026-12-23T07:34:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T07:15:30Z",
+"fetchedAt": "2026-12-23T07:34:40Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T07:15:34Z",
-"count": 183,
+"fetchedAt": "2026-12-23T07:34:44Z",
+"count": 185,
 "error": null
 }
 },
@@ -2371,6 +2371,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_22122026110729_Dis3.pdf"
 },
 {
+"symbol": "EQUITASBNK",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Equitas Small Finance Bank Limited has informed the Exchange about Update on GST Proceedings pursuant to receipt of final Order",
+"link": "https://nsearchives.nseindia.in/corporate/EQUITASBNK_23122026125337_Updateonpendinglitigation.pdf"
+},
+{
 "symbol": "ESDS",
 "date": "2026-12-22",
 "kind": "result",
@@ -3214,6 +3223,15 @@
 "title": "Director/KMP resigned",
 "detail": "Sintercom India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/SINTERCOM_ROID_106206_KMP_Doc.zip"
+},
+{
+"symbol": "SMT",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of Demand order in Form GST DRC-07 dated December 22, 2026, issued under Section 73 of the Uttar Pradesh Goods and Services Tax Act, 2017/ Central Goods and Ser",
+"link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_23122026125145_31_GST_Demand_order.pdf"
 },
 {
 "symbol": "SONAMLTD",
