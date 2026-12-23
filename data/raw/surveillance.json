@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-23T02:45:29Z",
+"fetchedAt": "2026-12-23T03:00:30Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 435,
-"fetchedAt": "2026-12-23T02:45:29Z",
+"fetchedAt": "2026-12-23T03:00:30Z",
 "error": null
 }
 },
@@ -1776,8 +1776,8 @@
 "term": null,
 "stage": "II",
 "desc": "Graded Surveillance Measure - Stage II",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "DNAMEDIA",
