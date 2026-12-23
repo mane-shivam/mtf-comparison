@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T10:34:12Z",
+"fetchedAt": "2026-12-23T10:45:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:34:07Z",
+"fetchedAt": "2026-12-23T10:45:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:34:08Z",
+"fetchedAt": "2026-12-23T10:45:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T10:34:12Z",
-"count": 206,
+"fetchedAt": "2026-12-23T10:45:37Z",
+"count": 209,
 "error": null
 }
 },
@@ -2555,6 +2555,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf"
 },
 {
+"symbol": "GREENPANEL",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Greenpanel Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GREENPANEL_23122026160752_IT_order_Intimation.pdf"
+},
+{
 "symbol": "GREENPLY",
 "date": "2026-12-22",
 "kind": "news",
@@ -3302,6 +3311,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/Shailyengineering_10122026165753_Reply_to_discrepancy_10122026_signed.pdf"
 },
 {
+"symbol": "SHAKTIPUMP",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Shakti Pumps (India) Limited has informed the Exchange that the Company has initiated criminal and civil proceedings against its ex-employees, Mr. Chinmay Jain (Chief Technology Officer) and Mr. Manoj Kumar Modi, (General Manager-Control Pa",
+"link": "https://nsearchives.nseindia.in/corporate/SHAKTIPUMP_23122026160810_Intimationunderreg30.pdf"
+},
+{
 "symbol": "SHANTIGOLD",
 "date": "2026-12-22",
 "kind": "result",
@@ -3393,6 +3411,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sudarshan Colorants India Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/CLNINDIA_22122026143728_SCILSEGSTORDER221226.pdf"
+},
+{
+"symbol": "SUDARSCHEM",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sudarshan Chemical Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_23122026160435_SUDARSHANReg30GSTOrderMaharashtra23122026.pdf"
 },
 {
 "symbol": "SUDARSCHEM",
@@ -3515,8 +3542,8 @@
 "date": "2027-02-05",
 "kind": "meeting",
 "title": "Results",
-"detail": "To Consider and Approve the Un-audited Financial Results for the Third Quarter and Nine Months ending on December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/TVTODAY_23122026160033_SE_Closure_of_TW_Prior_Intimation_of_BM.pdf"
+"detail": "TV Today Network Limited has informed the Exchange about Board Meeting to be held on 05-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2166_20261223_161350687_WEB.html"
 },
 {
 "symbol": "ULTRACEMCO",
