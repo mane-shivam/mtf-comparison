@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T15:45:33Z",
+"fetchedAt": "2026-12-23T15:56:14Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:45:28Z",
+"fetchedAt": "2026-12-23T15:56:07Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:45:29Z",
+"fetchedAt": "2026-12-23T15:56:08Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:45:33Z",
-"count": 243,
+"fetchedAt": "2026-12-23T15:56:14Z",
+"count": 244,
 "error": null
 }
 },
@@ -3890,6 +3890,15 @@
 "title": "Results",
 "detail": "TV Today Network Limited has informed the Exchange about Board Meeting to be held on 05-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2166_20261223_161350687_WEB.html"
+},
+{
+"symbol": "UCOBANK",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "UCO Bank has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/UCOBANK_23122026211633_NSEBSESCA.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
