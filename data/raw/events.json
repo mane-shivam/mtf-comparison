@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T05:34:21Z",
+"fetchedAt": "2026-12-23T05:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:34:16Z",
+"fetchedAt": "2026-12-23T05:45:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:34:17Z",
+"fetchedAt": "2026-12-23T05:45:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:34:21Z",
-"count": 176,
+"fetchedAt": "2026-12-23T05:45:34Z",
+"count": 177,
 "error": null
 }
 },
@@ -2853,6 +2853,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Omnitech Engineering Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "https://nsearchives.nseindia.in/corporate/OMNITECHENG_10122026162043_Clarification_on_Financial_Results_Q2-H1_2026-27.pdf"
+},
+{
+"symbol": "ONGC",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Oil & Natural Gas Corporation Limited has informed the Exchange about Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ONGC_23122026110350_taxlitigation23122026.pdf"
 },
 {
 "symbol": "ORCHASP",
