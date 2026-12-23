@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T05:00:36Z",
+"fetchedAt": "2026-12-23T05:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:00:32Z",
+"fetchedAt": "2026-12-23T05:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:00:32Z",
+"fetchedAt": "2026-12-23T05:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:00:36Z",
-"count": 174,
+"fetchedAt": "2026-12-23T05:15:34Z",
+"count": 175,
 "error": null
 }
 },
@@ -2681,6 +2681,14 @@
 "title": "Merger",
 "detail": "Larsen & Toubro Limited has informed the Exchange about Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
 "link": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf"
+},
+{
+"symbol": "LTTS",
+"date": "2027-01-19",
+"kind": "meeting",
+"title": "Results",
+"detail": "Board Meeting Intimation for Consideration and Approval of Unaudited Standalone and Consolidated Financial Results for the quarter and Nine Months Ending December 31, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/LTTS_23122026103048_LTTSBMIntimation19012027sd.pdf"
 },
 {
 "symbol": "LXCHEM",
