@@ -295,9 +295,19 @@ def test_fastcheck_moves_reported_margin_with_prices_and_flags_falls():
     from datetime import date as _d
     pos = [{"id": "c", "sym": "CDSL", "broker": "kotak", "qty": 300, "price": 1300, "date": "2026-12-01", "lev": 4}]
     base = {"CDSL": {"p": 1500, "prev": 1490}}
-    # Kotak reported ₹20,000 free at the refresh. CDSL has fallen ₹100 since: 300 × 100 × (1 - 25%) = ₹22,500 less.
-    fresh = {"CDSL": {"p": 1400, "prev": 1500}}
-    items = fastcheck.checks(pos, {}, base, fresh, {"kotak": 20000}, {}, None, _d(2026, 12, 23))
+    # Kotak reported ₹20,000 free when CDSL was ₹1,500. CDSL has fallen ₹100 since: 300 × 100 × (1 - 25%) = ₹22,500 less.
+    from datetime import datetime as _dt, timezone as _tz
+    import portfolio as _pf
+    fresh = {"CDSL": {"p": 1400, "prev": 1500, "date": "2026-12-23"}}
+    now = _dt(2026, 12, 23, 6, 0, tzinfo=_tz.utc)
+    snap = {"brokers": {"kotak": {"at": "2026-12-23T05:30:00Z", "raw": {"limits": {"Net": "20000"}}, "px": {"CDSL": 1500}}}}
+    moved = _pf.moved_avail(snap, now, pos, fresh, None)
+    assert round(moved["kotak"]) == 20000 - 22500
+    # A figure read at 07:45 (the sync failing since, no saved prices) is at yesterday's close: carried from there,
+    # not dropped for a guess from the lots.
+    old = {"brokers": {"kotak": {"at": "2026-12-23T02:15:00Z", "raw": {"limits": {"Net": "20000"}}}}}
+    assert round(_pf.moved_avail(old, now, pos, fresh, None)["kotak"]) == 20000 - 22500
+    items = fastcheck.checks(pos, {}, base, fresh, moved, {}, None, _d(2026, 12, 23))
     acct = [i for i in items if i["key"].startswith("kotak|")]
     assert acct and acct[0]["level"] == 3 and acct[0]["title"].startswith("Top-up needed: Kotak")
     drop = [i for i in items if i["key"].startswith("drop|CDSL")]
@@ -307,6 +317,8 @@ def test_fastcheck_moves_reported_margin_with_prices_and_flags_falls():
     assert [i["key"] for i in lc] == ["lc|CDSL"]
     # Unchanged prices: the broker's figure stands, nothing to say.
     assert fastcheck.checks(pos, {}, base, {"CDSL": {"p": 1500, "prev": 1490}}, {"kotak": 20000}, {}, None, _d(2026, 12, 23)) == []
+    # A delivery (1×) lot doesn't move the MTF figure.
+    assert _pf.moved_avail(snap, now, [{**pos[0], "lev": 1}], fresh, None) == {"kotak": 20000.0}
 
 
 def test_fastcheck_run_sends_once_and_commits_only_hashes(tmp_path, monkeypatch):

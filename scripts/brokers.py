@@ -532,6 +532,13 @@ def main(env: dict | None = None) -> int:
             prev = decrypt(passphrase, json.loads(OUT.read_text())).get("brokers", {})
         except Exception:  # noqa: BLE001 - new passphrase or first run: start fresh
             prev = {}
+    # The prices this sync's free-margin figure was read at (the last refresh's, at most ~15 minutes old): if a
+    # later sync fails, the figure is carried forward by how prices moved since, not thrown away.
+    try:
+        px_now = {s_: v["p"] for s_, v in (json.loads((ROOT / "public" / "data" / "market.json").read_text()).get("prices") or {}).items()
+                  if isinstance(v, dict) and v.get("p")}
+    except (OSError, ValueError):
+        px_now = {}
     for name, fetch in wanted.items():
         try:
             raw = fetch(env)
@@ -546,7 +553,9 @@ def main(env: dict | None = None) -> int:
             fills = merge_fills((prev.get(name) or {}).get("fills") or [], fills_of(name, raw, day), day)
             if name == "rupeezy":
                 fills = merge_report_fills(fills, report_fills(raw.get("reports") or {}), day)
-            snapshot["brokers"][name] = {"ok": True, "at": now, "raw": raw, "fills": fills}
+            figure = "limits" if name == "kotak" else "funds"
+            px = px_now if figure not in raw.get("_errors", {}) else (prev.get(name) or {}).get("px")
+            snapshot["brokers"][name] = {"ok": True, "at": now, "raw": raw, "fills": fills, **({"px": px} if px else {})}
             for part, err in raw.get("_errors", {}).items():
                 print(f"[brokers] {name} {part}: failed: {err}")
             print(f"[brokers] {name}: ok; response shape (names and types only):")
@@ -558,7 +567,8 @@ def main(env: dict | None = None) -> int:
             # Keep the last good data, marked stale, so one failed login doesn't blank the site.
             snapshot["brokers"][name] = {"ok": False, "at": last.get("at"), "error": msg, "failedAt": now,
                                          **({"raw": last["raw"]} if last.get("raw") else {}),
-                                         **({"fills": last["fills"]} if last.get("fills") else {})}
+                                         **({"fills": last["fills"]} if last.get("fills") else {}),
+                                         **({"px": last["px"]} if last.get("px") else {})}
             print(f"[brokers] {name}: failed: {msg}")
     OUT.write_text(json.dumps(encrypt(passphrase, snapshot)) + "\n")
     signin_notice(snapshot, env)

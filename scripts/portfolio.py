@@ -141,12 +141,49 @@ def broker_avail(snapshot: dict | None, now: datetime) -> dict:
                 (raw["funds"].get("nse") or raw["funds"].get("exchange_combined"))["net_available"])
         except (KeyError, TypeError, ValueError, AttributeError):
             continue
-        # In market hours prices move: a figure read more than 45 minutes ago (a failed read since) would hide a
-        # fall, so the computed margin is used instead. Out of hours the last figure stands.
-        ist = now.astimezone(IST)
-        trading = is_trading_day(ist.date()) and (9, 15) <= (ist.hour, ist.minute) <= (15, 30)
-        if age < (timedelta(minutes=45) if trading else timedelta(hours=26)):
+        # An older figure (a sync failed since: Rupeezy's sign-in expired) still stands; moved_avail() carries it
+        # forward by the price moves since it was read.
+        if age < timedelta(hours=26):
             out[b] = v
+    return out
+
+
+def figure_at(snapshot: dict | None, b: str) -> datetime | None:
+    x = ((snapshot or {}).get("brokers") or {}).get(b) or {}
+    raw = x.get("raw") or {}
+    at = (raw.get("_stale") or {}).get("limits" if b == "kotak" else "funds") or x.get("at")
+    try:
+        return datetime.fromisoformat(str(at).replace("Z", "+00:00")) if at else None
+    except ValueError:
+        return None
+
+
+def moved_avail(snapshot: dict | None, now: datetime, positions: list[dict], prices: dict, mtf: dict | None) -> dict:
+    """Each broker's free-margin figure carried to the current prices: + each held lot's change in value since the
+    figure was read, net of the margin that value needs. The base price is the one saved with the sync; for an
+    older sync without it, a figure read before today's open is at yesterday's close."""
+    out = {}
+    for b, v in broker_avail(snapshot, now).items():
+        x = ((snapshot or {}).get("brokers") or {}).get(b) or {}
+        px_at = x.get("px") or {}
+        at = figure_at(snapshot, b)
+        today = now.astimezone(IST).date().isoformat()
+        before_open = at is not None and (at.astimezone(IST).date().isoformat() < today
+                                          or (at.astimezone(IST).hour, at.astimezone(IST).minute) < (9, 15))
+        d = 0.0
+        for p in positions:
+            if p.get("broker") != b or float(p.get("lev") or 1) <= 1:
+                continue
+            cur = prices.get(p["sym"]) or {}
+            if not cur.get("p"):
+                continue
+            base = px_at.get(p["sym"])
+            if base is None and before_open and cur.get("date") == today:
+                base = cur.get("prev")
+            if base is None:
+                continue
+            d += p["qty"] * (cur["p"] - base) * (1 - margin_pct(p, mtf) / 100)
+        out[b] = v + d
     return out
 
 
@@ -388,11 +425,12 @@ def main(now: datetime | None = None) -> int:
 
     payload = None
     reported: dict = {}
+    broker_snap = None
     from_broker: dict[str, set[str]] = {}
     if passphrase and BROKER.exists():
         try:
             snap = decrypt(passphrase, json.loads(BROKER.read_text()))
-            reported = broker_avail(snap, now)
+            broker_snap = snap
             from_broker = broker_held(snap, now)
         except Exception as e:  # noqa: BLE001
             print(f"[portfolio] broker figures unavailable: {type(e).__name__}")
@@ -417,6 +455,7 @@ def main(now: datetime | None = None) -> int:
         # The 5-minute check (scripts/fastcheck.py) may have sent it already.
         fast = load_json(ROOT / "data" / "fast_seen.json", {})
         fast_sent = set(fast.get("sent") or []) if fast.get("day") == day else set()
+        reported = moved_avail(broker_snap, now, payload.get("positions") or [], prices, mtf)
         for w in warnings(payload.get("positions") or [], prices, payload.get("rates") or {}, today, mtf, reported):
             b = w.pop("id")
             k = tag(passphrase, day, b, w["level"])

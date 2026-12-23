@@ -676,7 +676,7 @@ async function run() {
     await p.waitForSelector('.acct[data-acct="rupeezy"]');
     await settle(p, 2500);
     // No Rupeezy holdings and a failed sync: Portfolio still shows the account, with Connect on it.
-    assert.match(await text(p, '.acct[data-acct="rupeezy"]'), /Rupeezy Sync failed .*not signed in.*Connect Rupeezy/);
+    assert.match(await text(p, '.acct[data-acct="rupeezy"]'), /Rupeezy Not signed in today .*Sign in/);
     await Promise.all([p.waitForURL(/flow\.rupeezy\.in/), p.click('.acct[data-acct="rupeezy"] [data-connect-rupeezy]')]);
     assert.match(p.url(), /applicationId=APP1/);
     await p.goto(`${url}?auth=CODE9`);
@@ -699,8 +699,10 @@ async function run() {
     await p.waitForSelector('.hero');
     await settle(p, 3000);
     // First thing on Portfolio: the sign-in.
-    assert.match(await text(p, '.rz-signin'), /^Rupeezy needs today's sign-in.*Kotak syncs on its own\. Sign in to Rupeezy$/);
+    assert.match(await text(p, '.rz-signin'), /^Rupeezy isn't signed in today\. Its margin is from the last sync, moved with prices\. Sign in$/);
     assert.ok(await p.$eval('.rz-signin', (el) => el.nextElementSibling?.classList.contains('hero')), 'banner sits above the hero');
+    await p.evaluate(() => { document.querySelectorAll('[data-acct-toggle]').forEach((b) => (b).click()); });
+    await p.screenshot({ path: path.join(SHOTS, 'rupeezy-signed-out-phone.png'), fullPage: true });
     // Refresh asks for the sign-in first (the dialog is accepted) and goes to Rupeezy instead of syncing.
     await Promise.all([p.waitForURL(/flow\.rupeezy\.in/), p.click('#refresh')]);
     assert.equal(gh.dispatches.length, 0, 'nothing started before the sign-in');
@@ -755,10 +757,10 @@ async function run() {
     await settle(p, 2500);
     // Kotak's card, collapsed, says what failed and offers the fix.
     const k = await text(p, '[data-acct-card="kotak"]');
-    assert.match(k, /^Kotak Neo Sync failed .*Kotak login: HTTP 401 \(Invalid TOTP\)\. Last good sync .*Kotak secrets Sync now$/);
-    assert.match(await p.getAttribute('[data-acct-card="kotak"] a.btn', 'href'), /\/settings\/secrets\/actions$/);
+    assert.match(k, /^Kotak Neo Last synced .*Figures from .*, moved with prices since\. Kotak login: HTTP 401 \(Invalid TOTP\)\. Kotak secrets Sync now$/);
+    assert.match(await p.getAttribute('[data-acct-card="kotak"] a.link-btn', 'href'), /\/settings\/secrets\/actions$/);
     // Rupeezy, not connected: an empty card with Sign in.
-    assert.match(await text(p, '.acct[data-acct="rupeezy"]'), /^Rupeezy Not connected Sign in once a day to sync Rupeezy\. Sign in to Rupeezy$/);
+    assert.match(await text(p, '.acct[data-acct="rupeezy"]'), /^Rupeezy Not connected Sign in once a day to sync Rupeezy\. Sign in$/);
     // Refresh runs the quick sync and, since the full refresh last failed, that one too.
     await p.click('#refresh');
     await p.waitForTimeout(1500);
@@ -774,7 +776,7 @@ async function run() {
     await p.goto(url);
     await p.waitForSelector('.accts');
     await settle(p, 3000);
-    assert.match(await text(p, '[data-acct-card="kotak"]'), /^Kotak Neo Out of date .*Not synced since .*: holdings and margin here may be out of date\. Sync now$/);
+    assert.match(await text(p, '[data-acct-card="kotak"]'), /^Kotak Neo Last synced .*Figures from .*, moved with prices since\. Sync now$/);
     await p.click('[data-acct-card="kotak"] [data-sync-now]');
     await p.waitForTimeout(500);
     assert.ok(gh.dispatches.includes('brokers.yml'), 'Sync now starts the quick sync');
@@ -937,6 +939,8 @@ async function run() {
     await p.waitForSelector('#alarm', { timeout: 15000 });
     assert.match(await text(p, '#alarm'), /CDSL −?-?8\.0% today/);
     assert.equal(await p.$eval('#alarm', (e) => e.className), 'alarm is-l2');
+    await p.evaluate(() => window.scrollTo(0, 0));
+    await p.screenshot({ path: path.join(SHOTS, 'alarm-ticker-phone.png') });
     const marks = await p.evaluate(() => JSON.parse(localStorage.getItem('mtf.alarmSeen')).keys);
     assert.equal(marks['drop:CDSL'], 2);
     // Back up: the bar goes away.

@@ -1533,9 +1533,15 @@ function accounts(list = loadPositions()): Account[] {
     const reported = brokerAvail(broker);
     // The broker's own figure is as of its sync, at that refresh's prices; live ticks since then move it by
     // each lot's change in value net of the margin that value needs.
+    // The base: the price saved with the sync; for an older sync read before today's open, yesterday's close;
+    // otherwise the price when this page first ticked.
+    const pxAt = brokerSnap?.brokers[broker]?.px;
+    const today = istParts(Date.now()).iso;
+    const readBeforeOpen = !!reported && sessionDay(Date.parse(reported.at)) < today;
     const drift = list.filter((p) => p.broker === broker).reduce((t, p) => {
-      const base = liveBase.get(p.sym);
-      const now = state.market?.prices[p.sym]?.p;
+      const px = state.market?.prices[p.sym];
+      const now = px?.p;
+      const base = pxAt?.[p.sym] ?? (readBeforeOpen && px?.date === today ? px.prev ?? undefined : liveBase.get(p.sym));
       if (base == null || now == null || (p.lev ?? 1) <= 1) return t; // a delivery (1×) holding doesn't move MTF margin
       const mp = posMetrics(p).marginPct;
       return t + p.qty * (now - base) * (1 - mp / 100);
@@ -1717,19 +1723,23 @@ interface SyncInfo { state: 'ok' | 'stale' | 'failed' | 'off'; label: string; re
 const SECRETS_URL = () => `https://github.com/${GH_REPO}/settings/secrets/actions`;
 function brokerSyncInfo(b: BrokerKey): SyncInfo {
   const x = brokerSnap?.brokers[b];
-  const signIn = '<button class="btn btn-primary btn-sm" data-connect-rupeezy>Sign in to Rupeezy</button>';
-  const syncNow = '<button class="btn btn-sm" data-sync-now>Sync now</button>';
-  const secrets = `<a class="btn btn-sm" href="${esc(SECRETS_URL())}" target="_blank" rel="noopener">Kotak secrets</a>`;
+  const signIn = '<button class="link-btn" data-connect-rupeezy>Sign in</button>';
+  const syncNow = '<button class="link-btn" data-sync-now>Sync now</button>';
+  const secrets = `<a class="link-btn" href="${esc(SECRETS_URL())}" target="_blank" rel="noopener">Kotak secrets</a>`;
   if (!x) {
     return b === 'rupeezy'
       ? { state: 'off', label: 'Not connected', reason: 'Sign in once a day to sync Rupeezy.', action: signIn }
       : { state: 'off', label: 'Not connected', reason: 'Kotak syncs with its secrets in GitHub (Settings, Secrets, Actions); none were found.', action: secrets };
   }
   if (!x.ok) {
-    const last = x.at ? ` Last good sync ${fmtTime(x.at)}.` : '';
     const loginIssue = b === 'kotak' && /totp|mpin|password|401|invalid|unauthor|secret|login|validat/i.test(x.error ?? '');
+    const signedOut = b === 'rupeezy' && rupeezyNeedsSignIn();
+    // One quiet line: when the figure is from, and the one thing to do. The broker's own error text stays in the
+    // card's details for when it matters.
+    const since = x.at ? `Figures from ${fmtTime(x.at)}, moved with prices since.` : 'No figures yet.';
     return {
-      state: 'failed', label: 'Sync failed', reason: `${x.error ? `${x.error}.` : 'No reason given.'}${last}`.replace(/\.\./g, '.'),
+      state: 'failed', label: signedOut ? 'Not signed in today' : x.at ? `Last synced ${fmtTime(x.at, false)}` : 'Not synced',
+      reason: signedOut ? since : `${since}${x.error ? ` ${x.error.replace(/\.$/, '')}.` : ''}`,
       action: b === 'rupeezy' && rupeezyNeedsSignIn() ? signIn : loginIssue ? `${secrets}${syncNow}` : syncNow,
     };
   }
@@ -1738,7 +1748,7 @@ function brokerSyncInfo(b: BrokerKey): SyncInfo {
   const lastEvening = Date.parse(`${prevDayISO(now.iso)}T21:00:00+05:30`);
   const fresh = age < 3 * 3_600_000 || (now.mins < 8 * 60 && Date.parse(x.at!) >= lastEvening);
   if (!fresh) {
-    return { state: 'stale', label: `Last synced ${fmtTime(x.at)}`, reason: `Not synced since ${fmtTime(x.at)}: holdings and margin here may be out of date.`, action: syncNow };
+    return { state: 'stale', label: `Last synced ${fmtTime(x.at, false)}`, reason: `Figures from ${fmtTime(x.at)}, moved with prices since.`, action: syncNow };
   }
   return { state: 'ok', label: `Synced ${fmtTime(x.at, false)}`, reason: '', action: '' };
 }
@@ -1746,7 +1756,7 @@ const prevDayISO = (iso: string) => { const d = new Date(`${iso}T00:00:00Z`); d.
 
 function syncIssueHTML(info: SyncInfo): string {
   if (info.state === 'ok' || !store<string>(POS_PASS_KEY)) return '';
-  return `<div class="acct-issue is-${info.state}"><span>${esc(info.reason)}</span><span class="acct-issue-act">${info.action}</span></div>`;
+  return `<div class="acct-issue is-${info.state}"><span>${esc(info.reason)}</span>${info.action ? ` <span class="acct-issue-act">${info.action}</span>` : ''}</div>`;
 }
 
 function accountCardHTML(a: Account): string {
@@ -1762,7 +1772,7 @@ function accountCardHTML(a: Account): string {
   const open = !!(store<Record<string, boolean>>(ACCT_OPEN_KEY) ?? {})[a.broker];
   return `<div class="acct is-${st}${open ? ' is-open' : ''}" data-acct-card="${a.broker}">
       <button class="acct-top" data-acct-toggle="${a.broker}" aria-expanded="${open}" aria-label="${BROKER_NAME[a.broker]}: ${head}">
-        <span class="acct-h"><b>${BROKER_NAME[a.broker]}</b>${on && info.state !== 'ok' ? `<span class="acct-sync is-bad">${info.state === 'stale' ? 'Out of date' : sync}</span>` : ''}<svg class="acct-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+        <span class="acct-h"><b>${BROKER_NAME[a.broker]}</b>${on && info.state !== 'ok' ? `<span class="acct-sync">${esc(sync)}</span>` : ''}<svg class="acct-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
         <span class="acct-big">${head}</span>
         <span class="gauge" role="img" aria-label="Margin used ${used.toFixed(0)}%"><span style="width:${used.toFixed(1)}%"></span></span>
         ${(() => { const n = brokerMismatches(a.broker)?.off.length ?? 0; return n ? `<span class="acct-diff">${n} stock${n === 1 ? '' : 's'} differ from ${BROKER_SHORT[a.broker]}</span>` : ''; })()}
@@ -1782,7 +1792,7 @@ function accountCardHTML(a: Account): string {
 function emptyAccountCardHTML(b: BrokerKey): string {
   const info = brokerSyncInfo(b);
   return `<div class="acct is-empty" data-acct="${b}" role="button" tabindex="0" aria-label="${BROKER_NAME[b]} account">
-      <span class="acct-h"><b>${BROKER_NAME[b]}</b><span class="acct-sync${info.state !== 'ok' ? ' is-bad' : ''}">${info.label}</span></span>
+      <span class="acct-h"><b>${BROKER_NAME[b]}</b><span class="acct-sync">${esc(info.label)}</span></span>
       ${info.state === 'ok' ? '<span class="acct-sub">No MTF holdings here right now.</span>' : syncIssueHTML(info)}
     </div>`;
 }
@@ -2168,8 +2178,9 @@ function brokerAvail(b: BrokerKey): BrokerAvail | null {
   if (raw._errors?.[part] && !raw._stale?.[part]) return null;
   const at = String(raw._stale?.[part] ?? x.at);
   // A failed sync keeps the last good data; trust a reading for a day at most.
-  // In market hours prices move: a figure over 45 minutes old (the reads since failed) would hide a fall.
-  if (!(Date.now() - Date.parse(at) < (inTradingHours() ? 45 * 60_000 : 26 * 3_600_000))) return null;
+  // A failed sync keeps the last good figure (a day at most); accounts() carries it forward by the price moves
+  // since it was read.
+  if (!(Date.now() - Date.parse(at) < 26 * 3_600_000)) return null;
   const v = b === 'rupeezy' ? num((raw.funds?.nse ?? raw.funds?.exchange_combined)?.net_available) : num(raw.limits?.Net ?? raw.limits?.net);
   return Number.isFinite(v) ? { avail: v, at } : null;
 }
@@ -2286,7 +2297,7 @@ async function decryptPayload(pass: string, f: EncFile): Promise<PosPayload> {
 
 /* Broker accounts, read from the brokers' APIs by the refresh job (scripts/brokers.py), encrypted with the
    same passphrase. Holdings are shown as synced once their fields are mapped; for now the status shows. */
-interface BrokerSnap { at: string; brokers: Record<string, { ok: boolean; at: string | null; error?: string; failedAt?: string; raw?: Record<string, unknown>; fills?: Fill[] }> }
+interface BrokerSnap { at: string; brokers: Record<string, { ok: boolean; at: string | null; error?: string; failedAt?: string; raw?: Record<string, unknown>; fills?: Fill[]; px?: Record<string, number> }> }
 let brokerSnap: BrokerSnap | null = null;
 
 // The other devices' copy first, then the broker sync: reconciling the sync onto this device's older lots
@@ -2794,7 +2805,7 @@ function rupeezyNeedsSignIn(): boolean {
 
 function rupeezySignInHTML(): string {
   if (!rupeezyNeedsSignIn() || !store<string>(POS_PASS_KEY)) return '';
-  return `<div class="rz-signin" role="status"><span><b>Rupeezy needs today's sign-in</b>Its sessions end overnight. Kotak syncs on its own.</span><button class="btn btn-primary btn-sm" data-connect-rupeezy>Sign in to Rupeezy</button></div>`;
+  return `<div class="rz-signin" role="status"><span>Rupeezy isn't signed in today. Its margin is from the last sync, moved with prices.</span><button class="link-btn" data-connect-rupeezy>Sign in</button></div>`;
 }
 
 function connectRupeezy() {
@@ -4579,6 +4590,11 @@ function alarmItems(): AlarmItem[] {
   for (const a of accounts()) {
     const name = BROKER_NAME[a.broker];
     const key = `acct:${a.broker}`;
+    // Without any broker figure the spare is a guess from the lots: at most a quiet line.
+    if (!a.reported) {
+      if (a.spare < 0 || (a.fall != null && a.fall < CALL_WARN)) out.push({ key, level: 1, title: `${name}: margin may be low (estimate)`, body: 'Sign in or sync for the broker’s own figure.' });
+      continue;
+    }
     if (a.spare < 0) out.push({ key, level: 3, title: `${name}: margin short by ${inr(-a.spare)}`, body: 'Add funds or sell now, before the broker squares off.' });
     else if (a.fall != null && a.fall < 1.5) out.push({ key, level: 2, title: `${name}: ${a.fall.toFixed(1)}% from a margin call`, body: `${inr(a.spare)} spare. A ${a.fall.toFixed(1)}% fall in your holdings there means a top-up.` });
     else if (a.fall != null && a.fall < CALL_WARN) out.push({ key, level: 1, title: `${name}: ${a.fall.toFixed(1)}% from a margin call`, body: `${inr(a.spare)} spare.` });
@@ -4629,9 +4645,10 @@ async function soundAlarm(items: AlarmItem[]) {
   }
 }
 
+// A slim line at the top of the page, scrolling only when it doesn't fit; the phone notification is the loud part.
 function renderAlarm(items: AlarmItem[]) {
   let bar = document.getElementById('alarm');
-  if (!items.length) { bar?.remove(); document.body.classList.remove('has-alarm'); return; }
+  if (!items.length) { bar?.remove(); return; }
   if (!bar) {
     bar = document.createElement('div');
     bar.id = 'alarm';
@@ -4639,21 +4656,30 @@ function renderAlarm(items: AlarmItem[]) {
     document.body.prepend(bar);
   }
   const ask = 'Notification' in window && Notification.permission === 'default'
-    ? '<button class="btn btn-sm" type="button" data-alarm-allow>Allow alerts on this phone</button>' : '';
+    ? '<button class="link-btn alarm-allow" type="button" data-alarm-allow>Allow alerts</button>' : '';
   bar.className = `alarm is-l${items[0].level}`;
-  document.body.classList.add('has-alarm');
-  // Same alarms as shown: update the words in place, so a tap in progress isn't lost to a rebuilt node.
-  const sig = items.slice(0, 4).map((i) => `${i.key}:${i.level}`).join('|') + `|${items.length}|${ask ? 1 : 0}`;
+  const sig = items.map((i) => `${i.key}:${i.level}`).join('|') + `|${ask ? 1 : 0}`;
+  const itemHTML = (i: AlarmItem) => {
+    const inner = `<span class="tk-dot" aria-hidden="true"></span><span class="tk-t">${esc(i.title)}</span>`;
+    return `<span class="tk-item is-l${i.level}" data-tk="${esc(i.key)}">${i.sym ? `<a href="#open=${encodeURIComponent(i.sym)}">${inner}</a>` : inner}</span>`;
+  };
+  // Same alarms as shown: update the words in place (a tap in progress isn't lost to a rebuilt node).
   if (bar.dataset.sig === sig) {
-    bar.querySelectorAll('li').forEach((li, k) => {
-      const i = items[k];
-      li.querySelector('b')!.textContent = i.title;
-      li.querySelector('span')!.textContent = i.body;
-    });
+    for (const i of items) bar.querySelectorAll(`[data-tk="${CSS.escape(i.key)}"] .tk-t`).forEach((el) => { el.textContent = i.title; });
     return;
   }
   bar.dataset.sig = sig;
-  bar.innerHTML = `<ul>${items.slice(0, 4).map((i) => `<li>${i.sym ? `<a href="#open=${encodeURIComponent(i.sym)}">` : ''}<b>${esc(i.title)}</b> <span>${esc(i.body)}</span>${i.sym ? '</a>' : ''}</li>`).join('')}</ul>${items.length > 4 ? `<span class="alarm-more">+${items.length - 4} more</span>` : ''}${ask}`;
+  const run = items.map(itemHTML).join('');
+  bar.innerHTML = `<div class="tk-view"><div class="tk-track"><span class="tk-run">${run}</span><span class="tk-run" aria-hidden="true">${run}</span></div></div>${ask}`;
+  // Scroll only when the line is wider than the screen; otherwise it sits still (and the copy is hidden).
+  requestAnimationFrame(() => {
+    const view = bar!.querySelector<HTMLElement>('.tk-view');
+    const one = bar!.querySelector<HTMLElement>('.tk-run');
+    if (!view || !one) return;
+    const moving = one.scrollWidth > view.clientWidth;
+    bar!.classList.toggle('is-moving', moving);
+    bar!.style.setProperty('--tk-dur', `${Math.max(12, one.scrollWidth / 45)}s`);
+  });
 }
 
 const LIVE_LABEL: Record<LiveStatus, string> = {

@@ -53,17 +53,6 @@ def fetch_prices(syms: list[str]) -> dict:
     return out
 
 
-def drift(positions: list[dict], base: dict, now: dict, mtf: dict | None) -> dict:
-    """Per broker: the change in (holdings' value - margin they need) since the base prices."""
-    out: dict = {}
-    for p in positions:
-        b0, b1 = (base.get(p["sym"]) or {}).get("p"), (now.get(p["sym"]) or {}).get("p")
-        if b0 is None or b1 is None:
-            continue
-        out[p["broker"]] = out.get(p["broker"], 0.0) + p["qty"] * (b1 - b0) * (1 - portfolio.margin_pct(p, mtf) / 100)
-    return out
-
-
 def today_only(fresh: dict, base: dict, day: str) -> dict:
     """Prices from today's session only (on a holiday Yahoo still returns the last session, and its move would be
     told again), with the previous close taken from market.json when that has it for today: the refresh
@@ -81,8 +70,7 @@ def checks(positions: list[dict], rates: dict, base: dict, fresh: dict, reported
            mtf: dict | None, today) -> list[dict]:
     """[{key, level, title, body, sym?}] for everything worth sounding now."""
     prices = {**base, **fresh}
-    d = drift(positions, base, fresh, mtf)
-    moved = {b: v + d.get(b, 0.0) for b, v in reported.items()}
+    moved = reported  # already carried to these prices (portfolio.moved_avail)
     out = []
     for w in portfolio.warnings(positions, prices, rates, today, mtf, moved):
         level = 3 if w["level"] == "alert" else 2
@@ -121,7 +109,7 @@ def main(now: datetime | None = None) -> int:
         print("[fastcheck] no positions")
         return 0
     snap = decrypt(passphrase, json.loads(portfolio.BROKER.read_text())) if portfolio.BROKER.exists() else None
-    reported = portfolio.broker_avail(snap, now)
+    reported_snap = snap
     base = load_json(PUB / "market.json", {}).get("prices") or {}
     rows = load_json(PUB / "mtf.json", None)
     mtf = {r["symbol"]: r for r in rows} if isinstance(rows, list) else None
@@ -131,6 +119,7 @@ def main(now: datetime | None = None) -> int:
     if not fresh:
         print("[fastcheck] no prices from today's session (holiday?): skipped")
         return 0
+    reported = portfolio.moved_avail(reported_snap, now, positions, {**base, **fresh}, mtf)
     items = checks(positions, payload.get("rates") or {}, base, fresh, reported, bands, mtf, today)
 
     day = today.isoformat()
