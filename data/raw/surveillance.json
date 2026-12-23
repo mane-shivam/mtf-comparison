@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-23T01:45:33Z",
+"fetchedAt": "2026-12-23T02:00:35Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 435,
-"fetchedAt": "2026-12-23T01:45:33Z",
+"fetchedAt": "2026-12-23T02:00:35Z",
 "error": null
 }
 },
@@ -1186,8 +1186,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "AKI",
@@ -1226,8 +1226,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "DIVYADHAN",
@@ -1386,8 +1386,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "NELCAST",
@@ -1416,8 +1416,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "PRIMECAB",
@@ -1456,8 +1456,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "SARTELE",
@@ -3756,8 +3756,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "RFBL",
@@ -4096,8 +4096,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "TIJARIA",
@@ -4206,8 +4206,8 @@
 "term": null,
 "stage": "II",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"since": "2026-12-23",
-"exact": true
+"exact": true,
+"since": "2026-12-23"
 },
 {
 "symbol": "USHAFIN",
