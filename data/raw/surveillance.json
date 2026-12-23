@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-23T02:33:50Z",
+"fetchedAt": "2026-12-23T02:45:29Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 435,
-"fetchedAt": "2026-12-23T02:33:50Z",
+"fetchedAt": "2026-12-23T02:45:29Z",
 "error": null
 }
 },
@@ -1774,10 +1774,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "I",
-"desc": "Graded Surveillance Measure - Stage I",
-"exact": true,
-"since": "2026-12-14"
+"stage": "II",
+"desc": "Graded Surveillance Measure - Stage II",
+"since": "2026-12-23",
+"exact": true
 },
 {
 "symbol": "DNAMEDIA",
