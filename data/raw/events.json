@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T14:15:38Z",
+"fetchedAt": "2026-12-23T14:33:54Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T14:15:32Z",
+"fetchedAt": "2026-12-23T14:33:48Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T14:15:33Z",
+"fetchedAt": "2026-12-23T14:33:49Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T14:15:38Z",
-"count": 239,
+"fetchedAt": "2026-12-23T14:33:54Z",
+"count": 240,
 "error": null
 }
 },
@@ -3786,6 +3786,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Tijaria Polypipes Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
 "link": "https://nsearchives.nseindia.in/corporate/TIJARIA_24112026164857_SIGNED.pdf"
+},
+{
+"symbol": "TMB",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Tamilnad Mercantile Bank Limited has informed the Exchange about Action(s) taken or orders passed by Madurai Bench of Madras High Court",
+"link": "https://nsearchives.nseindia.in/corporate/9659523378_23122026195401_105.pdf"
 },
 {
 "symbol": "TONBO",
