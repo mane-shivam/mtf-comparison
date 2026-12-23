@@ -1,29 +1,5 @@
 [
 {
-"symbol": "SUDEEPPHRM",
-"name": "Sudeep Pharma Limited",
-"level": "alert",
-"text": "Exchange margin 21% → 100%: a broker leverage cut may follow",
-"link": null,
-"at": "2026-12-15T01:32:13Z"
-},
-{
-"symbol": "TATACOMM",
-"name": "Tata Communications Limited",
-"level": "watch",
-"text": "Rupeezy leverage cut 3.4× → 3.3×: you need more margin",
-"link": null,
-"at": "2026-12-15T01:32:13Z"
-},
-{
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "info",
-"text": "Volume 15.8× the 20-day average",
-"link": null,
-"at": "2026-12-15T04:32:09Z"
-},
-{
 "symbol": "SAILIFE",
 "name": "Sai Life Sciences Limited",
 "level": "good",
@@ -4798,5 +4774,29 @@
 "text": "Delivery 92% vs 32% average",
 "link": null,
 "at": "2026-12-23T12:36:10Z"
+},
+{
+"symbol": "RATNAVEER",
+"name": "Ratnaveer Precision Engineering Limited",
+"level": "watch",
+"text": "Price band none → 10%",
+"link": null,
+"at": "2026-12-23T12:46:43Z"
+},
+{
+"symbol": "RATNAVEER",
+"name": "Ratnaveer Precision Engineering Limited",
+"level": "alert",
+"text": "At or near the lower circuit (10% band): selling may not fill",
+"link": null,
+"at": "2026-12-23T12:46:43Z"
+},
+{
+"symbol": "NESTLEIND",
+"name": "Nestle India Limited",
+"level": "info",
+"text": "Results on 29 Jan (board meeting announced)",
+"link": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_23122026180326_TWCSEintimationsigned.pdf",
+"at": "2026-12-23T12:46:43Z"
 }
 ]

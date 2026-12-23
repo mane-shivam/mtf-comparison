@@ -2,9 +2,25 @@
  {
   "symbol": "RATNAVEER",
   "name": "Ratnaveer Precision Engineering Limited",
-  "level": "info",
-  "text": "Delivery 92% vs 32% average",
+  "level": "watch",
+  "text": "Price band none → 10%",
   "link": null,
-  "at": "2026-12-23T12:36:10Z"
+  "at": "2026-12-23T12:46:43Z"
+ },
+ {
+  "symbol": "RATNAVEER",
+  "name": "Ratnaveer Precision Engineering Limited",
+  "level": "alert",
+  "text": "At or near the lower circuit (10% band): selling may not fill",
+  "link": null,
+  "at": "2026-12-23T12:46:43Z"
+ },
+ {
+  "symbol": "NESTLEIND",
+  "name": "Nestle India Limited",
+  "level": "info",
+  "text": "Results on 29 Jan (board meeting announced)",
+  "link": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_23122026180326_TWCSEintimationsigned.pdf",
+  "at": "2026-12-23T12:46:43Z"
  }
 ]

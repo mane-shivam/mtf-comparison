@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T12:34:26Z",
+"fetchedAt": "2026-12-23T12:45:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T12:34:20Z",
+"fetchedAt": "2026-12-23T12:45:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T12:34:21Z",
+"fetchedAt": "2026-12-23T12:45:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T12:34:26Z",
-"count": 224,
+"fetchedAt": "2026-12-23T12:45:33Z",
+"count": 228,
 "error": null
 }
 },
@@ -297,10 +297,6 @@
 "band": 5,
 "series": "BE"
 },
-"BILVYAPAR": {
-"band": 5,
-"series": "BE"
-},
 "BIRLACABLE": {
 "band": 5,
 "series": "EQ"
@@ -423,7 +419,7 @@
 },
 "EBIX": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "ELCIDIN": {
 "band": 5,
@@ -488,6 +484,10 @@
 "GICL": {
 "band": 5,
 "series": "EQ"
+},
+"GLFL": {
+"band": 5,
+"series": "BE"
 },
 "GLOBAL": {
 "band": 5,
@@ -735,7 +735,7 @@
 },
 "MBLINFRA": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "MEDICAMEQ": {
 "band": 5,
@@ -760,6 +760,10 @@
 "MINALIND": {
 "band": 5,
 "series": "EQ"
+},
+"MIRZAINT": {
+"band": 5,
+"series": "BE"
 },
 "MLKFOOD": {
 "band": 5,
@@ -993,6 +997,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SECURKLOUD": {
+"band": 5,
+"series": "EQ"
+},
 "SETL": {
 "band": 5,
 "series": "EQ"
@@ -1137,6 +1145,10 @@
 "band": 5,
 "series": "BE"
 },
+"TICL": {
+"band": 5,
+"series": "BE"
+},
 "TIERAMET": {
 "band": 5,
 "series": "BE"
@@ -1277,6 +1289,10 @@
 "band": 10,
 "series": "EQ"
 },
+"AGIIL": {
+"band": 10,
+"series": "EQ"
+},
 "AJAXENGG": {
 "band": 10,
 "series": "EQ"
@@ -1329,6 +1345,10 @@
 "band": 10,
 "series": "EQ"
 },
+"BILVYAPAR": {
+"band": 10,
+"series": "EQ"
+},
 "BIRLAPREC": {
 "band": 10,
 "series": "EQ"
@@ -1341,6 +1361,10 @@
 "band": 10,
 "series": "EQ"
 },
+"CARLINDIA": {
+"band": 10,
+"series": "EQ"
+},
 "CEIGALL": {
 "band": 10,
 "series": "EQ"
@@ -1350,6 +1374,10 @@
 "series": "EQ"
 },
 "CMRGREEN": {
+"band": 10,
+"series": "EQ"
+},
+"COMSYN": {
 "band": 10,
 "series": "EQ"
 },
@@ -1489,6 +1517,14 @@
 "band": 10,
 "series": "EQ"
 },
+"HOTELPOLO": {
+"band": 10,
+"series": "EQ"
+},
+"HUBTOWN": {
+"band": 10,
+"series": "EQ"
+},
 "ICDSLTD": {
 "band": 10,
 "series": "EQ"
@@ -1613,7 +1649,15 @@
 "band": 10,
 "series": "EQ"
 },
+"MANAKCOAT": {
+"band": 10,
+"series": "EQ"
+},
 "MANGALAM": {
+"band": 10,
+"series": "EQ"
+},
+"MARSONS": {
 "band": 10,
 "series": "EQ"
 },
@@ -1629,11 +1673,23 @@
 "band": 10,
 "series": "EQ"
 },
+"MOMSBELIEF": {
+"band": 10,
+"series": "EQ"
+},
 "MONEYBOXX": {
 "band": 10,
 "series": "EQ"
 },
+"MOTISONS": {
+"band": 10,
+"series": "EQ"
+},
 "MYSORPETRO": {
+"band": 10,
+"series": "EQ"
+},
+"NARMADA": {
 "band": 10,
 "series": "EQ"
 },
@@ -1689,6 +1745,10 @@
 "band": 10,
 "series": "EQ"
 },
+"RATNAVEER": {
+"band": 10,
+"series": "EQ"
+},
 "RKEC": {
 "band": 10,
 "series": "EQ"
@@ -1698,6 +1758,10 @@
 "series": "EQ"
 },
 "SAATVIKGL": {
+"band": 10,
+"series": "EQ"
+},
+"SAICAPI": {
 "band": 10,
 "series": "EQ"
 },
@@ -1722,10 +1786,6 @@
 "series": "EQ"
 },
 "SCANSTL": {
-"band": 10,
-"series": "EQ"
-},
-"SECURKLOUD": {
 "band": 10,
 "series": "EQ"
 },
@@ -1817,6 +1877,10 @@
 "band": 10,
 "series": "EQ"
 },
+"SUNSHINE": {
+"band": 10,
+"series": "EQ"
+},
 "SUPERSPIN": {
 "band": 10,
 "series": "EQ"
@@ -1850,10 +1914,6 @@
 "series": "EQ"
 },
 "THOMASCOOK": {
-"band": 10,
-"series": "EQ"
-},
-"TICL": {
 "band": 10,
 "series": "EQ"
 },
@@ -2058,6 +2118,15 @@
 "title": "Results",
 "detail": "Axis Bank Limited has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1693_20261222_150517948_WEB.html"
+},
+{
+"symbol": "BAJAJHIND",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Bajaj Hindusthan Sugar Limited has informed the Exchange about Judgment of the Hon ble Supreme Court of India in the matter of levy sugar price",
+"link": "https://nsearchives.nseindia.in/corporate/BAJAJNEAPS1_23122026180325_SE_Intimation_SC_Judgement_Levy_Sugar_Price_23122026.pdf"
 },
 {
 "symbol": "BASML",
@@ -2332,6 +2401,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from CREDITACCESS GRAMEEN LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "https://nsearchives.nseindia.in/corporate/CREDITACC_08122026165555_CA_Grameen_NSE_Response_Clarification_on_Financial_Results_30092026.pdf"
+},
+{
+"symbol": "CROMPTON",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Crompton123_23122026181254_LODR-GST-Order1.pdf"
 },
 {
 "symbol": "DABUR",
@@ -2953,8 +3031,8 @@
 "kind": "news",
 "level": "watch",
 "title": "Litigation",
-"detail": "Mahindra Logistics Limited has informed the Exchange about the Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
-"link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_23122026111927_SEintimationforpenaltyunderreg30_BiharstateSigned.pdf"
+"detail": "Mahindra Logistics Limited has informed the Exchange about Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_23122026181135_SEintimationforpenaltyunderreg30_RajasthanSigned.pdf"
 },
 {
 "symbol": "MANBA",
@@ -3112,12 +3190,29 @@
 "link": "https://nsearchives.nseindia.in/corporate/NESCO_07122026184818_Reply.pdf"
 },
 {
+"symbol": "NESTLEIND",
+"date": "2027-01-29",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the unaudited financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_23122026180326_TWCSEintimationsigned.pdf"
+},
+{
 "symbol": "NEUEON",
 "date": "2026-12-26",
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "NEUEON CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 26-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_7462_20261223_153425417_WEB.html"
+},
+{
+"symbol": "NTPCGREEN",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "NTPC Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/gauravrai02_23122026181024_Disclsoure.pdf"
 },
 {
 "symbol": "OMNI",
