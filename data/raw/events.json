@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T07:42:32Z",
+"fetchedAt": "2026-12-23T08:00:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T07:42:27Z",
+"fetchedAt": "2026-12-23T08:00:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T07:42:27Z",
+"fetchedAt": "2026-12-23T08:00:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T07:42:32Z",
-"count": 185,
+"fetchedAt": "2026-12-23T08:00:38Z",
+"count": 190,
 "error": null
 }
 },
@@ -2069,6 +2069,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_21122026125909_dIS121.pdf"
 },
 {
+"symbol": "BBL",
+"date": "2027-01-29",
+"kind": "meeting",
+"title": "Results",
+"detail": "BHARAT BIJLEE LIMITED has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_769_20261223_132431313_WEB.html"
+},
+{
 "symbol": "BEDMUTHA",
 "date": "2026-12-24",
 "kind": "meeting",
@@ -2655,6 +2663,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17586_20261221_191758222_WEB.html"
 },
 {
+"symbol": "JSWCEMENT",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Please find attached disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/JSWCL_23122026132610_SEIntimation.pdf"
+},
+{
 "symbol": "KALPATARU",
 "date": "2026-12-23",
 "kind": "news",
@@ -2892,6 +2909,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23630_20261214_155416785_WEB.html"
 },
 {
+"symbol": "NDRINVIT",
+"date": "2026-12-23",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/NDRINVIT_23122026131535_Intimation_of_BM.pdf"
+},
+{
 "symbol": "NECCLTD",
 "date": "2026-12-23",
 "kind": "meeting",
@@ -3124,6 +3149,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24650_20261218_202701493_WEB.html"
 },
 {
+"symbol": "SAPPHIRE",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_23122026132544_UpdateofGSTLitigation23122026.pdf"
+},
+{
 "symbol": "SBCL",
 "date": "2026-12-24",
 "kind": "action",
@@ -3273,6 +3307,14 @@
 "title": "Results",
 "detail": "SWARA BABY PRODUCTS LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28885_20261216_165005602_WEB.html"
+},
+{
+"symbol": "SWARA",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "Swara Baby Products Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/SWARABABY_23122026132702_outcomeofboardmeeting.pdf"
 },
 {
 "symbol": "TALWALKARS",
