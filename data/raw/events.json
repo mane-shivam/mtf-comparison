@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T09:32:35Z",
+"fetchedAt": "2026-12-23T09:45:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:32:30Z",
+"fetchedAt": "2026-12-23T09:45:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:32:31Z",
+"fetchedAt": "2026-12-23T09:45:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:32:35Z",
-"count": 197,
+"fetchedAt": "2026-12-23T09:45:40Z",
+"count": 198,
 "error": null
 }
 },
@@ -2679,6 +2679,15 @@
 "title": "Results",
 "detail": "INFOSYS LIMITED has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_180_20261215_153342382_WEB.html"
+},
+{
+"symbol": "INOXINDIA",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "INOX India Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_23122026145611_Dis6.pdf"
 },
 {
 "symbol": "INTEGRIS",
