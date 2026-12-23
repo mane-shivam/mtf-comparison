@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T05:15:34Z",
+"fetchedAt": "2026-12-23T05:34:21Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:15:29Z",
+"fetchedAt": "2026-12-23T05:34:16Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:15:30Z",
+"fetchedAt": "2026-12-23T05:34:17Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T05:15:34Z",
-"count": 175,
+"fetchedAt": "2026-12-23T05:34:21Z",
+"count": 176,
 "error": null
 }
 },
@@ -2687,8 +2687,8 @@
 "date": "2027-01-19",
 "kind": "meeting",
 "title": "Results",
-"detail": "Board Meeting Intimation for Consideration and Approval of Unaudited Standalone and Consolidated Financial Results for the quarter and Nine Months Ending December 31, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/LTTS_23122026103048_LTTSBMIntimation19012027sd.pdf"
+"detail": "L&T Technology Services Limited has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14235_20261223_104818558_WEB.html"
 },
 {
 "symbol": "LXCHEM",
@@ -3018,6 +3018,15 @@
 "title": "Litigation",
 "detail": "Rail Vikas Nigam Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/RVNL_22122026170536_Coveringletter-final.pdf"
+},
+{
+"symbol": "RVNL",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Rail Vikas Nigam Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/RVNL_23122026110044_Coveringletter_final.pdf"
 },
 {
 "symbol": "RVNL",

@@ -1,13 +1,5 @@
 [
 {
-"symbol": "NEULANDLAB",
-"name": "Neuland Laboratories Limited",
-"level": "info",
-"text": "Up 5.2% today at ₹23,140.00",
-"link": null,
-"at": "2026-12-14T07:32:07Z"
-},
-{
 "symbol": "BAJAJHCARE",
 "name": "Bajaj Healthcare Limited",
 "level": "info",
@@ -4798,5 +4790,13 @@
 "text": "Up 5.7% today at ₹608.15",
 "link": null,
 "at": "2026-12-23T04:46:41Z"
+},
+{
+"symbol": "EMUDHRA",
+"name": "eMudhra Limited",
+"level": "alert",
+"text": "At or near the lower circuit (5% band): selling may not fill",
+"link": null,
+"at": "2026-12-23T05:35:58Z"
 }
 ]
