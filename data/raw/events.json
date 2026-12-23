@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T11:45:34Z",
+"fetchedAt": "2026-12-23T12:00:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:45:29Z",
+"fetchedAt": "2026-12-23T12:00:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:45:30Z",
+"fetchedAt": "2026-12-23T12:00:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T11:45:34Z",
-"count": 220,
+"fetchedAt": "2026-12-23T12:00:38Z",
+"count": 222,
 "error": null
 }
 },
@@ -2640,6 +2640,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HITECHGEAR_23122026152313_Stx_GST-Order_Intimation_Sd.pdf"
 },
 {
+"symbol": "HYUNDAI",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Hyundai Motor India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/HYUNDAI_ROID_106259_KMP_Doc.zip"
+},
+{
 "symbol": "ICICIBANK",
 "date": "2027-01-16",
 "kind": "meeting",
@@ -3036,6 +3045,15 @@
 "title": "Credit rating update",
 "detail": "Monomark Engineering (India) Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/MONOMARK_21122026204724_Credit_Rating.pdf"
+},
+{
+"symbol": "MSPL",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "MSP Steel & Power Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MSPL_23122026172018_FINALREG30.pdf"
 },
 {
 "symbol": "NAVINFLUOR",
@@ -3551,8 +3569,8 @@
 "date": "2027-01-12",
 "kind": "meeting",
 "title": "Results \u00b7 Dividend",
-"detail": "To consider and approve the audited financial results of the Company for the period ended December 31, 2026 and consideration of declaration of interim dividend",
-"link": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026163830_PriorIntimation_december2026.pdf"
+"detail": "TATA CONSULTANCY SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2212_20261223_172003514_WEB.html"
 },
 {
 "symbol": "TEAMLEASE",
