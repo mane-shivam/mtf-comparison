@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-23T13:15:34Z",
+"fetchedAt": "2026-12-23T13:33:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:15:29Z",
+"fetchedAt": "2026-12-23T13:33:47Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:15:30Z",
+"fetchedAt": "2026-12-23T13:33:49Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T13:15:34Z",
-"count": 233,
+"fetchedAt": "2026-12-23T13:33:53Z",
+"count": 235,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-23",
+"date": "2026-12-24",
 "symbols": [
 "AMBUJACEM",
 "BANDHANBNK",
@@ -2931,6 +2931,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/KEC_21122026183021_SE_Intimation_penalty.pdf"
 },
 {
+"symbol": "KOHINOOR",
+"date": "2027-01-11",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Kohinoor Foods Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to consider and approve Fund raising/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_184752850_WEB.html"
+},
+{
 "symbol": "KOKUYOCMLN",
 "date": "2026-12-22",
 "kind": "news",
@@ -3116,6 +3124,15 @@
 "title": "Results",
 "detail": "MILESTONE GEARS LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27332_20261219_175620726_WEB.html"
+},
+{
+"symbol": "MINDACORP",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Minda Corporation Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/MINDACORP_23122026185818_GSTORDEREMEsd.pdf"
 },
 {
 "symbol": "MINDTECK",
