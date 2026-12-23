@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T15:15:41Z",
+"fetchedAt": "2026-12-23T15:34:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:15:34Z",
+"fetchedAt": "2026-12-23T15:34:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:15:35Z",
+"fetchedAt": "2026-12-23T15:34:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:15:41Z",
-"count": 241,
+"fetchedAt": "2026-12-23T15:34:42Z",
+"count": 243,
 "error": null
 }
 },
@@ -2939,6 +2939,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17586_20261221_191758222_WEB.html"
 },
 {
+"symbol": "JNPR",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JGEL2025_23122026205308_2026_12_23-Reg_30-Upgrade-Credit_Rating-ICRA-Kite.pdf"
+},
+{
 "symbol": "JSWCEMENT",
 "date": "2026-12-23",
 "kind": "news",
@@ -3713,6 +3722,15 @@
 "title": "Buyback",
 "detail": "Sudarshan Chemical Industries Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1219_20261221_174007830_WEB.html"
+},
+{
+"symbol": "SVATANTRA",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Svatantra Microfin Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/SVATANTRA_MICROFIN_23122026205600_NSE_Intimation_of_Credit_Rating.pdf"
 },
 {
 "symbol": "SWARA",
