@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T15:56:14Z",
+"fetchedAt": "2026-12-23T16:15:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:56:07Z",
+"fetchedAt": "2026-12-23T16:15:34Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:56:08Z",
+"fetchedAt": "2026-12-23T16:15:35Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T15:56:14Z",
-"count": 244,
+"fetchedAt": "2026-12-23T16:15:39Z",
+"count": 245,
 "error": null
 }
 },
@@ -2634,6 +2634,15 @@
 "title": "Credit rating update",
 "detail": "Glass Wall Systems (India) Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/GLASSWALL_22122026181331_CR.pdf"
+},
+{
+"symbol": "GLAXO",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_23122026214442_LODR_Disclosure_under_clause_30_-_Rajasthan_FY_2022-23.pdf"
 },
 {
 "symbol": "GMBREW",
