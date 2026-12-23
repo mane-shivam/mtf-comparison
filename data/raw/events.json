@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-23T09:00:38Z",
+"fetchedAt": "2026-12-23T09:15:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:00:32Z",
+"fetchedAt": "2026-12-23T09:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:00:33Z",
+"fetchedAt": "2026-12-23T09:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-23T09:00:38Z",
-"count": 191,
+"fetchedAt": "2026-12-23T09:15:32Z",
+"count": 197,
 "error": null
 }
 },
@@ -2118,6 +2118,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BHARATFORG_ROID_106219_KMP_Doc.zip"
 },
 {
+"symbol": "BHARATFORG",
+"date": "2026-12-23",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharat Forge Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_23122026144105_SEIntimation-BFL_GST_Order_sd.pdf"
+},
+{
 "symbol": "BHARATGEAR",
 "date": "2026-12-22",
 "kind": "news",
@@ -2193,6 +2202,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_249_20261216_113632729_WEB.html"
 },
 {
+"symbol": "CAMS",
+"date": "2027-01-25",
+"kind": "meeting",
+"title": "Results \u00b7 Dividend",
+"detail": "Computer Age Management Services Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividen",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18776_20261223_144230999_WEB.html"
+},
+{
 "symbol": "CANFINHOME",
 "date": "2026-12-22",
 "kind": "meeting",
@@ -2234,6 +2251,22 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from CESC Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was requi",
 "link": "https://nsearchives.nseindia.in/corporate/CESC_18122026183338_1.pdf"
+},
+{
+"symbol": "CHENNPETRO",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Chennai Petroleum Corporation Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ab",
+"link": "https://nsearchives.nseindia.in/corporate/CHENNPETRO_05122026102651_NSE_REPLY_-_051226.pdf"
+},
+{
+"symbol": "CINEVISTA",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Cinevista Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was ",
+"link": "https://nsearchives.nseindia.in/corporate/CINEVISTA_18122026170135_Clarification_09122026_OCR.pdf"
 },
 {
 "symbol": "CIPLA",
@@ -2494,6 +2527,14 @@
 "title": "Fund raising",
 "detail": "Grasim Industries Limited has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1234_20261222_171437986_WEB.html"
+},
+{
+"symbol": "GRAVITA",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Gravita India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf"
 },
 {
 "symbol": "GREENPLY",
@@ -3007,6 +3048,14 @@
 "title": "Buyback",
 "detail": "Patanjali Foods Limited has informed the Exchange about Board Meeting to be held on 04-Jan-2027 to consider Buyback.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17681_20261221_105401437_WEB.html"
+},
+{
+"symbol": "PFS",
+"date": "2026-12-23",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from PTC India Financial Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf"
 },
 {
 "symbol": "PNB",
