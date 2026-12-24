@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T09:00:48Z",
+"fetchedAt": "2026-12-24T09:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:00:42Z",
+"fetchedAt": "2026-12-24T09:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:00:43Z",
+"fetchedAt": "2026-12-24T09:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:00:48Z",
-"count": 272,
+"fetchedAt": "2026-12-24T09:15:33Z",
+"count": 274,
 "error": null
 }
 },
@@ -4032,6 +4032,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_578_20261222_194608937_WEB.html"
 },
 {
+"symbol": "TERASOFT",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Tera Software Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/TERASOFT_24122026143623_DisclosureReg30GSTorder.pdf"
+},
+{
 "symbol": "TIJARIA",
 "date": "2026-12-21",
 "kind": "result",
@@ -4124,6 +4133,15 @@
 "title": "Auditor change",
 "detail": "UCO Bank has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/UCOBANK_23122026211633_NSEBSESCA.pdf"
+},
+{
+"symbol": "ULTRACEMCO",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "UltraTech Cement Limited has informed the Exchange about order passed by Additional Commissioner, CGST, Nagpur-I, Maharashtra",
+"link": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_24122026144158_GST_order.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
