@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T05:00:38Z",
+"fetchedAt": "2026-12-24T05:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T05:00:31Z",
+"fetchedAt": "2026-12-24T05:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T05:00:32Z",
+"fetchedAt": "2026-12-24T05:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T05:00:38Z",
-"count": 247,
+"fetchedAt": "2026-12-24T05:15:33Z",
+"count": 248,
 "error": null
 }
 },
@@ -4060,6 +4060,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from XL Energy Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was ",
 "link": "https://nsearchives.nseindia.in/corporate/XLENERGY_21122026173740_NSEReplywithCTCfinal.pdf"
+},
+{
+"symbol": "ZEELEARN",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Zee Learn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was ",
+"link": "https://nsearchives.nseindia.in/corporate/corpaffairs_23122026181615_Reply_Query_of_NSE.pdf"
 }
 ]
 }
