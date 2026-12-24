@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T16:15:33Z",
+"fetchedAt": "2026-12-24T16:34:12Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T16:15:27Z",
+"fetchedAt": "2026-12-24T16:34:05Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T16:15:28Z",
+"fetchedAt": "2026-12-24T16:34:08Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T16:15:33Z",
-"count": 351,
+"fetchedAt": "2026-12-24T16:34:12Z",
+"count": 354,
 "error": null
 }
 },
@@ -2121,6 +2121,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/AGSTRA_21122026130701_Intimation_to_BSE_And_NSE_-_20th_Coc_meeting_-_Final.pdf"
 },
 {
+"symbol": "AHLEAST",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Asian Hotels (East) Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/AHLEAST_24122026214130_Disclosure.pdf"
+},
+{
 "symbol": "AIIL",
 "date": "2026-12-23",
 "kind": "news",
@@ -2972,6 +2981,15 @@
 "title": "Regulatory/tax order",
 "detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_23122026214442_LODR_Disclosure_under_clause_30_-_Rajasthan_FY_2022-23.pdf"
+},
+{
+"symbol": "GLAXO",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_24122026213917_Disclosure_of_under_Regulation_30_-_Odisha_FY_22-23.pdf"
 },
 {
 "symbol": "GMBREW",
@@ -4762,6 +4780,15 @@
 "title": "Auditor change",
 "detail": "UCO Bank has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/UCOBANK_23122026211633_NSEBSESCA.pdf"
+},
+{
+"symbol": "UDS",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Updater Services Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/COMPLIANCEOFFICERUDS_24122026214419_UDS__GJ_Order_Intimation.pdf"
 },
 {
 "symbol": "UJINPHARMA",
