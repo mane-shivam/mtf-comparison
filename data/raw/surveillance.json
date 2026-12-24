@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-24T01:34:12Z",
+"fetchedAt": "2026-12-24T01:45:45Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 435,
-"fetchedAt": "2026-12-24T01:34:12Z",
+"fetchedAt": "2026-12-24T01:45:45Z",
 "error": null
 }
 },
@@ -1246,8 +1246,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-24",
-"exact": true
+"exact": true,
+"since": "2026-12-24"
 },
 {
 "symbol": "GRANDOAK",
@@ -1306,8 +1306,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-24",
-"exact": true
+"exact": true,
+"since": "2026-12-24"
 },
 {
 "symbol": "KITEX",
@@ -1456,8 +1456,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-24",
-"exact": true
+"exact": true,
+"since": "2026-12-24"
 },
 {
 "symbol": "SARTELE",
@@ -1506,8 +1506,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-24",
-"exact": true
+"exact": true,
+"since": "2026-12-24"
 },
 {
 "symbol": "SUPTANERY",
@@ -2616,8 +2616,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-24",
-"exact": true
+"exact": true,
+"since": "2026-12-24"
 },
 {
 "symbol": "ATLANTAA",
