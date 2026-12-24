@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T08:15:33Z",
+"fetchedAt": "2026-12-24T08:23:13Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:15:28Z",
+"fetchedAt": "2026-12-24T08:23:08Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:15:29Z",
+"fetchedAt": "2026-12-24T08:23:09Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:15:33Z",
-"count": 270,
+"fetchedAt": "2026-12-24T08:23:13Z",
+"count": 271,
 "error": null
 }
 },
@@ -2153,6 +2153,15 @@
 "title": "Results",
 "detail": "Axis Bank Limited has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1693_20261222_150517948_WEB.html"
+},
+{
+"symbol": "AYMSYNTEX",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "AYM Syntex Limited has informed the Exchange about Disclosure under Regulation 30 (LODR Regulations) Receipt of GST Order",
+"link": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_24122026135200_Intimation.pdf"
 },
 {
 "symbol": "BAJAJELEC",
