@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T14:00:37Z",
+"fetchedAt": "2026-12-24T14:15:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T14:00:31Z",
+"fetchedAt": "2026-12-24T14:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T14:00:33Z",
+"fetchedAt": "2026-12-24T14:15:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T14:00:37Z",
-"count": 345,
+"fetchedAt": "2026-12-24T14:15:35Z",
+"count": 350,
 "error": null
 }
 },
@@ -2196,6 +2196,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/AQYLON_ROID_106285_KMP_Doc.zip"
 },
 {
+"symbol": "ARCIL",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Asset Reconstruction Company (India) Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basi",
+"link": "-"
+},
+{
 "symbol": "ARCOTECH",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -2244,6 +2252,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ATLANTA_21122026123723_Clarification_Final_21122026.pdf"
 },
 {
+"symbol": "ATLASCYCLE",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Atlas Cycles (Haryana) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "-"
+},
+{
 "symbol": "ATOMBERG",
 "date": "2026-12-21",
 "kind": "news",
@@ -2267,6 +2283,14 @@
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Autoline Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "-"
+},
+{
+"symbol": "AVL",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Aditya Vision Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "-"
 },
 {
@@ -4433,6 +4457,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22272_20261224_185411281_WEB.html"
 },
 {
+"symbol": "STEAMHOUSE",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Steamhouse India Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
+"link": "-"
+},
+{
 "symbol": "STYLAMIND",
 "date": "2027-01-08",
 "kind": "action",
@@ -4754,6 +4786,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Uniinfo Telecom Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf"
+},
+{
+"symbol": "UNIONBANK",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Union Bank of India has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/UNIONBANK_24122026193811_Upload24122026_Changes_in_SCAs.pdf"
 },
 {
 "symbol": "UNIVAFOODS",
