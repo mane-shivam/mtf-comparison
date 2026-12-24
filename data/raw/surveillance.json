@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-23T21:10:20Z",
+"fetchedAt": "2026-12-24T01:34:12Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 435,
-"fetchedAt": "2026-12-23T21:10:20Z",
+"fetchedAt": "2026-12-24T01:34:12Z",
 "error": null
 }
 },
@@ -1244,10 +1244,10 @@
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
-"stage": "II",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"exact": true,
-"since": "2026-12-16"
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-24",
+"exact": true
 },
 {
 "symbol": "GRANDOAK",
@@ -1300,14 +1300,14 @@
 "since": "2026-12-22"
 },
 {
-"symbol": "KALYANIFRG",
+"symbol": "JSWHL",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-16"
+"since": "2026-12-24",
+"exact": true
 },
 {
 "symbol": "KITEX",
@@ -1338,16 +1338,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-22"
-},
-{
-"symbol": "MBLINFRA",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-16"
 },
 {
 "symbol": "MEGATHERM",
@@ -1460,6 +1450,16 @@
 "since": "2026-12-23"
 },
 {
+"symbol": "SAICAPI",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-24",
+"exact": true
+},
+{
 "symbol": "SARTELE",
 "ex": "NSE",
 "list": "ASM",
@@ -1500,6 +1500,16 @@
 "since": "2026-12-18"
 },
 {
+"symbol": "SLONE",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-24",
+"exact": true
+},
+{
 "symbol": "SUPTANERY",
 "ex": "NSE",
 "list": "ASM",
@@ -1538,26 +1548,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-08"
-},
-{
-"symbol": "TAC",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-16"
-},
-{
-"symbol": "TCC",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-16"
 },
 {
 "symbol": "VEEFIN",
@@ -2618,6 +2608,16 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": true,
 "since": "2026-11-26"
+},
+{
+"symbol": "ATALREAL",
+"ex": "NSE",
+"list": "ESM",
+"term": null,
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-24",
+"exact": true
 },
 {
 "symbol": "ATLANTAA",

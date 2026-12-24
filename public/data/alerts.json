@@ -1,45 +1,5 @@
 [
 {
-"symbol": "LAURUSLABS",
-"name": "Laurus Labs Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,783.80)",
-"link": null,
-"at": "2026-12-15T06:32:08Z"
-},
-{
-"symbol": "NAVINFLUOR",
-"name": "Navin Fluorine International Limited",
-"level": "good",
-"text": "At a 52-week high (₹11,825.00)",
-"link": null,
-"at": "2026-12-15T06:32:08Z"
-},
-{
-"symbol": "SAILIFE",
-"name": "Sai Life Sciences Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,045.40)",
-"link": null,
-"at": "2026-12-15T06:32:08Z"
-},
-{
-"symbol": "SMT",
-"name": "Sahajanand Medical Technologies Limited",
-"level": "watch",
-"text": "Regulatory/tax order (15 Dec)",
-"link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_15122026111348_26_GST_Appeal_Order_VCL_JC.pdf",
-"at": "2026-12-15T06:32:08Z"
-},
-{
-"symbol": "MEDIASSIST",
-"name": "Medi Assist Healthcare Services Limited",
-"level": "watch",
-"text": "At a 52-week low (₹248.30)",
-"link": null,
-"at": "2026-12-15T07:32:08Z"
-},
-{
 "symbol": "ATHERENERG",
 "name": "Ather Energy Limited",
 "level": "good",
@@ -4798,5 +4758,45 @@
 "text": "Merger (23 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/INDEGENE_23122026192452_tofileseintimationmerger.pdf",
 "at": "2026-12-23T14:01:43Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "alert",
+"text": "Dropped from Rupeezy MTF (was 2.6×). Convert or close an existing position.",
+"link": null,
+"at": "2026-12-24T01:36:00Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "alert",
+"text": "Exchange margin 25% → 100%: a broker leverage cut may follow",
+"link": null,
+"at": "2026-12-24T01:36:00Z"
+},
+{
+"symbol": "EMUDHRA",
+"name": "eMudhra Limited",
+"level": "good",
+"text": "Now funded by Rupeezy at 1.6×",
+"link": null,
+"at": "2026-12-24T01:36:00Z"
+},
+{
+"symbol": "EMUDHRA",
+"name": "eMudhra Limited",
+"level": "good",
+"text": "ST-ASM stage II → I",
+"link": null,
+"at": "2026-12-24T01:36:00Z"
+},
+{
+"symbol": "EMUDHRA",
+"name": "eMudhra Limited",
+"level": "good",
+"text": "Exchange margin 100% → 50%",
+"link": null,
+"at": "2026-12-24T01:36:00Z"
 }
 ]

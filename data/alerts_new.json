@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "symbol": "GREAVESCOT",
+  "name": "Greaves Cotton Limited",
+  "level": "alert",
+  "text": "Dropped from Rupeezy MTF (was 2.6×). Convert or close an existing position.",
+  "link": null,
+  "at": "2026-12-24T01:36:00Z"
+ },
+ {
+  "symbol": "GREAVESCOT",
+  "name": "Greaves Cotton Limited",
+  "level": "alert",
+  "text": "Exchange margin 25% → 100%: a broker leverage cut may follow",
+  "link": null,
+  "at": "2026-12-24T01:36:00Z"
+ },
+ {
+  "symbol": "EMUDHRA",
+  "name": "eMudhra Limited",
+  "level": "good",
+  "text": "Now funded by Rupeezy at 1.6×",
+  "link": null,
+  "at": "2026-12-24T01:36:00Z"
+ },
+ {
+  "symbol": "EMUDHRA",
+  "name": "eMudhra Limited",
+  "level": "good",
+  "text": "ST-ASM stage II → I",
+  "link": null,
+  "at": "2026-12-24T01:36:00Z"
+ },
+ {
+  "symbol": "EMUDHRA",
+  "name": "eMudhra Limited",
+  "level": "good",
+  "text": "Exchange margin 100% → 50%",
+  "link": null,
+  "at": "2026-12-24T01:36:00Z"
+ }
+]
