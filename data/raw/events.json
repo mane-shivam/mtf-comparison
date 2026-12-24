@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-24T06:00:42Z",
+"fetchedAt": "2026-12-24T06:15:33Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-24T05:45:33Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-24T06:15:28Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-24T05:45:34Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-24T06:15:29Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-24T05:45:38Z",
-"count": 250,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-24T06:15:33Z",
+"count": 254,
+"error": null
 }
 },
 "ban": {
@@ -2034,7 +2034,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Aeroflex Industries Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21862_20261218_182038275_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21862_20261218_171841250_WEB.html"
 },
 {
 "symbol": "AEROPLANE",
@@ -2101,7 +2101,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Avio Smart Market Stack Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21378_20261222_211449980_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21378_20261222_211156019_WEB.html"
 },
 {
 "symbol": "ATLANTAA",
@@ -2210,7 +2210,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "BF UTILITIES LIMITED has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2586_20261222_155752353_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2586_20261222_155817169_WEB.html"
 },
 {
 "symbol": "BHARATFORG",
@@ -2498,6 +2498,15 @@
 "title": "Merger",
 "detail": "Receipt of Order of the Hon'ble National Company Law Tribunal, Chennai Bench, sanctioning the Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/DIGJAMLMTD_21122026165542_Final_Submission.pdf"
+},
+{
+"symbol": "DOLATALGO",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_24122026113037_24-12-2026-Reg_30_Disc-signed.pdf"
 },
 {
 "symbol": "DPSCLTD",
@@ -2965,6 +2974,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf"
 },
 {
+"symbol": "JINDRILL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Jindal Drilling And Industries Limited has informed the Exchange about Credit Rating- Revision by CRISIL.",
+"link": "https://nsearchives.nseindia.in/corporate/JINDRILL_24122026113806_JDILCreditRatingLertter.pdf"
+},
+{
 "symbol": "JNPR",
 "date": "2026-12-23",
 "kind": "news",
@@ -3006,7 +3024,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Kohinoor Foods Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_185441947_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_184752850_WEB.html"
 },
 {
 "symbol": "KOKUYOCMLN",
@@ -3148,6 +3166,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MANBA_21122026163239_Clarification_letter.pdf"
 },
 {
+"symbol": "MANGALAM",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Mangalam Drugs And Organics Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/MANGALAM_24122026113146_ordersview_signed.pdf"
+},
+{
 "symbol": "MANINFRA",
 "date": "2026-12-22",
 "kind": "news",
@@ -3186,7 +3213,7 @@
 "kind": "meeting",
 "title": "Board meeting",
 "detail": "MEDICAMEN BIOTECH LIMITED has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143320181_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19996_20261214_143522336_WEB.html"
 },
 {
 "symbol": "MEHTAHITEC",
@@ -3559,7 +3586,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Sambhv Steel Tubes Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24650_20261218_202115803_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24650_20261218_202701493_WEB.html"
 },
 {
 "symbol": "SAPPHIRE",
@@ -3782,7 +3809,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "SWARA BABY PRODUCTS LIMITED has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28885_20261216_164813559_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28885_20261216_165005602_WEB.html"
 },
 {
 "symbol": "SWARA",
@@ -3816,6 +3843,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
 "link": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf"
+},
+{
+"symbol": "TATASTEEL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Tata Steel Limited has informed the Exchange about Receipt of certified true copy of the order by the Hon ble National Company Law Tribunal, Cuttack Bench, approving and sanctioning the Scheme of Amalgamation amongst Tata Steel Limited and ",
+"link": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_24122026110710_BSENSE_signed.pdf"
 },
 {
 "symbol": "TATATECH",
@@ -3999,7 +4035,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Vineet Laboratories Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145230112_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145301174_WEB.html"
 },
 {
 "symbol": "VISL",
@@ -4016,7 +4052,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_140345693_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
 },
 {
 "symbol": "VMART",
