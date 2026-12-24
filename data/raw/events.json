@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T04:34:03Z",
+"fetchedAt": "2026-12-24T04:45:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T04:33:58Z",
+"fetchedAt": "2026-12-24T04:45:34Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T04:33:59Z",
+"fetchedAt": "2026-12-24T04:45:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T04:34:03Z",
-"count": 246,
+"fetchedAt": "2026-12-24T04:45:40Z",
+"count": 247,
 "error": null
 }
 },
@@ -2946,6 +2946,14 @@
 "title": "Dividend",
 "detail": "INDIAN RAILWAY CATERING AND TOURISM CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17586_20261221_191758222_WEB.html"
+},
+{
+"symbol": "JAINREC",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Jain Resource Recycling Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "https://nsearchives.nseindia.in/corporate/JAINMETAL_24122026100614_SEResultsReply.pdf"
 },
 {
 "symbol": "JNPR",
