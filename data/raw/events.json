@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T09:15:33Z",
+"fetchedAt": "2026-12-24T09:34:04Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:15:28Z",
+"fetchedAt": "2026-12-24T09:33:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:15:29Z",
+"fetchedAt": "2026-12-24T09:34:00Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:15:33Z",
-"count": 274,
+"fetchedAt": "2026-12-24T09:34:04Z",
+"count": 275,
 "error": null
 }
 },
@@ -2337,16 +2337,16 @@
 "symbol": "BOSCHLTD",
 "date": "2026-12-23",
 "kind": "action",
-"title": "Bonus",
-"detail": "Bonus 3:1",
+"title": "Split",
+"detail": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD"
 },
 {
 "symbol": "BOSCHLTD",
 "date": "2026-12-23",
 "kind": "action",
-"title": "Split",
-"detail": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+"title": "Bonus",
+"detail": "Bonus 3:1",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD"
 },
 {
@@ -4294,6 +4294,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Zee Learn Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was ",
 "link": "https://nsearchives.nseindia.in/corporate/corpaffairs_23122026181615_Reply_Query_of_NSE.pdf"
+},
+{
+"symbol": "ZFCVINDIA",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ZF Commercial Vehicle Control Systems India Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/WABCOINDIA_24122026144800_sdSEIntimationJH.pdf"
 }
 ]
 }
