@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T07:15:31Z",
+"fetchedAt": "2026-12-24T07:34:06Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T07:15:26Z",
+"fetchedAt": "2026-12-24T07:34:01Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T07:15:27Z",
+"fetchedAt": "2026-12-24T07:34:02Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T07:15:31Z",
-"count": 260,
+"fetchedAt": "2026-12-24T07:34:06Z",
+"count": 262,
 "error": null
 }
 },
@@ -2855,6 +2855,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15479_20261223_162616880_WEB.html"
 },
 {
+"symbol": "ICICILIFE",
+"date": "2027-01-13",
+"kind": "meeting",
+"title": "Results",
+"detail": "ICICI LIFE INSURANCE LIMITED has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14257_20261224_125443613_WEB.html"
+},
+{
 "symbol": "IDEA",
 "date": "2026-12-23",
 "kind": "news",
@@ -3774,6 +3782,15 @@
 "title": "Regulatory/tax order",
 "detail": "Smartlink Holdings Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/SMARTLINK_24122026011820_SmartlinkIntimation_GST_order_24122026.pdf"
+},
+{
+"symbol": "SMCGLOBAL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Smc Global Securities Limited hereby inform that the Company has received an Adjudication Order dated December 22, 2026, passed by the Adjudicating Officer of the Securities and Exchange Board of India ( SEBI ) in the matter of inspection o",
+"link": "https://nsearchives.nseindia.in/corporate/SMCGLOBAL_24122026125945_sebi_adj_order_DSC.PDF"
 },
 {
 "symbol": "SMT",

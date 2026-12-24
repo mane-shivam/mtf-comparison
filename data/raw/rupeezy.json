@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-24T06:34:08Z",
+"fetchedAt": "2026-12-24T07:33:57Z",
 "count": 2245,
 "rows": [
 {
@@ -1381,18 +1381,18 @@
 "ownPct": 20.0
 },
 {
-"symbol": "MOQUALITY",
-"name": "Motilal Oswal BSE Quality ETF",
-"isin": "INF247L01BH8",
+"symbol": "SBI10YGILT",
+"name": "SBI Nifty 10 yr Benchmark G-Sec ETF",
+"isin": "INF200KA1JT1",
 "exchange": "NSE",
 "type": "equity",
 "lev": 5.0,
 "ownPct": 20.0
 },
 {
-"symbol": "SBI10YGILT",
-"name": "SBI Nifty 10 yr Benchmark G-Sec ETF",
-"isin": "INF200KA1JT1",
+"symbol": "MOQUALITY",
+"name": "Motilal Oswal BSE Quality ETF",
+"isin": "INF247L01BH8",
 "exchange": "NSE",
 "type": "equity",
 "lev": 5.0,
@@ -9769,6 +9769,15 @@
 "ownPct": 32.47
 },
 {
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.08,
+"ownPct": 32.47
+},
+{
 "symbol": "ACE",
 "name": "ACTION CONST EQUIP LTD",
 "isin": "INE731H01025",
@@ -9844,15 +9853,6 @@
 "symbol": "PYRAMID",
 "name": "PYRAMID TECHNOPLAST LTD",
 "isin": "INE0MIS01010",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.08,
-"ownPct": 32.47
-},
-{
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.08,
@@ -10282,15 +10282,6 @@
 "ownPct": 32.79
 },
 {
-"symbol": "NSIL",
-"name": "NALWA SONS INVESTMENT LTD",
-"isin": "INE023A01030",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.05,
-"ownPct": 32.79
-},
-{
 "symbol": "BUTTERFLY",
 "name": "BTRFLY GANDHI APPL LTD",
 "isin": "INE295F01017",
@@ -10582,6 +10573,15 @@
 "symbol": "PONNIERODE",
 "name": "PONNIE SUGARS (ERODE) LTD",
 "isin": "INE838E01017",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.03,
+"ownPct": 33.0
+},
+{
+"symbol": "NSIL",
+"name": "NALWA SONS INVESTMENT LTD",
+"isin": "INE023A01030",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.03,
@@ -11477,6 +11477,15 @@
 "type": "equity",
 "lev": 2.98,
 "ownPct": 33.56
+},
+{
+"symbol": "SJVN",
+"name": "SJVN LTD",
+"isin": "INE002L01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.97,
+"ownPct": 33.67
 },
 {
 "symbol": "IONEXCHANG",
@@ -13916,15 +13925,6 @@
 "type": "equity",
 "lev": 2.82,
 "ownPct": 35.46
-},
-{
-"symbol": "SJVN",
-"name": "SJVN LTD",
-"isin": "INE002L01015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.81,
-"ownPct": 35.59
 },
 {
 "symbol": "JBMA",
@@ -18004,15 +18004,6 @@
 "ownPct": 39.84
 },
 {
-"symbol": "PAKKA",
-"name": "PAKKA LIMITED",
-"isin": "INE551D01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
 "symbol": "COASTCORP",
 "name": "COASTAL CORPORATION LTD",
 "isin": "INE377E01024",
@@ -18043,15 +18034,6 @@
 "symbol": "NRAIL",
 "name": "N R AGARWAL INDS LTD",
 "isin": "INE740D01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
-"symbol": "ZUARI",
-"name": "ZUARI AGRO CHEMICALS LTD",
-"isin": "INE840M01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.51,
@@ -18202,6 +18184,15 @@
 "ownPct": 40.0
 },
 {
+"symbol": "PAKKA",
+"name": "PAKKA LIMITED",
+"isin": "INE551D01018",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
 "symbol": "TRIGYN",
 "name": "TRIGYN TECHNOLOGIES LTD",
 "isin": "INE948A01012",
@@ -18232,6 +18223,15 @@
 "symbol": "ZUARIIND",
 "name": "ZUARI INDUSTRIES LIMITED",
 "isin": "INE217A01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "ZUARI",
+"name": "ZUARI AGRO CHEMICALS LTD",
+"isin": "INE840M01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.5,
@@ -19579,18 +19579,18 @@
 "ownPct": 64.94
 },
 {
-"symbol": "QUADFUTURE",
-"name": "QUADRANT FUTURE TEK LTD",
-"isin": "INE0LRY01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.34,
-"ownPct": 74.63
-},
-{
 "symbol": "SBC",
 "name": "SBC EXPORTS LIMITED",
 "isin": "INE04AK01028",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.33,
+"ownPct": 75.19
+},
+{
+"symbol": "QUADFUTURE",
+"name": "QUADRANT FUTURE TEK LTD",
+"isin": "INE0LRY01011",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.33,
