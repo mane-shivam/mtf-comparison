@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T05:15:33Z",
+"fetchedAt": "2026-12-24T05:34:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T05:15:27Z",
+"fetchedAt": "2026-12-24T05:34:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T05:15:28Z",
+"fetchedAt": "2026-12-24T05:34:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T05:15:33Z",
-"count": 248,
+"fetchedAt": "2026-12-24T05:34:36Z",
+"count": 249,
 "error": null
 }
 },
@@ -2264,6 +2264,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "BIL VYAPAR LIMITED has informed the Exchange about approval of Resolu&#1048991;on Plan",
 "link": "https://nsearchives.nseindia.in/corporate/BINANIIND_22122026165431_Reg_30-_NCLT_order_submission_with_Order.pdf"
+},
+{
+"symbol": "BIRLACORPN",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Birla Corporation Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BIRLACORP1_24122026105418_SE_Intimation_credit_rating_24122026.pdf"
 },
 {
 "symbol": "BLBLIMITED",

@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-24T04:33:54Z",
+"fetchedAt": "2026-12-24T05:34:26Z",
 "count": 2245,
 "rows": [
 {
@@ -8032,6 +8032,15 @@
 "ownPct": 31.15
 },
 {
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.21,
+"ownPct": 31.15
+},
+{
 "symbol": "SHREEJISPG",
 "name": "SHREEJI SHIPPING GLOBAL L",
 "isin": "INE1B6101010",
@@ -8107,15 +8116,6 @@
 "symbol": "CREST",
 "name": "CREST VENTURES LIMITED",
 "isin": "INE559D01011",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.21,
-"ownPct": 31.15
-},
-{
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.21,
@@ -16987,6 +16987,15 @@
 "ownPct": 38.31
 },
 {
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.6,
+"ownPct": 38.46
+},
+{
 "symbol": "COFFEEDAY",
 "name": "COFFEE DAY ENTERPRISE LTD",
 "isin": "INE335K01011",
@@ -17080,15 +17089,6 @@
 "symbol": "KRONOX",
 "name": "KRONOX LAB SCIENCES LTD",
 "isin": "INE0ATZ01017",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.6,
@@ -18004,24 +18004,6 @@
 "ownPct": 39.84
 },
 {
-"symbol": "GOODLUCK",
-"name": "GOODLUCK INDIA LIMITED",
-"isin": "INE127I01024",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
-"symbol": "CENTRUM",
-"name": "CENTRUM CAPITAL LIMITED",
-"isin": "INE660C01027",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
 "symbol": "PAKKA",
 "name": "PAKKA LIMITED",
 "isin": "INE551D01018",
@@ -18034,15 +18016,6 @@
 "symbol": "COASTCORP",
 "name": "COASTAL CORPORATION LTD",
 "isin": "INE377E01024",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.51,
-"ownPct": 39.84
-},
-{
-"symbol": "GEEKAYWIRE",
-"name": "GEEKAY WIRES LIMITED",
-"isin": "INE669X01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.51,
@@ -18121,6 +18094,15 @@
 "ownPct": 40.0
 },
 {
+"symbol": "KROSS",
+"name": "KROSS LIMITED",
+"isin": "INE0O6601022",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
 "symbol": "WALCHANNAG",
 "name": "WALCHANDNAGAR INDUSTRIES",
 "isin": "INE711A01022",
@@ -18151,6 +18133,24 @@
 "symbol": "RCF",
 "name": "RASHTRIYA CHEMICALS & FER",
 "isin": "INE027A01015",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "GOODLUCK",
+"name": "GOODLUCK INDIA LIMITED",
+"isin": "INE127I01024",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "CENTRUM",
+"name": "CENTRUM CAPITAL LIMITED",
+"isin": "INE660C01027",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.5,
@@ -18205,6 +18205,15 @@
 "symbol": "TRIGYN",
 "name": "TRIGYN TECHNOLOGIES LTD",
 "isin": "INE948A01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.5,
+"ownPct": 40.0
+},
+{
+"symbol": "GEEKAYWIRE",
+"name": "GEEKAY WIRES LIMITED",
+"isin": "INE669X01032",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.5,
@@ -18326,15 +18335,6 @@
 "type": "equity",
 "lev": 2.49,
 "ownPct": 40.16
-},
-{
-"symbol": "KROSS",
-"name": "KROSS LIMITED",
-"isin": "INE0O6601022",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.48,
-"ownPct": 40.32
 },
 {
 "symbol": "HEGAM",
@@ -19300,6 +19300,15 @@
 "ownPct": 49.02
 },
 {
+"symbol": "FISCHER",
+"name": "FISCHER MEDICAL VENTURE L",
+"isin": "INE771F01041",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.0,
+"ownPct": 50.0
+},
+{
 "symbol": "UTKARSHBNK",
 "name": "UTKARSH SMALL FIN BANK L",
 "isin": "INE735W01017",
@@ -19321,6 +19330,15 @@
 "symbol": "SDBL",
 "name": "SOM DIST & BREW LTD",
 "isin": "INE480C01038",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.0,
+"ownPct": 50.0
+},
+{
+"symbol": "AEROPLANE",
+"name": "AMIR CHAND JAG KUM (E) L",
+"isin": "INE05TO01019",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.0,
@@ -19424,24 +19442,6 @@
 "type": "equity",
 "lev": 2.0,
 "ownPct": 50.0
-},
-{
-"symbol": "AEROPLANE",
-"name": "AMIR CHAND JAG KUM (E) L",
-"isin": "INE05TO01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.99,
-"ownPct": 50.25
-},
-{
-"symbol": "FISCHER",
-"name": "FISCHER MEDICAL VENTURE L",
-"isin": "INE771F01041",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.98,
-"ownPct": 50.51
 },
 {
 "symbol": "CCCL",
@@ -19633,6 +19633,15 @@
 "ownPct": 89.29
 },
 {
+"symbol": "BPL",
+"name": "BPL LTD",
+"isin": "INE110A01019",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.12,
+"ownPct": 89.29
+},
+{
 "symbol": "BRAHMINFRA",
 "name": "BRAHMAPUTRA INFRA L",
 "isin": "INE320I01017",
@@ -19640,15 +19649,6 @@
 "type": "equity",
 "lev": 1.12,
 "ownPct": 89.29
-},
-{
-"symbol": "BPL",
-"name": "BPL LTD",
-"isin": "INE110A01019",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.07,
-"ownPct": 93.46
 },
 {
 "symbol": "CUPID",
