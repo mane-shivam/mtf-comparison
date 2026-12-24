@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T08:00:41Z",
+"fetchedAt": "2026-12-24T08:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:00:36Z",
+"fetchedAt": "2026-12-24T08:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:00:37Z",
+"fetchedAt": "2026-12-24T08:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:00:41Z",
-"count": 267,
+"fetchedAt": "2026-12-24T08:15:33Z",
+"count": 270,
 "error": null
 }
 },
@@ -3498,6 +3498,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_25783_20261217_192350917_WEB.html"
 },
 {
+"symbol": "PARKHOTELS",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Apeejay Surrendra Park Hotels Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ASPHL_24122026133445_Intimation_Letter.pdf"
+},
+{
 "symbol": "PATANJALI",
 "date": "2027-01-04",
 "kind": "meeting",
@@ -3818,6 +3827,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SINTERCOM_ROID_106206_KMP_Doc.zip"
 },
 {
+"symbol": "SKIPPER",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Skipper Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/skipper_24122026133546_AnnouncementunderReg30.pdf"
+},
+{
 "symbol": "SMARTLINK",
 "date": "2026-12-24",
 "kind": "news",
@@ -4104,6 +4122,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Uniinfo Telecom Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
 "link": "https://nsearchives.nseindia.in/corporate/UNIINFO_14122026173137_Clarification_Letter_NSE.pdf"
+},
+{
+"symbol": "UNIVAFOODS",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Univa Foods Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/univa_24122026133936_Intimation_Univa_Final_Sd.pdf"
 },
 {
 "symbol": "UTIAMC",
