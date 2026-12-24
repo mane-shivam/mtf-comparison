@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T06:15:33Z",
+"fetchedAt": "2026-12-24T06:34:18Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T06:15:28Z",
+"fetchedAt": "2026-12-24T06:34:12Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T06:15:29Z",
+"fetchedAt": "2026-12-24T06:34:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T06:15:33Z",
-"count": 254,
+"fetchedAt": "2026-12-24T06:34:18Z",
+"count": 256,
 "error": null
 }
 },
@@ -2739,6 +2739,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GREEN_22122026172505_Intimation.pdf"
 },
 {
+"symbol": "GREENPLY",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Greenply Industries Limited has informed the Exchange about refer to earlier intimation dated November 23, 2026 and subsequent intimation dated December 15, 2026, please find attached disclosure under Regulation 30 of SEBI (LODR) Regulation",
+"link": "https://nsearchives.nseindia.in/corporate/GREEN_24122026114936_Updates_24122026.pdf"
+},
+{
 "symbol": "GTLINFRA",
 "date": "2026-12-21",
 "kind": "news",
@@ -3758,6 +3767,14 @@
 "title": "Fund raising",
 "detail": "Spandana Sphoorty Financial Limited has informed the Exchange about Board Meeting to be held on 24-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17567_20261221_185532128_WEB.html"
+},
+{
+"symbol": "STYLAMIND",
+"date": "2027-01-08",
+"kind": "action",
+"title": "Split",
+"detail": "Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=STYLAMIND"
 },
 {
 "symbol": "SUDARCOLOR",
