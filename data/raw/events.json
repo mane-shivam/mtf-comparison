@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T13:00:34Z",
+"fetchedAt": "2026-12-24T13:15:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:00:28Z",
+"fetchedAt": "2026-12-24T13:15:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:00:29Z",
+"fetchedAt": "2026-12-24T13:15:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:00:34Z",
-"count": 327,
+"fetchedAt": "2026-12-24T13:15:37Z",
+"count": 336,
 "error": null
 }
 },
@@ -34,10 +34,6 @@
 "series": "BZ"
 },
 "BAFNAPH": {
-"band": 2,
-"series": "BE"
-},
-"BHAGYANGR": {
 "band": 2,
 "series": "BE"
 },
@@ -118,10 +114,6 @@
 "series": "BE"
 },
 "SITINET": {
-"band": 2,
-"series": "BZ"
-},
-"SUPREMEENG": {
 "band": 2,
 "series": "BZ"
 },
@@ -213,14 +205,6 @@
 "band": 5,
 "series": "BE"
 },
-"ALKALI": {
-"band": 5,
-"series": "BE"
-},
-"ALMONDZ": {
-"band": 5,
-"series": "BE"
-},
 "ALUFLUOR": {
 "band": 5,
 "series": "BE"
@@ -267,11 +251,15 @@
 },
 "ATALREAL": {
 "band": 5,
-"series": "EQ"
+"series": "BE"
 },
 "ATLANTAA": {
 "band": 5,
 "series": "BE"
+},
+"AVROIND": {
+"band": 5,
+"series": "EQ"
 },
 "BALAXI": {
 "band": 5,
@@ -289,7 +277,15 @@
 "band": 5,
 "series": "BE"
 },
+"BGLOBAL": {
+"band": 5,
+"series": "BZ"
+},
 "BGRENERGY": {
+"band": 5,
+"series": "BE"
+},
+"BHAGYANGR": {
 "band": 5,
 "series": "BE"
 },
@@ -319,7 +315,7 @@
 },
 "BODALCHEM": {
 "band": 5,
-"series": "BE"
+"series": "EQ"
 },
 "BRAHMVIRAT": {
 "band": 5,
@@ -341,15 +337,19 @@
 "band": 5,
 "series": "EQ"
 },
+"CEREBRAINT": {
+"band": 5,
+"series": "BZ"
+},
 "CLCIND": {
 "band": 5,
 "series": "BE"
 },
-"COMFINTE": {
+"CMICABLES": {
 "band": 5,
-"series": "BE"
+"series": "BZ"
 },
-"CORDSCABLE": {
+"COMFINTE": {
 "band": 5,
 "series": "BE"
 },
@@ -389,6 +389,10 @@
 "band": 5,
 "series": "EQ"
 },
+"DHRUV": {
+"band": 5,
+"series": "EQ"
+},
 "DIGJAMLMTD": {
 "band": 5,
 "series": "BE"
@@ -420,6 +424,10 @@
 "EBIX": {
 "band": 5,
 "series": "BE"
+},
+"EDUCOMP": {
+"band": 5,
+"series": "BZ"
 },
 "ELCIDIN": {
 "band": 5,
@@ -585,10 +593,6 @@
 "band": 5,
 "series": "BE"
 },
-"ISFT": {
-"band": 5,
-"series": "BE"
-},
 "JHS": {
 "band": 5,
 "series": "BE"
@@ -642,6 +646,10 @@
 "series": "BZ"
 },
 "LANDSMILL": {
+"band": 5,
+"series": "BE"
+},
+"LASA": {
 "band": 5,
 "series": "BE"
 },
@@ -724,10 +732,6 @@
 "MANAKSTEEL": {
 "band": 5,
 "series": "EQ"
-},
-"MANUGRAPH": {
-"band": 5,
-"series": "BE"
 },
 "MAWANASUG": {
 "band": 5,
@@ -933,6 +937,10 @@
 "band": 5,
 "series": "BE"
 },
+"RAJVIR": {
+"band": 5,
+"series": "BZ"
+},
 "RAMBHAJO": {
 "band": 5,
 "series": "BE"
@@ -1001,6 +1009,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SELMC": {
+"band": 5,
+"series": "BZ"
+},
 "SETL": {
 "band": 5,
 "series": "EQ"
@@ -1049,6 +1061,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SKIL": {
+"band": 5,
+"series": "BZ"
+},
 "SMLT": {
 "band": 5,
 "series": "BE"
@@ -1092,6 +1108,10 @@
 "SUMEETINDS": {
 "band": 5,
 "series": "BE"
+},
+"SUPREMEENG": {
+"band": 5,
+"series": "BZ"
 },
 "SUPREMEINF": {
 "band": 5,
@@ -1149,14 +1169,6 @@
 "band": 5,
 "series": "BE"
 },
-"TIERAMET": {
-"band": 5,
-"series": "BE"
-},
-"TIJARIA": {
-"band": 5,
-"series": "BE"
-},
 "TIL": {
 "band": 5,
 "series": "EQ"
@@ -1189,10 +1201,6 @@
 "band": 5,
 "series": "BE"
 },
-"UCAL": {
-"band": 5,
-"series": "BE"
-},
 "UDAYJEW": {
 "band": 5,
 "series": "BE"
@@ -1202,6 +1210,10 @@
 "series": "EQ"
 },
 "UGARSUGAR": {
+"band": 5,
+"series": "BE"
+},
+"UNIVAFOODS": {
 "band": 5,
 "series": "BE"
 },
@@ -1245,13 +1257,13 @@
 "band": 5,
 "series": "BE"
 },
-"VISAKAIND": {
-"band": 5,
-"series": "BE"
-},
 "VISL": {
 "band": 5,
 "series": "EQ"
+},
+"WARDINMOBI": {
+"band": 5,
+"series": "BZ"
 },
 "WEL": {
 "band": 5,
@@ -1274,6 +1286,10 @@
 "series": "EQ"
 },
 "ABDL": {
+"band": 10,
+"series": "EQ"
+},
+"ABINFRA": {
 "band": 10,
 "series": "EQ"
 },
@@ -1301,11 +1317,19 @@
 "band": 10,
 "series": "EQ"
 },
+"ALKALI": {
+"band": 10,
+"series": "EQ"
+},
 "ALLCARGO": {
 "band": 10,
 "series": "EQ"
 },
 "ALPHAGEO": {
+"band": 10,
+"series": "EQ"
+},
+"ANJALILAB": {
 "band": 10,
 "series": "EQ"
 },
@@ -1330,10 +1354,6 @@
 "series": "EQ"
 },
 "AUGMONT": {
-"band": 10,
-"series": "EQ"
-},
-"AVROIND": {
 "band": 10,
 "series": "EQ"
 },
@@ -1410,10 +1430,6 @@
 "series": "EQ"
 },
 "DHOOTTRANS": {
-"band": 10,
-"series": "EQ"
-},
-"DHRUV": {
 "band": 10,
 "series": "EQ"
 },
@@ -1553,6 +1569,10 @@
 "band": 10,
 "series": "EQ"
 },
+"ISFT": {
+"band": 10,
+"series": "EQ"
+},
 "JINDWORLD": {
 "band": 10,
 "series": "EQ"
@@ -1654,6 +1674,10 @@
 "series": "EQ"
 },
 "MANGALAM": {
+"band": 10,
+"series": "EQ"
+},
+"MANUGRAPH": {
 "band": 10,
 "series": "EQ"
 },
@@ -1794,6 +1818,10 @@
 "series": "EQ"
 },
 "SHAHALLOYS": {
+"band": 10,
+"series": "EQ"
+},
+"SHALPAINTS": {
 "band": 10,
 "series": "EQ"
 },
@@ -1968,6 +1996,10 @@
 "ZENITHEXPO": {
 "band": 10,
 "series": "EQ"
+},
+"CAMLIN-RE1": {
+"band": 40,
+"series": "BE"
 }
 },
 "events": [
@@ -2098,6 +2130,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/Authum123_23122026193202_Coveringletter.pdf"
 },
 {
+"symbol": "AIROLAM",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Airo Lam limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is re",
+"link": "-"
+},
+{
 "symbol": "ALKALI",
 "date": "2026-12-21",
 "kind": "result",
@@ -2204,6 +2244,14 @@
 "title": "Insolvency (CIRP)",
 "detail": "Auri Grow India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
 "link": "https://nsearchives.nseindia.in/corporate/GODHA_23122026112427_3rd_CoC_Meeting_Outcome_-_Auri_Grow_India_Limited_NSE.pdf"
+},
+{
+"symbol": "AUTOIND",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Autoline Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "-"
 },
 {
 "symbol": "AXISBANK",
@@ -2434,6 +2482,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_249_20261216_113632729_WEB.html"
 },
 {
+"symbol": "BRITANNIA",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from the Assessment Unit (Faceless Assessment), Income Tax",
+"link": "https://nsearchives.nseindia.in/corporate/BRITANNIA1_24122026183558_Intimation_signed.pdf"
+},
+{
 "symbol": "CAMS",
 "date": "2027-01-25",
 "kind": "meeting",
@@ -2627,6 +2684,24 @@
 "link": "https://nsearchives.nseindia.in/corporate/DCMSHRIRAM_21122026171353_DCMESGSCORE21DEC2026SIGNED.pdf"
 },
 {
+"symbol": "DEEPAKFERT",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Deepak Fertilizers And Petrochemicals Corporation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DEEPAKFERT_24122026183454_Intimation_to_Stock_Exchange.pdf"
+},
+{
+"symbol": "DEVYANI",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Devyani International Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/DEVYANI_ROID_106313_KMP_Doc.zip"
+},
+{
 "symbol": "DHRUV",
 "date": "2026-12-22",
 "kind": "result",
@@ -2686,6 +2761,15 @@
 "title": "Litigation",
 "detail": "Dreamfolks Services Limited has informed the Exchange about disposal of GST Show Cause Notice.",
 "link": "https://nsearchives.nseindia.in/corporate/DREAMFOLKS24_24122026150252_GST_disposal_SCN_Final.pdf"
+},
+{
+"symbol": "DRREDDY",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026184042_SE_GST_Penalty_signed.pdf"
 },
 {
 "symbol": "DRREDDY",
@@ -3659,6 +3743,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/MINDACORP_23122026185818_GSTORDEREMEsd.pdf"
 },
 {
+"symbol": "MINDACORP",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Minda Corporation Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MINDACORP_24122026184037_SESESGRATINGNSEBSESD.pdf"
+},
+{
 "symbol": "MINDTECK",
 "date": "2027-02-10",
 "kind": "meeting",
@@ -4125,6 +4218,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Shiv Aum Steels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "https://nsearchives.nseindia.in/corporate/AAFCS9987G_23122026164216_Outcome.pdf"
+},
+{
+"symbol": "SHREDIGCEM",
+"date": "2027-01-27",
+"kind": "meeting",
+"title": "Results",
+"detail": "Shree Digvijay Cement Company Limited has informed the Exchange about Board Meeting to be held on 27-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_114_20261224_184502346_WEB.html"
 },
 {
 "symbol": "SHRENIK",
@@ -4646,6 +4747,15 @@
 "title": "Fund raising",
 "detail": "Vineet Laboratories Limited has informed the Exchange about Board Meeting to be held on 23-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19540_20261216_145301174_WEB.html"
+},
+{
+"symbol": "VIPIND",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Please find attached intimation",
+"link": "https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_24122026183945_SEUpload.pdf"
 },
 {
 "symbol": "VISL",
