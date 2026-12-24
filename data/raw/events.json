@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T12:34:40Z",
+"fetchedAt": "2026-12-24T12:45:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T12:34:34Z",
+"fetchedAt": "2026-12-24T12:45:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T12:34:36Z",
+"fetchedAt": "2026-12-24T12:45:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T12:34:40Z",
-"count": 326,
+"fetchedAt": "2026-12-24T12:45:33Z",
+"count": 327,
 "error": null
 }
 },
@@ -2906,6 +2906,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Gravita India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
 "link": "https://nsearchives.nseindia.in/corporate/GRAVITA_15122026102959_Replyfinal.pdf"
+},
+{
+"symbol": "GREENLAM",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Greenlam Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/GREENLAMAW_24122026180116_Intimation_Show_Cause_Notice.pdf"
 },
 {
 "symbol": "GREENPANEL",
