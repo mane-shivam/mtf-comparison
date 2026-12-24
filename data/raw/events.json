@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T11:15:40Z",
+"fetchedAt": "2026-12-24T11:34:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:15:33Z",
+"fetchedAt": "2026-12-24T11:34:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:15:35Z",
+"fetchedAt": "2026-12-24T11:34:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:15:40Z",
-"count": 305,
+"fetchedAt": "2026-12-24T11:34:45Z",
+"count": 307,
 "error": null
 }
 },
@@ -2546,8 +2546,8 @@
 "date": "2027-01-11",
 "kind": "meeting",
 "title": "Results",
-"detail": "Canara Robeco Asset Management Company Limited has informed the Exchange about Board Meeting to be held on January 11, 2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the quarter and nine months en",
-"link": "https://nsearchives.nseindia.in/corporate/CRAMC_24122026163650_BMIntimation11Jan.pdf"
+"detail": "Canara Robeco Asset Management Company Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_25932_20261224_170309041_WEB.html"
 },
 {
 "symbol": "CREATIVEYE",
@@ -3240,6 +3240,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_24122026152331_STX_Merger.pdf"
 },
 {
+"symbol": "JUSTDIAL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+"link": "https://nsearchives.nseindia.in/corporate/Dimple_24122026164937_Regulation30.pdf"
+},
+{
 "symbol": "KALPATARU",
 "date": "2026-12-23",
 "kind": "news",
@@ -3904,6 +3913,15 @@
 "title": "Litigation",
 "detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_23122026132544_UpdateofGSTLitigation23122026.pdf"
+},
+{
+"symbol": "SAURASHCEM",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Further to our Intimation Letter No. B/SCL/SE/SS/264/2026-27 dated 26th September 2026, We would like to inform you that, upon filing the necessary response and supportingdocumentation, the Show Cause Notice proceedings initiated against th",
+"link": "https://nsearchives.nseindia.in/corporate/Saurashtra_24122026165222_IntimationRegulation30Notice.pdf"
 },
 {
 "symbol": "SBCL",
