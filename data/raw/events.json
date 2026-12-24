@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T12:00:37Z",
+"fetchedAt": "2026-12-24T12:15:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T12:00:31Z",
+"fetchedAt": "2026-12-24T12:15:47Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T12:00:32Z",
+"fetchedAt": "2026-12-24T12:15:48Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T12:00:37Z",
-"count": 316,
+"fetchedAt": "2026-12-24T12:15:52Z",
+"count": 320,
 "error": null
 }
 },
@@ -2118,8 +2118,8 @@
 "date": "2027-01-14",
 "kind": "meeting",
 "title": "Results",
-"detail": "ANGEL ONE LIMITED has informed the Exchange about Board Meeting to be held on January 14, 2027 inter-alia to consider and approve unaudited standalone and consolidated financial results (with Limited Review) for the quarter and nine months ",
-"link": "https://nsearchives.nseindia.in/corporate/ANGEL8896_24122026161853_Intimation.pdf"
+"detail": "ANGEL ONE LIMITED has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18748_20261224_173330703_WEB.html"
 },
 {
 "symbol": "ANSALAPI",
@@ -2936,6 +2936,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GTLINFRA1_21122026205207_GILSEReg30CIRP21122026.pdf"
 },
 {
+"symbol": "HATHWAY",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Reliance Industries Ltd has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026172444_HATHWAY.pdf"
+},
+{
 "symbol": "HCL-INSYS",
 "date": "2026-12-24",
 "kind": "news",
@@ -3323,8 +3332,8 @@
 "date": "2027-01-23",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/KMBLTAB_24122026172926_PriorIntimation.pdf"
+"detail": "Kotak Mahindra Bank Limited has informed the Exchange about Board Meeting to be held on 23-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1118_20261224_174535780_WEB.html"
 },
 {
 "symbol": "KRISHIVAL",
@@ -3342,6 +3351,14 @@
 "title": "Stake/pledge disclosure",
 "detail": "Kaveri Seed Company Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026150809_KSCL1.zip"
+},
+{
+"symbol": "KUNDANMM",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Kundan Minerals and Metals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above",
+"link": "-"
 },
 {
 "symbol": "LALITHAA",
@@ -3404,6 +3421,14 @@
 "title": "Litigation",
 "detail": "Likhitha Infrastructure Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/LIKHITHA_21122026180739_Regulation_30-_Litigation.pdf"
+},
+{
+"symbol": "LOYALTEX",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Loyal Textile Mills Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "-"
 },
 {
 "symbol": "LT",
@@ -4469,6 +4494,14 @@
 "title": "Auditor change",
 "detail": "UCO Bank has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/UCOBANK_23122026211633_NSEBSESCA.pdf"
+},
+{
+"symbol": "UJINPHARMA",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Results",
+"detail": "UJIN PHARMA LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28802_20261224_173808444_WEB.html"
 },
 {
 "symbol": "ULTRACEMCO",
