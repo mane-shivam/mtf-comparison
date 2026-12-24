@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T11:34:45Z",
+"fetchedAt": "2026-12-24T11:45:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:34:40Z",
+"fetchedAt": "2026-12-24T11:45:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:34:41Z",
+"fetchedAt": "2026-12-24T11:45:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:34:45Z",
-"count": 307,
+"fetchedAt": "2026-12-24T11:45:48Z",
+"count": 310,
 "error": null
 }
 },
@@ -2773,6 +2773,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/FCSSOFT_10122026144155_Clarification_Letter_NSE_10122026_SD_.pdf"
 },
 {
+"symbol": "FEDFINA",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Fedbank Financial Services Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/FEDFINA_24122026170455_SEIntimationCreditRatingsigned.pdf"
+},
+{
 "symbol": "FLAIR",
 "date": "2026-12-21",
 "kind": "result",
@@ -3507,6 +3516,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28631_20261218_155722468_WEB.html"
 },
 {
+"symbol": "MATANGI",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "Matangi Rubber Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/MATANGI_24122026170621_BM_OUTCOME.pdf"
+},
+{
 "symbol": "MEDICAMEQ",
 "date": "2026-12-21",
 "kind": "meeting",
@@ -4181,6 +4198,14 @@
 "title": "Director/KMP resigned",
 "detail": "Sundaram Clayton Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/SUNCLAY_ROID_106282_KMP_Doc.zip"
+},
+{
+"symbol": "SUPREMEINF",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_24122026171323_BM_Intimation__2_.pdf"
 },
 {
 "symbol": "SURYALAXMI",
