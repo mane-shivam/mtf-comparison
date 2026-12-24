@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T11:00:35Z",
+"fetchedAt": "2026-12-24T11:15:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:00:29Z",
+"fetchedAt": "2026-12-24T11:15:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:00:30Z",
+"fetchedAt": "2026-12-24T11:15:35Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T11:00:35Z",
-"count": 303,
+"fetchedAt": "2026-12-24T11:15:40Z",
+"count": 305,
 "error": null
 }
 },
@@ -2542,6 +2542,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2213_20261205_103609865_WEB.html"
 },
 {
+"symbol": "CRAMC",
+"date": "2027-01-11",
+"kind": "meeting",
+"title": "Results",
+"detail": "Canara Robeco Asset Management Company Limited has informed the Exchange about Board Meeting to be held on January 11, 2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the quarter and nine months en",
+"link": "https://nsearchives.nseindia.in/corporate/CRAMC_24122026163650_BMIntimation11Jan.pdf"
+},
+{
 "symbol": "CREATIVEYE",
 "date": "2026-12-22",
 "kind": "result",
@@ -3297,8 +3305,8 @@
 "date": "2027-02-02",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/LALPATHLAB_24122026162814_PriorIntimation_BMTW.pdf"
+"detail": "DR. LAL PATH LABS LTD. has informed the Exchange about Board Meeting to be held on 02-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13310_20261224_163331849_WEB.html"
 },
 {
 "symbol": "LAXMICOT",
@@ -4282,6 +4290,14 @@
 "title": "Regulatory/tax order",
 "detail": "Tamilnad Mercantile Bank Limited has informed the Exchange about Action(s) taken or orders passed by Madurai Bench of Madras High Court",
 "link": "https://nsearchives.nseindia.in/corporate/9659523378_23122026195401_105.pdf"
+},
+{
+"symbol": "TOLINS",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Tolins Tyres Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+"link": "https://nsearchives.nseindia.in/corporate/tolins_24122026162603_Covering_Letter.pdf"
 },
 {
 "symbol": "TONBO",
