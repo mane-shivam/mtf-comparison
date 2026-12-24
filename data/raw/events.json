@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T10:15:36Z",
+"fetchedAt": "2026-12-24T10:33:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T10:15:31Z",
+"fetchedAt": "2026-12-24T10:33:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T10:15:32Z",
+"fetchedAt": "2026-12-24T10:33:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T10:15:36Z",
-"count": 289,
+"fetchedAt": "2026-12-24T10:33:41Z",
+"count": 292,
 "error": null
 }
 },
@@ -2193,6 +2193,15 @@
 "date": "2026-12-24",
 "kind": "news",
 "level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "AYM Syntex Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026152257_22122026172842_AYMSYNTEX.pdf"
+},
+{
+"symbol": "AYMSYNTEX",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
 "title": "Litigation",
 "detail": "AYM Syntex Limited has informed the Exchange about Disclosure under Regulation 30 (LODR Regulations) Receipt of GST Order",
 "link": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_24122026135200_Intimation.pdf"
@@ -2932,6 +2941,15 @@
 "title": "Regulatory/tax order",
 "detail": "The Hi-Tech Gears Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/HITECHGEAR_23122026152313_Stx_GST-Order_Intimation_Sd.pdf"
+},
+{
+"symbol": "HUDCO",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Housing & Urban Development Corporation Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/HUDCO_24122026154959_FINAL_SE_DISCLOSURE.pdf"
 },
 {
 "symbol": "HYUNDAI",
@@ -4060,6 +4078,15 @@
 "title": "Director/KMP resigned",
 "detail": "Sundaram Clayton Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/SUNCLAY_ROID_106282_KMP_Doc.zip"
+},
+{
+"symbol": "SURYALAXMI",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Suryalakshmi Cotton Mills Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026153226_22122026190718_SURYALAXMI10.pdf"
 },
 {
 "symbol": "SVATANTRA",
