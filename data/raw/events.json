@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T09:45:48Z",
+"fetchedAt": "2026-12-24T10:00:48Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:45:42Z",
+"fetchedAt": "2026-12-24T10:00:42Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:45:43Z",
+"fetchedAt": "2026-12-24T10:00:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T09:45:48Z",
-"count": 279,
+"fetchedAt": "2026-12-24T10:00:48Z",
+"count": 284,
 "error": null
 }
 },
@@ -2860,6 +2860,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1828_20261221_192502534_WEB.html"
 },
 {
+"symbol": "HDFCAMC",
+"date": "2027-01-14",
+"kind": "meeting",
+"title": "Results",
+"detail": "HDFC ASSET MANAGEMENT COMPANY LIMITED has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16513_20261224_152232039_WEB.html"
+},
+{
 "symbol": "HDFCBANK",
 "date": "2027-01-16",
 "kind": "meeting",
@@ -2941,6 +2949,15 @@
 "title": "Regulatory/tax order",
 "detail": "Vodafone Idea Limited has informed the Exchange about announcement under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/IDEA_23122026115930_SEIntimationGSTsigned.pdf"
+},
+{
+"symbol": "IMAGICAA",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Imagicaaworld Entertainment Limited has informed the Exchange about Action(s) taken or orders passed - receipt of Show cause notice from the Office of the Assistant Commissioner of State Tax, Maharashtra - GST",
+"link": "https://nsearchives.nseindia.in/corporate/IMAGICAA_24122026152120_SE_Intimation.pdf"
 },
 {
 "symbol": "IMFA",
@@ -3121,6 +3138,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/JSWCL_23122026132610_SEIntimation.pdf"
 },
 {
+"symbol": "JUBLFOOD",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Jubilant FoodWorks Limited has informed the Exchange about Merger of step- down subsidiary Companies",
+"link": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_24122026152331_STX_Merger.pdf"
+},
+{
 "symbol": "KALPATARU",
 "date": "2026-12-23",
 "kind": "news",
@@ -3162,6 +3188,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Krishival Foods Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "https://nsearchives.nseindia.in/corporate/EMPYREAN_10122026133455_Clarification.pdf"
+},
+{
+"symbol": "KSCL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Kaveri Seed Company Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026150809_KSCL1.zip"
 },
 {
 "symbol": "LALITHAA",
@@ -3974,6 +4009,15 @@
 "title": "Buyback",
 "detail": "Sudarshan Chemical Industries Limited has informed the Exchange about Buyback",
 "link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_24122026111255_BMOutcome24122026SIGNED.pdf"
+},
+{
+"symbol": "SUNCLAY",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Sundaram Clayton Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SUNCLAY_ROID_106282_KMP_Doc.zip"
 },
 {
 "symbol": "SVATANTRA",
