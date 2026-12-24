@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T10:00:48Z",
+"fetchedAt": "2026-12-24T10:15:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T10:00:42Z",
+"fetchedAt": "2026-12-24T10:15:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T10:00:44Z",
+"fetchedAt": "2026-12-24T10:15:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T10:00:48Z",
-"count": 284,
+"fetchedAt": "2026-12-24T10:15:36Z",
+"count": 289,
 "error": null
 }
 },
@@ -2097,6 +2097,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ALKALI_12122026212708_NSE_BM_273_Outcome_-_Explanation_-12122026signed.pdf"
 },
 {
+"symbol": "ALPSINDUS",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Alps Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "-"
+},
+{
 "symbol": "ANSALAPI",
 "date": "2026-12-23",
 "kind": "meeting",
@@ -2114,12 +2122,29 @@
 "link": "https://nsearchives.nseindia.in/corporate/AQYLON_ROID_106186_KMP_Doc.zip"
 },
 {
+"symbol": "AQYLON",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Aqylon Nexus Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/AQYLON_ROID_106285_KMP_Doc.zip"
+},
+{
 "symbol": "ARCOTECH",
 "date": "2026-12-21",
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Arcotech Limited has informed the Exchange about Board Meeting to be held on 21-Dec-2026 to consider and approve Fund raising/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_9494_20261221_191857744_WEB.html"
+},
+{
+"symbol": "ARENTERP",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Rajdarshan Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+"link": "-"
 },
 {
 "symbol": "ASMS",
@@ -3364,6 +3389,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21196_20261222_163412538_WEB.html"
 },
 {
+"symbol": "MANORG",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Mangalam Organics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Comp",
+"link": "-"
+},
+{
 "symbol": "MASTEK",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -3896,6 +3929,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Sindhu Trade Links Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_22122026184642_SINDHUTRAD.zip"
+},
+{
+"symbol": "SINDHUTRAD",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Rudra Sen Sindhu, Vir Sen Sindhu has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026152044_SINDHUTRAD10.pdf"
 },
 {
 "symbol": "SINTERCOM",
