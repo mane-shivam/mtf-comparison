@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T07:43:50Z",
+"fetchedAt": "2026-12-24T08:00:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T07:43:45Z",
+"fetchedAt": "2026-12-24T08:00:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T07:43:46Z",
+"fetchedAt": "2026-12-24T08:00:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T07:43:50Z",
-"count": 262,
+"fetchedAt": "2026-12-24T08:00:41Z",
+"count": 267,
 "error": null
 }
 },
@@ -2029,6 +2029,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ADL_22122026100840_results_revised_merged.pdf"
 },
 {
+"symbol": "ADVAIT",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Advait Energy Transitions Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/ADVAIT_ROID_106277_KMP_Doc.zip"
+},
+{
 "symbol": "AEROFLEX",
 "date": "2026-12-23",
 "kind": "meeting",
@@ -2337,6 +2346,15 @@
 "title": "Results \u00b7 Dividend",
 "detail": "Computer Age Management Services Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividen",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18776_20261223_144230999_WEB.html"
+},
+{
+"symbol": "CANBK",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Canara Bank has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/CANBK_24122026132409_LETTERSE.pdf"
 },
 {
 "symbol": "CANFINHOME",
@@ -2652,6 +2670,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/flair2016_09122026161401_Reply_to_NSE_Clarification_Letter.pdf"
 },
 {
+"symbol": "FRACTAL",
+"date": "2027-02-03",
+"kind": "meeting",
+"title": "Results",
+"detail": "Fractal Analytics Limited has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26732_20261224_132243571_WEB.html"
+},
+{
 "symbol": "GAIL",
 "date": "2026-12-22",
 "kind": "action",
@@ -2779,6 +2805,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "GTL Infrastructure Limited has informed the Exchange about filing of application by Indian Bank under Section 7 of the Insolvency and Bankruptcy Code, 2016",
 "link": "https://nsearchives.nseindia.in/corporate/GTLINFRA1_21122026205207_GILSEReg30CIRP21122026.pdf"
+},
+{
+"symbol": "HCL-INSYS",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "HCL Infosystems Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) of an intimation under sub-para 8 of Para B of Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/HCL-INSYS1_24122026131925_HCLI.pdf"
 },
 {
 "symbol": "HCLTECH",
@@ -3231,6 +3266,14 @@
 "title": "Credit rating update",
 "detail": "Man Infraconstruction Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/vishaladhav_22122026170245_MICL.pdf"
+},
+{
+"symbol": "MANKIND",
+"date": "2027-01-21",
+"kind": "meeting",
+"title": "Results",
+"detail": "MANKIND PHARMA LIMITED has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21117_20261224_133013469_WEB.html"
 },
 {
 "symbol": "MANOMAY",
