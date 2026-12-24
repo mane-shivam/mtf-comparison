@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T08:23:13Z",
+"fetchedAt": "2026-12-24T08:45:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:23:08Z",
+"fetchedAt": "2026-12-24T08:45:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:23:09Z",
+"fetchedAt": "2026-12-24T08:45:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T08:23:13Z",
-"count": 271,
+"fetchedAt": "2026-12-24T08:45:52Z",
+"count": 272,
 "error": null
 }
 },
@@ -2002,6 +2002,15 @@
 "title": "Interest payment",
 "detail": "Interest Payment",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=923GS2043"
+},
+{
+"symbol": "ABDL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Update on Litigation",
+"link": "https://nsearchives.nseindia.in/corporate/ABDINDIA_24122026140828_SE_-_Intimation_sd.pdf"
 },
 {
 "symbol": "ADANIENSOL",
