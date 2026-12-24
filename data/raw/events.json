@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T14:45:35Z",
+"fetchedAt": "2026-12-24T15:00:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T14:45:28Z",
+"fetchedAt": "2026-12-24T15:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T14:45:29Z",
+"fetchedAt": "2026-12-24T15:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T14:45:35Z",
-"count": 350,
+"fetchedAt": "2026-12-24T15:00:34Z",
+"count": 351,
 "error": null
 }
 },
@@ -4351,6 +4351,15 @@
 "title": "Board meeting",
 "detail": "SILGO RETAIL LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16785_20261221_175018810_WEB.html"
+},
+{
+"symbol": "SILLVERTON",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sillverton Industries Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SILLVERTON_24122026202518_high_court_order.pdf"
 },
 {
 "symbol": "SINDHUTRAD",
