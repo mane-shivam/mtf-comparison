@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-24T13:15:37Z",
+"fetchedAt": "2026-12-24T13:36:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:15:31Z",
+"fetchedAt": "2026-12-24T13:36:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:15:33Z",
+"fetchedAt": "2026-12-24T13:36:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:15:37Z",
-"count": 336,
+"fetchedAt": "2026-12-24T13:36:29Z",
+"count": 339,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-24",
+"date": "2026-12-28",
 "symbols": [
 "AMBUJACEM",
 "BANDHANBNK",
@@ -2998,7 +2998,7 @@
 "level": "watch",
 "title": "Litigation",
 "detail": "Greenlam Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/GREENLAMAW_24122026180116_Intimation_Show_Cause_Notice.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/GREENLAMAW_24122026185712_Update_on_Show_Cause_Notice_Greenlam_Limited_Dec_24_2026.pdf"
 },
 {
 "symbol": "GREENPANEL",
@@ -3356,6 +3356,15 @@
 "title": "Credit rating update",
 "detail": "Jindal Drilling And Industries Limited has informed the Exchange about Credit Rating- Revision by CRISIL.",
 "link": "https://nsearchives.nseindia.in/corporate/JINDRILL_24122026113806_JDILCreditRatingLertter.pdf"
+},
+{
+"symbol": "JKTYRE",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "JK Tyre & Industries Limited has informed the Exchange about Action(s) taken or orders passed - Update to our letter dated 13th October 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/JKTYRE_24122026184714_Reg30order.pdf"
 },
 {
 "symbol": "JNPR",
@@ -4153,6 +4162,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SCODA_23122026161935_covering.pdf"
 },
 {
+"symbol": "SDBL",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Som Distilleries & Breweries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SDBL_24122026185548_CREDITRATING.pdf"
+},
+{
 "symbol": "SEPC",
 "date": "2026-12-22",
 "kind": "news",
@@ -4356,6 +4374,14 @@
 "title": "Litigation",
 "detail": "SRF Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/ekta_maheshwari_24122026150802_SRFIntimation24122026.pdf"
+},
+{
+"symbol": "SRGHFL",
+"date": "2026-12-31",
+"kind": "meeting",
+"title": "Results",
+"detail": "SRG HOUSING FINANCE LIMITED has informed the Exchange about Board Meeting to be held on 31-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22272_20261224_185411281_WEB.html"
 },
 {
 "symbol": "STYLAMIND",
