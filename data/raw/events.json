@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-24T13:45:33Z",
+"fetchedAt": "2026-12-24T14:00:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:45:26Z",
+"fetchedAt": "2026-12-24T14:00:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:45:27Z",
+"fetchedAt": "2026-12-24T14:00:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-24T13:45:33Z",
-"count": 343,
+"fetchedAt": "2026-12-24T14:00:37Z",
+"count": 345,
 "error": null
 }
 },
@@ -2228,6 +2228,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_21378_20261222_211156019_WEB.html"
 },
 {
+"symbol": "ASPINWALL",
+"date": "2026-12-24",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange has sought clarification from Aspinwall and Company Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+"link": "-"
+},
+{
 "symbol": "ATLANTAA",
 "date": "2026-12-21",
 "kind": "result",
@@ -3177,6 +3185,15 @@
 "title": "Regulatory/tax order",
 "detail": "Vodafone Idea Limited has informed the Exchange about announcement under Regulation 30 of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/IDEA_23122026115930_SEIntimationGSTsigned.pdf"
+},
+{
+"symbol": "IDEA",
+"date": "2026-12-24",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vodafone Idea Limited has informed the Exchange about the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_24122026191916_SEIntimationGSTPenalty24122026Signed.pdf"
 },
 {
 "symbol": "IMAGICAA",
