@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T12:15:31Z",
+"fetchedAt": "2026-12-25T12:34:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T12:15:26Z",
+"fetchedAt": "2026-12-25T12:34:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T12:15:27Z",
+"fetchedAt": "2026-12-25T12:34:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T12:15:31Z",
-"count": 323,
+"fetchedAt": "2026-12-25T12:34:43Z",
+"count": 326,
 "error": null
 }
 },
@@ -2046,6 +2046,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ABDINDIA_24122026140828_SE_-_Intimation_sd.pdf"
 },
 {
+"symbol": "ABLBL",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+"link": "https://nsearchives.nseindia.in/corporate/ABLBL_25122026174859_SEIntimationDemandOrder24122026.pdf"
+},
+{
 "symbol": "ACUTAAS",
 "date": "2026-12-25",
 "kind": "news",
@@ -2196,6 +2205,14 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from Asset Reconstruction Company (India) Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basi",
 "link": "-"
+},
+{
+"symbol": "ARE&M",
+"date": "2027-02-05",
+"kind": "meeting",
+"title": "Results",
+"detail": "Amara Raja Energy & Mobility Limited has informed the Exchange about Board Meeting to be held on 05-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_421_20261225_175312759_WEB.html"
 },
 {
 "symbol": "ARENTERP",
@@ -4325,6 +4342,15 @@
 "title": "Director/KMP resigned",
 "detail": "Sundaram Clayton Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/SUNCLAY_ROID_106282_KMP_Doc.zip"
+},
+{
+"symbol": "SUNTECK",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sunteck Realty Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SUNTECK_25122026174548_SRL.pdf"
 },
 {
 "symbol": "SUPREMEINF",
