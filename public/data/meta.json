@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-25T07:46:43Z",
+  "generatedAt": "2026-12-25T07:54:09Z",
   "surveillance": {
-    "fetchedAt": "2026-12-25T07:45:27Z",
+    "fetchedAt": "2026-12-25T07:52:51Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 435,
-        "fetchedAt": "2026-12-25T07:45:27Z",
+        "fetchedAt": "2026-12-25T07:52:51Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-25T07:45:34Z",
+    "fetchedAt": "2026-12-25T07:52:59Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-25T07:45:27Z",
+        "fetchedAt": "2026-12-25T07:52:52Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-25T07:45:29Z",
+        "fetchedAt": "2026-12-25T07:52:53Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-25T07:45:34Z",
+        "fetchedAt": "2026-12-25T07:52:59Z",
         "count": 303,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-25T07:46:43Z",
+    "fetchedAt": "2026-12-25T07:54:09Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-25T07:46:43Z",
+        "fetchedAt": "2026-12-25T07:54:09Z",
         "error": null
       },
       "var": {
