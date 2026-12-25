@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T07:00:32Z",
+"fetchedAt": "2026-12-25T07:15:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T07:00:28Z",
+"fetchedAt": "2026-12-25T07:15:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T07:00:29Z",
+"fetchedAt": "2026-12-25T07:15:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T07:00:32Z",
-"count": 302,
+"fetchedAt": "2026-12-25T07:15:37Z",
+"count": 303,
 "error": null
 }
 },
@@ -4503,6 +4503,15 @@
 "title": "Regulatory/tax order",
 "detail": "V-Mart Retail Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/VMART_23122026154503_OrderIntimation.pdf"
+},
+{
+"symbol": "VMM",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/VMMP2024_25122026123724_Intimation-SE.pdf"
 },
 {
 "symbol": "VNL",
