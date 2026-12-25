@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T11:00:33Z",
+"fetchedAt": "2026-12-25T11:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T11:00:28Z",
+"fetchedAt": "2026-12-25T11:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T11:00:29Z",
+"fetchedAt": "2026-12-25T11:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T11:00:33Z",
-"count": 320,
+"fetchedAt": "2026-12-25T11:15:34Z",
+"count": 321,
 "error": null
 }
 },
@@ -3581,6 +3581,14 @@
 "title": "Litigation",
 "detail": "Max Estates Limited has informed the Exchange about dropping of demand raised by GST Authorities of &#8377;2.59 Crore in the Company.",
 "link": "https://nsearchives.nseindia.in/corporate/MEL_25122026153027_20261225OrderMVIL.pdf"
+},
+{
+"symbol": "MEDPLUS",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "Intimation of Board Meeting under Regulation 29 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI LODR\")",
+"link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_25122026163903_BM_Intimation.pdf"
 },
 {
 "symbol": "MEGASTAR",
