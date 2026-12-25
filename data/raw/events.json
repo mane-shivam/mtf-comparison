@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T14:15:33Z",
+"fetchedAt": "2026-12-25T14:34:07Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T14:15:28Z",
+"fetchedAt": "2026-12-25T14:34:00Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T14:15:29Z",
+"fetchedAt": "2026-12-25T14:34:01Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T14:15:33Z",
-"count": 328,
+"fetchedAt": "2026-12-25T14:34:07Z",
+"count": 329,
 "error": null
 }
 },
@@ -4125,6 +4125,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Shrenik Limited has informed the Exchange about Prior Intimation of the 6th (Sixth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP).",
 "link": "https://nsearchives.nseindia.in/corporate/SHRENIK_23122026184030_Intimation_of_the_6th_CoC_Meeting.pdf"
+},
+{
+"symbol": "SHRENIK",
+"date": "2026-12-25",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Shrenik Limited has informed the Exchange about Outcome of the 6th (Sixth) Meeting of the Committee of Creditors (CoC) of Shrenik Limited (In CIRP",
+"link": "https://nsearchives.nseindia.in/corporate/SHRENIK_25122026195322_Outcome_6th_CoC_Meeting-signed.pdf"
 },
 {
 "symbol": "SHRIRAMFIN",
