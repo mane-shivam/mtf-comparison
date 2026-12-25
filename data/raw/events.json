@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T16:15:31Z",
+"fetchedAt": "2026-12-25T16:34:20Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T16:15:25Z",
+"fetchedAt": "2026-12-25T16:34:15Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T16:15:26Z",
+"fetchedAt": "2026-12-25T16:34:17Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T16:15:31Z",
-"count": 329,
+"fetchedAt": "2026-12-25T16:34:20Z",
+"count": 330,
 "error": null
 }
 },
@@ -3763,6 +3763,15 @@
 "title": "Results",
 "detail": "NESTLE INDIA LIMITED has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_3034_20261223_182354447_WEB.html"
+},
+{
+"symbol": "NETWORK18",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30(6) read with sub-para 20 of para A Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/Shambhu_25122026214605_NW18_GSTPenalty_25122026.pdf"
 },
 {
 "symbol": "NEUEON",
