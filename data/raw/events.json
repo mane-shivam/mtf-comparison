@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T11:15:34Z",
+"fetchedAt": "2026-12-25T11:34:49Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T11:15:29Z",
+"fetchedAt": "2026-12-25T11:34:43Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T11:15:30Z",
+"fetchedAt": "2026-12-25T11:34:44Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T11:15:34Z",
-"count": 321,
+"fetchedAt": "2026-12-25T11:34:49Z",
+"count": 322,
 "error": null
 }
 },
@@ -3587,8 +3587,8 @@
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results",
-"detail": "Intimation of Board Meeting under Regulation 29 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI LODR\")",
-"link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_25122026163903_BM_Intimation.pdf"
+"detail": "MEDPLUS HEALTH SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19887_20261225_165028440_WEB.html"
 },
 {
 "symbol": "MEGASTAR",
@@ -3893,6 +3893,15 @@
 "title": "Results out",
 "detail": "The Exchange has sought clarification from R&B Denims Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is ",
 "link": "-"
+},
+{
+"symbol": "RPTECH",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Rashi Peripherals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RASHI2024_25122026164509_BSE_NSE_intimation_Customs_order_25-12-2026.pdf"
 },
 {
 "symbol": "RUDRA",
