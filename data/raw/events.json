@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T08:33:41Z",
+"fetchedAt": "2026-12-25T08:43:09Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T08:33:34Z",
+"fetchedAt": "2026-12-25T08:43:03Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T08:33:35Z",
+"fetchedAt": "2026-12-25T08:43:04Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T08:33:41Z",
-"count": 304,
+"fetchedAt": "2026-12-25T08:43:09Z",
+"count": 305,
 "error": null
 }
 },
@@ -2044,6 +2044,15 @@
 "title": "Litigation",
 "detail": "Update on Litigation",
 "link": "https://nsearchives.nseindia.in/corporate/ABDINDIA_24122026140828_SE_-_Intimation_sd.pdf"
+},
+{
+"symbol": "ACUTAAS",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Acutaas Chemicals Limited has informed the Exchange about Action(s) initiated or orders passed - Receipt of Show Cause Notice from the CGST & CE, Surat",
+"link": "https://nsearchives.nseindia.in/corporate/AMIORG_25122026140752_Intimation_SCNswSigned.pdf"
 },
 {
 "symbol": "ADANIENSOL",
