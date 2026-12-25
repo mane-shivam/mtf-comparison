@@ -3,22 +3,6 @@
 "symbol": "BAJAJHCARE",
 "name": "Bajaj Healthcare Limited",
 "level": "watch",
-"text": "Bulk deal: J4S FINANCIAL SOLUTIONS LLP sold 236,850 shares at ₹460.81",
-"link": null,
-"at": "2026-12-16T13:32:08Z"
-},
-{
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "watch",
-"text": "Bulk deal: CLT RESEARCH TECH PRIVATE LTD sold 183,426 shares at ₹458.92",
-"link": null,
-"at": "2026-12-16T13:32:08Z"
-},
-{
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "watch",
 "text": "Bulk deal: NK SECURITIES RESEARCH PRIVATE LIMITED sold 345,482 shares at ₹457.99",
 "link": null,
 "at": "2026-12-16T13:32:08Z"
@@ -4798,5 +4782,21 @@
 "text": "Results on 10 Feb (board meeting announced)",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14314_20261225_145419983_WEB.html",
 "at": "2026-12-25T09:36:19Z"
+},
+{
+"symbol": "GREAVESCOT",
+"name": "Greaves Cotton Limited",
+"level": "alert",
+"text": "Exchange margin 25% → 100%: a broker leverage cut may follow",
+"link": null,
+"at": "2026-12-25T10:36:01Z"
+},
+{
+"symbol": "EMUDHRA",
+"name": "eMudhra Limited",
+"level": "good",
+"text": "Exchange margin 100% → 50%",
+"link": null,
+"at": "2026-12-25T10:36:01Z"
 }
 ]
