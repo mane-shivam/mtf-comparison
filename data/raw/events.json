@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T08:43:09Z",
+"fetchedAt": "2026-12-25T09:00:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T08:43:03Z",
+"fetchedAt": "2026-12-25T09:00:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T08:43:04Z",
+"fetchedAt": "2026-12-25T09:00:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T08:43:09Z",
-"count": 305,
+"fetchedAt": "2026-12-25T09:00:31Z",
+"count": 308,
 "error": null
 }
 },
@@ -2625,6 +2625,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DEEPAKFERT_24122026183454_Intimation_to_Stock_Exchange.pdf"
 },
 {
+"symbol": "DEEPAKFERT",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Deepak Fertilizers And Petrochemicals Corporation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DEEPAKFERT_25122026141813_Intimation_to_Stock_Exchanges.pdf"
+},
+{
 "symbol": "DEVYANI",
 "date": "2026-12-24",
 "kind": "news",
@@ -3213,6 +3222,15 @@
 "title": "Credit rating update",
 "detail": "Juniper Green Energy Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/JGEL2025_23122026205308_2026_12_23-Reg_30-Upgrade-Credit_Rating-ICRA-Kite.pdf"
+},
+{
+"symbol": "JSFB",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Jana Small Finance Bank Limited regarding the update on Credit Rating received by India Ratings and Research Private Limited. Rating watch with negative implication resolved and updated to stable. The updated rating is ''A'' with stable out",
+"link": "https://nsearchives.nseindia.in/corporate/JSFBNSE_25122026141817_STX_CRA.pdf"
 },
 {
 "symbol": "JSWCEMENT",
@@ -4503,6 +4521,15 @@
 "title": "Regulatory/tax order",
 "detail": "Please find enclosed intimation.",
 "link": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_22122026121049_StockExchangeIntimationsigned.pdf"
+},
+{
+"symbol": "VISL",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Please find enclosed the intimation under Regulation 30 of LODR.",
+"link": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_25122026141731_SE_Intimation_-_25122026_signed.pdf"
 },
 {
 "symbol": "VIVIMEDLAB",
