@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T12:45:33Z",
+"fetchedAt": "2026-12-25T13:00:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T12:45:28Z",
+"fetchedAt": "2026-12-25T13:00:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T12:45:29Z",
+"fetchedAt": "2026-12-25T13:00:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T12:45:33Z",
-"count": 326,
+"fetchedAt": "2026-12-25T13:00:32Z",
+"count": 328,
 "error": null
 }
 },
@@ -2989,6 +2989,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/GREEN_24122026114936_Updates_24122026.pdf"
 },
 {
+"symbol": "GTECJAINX",
+"date": "2026-12-29",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/KEERTI_25122026182929_Letter_to_NSE_G-TEC__Intimation_of_BM__2___1_.pdf"
+},
+{
 "symbol": "HATHWAY",
 "date": "2026-12-24",
 "kind": "news",
@@ -4479,6 +4487,15 @@
 "title": "Director/KMP resigned",
 "detail": "Tonbo Imaging India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/TONBO_ROID_106240_KMP_Doc.zip"
+},
+{
+"symbol": "TORNTPOWER",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Torrent Power Limited has informed the Exchange about receipt of the order from High Court of Judicature of Bombay in the matter pertaining to Public Interest Litigation",
+"link": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_25122026181438_PIL_DIsclosure.pdf"
 },
 {
 "symbol": "TRANSWORLD",
