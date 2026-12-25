@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T09:15:34Z",
+"fetchedAt": "2026-12-25T09:34:03Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T09:15:29Z",
+"fetchedAt": "2026-12-25T09:33:58Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T09:15:29Z",
+"fetchedAt": "2026-12-25T09:33:58Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T09:15:34Z",
-"count": 309,
+"fetchedAt": "2026-12-25T09:34:03Z",
+"count": 312,
 "error": null
 }
 },
@@ -2298,6 +2298,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BAJAJNEAPS1_23122026180325_SE_Intimation_SC_Judgement_Levy_Sugar_Price_23122026.pdf"
 },
 {
+"symbol": "BASF",
+"date": "2027-02-10",
+"kind": "meeting",
+"title": "Results",
+"detail": "BASF INDIA LIMITED has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_203_20261225_145304552_WEB.html"
+},
+{
 "symbol": "BBL",
 "date": "2027-01-29",
 "kind": "meeting",
@@ -2737,6 +2745,14 @@
 "title": "Stake/pledge disclosure",
 "detail": "Rhea Jain has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_24122026150447_ENDURANCE101.pdf"
+},
+{
+"symbol": "ENDURANCE",
+"date": "2027-02-10",
+"kind": "meeting",
+"title": "Results",
+"detail": "Endurance Technologies Limited has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14314_20261225_145419983_WEB.html"
 },
 {
 "symbol": "EQUITASBNK",
@@ -3586,6 +3602,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from One Mobikwik Systems Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the C",
 "link": "https://nsearchives.nseindia.in/corporate/MOBIKWIK_10122026151010_Company_response_09122026.pdf"
+},
+{
+"symbol": "MONARCH",
+"date": "2026-12-25",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Monarch Networth Capital Limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals - SEBI has granted a certificate of registration to Monarch Inflection Opportunitie",
+"link": "https://nsearchives.nseindia.in/corporate/MONARCH_25122026145250_IntimationSIGNED.pdf"
 },
 {
 "symbol": "MONEYBOXX",
