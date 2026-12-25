@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-25T06:45:36Z",
+"fetchedAt": "2026-12-25T07:00:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-25T06:45:31Z",
+"fetchedAt": "2026-12-25T07:00:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-25T06:45:32Z",
+"fetchedAt": "2026-12-25T07:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-25T06:45:36Z",
-"count": 301,
+"fetchedAt": "2026-12-25T07:00:32Z",
+"count": 302,
 "error": null
 }
 },
@@ -4049,6 +4049,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of Demand order in Form GST DRC-07 dated December 22, 2026, issued under Section 73 of the Uttar Pradesh Goods and Services Tax Act, 2017/ Central Goods and Ser",
 "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_23122026125145_31_GST_Demand_order.pdf"
+},
+{
+"symbol": "SMT",
+"date": "2026-12-25",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of Demand order in Form GST DRC-07 dated December 24, 2026, issued under Section 73 of the Delhi Goods and Services Tax Act, 2017/ Central Goods and Services Ta",
+"link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_25122026122143_33_GST_Demand_order_Delhi_25-12-2026.pdf"
 },
 {
 "symbol": "SONAMLTD",
