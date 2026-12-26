@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-26T07:15:33Z",
+"fetchedAt": "2026-12-26T07:34:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-26T07:15:27Z",
+"fetchedAt": "2026-12-26T07:34:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-26T07:15:28Z",
+"fetchedAt": "2026-12-26T07:34:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-26T07:15:33Z",
-"count": 274,
+"fetchedAt": "2026-12-26T07:34:52Z",
+"count": 275,
 "error": null
 }
 },
@@ -3408,6 +3408,15 @@
 "title": "Results out",
 "detail": "Mehta Hitech Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
 "link": "https://nsearchives.nseindia.in/corporate/MEHTA_25122026173448_Board_Meeting_Outcome_final.pdf"
+},
+{
+"symbol": "MHRIL",
+"date": "2026-12-26",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Mahindra Holidays & Resorts India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/MHRIL_26122026125511_SEFiling.pdf"
 },
 {
 "symbol": "MILEGEARS",
