@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-26T13:15:31Z",
+"fetchedAt": "2026-12-26T13:34:07Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-26T13:15:25Z",
+"fetchedAt": "2026-12-26T13:34:02Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-26T13:15:26Z",
+"fetchedAt": "2026-12-26T13:34:02Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-26T13:15:31Z",
-"count": 277,
+"fetchedAt": "2026-12-26T13:34:07Z",
+"count": 279,
 "error": null
 }
 },
@@ -2620,6 +2620,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_24122026191010_24-12-2026-Reg_30_-Disc_24-12-26-signed.pdf"
 },
 {
+"symbol": "DOMS",
+"date": "2026-12-26",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "DOMS Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/DOMS_ROID_106349_KMP_Doc.zip"
+},
+{
 "symbol": "DPSCLTD",
 "date": "2026-12-23",
 "kind": "news",
@@ -2775,6 +2784,14 @@
 "title": "Litigation",
 "detail": "Go Digit General Insurance Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/GODIGITGI_25122026153404_GDGIL_-_Stock_Exchange_Intimation_-_GST_Demand_Order.pdf"
+},
+{
+"symbol": "GOODLUCK",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "inter alia to consider other business matters:1. Scheme of Amalgamation of Goodluck Defence and Aerospace Limited and Goodluck Green Energy Limited with Goodluck India Limited and other connected matter.2. Any other item.",
+"link": "https://nsearchives.nseindia.in/corporate/GOODLUCK_26122026185903_Intimation.pdf"
 },
 {
 "symbol": "GRASIM",
