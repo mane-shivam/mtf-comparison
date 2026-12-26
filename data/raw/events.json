@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-26T06:34:38Z",
+"fetchedAt": "2026-12-26T06:45:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-26T06:34:33Z",
+"fetchedAt": "2026-12-26T06:45:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-26T06:34:34Z",
+"fetchedAt": "2026-12-26T06:45:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-26T06:34:38Z",
-"count": 273,
+"fetchedAt": "2026-12-26T06:45:31Z",
+"count": 274,
 "error": null
 }
 },
@@ -4300,6 +4300,15 @@
 "title": "Regulatory/tax order",
 "detail": "WAAREEENER: Waaree Energies Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
 "link": "https://nsearchives.nseindia.in/corporate/WAAREE_23122026170547_GSTOrder_signed.pdf"
+},
+{
+"symbol": "WHIRLPOOL",
+"date": "2026-12-26",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Whirlpool of India Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_26122026121101_Disclosure.pdf"
 },
 {
 "symbol": "XLENERGY",
