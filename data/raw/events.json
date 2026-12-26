@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-26T04:00:36Z",
+"fetchedAt": "2026-12-26T04:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-26T04:00:31Z",
+"fetchedAt": "2026-12-26T04:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-26T04:00:31Z",
+"fetchedAt": "2026-12-26T04:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-26T04:00:36Z",
-"count": 272,
+"fetchedAt": "2026-12-26T04:15:34Z",
+"count": 273,
 "error": null
 }
 },
@@ -3602,6 +3602,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from PTC India Financial Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
 "link": "https://nsearchives.nseindia.in/corporate/PFS_10122026130505_ReplytoNSE.pdf"
+},
+{
+"symbol": "PIIND",
+"date": "2026-12-26",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "PI Industries Limited has informed the Exchange about receipt of an Order under Section 73 from the Department of Goods and Service Tax, Maharashtra",
+"link": "https://nsearchives.nseindia.in/corporate/PIIND_26122026093325_GSTOrderDisclosureFsd.pdf"
 },
 {
 "symbol": "PRISMOYO",
