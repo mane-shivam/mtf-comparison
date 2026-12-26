@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-25T16:34:10Z",
+"fetchedAt": "2026-12-26T01:34:08Z",
 "count": 2249,
 "rows": [
 {
@@ -8023,15 +8023,6 @@
 "ownPct": 31.15
 },
 {
-"symbol": "JSWINFRA",
-"name": "JSW INFRASTRUCTURE LTD",
-"isin": "INE880J01026",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.21,
-"ownPct": 31.15
-},
-{
 "symbol": "AVL",
 "name": "ADITYA VISION LIMITED",
 "isin": "INE679V01027",
@@ -8143,6 +8134,15 @@
 "symbol": "CREST",
 "name": "CREST VENTURES LIMITED",
 "isin": "INE559D01011",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.21,
+"ownPct": 31.15
+},
+{
+"symbol": "JSWINFRA",
+"name": "JSW INFRASTRUCTURE LTD",
+"isin": "INE880J01026",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.21,
@@ -9778,6 +9778,15 @@
 "ownPct": 32.47
 },
 {
+"symbol": "HAPPSTMNDS",
+"name": "HAPPIEST MINDS TECHNO LTD",
+"isin": "INE419U01012",
+"exchange": "NSE",
+"type": "equity",
+"lev": 3.08,
+"ownPct": 32.47
+},
+{
 "symbol": "SHRIRAMPPS",
 "name": "SHRIRAM PROPERTIES LTD",
 "isin": "INE217L01019",
@@ -9862,15 +9871,6 @@
 "symbol": "EXPLEOSOL",
 "name": "EXPLEO SOLUTIONS LIMITED",
 "isin": "INE201K01015",
-"exchange": "NSE",
-"type": "equity",
-"lev": 3.08,
-"ownPct": 32.47
-},
-{
-"symbol": "HAPPSTMNDS",
-"name": "HAPPIEST MINDS TECHNO LTD",
-"isin": "INE419U01012",
 "exchange": "NSE",
 "type": "equity",
 "lev": 3.08,
@@ -16699,18 +16699,18 @@
 "ownPct": 37.88
 },
 {
-"symbol": "ALPHAGEO",
-"name": "ALPHAGEO (INDIA) LIMITED",
-"isin": "INE137C01018",
+"symbol": "MITSU",
+"name": "MITSU CHEM PLAST LIMITED",
+"isin": "INE317V01016",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.64,
 "ownPct": 37.88
 },
 {
-"symbol": "MITSU",
-"name": "MITSU CHEM PLAST LIMITED",
-"isin": "INE317V01016",
+"symbol": "ALPHAGEO",
+"name": "ALPHAGEO (INDIA) LIMITED",
+"isin": "INE137C01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.64,
@@ -17032,6 +17032,15 @@
 "ownPct": 38.46
 },
 {
+"symbol": "AEGISLOG",
+"name": "AEGIS LOGISTICS LIMITED",
+"isin": "INE208C01025",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.6,
+"ownPct": 38.46
+},
+{
 "symbol": "COFFEEDAY",
 "name": "COFFEE DAY ENTERPRISE LTD",
 "isin": "INE335K01011",
@@ -17107,15 +17116,6 @@
 "symbol": "JITFINFRA",
 "name": "JITF INFRALOGISTICS LTD",
 "isin": "INE863T01013",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.6,
-"ownPct": 38.46
-},
-{
-"symbol": "AEGISLOG",
-"name": "AEGIS LOGISTICS LIMITED",
-"isin": "INE208C01025",
 "exchange": "NSE",
 "type": "equity",
 "lev": 2.6,
@@ -20209,24 +20209,6 @@
 "ownPct": 100.0
 },
 {
-"symbol": "VISAKAIND",
-"name": "VISAKA INDUSTRIES LIMITED",
-"isin": "INE392A01021",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
-"symbol": "ALMONDZ",
-"name": "ALMONDZ GLOBAL SEC LTD",
-"isin": "INE326B01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 1.0,
-"ownPct": 100.0
-},
-{
 "symbol": "CORDSCABLE",
 "name": "CORDS CABLE INDUS LTD.",
 "isin": "INE792I01017",
@@ -20239,6 +20221,24 @@
 "symbol": "BODALCHEM",
 "name": "BODAL CHEMICALS LTD",
 "isin": "INE338D01028",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.0,
+"ownPct": 100.0
+},
+{
+"symbol": "VISAKAIND",
+"name": "VISAKA INDUSTRIES LIMITED",
+"isin": "INE392A01021",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.0,
+"ownPct": 100.0
+},
+{
+"symbol": "ALMONDZ",
+"name": "ALMONDZ GLOBAL SEC LTD",
+"isin": "INE326B01035",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
