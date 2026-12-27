@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-27T14:16:43Z",
+  "generatedAt": "2026-12-27T14:35:10Z",
   "surveillance": {
-    "fetchedAt": "2026-12-27T14:15:27Z",
+    "fetchedAt": "2026-12-27T14:32:38Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 435,
-        "fetchedAt": "2026-12-27T14:15:27Z",
+        "fetchedAt": "2026-12-27T14:32:38Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-27T14:15:33Z",
+    "fetchedAt": "2026-12-27T14:32:44Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T14:15:28Z",
+        "fetchedAt": "2026-12-27T14:32:38Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T14:15:29Z",
+        "fetchedAt": "2026-12-27T14:32:39Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T14:15:33Z",
+        "fetchedAt": "2026-12-27T14:32:44Z",
         "count": 210,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-27T14:16:43Z",
+    "fetchedAt": "2026-12-27T14:35:10Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T14:16:43Z",
+        "fetchedAt": "2026-12-27T14:34:18Z",
         "error": null
       },
       "var": {
-        "status": "ok",
+        "status": "stale",
         "fetchedAt": "2026-12-27T13:35:58Z",
-        "error": null
+        "error": "no file in the last 6 days"
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T13:36:00Z",
+        "fetchedAt": "2026-12-27T14:35:07Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T13:36:00Z",
+        "fetchedAt": "2026-12-27T14:35:07Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T13:36:01Z",
+        "fetchedAt": "2026-12-27T14:35:08Z",
         "error": null
       },
       "pledge": {
@@ -71,12 +71,12 @@
     "kotak": {
       "fetchedAt": "2026-12-27T13:33:24Z",
       "count": 1757,
-      "status": "ok",
-      "error": null,
+      "status": "stale",
+      "error": "HTTPSConnectionPool(host='www.kotakneo.com', port=443): Read timed out. (read timeout=30)",
       "matched": 1757
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-27T13:33:47Z",
+      "fetchedAt": "2026-12-27T14:32:34Z",
       "count": 2249,
       "status": "ok",
       "error": null,
