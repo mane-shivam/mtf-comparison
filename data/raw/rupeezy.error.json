@@ -1,0 +1,5 @@
+{
+ "broker": "rupeezy",
+ "attemptedAt": "2026-12-27T07:41:39Z",
+ "error": "HTTPSConnectionPool(host='rupeezy.in', port=443): Read timed out. (read timeout=30)"
+}
