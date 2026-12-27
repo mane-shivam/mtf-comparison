@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-27T04:15:42Z",
+"fetchedAt": "2026-12-27T04:34:13Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-27T04:00:28Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-27T04:34:07Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-27T04:00:30Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-27T04:34:08Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-27T04:00:34Z",
+"status": "ok",
+"fetchedAt": "2026-12-27T04:34:13Z",
 "count": 209,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"error": null
 }
 },
 "ban": {
@@ -2278,7 +2278,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "BF UTILITIES LIMITED has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2586_20261222_155752353_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2586_20261222_155817169_WEB.html"
 },
 {
 "symbol": "BFUTILITIE",
@@ -2897,7 +2897,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Kohinoor Foods Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_185441947_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_184752850_WEB.html"
 },
 {
 "symbol": "KOTAKBANK",
@@ -3727,7 +3727,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_140345693_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
 },
 {
 "symbol": "VMM",
