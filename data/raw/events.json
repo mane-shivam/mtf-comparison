@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-27T09:45:36Z",
+"fetchedAt": "2026-12-27T10:00:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-27T09:45:29Z",
+"fetchedAt": "2026-12-27T10:00:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-27T09:45:31Z",
+"fetchedAt": "2026-12-27T10:00:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-27T09:45:36Z",
-"count": 209,
+"fetchedAt": "2026-12-27T10:00:38Z",
+"count": 210,
 "error": null
 }
 },
@@ -3755,6 +3755,14 @@
 "title": "Regulatory/tax order",
 "detail": "Whirlpool of India Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_26122026121101_Disclosure.pdf"
+},
+{
+"symbol": "YESBANK",
+"date": "2026-12-30",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Prior intimation under Regulation 29(1)(d) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) for the Board Meeting to be held on Decemb",
+"link": "https://nsearchives.nseindia.in/corporate/YESBANK_27122026152245_SE_Intimation_Reg_29_disclosure.pdf"
 },
 {
 "symbol": "ZEELEARN",
