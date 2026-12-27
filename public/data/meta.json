@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-27T09:16:38Z",
+  "generatedAt": "2026-12-27T09:36:37Z",
   "surveillance": {
-    "fetchedAt": "2026-12-27T09:15:23Z",
+    "fetchedAt": "2026-12-27T09:33:50Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 435,
-        "fetchedAt": "2026-12-27T09:15:23Z",
+        "fetchedAt": "2026-12-27T09:33:50Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-27T09:15:28Z",
+    "fetchedAt": "2026-12-27T09:33:55Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T09:15:23Z",
+        "fetchedAt": "2026-12-27T09:33:50Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T09:15:24Z",
+        "fetchedAt": "2026-12-27T09:33:51Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T09:15:28Z",
+        "fetchedAt": "2026-12-27T09:33:55Z",
         "count": 209,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-27T09:16:38Z",
+    "fetchedAt": "2026-12-27T09:36:37Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T09:16:38Z",
+        "fetchedAt": "2026-12-27T09:35:29Z",
         "error": null
       },
       "var": {
@@ -46,37 +46,37 @@
         "error": "no file in the last 6 days"
       },
       "mwpl": {
-        "status": "stale",
-        "fetchedAt": "2026-12-27T07:45:36Z",
-        "error": "no file in the last 6 days"
+        "status": "ok",
+        "fetchedAt": "2026-12-27T09:36:35Z",
+        "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-27T08:36:15Z",
+        "fetchedAt": "2026-12-27T09:36:35Z",
         "error": null
       },
       "deals": {
-        "status": "stale",
-        "fetchedAt": "2026-12-27T07:45:37Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/bulk.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-27T09:36:36Z",
+        "error": null
       },
       "pledge": {
         "status": "stale",
         "fetchedAt": "2026-12-25T10:36:01Z",
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-pledged-data"
+        "error": "only 0 pledge rows"
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-12-27T08:34:13Z",
+      "fetchedAt": "2026-12-27T09:33:24Z",
       "count": 1757,
       "status": "ok",
       "error": null,
       "matched": 1757
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-27T08:34:35Z",
+      "fetchedAt": "2026-12-27T09:33:46Z",
       "count": 2249,
       "status": "ok",
       "error": null,
