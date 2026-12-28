@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T09:00:34Z",
+"fetchedAt": "2026-12-28T09:15:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T09:00:29Z",
+"fetchedAt": "2026-12-28T09:15:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T09:00:30Z",
+"fetchedAt": "2026-12-28T09:15:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T09:00:34Z",
-"count": 123,
+"fetchedAt": "2026-12-28T09:15:31Z",
+"count": 124,
 "error": null
 }
 },
@@ -2279,6 +2279,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/EXIDEIND_28122026131612_sdSEBMDEC2026.pdf"
 },
 {
+"symbol": "FCONSUMER",
+"date": "2026-12-28",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Future Consumer Limited has informed the Exchange about meeting of committee of creditors",
+"link": "https://nsearchives.nseindia.in/corporate/FCEL1_28122026143717_Intimation_of_5th_meeting_of_CoC.pdf"
+},
+{
 "symbol": "FRACTAL",
 "date": "2027-02-03",
 "kind": "meeting",
@@ -3018,8 +3027,8 @@
 "date": "2026-12-30",
 "kind": "meeting",
 "title": "Fund raising",
-"detail": "Prior intimation under Regulation 29(1)(d) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) for the Board Meeting to be held on Decemb",
-"link": "https://nsearchives.nseindia.in/corporate/YESBANK_27122026152245_SE_Intimation_Reg_29_disclosure.pdf"
+"detail": "YES Bank Limited has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2304_WebXMLFile_20261228_143333831.xml"
 }
 ]
 }
