@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T10:34:25Z",
+"fetchedAt": "2026-12-28T10:45:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T10:34:20Z",
+"fetchedAt": "2026-12-28T10:45:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T10:34:21Z",
+"fetchedAt": "2026-12-28T10:45:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T10:34:25Z",
-"count": 130,
+"fetchedAt": "2026-12-28T10:45:41Z",
+"count": 131,
 "error": null
 }
 },
@@ -2070,6 +2070,14 @@
 "title": "Regulatory/tax order",
 "detail": "An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017 ( Acts ) for FY 202",
 "link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf"
+},
+{
+"symbol": "ATUL",
+"date": "2027-01-22",
+"kind": "meeting",
+"title": "Results",
+"detail": "ATUL LTD has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_205_20261228_161425912_WEB.html"
 },
 {
 "symbol": "AXISBANK",
