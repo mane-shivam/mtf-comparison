@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T13:45:32Z",
+"fetchedAt": "2026-12-28T14:00:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T13:45:27Z",
+"fetchedAt": "2026-12-28T14:00:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T13:45:28Z",
+"fetchedAt": "2026-12-28T14:00:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T13:45:32Z",
-"count": 157,
+"fetchedAt": "2026-12-28T14:00:32Z",
+"count": 160,
 "error": null
 }
 },
@@ -2170,6 +2170,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf"
 },
 {
+"symbol": "BKMINDST",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
+"link": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf"
+},
+{
 "symbol": "BLUESTARCO",
 "date": "2027-01-28",
 "kind": "meeting",
@@ -2685,6 +2693,15 @@
 },
 {
 "symbol": "MAHLOG",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Mahindra Logistics Limited has informed the Exchange about the intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_28122026183348_SEintimationforpenaltyunderreg30_UttarakhandSigned.pdf"
+},
+{
+"symbol": "MAHLOG",
 "date": "2027-01-25",
 "kind": "meeting",
 "title": "Results",
@@ -3050,6 +3067,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of Demand order in Form GST DRC-07 dated December 24, 2026, issued under Section 73 of the Delhi Goods and Services Tax Act, 2017/ Central Goods and Services Ta",
 "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_25122026122143_33_GST_Demand_order_Delhi_25-12-2026.pdf"
+},
+{
+"symbol": "SPANDANA",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Spandana Sphoorty Financial Limited has informed the Exchange about Credit Rating- New",
+"link": "https://nsearchives.nseindia.in/corporate/SPANDANA_28122026192347_SE_Intimation.pdf"
 },
 {
 "symbol": "SPECTSTM",
