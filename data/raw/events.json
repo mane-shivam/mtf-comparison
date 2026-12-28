@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T15:34:19Z",
+"fetchedAt": "2026-12-28T15:45:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T15:34:14Z",
+"fetchedAt": "2026-12-28T15:45:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T15:34:15Z",
+"fetchedAt": "2026-12-28T15:45:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T15:34:19Z",
-"count": 166,
+"fetchedAt": "2026-12-28T15:45:33Z",
+"count": 167,
 "error": null
 }
 },
@@ -2017,6 +2017,14 @@
 "title": "Regulatory/tax order",
 "detail": "Acutaas Chemicals Limited has informed the Exchange about Action(s) initiated or orders passed - Receipt of Show Cause Notice from the CGST & CE, Surat",
 "link": "https://nsearchives.nseindia.in/corporate/AMIORG_25122026140752_Intimation_SCNswSigned.pdf"
+},
+{
+"symbol": "ADANIPOWER",
+"date": "2027-01-20",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf"
 },
 {
 "symbol": "AFIL",
