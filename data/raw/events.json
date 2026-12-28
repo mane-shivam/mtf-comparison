@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T06:15:31Z",
+"fetchedAt": "2026-12-28T06:34:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:15:26Z",
+"fetchedAt": "2026-12-28T06:34:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:15:27Z",
+"fetchedAt": "2026-12-28T06:34:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:15:31Z",
-"count": 111,
+"fetchedAt": "2026-12-28T06:34:41Z",
+"count": 112,
 "error": null
 }
 },
@@ -2811,6 +2811,14 @@
 "title": "Board meeting",
 "detail": "TECIL CHEMICALS AND HYDRO POWER LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve Reduction of capital/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_578_20261222_194608937_WEB.html"
+},
+{
+"symbol": "TEMBO",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Tembo Global Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above th",
+"link": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf"
 },
 {
 "symbol": "TORNTPOWER",
