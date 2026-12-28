@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T11:45:40Z",
+"fetchedAt": "2026-12-28T12:00:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:45:35Z",
+"fetchedAt": "2026-12-28T12:00:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:45:36Z",
+"fetchedAt": "2026-12-28T12:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:45:40Z",
-"count": 137,
+"fetchedAt": "2026-12-28T12:00:33Z",
+"count": 139,
 "error": null
 }
 },
@@ -2540,8 +2540,8 @@
 "date": "2027-02-03",
 "kind": "meeting",
 "title": "Results",
-"detail": "To inter-alia consider and approve the Unaudited Financial Results of the Company for the quarter and nine months ended 31st December, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/KANSAINER_28122026171310_Seintimation-3rd_Feb_BM_and_CTW_signed.pdf"
+"detail": "KANSAI NEROLAC PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1149_20261228_171656600_WEB.html"
 },
 {
 "symbol": "KOHINOOR",
@@ -2588,8 +2588,8 @@
 "date": "2027-01-04",
 "kind": "meeting",
 "title": "Board meeting",
-"detail": "To consider other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/MAHESHWARI_28122026171312_IntimationofBM04012027.pdf"
+"detail": "MAHESHWARI LOGISTICS LIMITED has informed the Exchange about Board Meeting to be held on 04-Jan-2027 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14468_20261228_171517957_WEB.html"
 },
 {
 "symbol": "MAHLIFE",
@@ -2606,6 +2606,15 @@
 "title": "Results",
 "detail": "Mahindra Logistics Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15563_20261228_132101311_WEB.html"
+},
+{
+"symbol": "MANGALAM",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Mangalam Drugs And Organics Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/MANGALAM_28122026172139_SE54__2_.pdf"
 },
 {
 "symbol": "MANKIND",
@@ -2779,6 +2788,15 @@
 "title": "Credit rating update",
 "detail": "Nila Infrastructures Limited has informed the Exchange about Intimation of Withdrawal of Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/NILAINFRA_26122026150722_IMG_0001.pdf"
+},
+{
+"symbol": "ORBTEXP",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Orbit Exports Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ORBTEXP_28122026171740_Credit_Rating_Orbit.pdf"
 },
 {
 "symbol": "PAKKA",
