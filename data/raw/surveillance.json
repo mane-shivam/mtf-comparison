@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-27T20:32:56Z",
+"fetchedAt": "2026-12-28T01:33:46Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 435,
-"fetchedAt": "2026-12-27T20:32:56Z",
+"count": 420,
+"fetchedAt": "2026-12-28T01:33:46Z",
 "error": null
 }
 },
@@ -28,16 +28,6 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-10-16"
-},
-{
-"symbol": "AAREYDRUGS",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-23"
 },
 {
 "symbol": "AASTHA",
@@ -184,10 +174,10 @@
 "ex": "NSE",
 "list": "ASM",
 "term": "long",
-"stage": "IV",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage IV",
-"exact": true,
-"since": "2026-09-24"
+"stage": "III",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage III",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "COOLCAPS",
@@ -258,16 +248,6 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-11-06"
-},
-{
-"symbol": "EBIX",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-12-22"
 },
 {
 "symbol": "ELITECON",
@@ -410,16 +390,6 @@
 "since": "2026-12-14"
 },
 {
-"symbol": "INDORAMA",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-23"
-},
-{
 "symbol": "INDSWFTLAB",
 "ex": "NSE",
 "list": "ASM",
@@ -480,6 +450,16 @@
 "since": "2026-10-05"
 },
 {
+"symbol": "LAURUSLABS",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
+},
+{
 "symbol": "LCCINFOTEC",
 "ex": "NSE",
 "list": "ASM",
@@ -508,6 +488,16 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-12-17"
+},
+{
+"symbol": "MADHUCON",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "MANAKSTEEL",
@@ -570,24 +560,14 @@
 "since": "2026-12-21"
 },
 {
-"symbol": "MIRZAINT",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-12-22"
-},
-{
 "symbol": "MODISONLTD",
 "ex": "NSE",
 "list": "ASM",
 "term": "long",
-"stage": "III",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage III",
-"exact": true,
-"since": "2026-12-14"
+"stage": "II",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "MOREPENLAB",
@@ -690,16 +670,6 @@
 "since": "2026-12-22"
 },
 {
-"symbol": "PAISALO",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-23"
-},
-{
 "symbol": "PASHUPATI",
 "ex": "NSE",
 "list": "ASM",
@@ -710,14 +680,14 @@
 "since": "2026-12-14"
 },
 {
-"symbol": "PEARLPOLY",
+"symbol": "POLYSIL",
 "ex": "NSE",
 "list": "ASM",
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-24"
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "PRAXIS",
@@ -878,16 +848,6 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-08-25"
-},
-{
-"symbol": "SHIVAMAUTO",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-21"
 },
 {
 "symbol": "SHUKRAMED",
@@ -1060,16 +1020,6 @@
 "since": "2026-11-26"
 },
 {
-"symbol": "TOYAMSL",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-23"
-},
-{
 "symbol": "TREEHOUSE",
 "ex": "NSE",
 "list": "ASM",
@@ -1120,26 +1070,6 @@
 "since": "2026-12-02"
 },
 {
-"symbol": "VENUSREM",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-12-14"
-},
-{
-"symbol": "VGL",
-"ex": "NSE",
-"list": "ASM",
-"term": "long",
-"stage": "I",
-"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"exact": true,
-"since": "2026-09-24"
-},
-{
 "symbol": "WELCORP",
 "ex": "NSE",
 "list": "ASM",
@@ -1180,6 +1110,16 @@
 "since": "2026-11-04"
 },
 {
+"symbol": "ABINFRA",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
+},
+{
 "symbol": "ACSTECH",
 "ex": "NSE",
 "list": "ASM",
@@ -1188,6 +1128,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-23"
+},
+{
+"symbol": "AGIIL",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "AKI",
@@ -1218,6 +1168,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-04"
+},
+{
+"symbol": "COMSYN",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "DHRUV",
@@ -1320,16 +1280,6 @@
 "since": "2026-12-18"
 },
 {
-"symbol": "LAXMICOT",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-17"
-},
-{
 "symbol": "MANAKALUCO",
 "ex": "NSE",
 "list": "ASM",
@@ -1338,6 +1288,26 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-22"
+},
+{
+"symbol": "MANAKCOAT",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
+},
+{
+"symbol": "MARSONS",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "MEGATHERM",
@@ -1360,14 +1330,34 @@
 "since": "2026-12-21"
 },
 {
-"symbol": "MODTHREAD",
+"symbol": "MOMSBELIEF",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-17"
+"since": "2026-12-28",
+"exact": true
+},
+{
+"symbol": "MOTISONS",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
+},
+{
+"symbol": "NARMADA",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "NEELAM",
@@ -1398,16 +1388,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-22"
-},
-{
-"symbol": "POLYSIL",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-23"
 },
 {
 "symbol": "PRIMECAB",
@@ -1460,16 +1440,6 @@
 "since": "2026-12-24"
 },
 {
-"symbol": "SARTELE",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-17"
-},
-{
 "symbol": "SETL",
 "ex": "NSE",
 "list": "ASM",
@@ -1478,6 +1448,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-21"
+},
+{
+"symbol": "SHIVAUM",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "SHKSIL",
@@ -1500,6 +1480,16 @@
 "since": "2026-12-18"
 },
 {
+"symbol": "SJVN",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
+},
+{
 "symbol": "SLONE",
 "ex": "NSE",
 "list": "ASM",
@@ -1508,6 +1498,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-24"
+},
+{
+"symbol": "SUNSHINE",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "SUPTANERY",
@@ -2390,16 +2390,6 @@
 "since": "2026-11-08"
 },
 {
-"symbol": "ADDICTIVE",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
 "symbol": "ADISOFT",
 "ex": "NSE",
 "list": "ESM",
@@ -2494,30 +2484,10 @@
 "ex": "NSE",
 "list": "ESM",
 "term": null,
-"stage": "II",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"exact": true,
-"since": "2026-11-23"
-},
-{
-"symbol": "ALKALI",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
-"symbol": "ALMONDZ",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "ALUFLUOR",
@@ -2704,10 +2674,10 @@
 "ex": "NSE",
 "list": "ESM",
 "term": null,
-"stage": "II",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"exact": true,
-"since": "2026-11-18"
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "BI",
@@ -2851,16 +2821,6 @@
 },
 {
 "symbol": "COMFINTE",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
-"symbol": "CORDSCABLE",
 "ex": "NSE",
 "list": "ESM",
 "term": null,
@@ -3150,16 +3110,6 @@
 "since": "2026-11-08"
 },
 {
-"symbol": "HITECHCORP",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
 "symbol": "HPTL",
 "ex": "NSE",
 "list": "ESM",
@@ -3198,16 +3148,6 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": true,
 "since": "2026-12-21"
-},
-{
-"symbol": "ISFT",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
 },
 {
 "symbol": "JHS",
@@ -3268,16 +3208,6 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": true,
 "since": "2026-11-12"
-},
-{
-"symbol": "KLL",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
 },
 {
 "symbol": "KMSUGAR",
@@ -3361,26 +3291,6 @@
 },
 {
 "symbol": "MANAV",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
-"symbol": "MANUGRAPH",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
-"symbol": "MARC",
 "ex": "NSE",
 "list": "ESM",
 "term": null,
@@ -3560,16 +3470,6 @@
 "since": "2026-12-21"
 },
 {
-"symbol": "PATILAUTOM",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
 "symbol": "PCCL",
 "ex": "NSE",
 "list": "ESM",
@@ -3678,16 +3578,6 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": true,
 "since": "2026-11-18"
-},
-{
-"symbol": "QUADPRO",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
 },
 {
 "symbol": "QUICKTOUCH",
@@ -3984,10 +3874,10 @@
 "ex": "NSE",
 "list": "ESM",
 "term": null,
-"stage": "II",
-"desc": "ESM Stage II and GSM Stage 0",
-"exact": true,
-"since": "2026-11-18"
+"stage": "I",
+"desc": "ESM Stage I and GSM Stage 0",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "SWARNSAR",
@@ -4100,16 +3990,6 @@
 "since": "2026-12-23"
 },
 {
-"symbol": "TIJARIA",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "ESM Stage I and GSM Stage 0",
-"exact": true,
-"since": "2026-12-14"
-},
-{
 "symbol": "TIKONA",
 "ex": "NSE",
 "list": "ESM",
@@ -4150,26 +4030,6 @@
 "since": "2026-12-10"
 },
 {
-"symbol": "UCAL",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": true,
-"since": "2026-12-14"
-},
-{
-"symbol": "UCL",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
-},
-{
 "symbol": "UDAYJEW",
 "ex": "NSE",
 "list": "ESM",
@@ -4194,10 +4054,10 @@
 "ex": "NSE",
 "list": "ESM",
 "term": null,
-"stage": "II",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage II",
-"exact": true,
-"since": "2026-11-19"
+"stage": "I",
+"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
+"since": "2026-12-28",
+"exact": true
 },
 {
 "symbol": "UNIVPHOTO",
@@ -4308,16 +4168,6 @@
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
 "exact": true,
 "since": "2026-12-18"
-},
-{
-"symbol": "VISAKAIND",
-"ex": "NSE",
-"list": "ESM",
-"term": null,
-"stage": "I",
-"desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"exact": false,
-"since": "2026-11-08"
 },
 {
 "symbol": "VMOBILE",
