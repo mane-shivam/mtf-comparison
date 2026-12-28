@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-28T01:33:46Z",
+"fetchedAt": "2026-12-28T01:45:29Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 420,
-"fetchedAt": "2026-12-28T01:33:46Z",
+"fetchedAt": "2026-12-28T01:45:29Z",
 "error": null
 }
 },
@@ -176,8 +176,8 @@
 "term": "long",
 "stage": "III",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage III",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "COOLCAPS",
@@ -456,8 +456,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "LCCINFOTEC",
@@ -496,8 +496,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "MANAKSTEEL",
@@ -566,8 +566,8 @@
 "term": "long",
 "stage": "II",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage II",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "MOREPENLAB",
@@ -686,8 +686,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "PRAXIS",
@@ -1116,8 +1116,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "ACSTECH",
@@ -1136,8 +1136,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "AKI",
@@ -1176,8 +1176,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "DHRUV",
@@ -1296,8 +1296,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "MARSONS",
@@ -1306,8 +1306,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "MEGATHERM",
@@ -1336,8 +1336,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "MOTISONS",
@@ -1346,8 +1346,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "NARMADA",
@@ -1356,8 +1356,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "NEELAM",
@@ -1456,8 +1456,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "SHKSIL",
@@ -1486,8 +1486,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "SLONE",
@@ -1506,8 +1506,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "SUPTANERY",
@@ -2486,8 +2486,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "ALUFLUOR",
@@ -2676,8 +2676,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "BI",
@@ -3876,8 +3876,8 @@
 "term": null,
 "stage": "I",
 "desc": "ESM Stage I and GSM Stage 0",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "SWARNSAR",
@@ -4056,8 +4056,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-28",
-"exact": true
+"exact": true,
+"since": "2026-12-28"
 },
 {
 "symbol": "UNIVPHOTO",
