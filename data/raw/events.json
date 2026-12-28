@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T07:45:33Z",
+"fetchedAt": "2026-12-28T08:00:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T07:45:28Z",
+"fetchedAt": "2026-12-28T08:00:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T07:45:29Z",
+"fetchedAt": "2026-12-28T08:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T07:45:33Z",
-"count": 119,
+"fetchedAt": "2026-12-28T08:00:33Z",
+"count": 121,
 "error": null
 }
 },
@@ -2271,6 +2271,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/SHILPAJAIN_28122026124815_Regulation_30_-_UP_GST_-_Order_copy-_Final__signed.pdf"
 },
 {
+"symbol": "EXIDEIND",
+"date": "2027-01-29",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the unaudited financial results of the Company for the quarter and nine months ending 31st December 2026",
+"link": "https://nsearchives.nseindia.in/corporate/EXIDEIND_28122026131612_sdSEBMDEC2026.pdf"
+},
+{
 "symbol": "FRACTAL",
 "date": "2027-02-03",
 "kind": "meeting",
@@ -2410,6 +2418,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14257_20261224_125443613_WEB.html"
 },
 {
+"symbol": "IDEA",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vodafone Idea Limited has informed the Exchange about the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_28122026132140_SEIntimationGSTPenalty28122026signed.pdf"
+},
+{
 "symbol": "INDIACEM",
 "date": "2027-01-16",
 "kind": "meeting",
@@ -2528,8 +2545,8 @@
 "date": "2027-01-25",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/MAHLOG18_28122026123626_SEIntimationBMandTWQ3FY27.pdf"
+"detail": "Mahindra Logistics Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15563_20261228_132101311_WEB.html"
 },
 {
 "symbol": "MANKIND",
