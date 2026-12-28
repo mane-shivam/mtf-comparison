@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T04:34:31Z",
+"fetchedAt": "2026-12-28T04:45:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T04:34:25Z",
+"fetchedAt": "2026-12-28T04:45:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T04:34:26Z",
+"fetchedAt": "2026-12-28T04:45:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T04:34:31Z",
-"count": 109,
+"fetchedAt": "2026-12-28T04:45:35Z",
+"count": 110,
 "error": null
 }
 },
@@ -2028,6 +2028,14 @@
 "title": "Regulatory/tax order",
 "detail": "Acutaas Chemicals Limited has informed the Exchange about Action(s) initiated or orders passed - Receipt of Show Cause Notice from the CGST & CE, Surat",
 "link": "https://nsearchives.nseindia.in/corporate/AMIORG_25122026140752_Intimation_SCNswSigned.pdf"
+},
+{
+"symbol": "AFIL",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Akme Fintrade (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
+"link": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf"
 },
 {
 "symbol": "AMJLAND",
