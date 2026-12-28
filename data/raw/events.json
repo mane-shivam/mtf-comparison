@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T09:30:07Z",
+"fetchedAt": "2026-12-28T09:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T09:30:02Z",
+"fetchedAt": "2026-12-28T09:45:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T09:30:03Z",
+"fetchedAt": "2026-12-28T09:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T09:30:07Z",
-"count": 124,
+"fetchedAt": "2026-12-28T09:45:34Z",
+"count": 128,
 "error": null
 }
 },
@@ -2632,6 +2632,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/MHRIL_26122026125511_SEFiling.pdf"
 },
 {
+"symbol": "MHRIL",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/MHRIL_28122026150421_SE.pdf"
+},
+{
 "symbol": "MILEGEARS",
 "date": "2026-12-30",
 "kind": "meeting",
@@ -2731,6 +2739,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19049_20261227_224754256_WEB.html"
 },
 {
+"symbol": "PANACEABIO",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Panacea Biotec Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/PANACEABIO_28122026150145_ReceiptOfDemandOrderbyPBPLSigned27122026.pdf"
+},
+{
 "symbol": "PATANJALI",
 "date": "2027-01-04",
 "kind": "meeting",
@@ -2762,6 +2779,14 @@
 "title": "Results",
 "detail": "Oravel Stays Limited has informed the Exchange about Board Meeting to be held on 07-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20059_20261222_153800246_WEB.html"
+},
+{
+"symbol": "ROLLT",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Rollatainers Limited for the quarter ended 31-Mar-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company w",
+"link": "https://nsearchives.nseindia.in/corporate/ROLLT_19102026145113_nsequery.pdf"
 },
 {
 "symbol": "RPTECH",
@@ -2986,6 +3011,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Venky's (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf"
+},
+{
+"symbol": "VISHWARAJ",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Vishwaraj Sugar Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above",
+"link": "https://nsearchives.nseindia.in/corporate/VISHWA_28122026133141_Clarification_regarding_segment_report_-_30-09-2026_-_NSE_Query.pdf"
 },
 {
 "symbol": "VISL",
