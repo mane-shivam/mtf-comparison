@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T12:15:33Z",
+"fetchedAt": "2026-12-28T12:34:20Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:15:28Z",
+"fetchedAt": "2026-12-28T12:34:14Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:15:29Z",
+"fetchedAt": "2026-12-28T12:34:15Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:15:33Z",
-"count": 141,
+"fetchedAt": "2026-12-28T12:34:20Z",
+"count": 145,
 "error": null
 }
 },
@@ -2012,6 +2012,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=83GS2042"
 },
 {
+"symbol": "ABAN",
+"date": "2026-12-28",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Aban Offshore Limited has informed the Exchange about Corporate Insolvency Resolution Process",
+"link": "https://nsearchives.nseindia.in/corporate/ABAN_28122026175154_Uplod.pdf"
+},
+{
 "symbol": "ABLBL",
 "date": "2026-12-25",
 "kind": "news",
@@ -2053,6 +2062,15 @@
 "title": "Results",
 "detail": "ANGEL ONE LIMITED has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18748_20261224_173330703_WEB.html"
+},
+{
+"symbol": "AQYLON",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Aqylon Nexus Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/AQYLON_ROID_106386_KMP_Doc.zip"
 },
 {
 "symbol": "ARE&M",
@@ -2899,6 +2917,15 @@
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=RVNL"
 },
 {
+"symbol": "SARVESHWAR",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Sarveshwar Foods Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/SARVESHWAR_28122026174730_REG30-INTERNALAUDITOR-SIGNED.pdf"
+},
+{
 "symbol": "SECURKLOUD",
 "date": "2026-12-28",
 "kind": "news",
@@ -2906,6 +2933,15 @@
 "title": "Payment default",
 "detail": "Subsequent Intimation on payment of Interest on Loans from Banks/ Financial Institutions.'.",
 "link": "https://nsearchives.nseindia.in/corporate/SECURKLOUD_28122026171102_E48_IB_CC_Interest_default_Subsequent_Intimation.pdf"
+},
+{
+"symbol": "SHAREINDIA",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SISL_28122026175440_Reg30Penalty28122026signed.pdf"
 },
 {
 "symbol": "SHREDIGCEM",
