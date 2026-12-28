@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T08:34:17Z",
+"fetchedAt": "2026-12-28T08:50:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T08:34:12Z",
+"fetchedAt": "2026-12-28T08:50:45Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T08:34:13Z",
+"fetchedAt": "2026-12-28T08:50:46Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T08:34:17Z",
-"count": 122,
+"fetchedAt": "2026-12-28T08:50:50Z",
+"count": 123,
 "error": null
 }
 },
@@ -2960,6 +2960,15 @@
 "title": "Buyback",
 "detail": "Buy Back",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=VAML"
+},
+{
+"symbol": "VARROC",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Intimation regarding Execution of Settlement Agreement and resolution of longstanding Joint Venture Disputes",
+"link": "https://nsearchives.nseindia.in/corporate/VARROC_28122026141444_Intimation_Reg_30_settlement_Litigation.pdf"
 },
 {
 "symbol": "VENKEYS",
