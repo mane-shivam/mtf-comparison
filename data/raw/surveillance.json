@@ -1,11 +1,11 @@
 {
-"fetchedAt": "2026-12-28T02:33:40Z",
+"fetchedAt": "2026-12-28T03:00:27Z",
 "sources": {
 "NSE": {
-"status": "stale",
+"status": "ok",
 "count": 420,
-"fetchedAt": "2026-12-28T02:33:40Z",
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/reports/asm"
+"fetchedAt": "2026-12-28T03:00:27Z",
+"error": null
 }
 },
 "entries": [
@@ -1885,7 +1885,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "LTASM Stage I and GSM Stage 0",
+"desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2026-04-17"
 },
@@ -2235,7 +2235,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "ESM Stage II and GSM Stage 0",
+"desc": "ESM Stage I and GSM Stage 0",
 "exact": false,
 "since": "2026-11-04"
 },
@@ -2275,7 +2275,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "ESM Stage I and GSM Stage 0",
+"desc": "Shortlisted under Graded Surveillance Measure",
 "exact": true,
 "since": "2022-04-08"
 },
