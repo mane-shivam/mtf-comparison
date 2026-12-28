@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-28T14:15:44Z",
+"fetchedAt": "2026-12-28T14:34:23Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-28T14:00:27Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T14:34:17Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-28T14:00:28Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T14:34:18Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-28T14:00:32Z",
-"count": 160,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-28T14:34:23Z",
+"count": 165,
+"error": null
 }
 },
 "ban": {
@@ -2194,6 +2194,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_249_20261216_113632729_WEB.html"
 },
 {
+"symbol": "BUTTERFLY",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Butterfly Gandhimathi Appliances Limited for the quarter ended 31-Mar-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of",
+"link": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_19112026181402_Clarification_On_Financials_Signing_1.pdf"
+},
+{
 "symbol": "CAMS",
 "date": "2027-01-25",
 "kind": "meeting",
@@ -2284,6 +2292,15 @@
 "title": "Director/KMP resigned",
 "detail": "DOMS Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/DOMS_ROID_106349_KMP_Doc.zip"
+},
+{
+"symbol": "DPSCLTD",
+"date": "2026-12-28",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Proceedin1,>s and Voting Resulls oftl1e 106th Annual Genernl Meeting of the ComD11ny",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_28122026194540_Proceedings_VotingResultswithScrutinizersReportof106thAGM.pdf"
 },
 {
 "symbol": "DRREDDY",
@@ -2608,6 +2625,15 @@
 "title": "Dividend",
 "detail": "INDIAN RAILWAY CATERING AND TOURISM CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to consider Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17586_20261221_191758222_WEB.html"
+},
+{
+"symbol": "IRMENERGY",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "IRM Energy Limited has informed the Exchange about effectiveness of the Scheme of Amalgamation",
+"link": "https://nsearchives.nseindia.in/corporate/IRMENERGY_28122026195703_Intimationeffectiveofscheme.pdf"
 },
 {
 "symbol": "JSFB",
@@ -3017,6 +3043,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/SARVESHWAR_28122026174730_REG30-INTERNALAUDITOR-SIGNED.pdf"
 },
 {
+"symbol": "SBFC",
+"date": "2027-01-23",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/SBFC_28122026200340_BMIntimationTWD_28122026_signed.pdf"
+},
+{
 "symbol": "SECURKLOUD",
 "date": "2026-12-28",
 "kind": "news",
@@ -3300,6 +3334,15 @@
 "title": "Regulatory/tax order",
 "detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/VMMP2024_25122026123724_Intimation-SE.pdf"
+},
+{
+"symbol": "VOGL",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Vedanta Oil and Gas Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/VOGL_ROID_106403_KMP_Doc.zip"
 },
 {
 "symbol": "WHIRLPOOL",
