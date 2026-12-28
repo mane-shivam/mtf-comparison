@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-28T07:15:39Z",
+"fetchedAt": "2026-12-28T07:32:40Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-28T07:00:29Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T07:32:35Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-28T07:00:29Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T07:32:36Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-28T07:00:34Z",
-"count": 114,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-28T07:32:40Z",
+"count": 119,
+"error": null
 }
 },
 "ban": {
@@ -2262,6 +2262,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14314_20261225_145419983_WEB.html"
 },
 {
+"symbol": "EUREKAFORB",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Eureka Forbes Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SHILPAJAIN_28122026124815_Regulation_30_-_UP_GST_-_Order_copy-_Final__signed.pdf"
+},
+{
 "symbol": "FRACTAL",
 "date": "2027-02-03",
 "kind": "meeting",
@@ -2515,6 +2524,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1885_20261222_164318957_WEB.html"
 },
 {
+"symbol": "MAHLOG",
+"date": "2027-01-25",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLOG18_28122026123626_SEIntimationBMandTWQ3FY27.pdf"
+},
+{
 "symbol": "MANKIND",
 "date": "2027-01-21",
 "kind": "meeting",
@@ -2705,6 +2722,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/PIIND_26122026093325_GSTOrderDisclosureFsd.pdf"
 },
 {
+"symbol": "PLASTIBLEN",
+"date": "2027-01-08",
+"kind": "meeting",
+"title": "Results",
+"detail": "PLASTIBLENDS INDIA LIMITED has informed the Exchange about Board Meeting to be held on 08-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2485_20261228_124133798_WEB.html"
+},
+{
 "symbol": "PRISMOYO",
 "date": "2027-01-07",
 "kind": "meeting",
@@ -2770,6 +2795,15 @@
 "title": "Regulatory/tax order",
 "detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of Demand order in Form GST DRC-07 dated December 24, 2026, issued under Section 73 of the Delhi Goods and Services Tax Act, 2017/ Central Goods and Services Ta",
 "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_25122026122143_33_GST_Demand_order_Delhi_25-12-2026.pdf"
+},
+{
+"symbol": "SPECTSTM",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Spectrum Talent Management Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/STML_28122026123158_Reg_30_Order.pdf"
 },
 {
 "symbol": "SRGHFL",
@@ -2901,6 +2935,14 @@
 "title": "Buyback",
 "detail": "Buy Back",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=VAML"
+},
+{
+"symbol": "VENKEYS",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Venky's (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
+"link": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf"
 },
 {
 "symbol": "VISL",
