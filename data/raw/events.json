@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T11:34:17Z",
+"fetchedAt": "2026-12-28T11:45:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:34:10Z",
+"fetchedAt": "2026-12-28T11:45:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:34:11Z",
+"fetchedAt": "2026-12-28T11:45:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:34:17Z",
-"count": 134,
+"fetchedAt": "2026-12-28T11:45:40Z",
+"count": 137,
 "error": null
 }
 },
@@ -2383,8 +2383,8 @@
 "date": "2027-01-14",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the unaudited financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/HDBF_28122026164614_Prior_Intimation_of_Board_Meeting.pdf"
+"detail": "HDB Financial Services Limited has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24797_20261228_170742220_WEB.html"
 },
 {
 "symbol": "HDFCAMC",
@@ -2536,6 +2536,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/KANSAINER_25122026143946_Reg30_Disclosure25-12-26_signed.pdf"
 },
 {
+"symbol": "KANSAINER",
+"date": "2027-02-03",
+"kind": "meeting",
+"title": "Results",
+"detail": "To inter-alia consider and approve the Unaudited Financial Results of the Company for the quarter and nine months ended 31st December, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/KANSAINER_28122026171310_Seintimation-3rd_Feb_BM_and_CTW_signed.pdf"
+},
+{
 "symbol": "KOHINOOR",
 "date": "2027-01-11",
 "kind": "meeting",
@@ -2574,6 +2582,14 @@
 "title": "Results",
 "detail": "MAHINDRA & MAHINDRA LIMITED has informed the Exchange about Board Meeting to be held on 02-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_679_WebXMLFile_20261222_133450584.xml"
+},
+{
+"symbol": "MAHESHWARI",
+"date": "2027-01-04",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/MAHESHWARI_28122026171312_IntimationofBM04012027.pdf"
 },
 {
 "symbol": "MAHLIFE",
@@ -2846,6 +2862,15 @@
 "title": "Ex-dividend",
 "detail": "Interim Dividend - Re 1 Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=RVNL"
+},
+{
+"symbol": "SECURKLOUD",
+"date": "2026-12-28",
+"kind": "news",
+"level": "alert",
+"title": "Payment default",
+"detail": "Subsequent Intimation on payment of Interest on Loans from Banks/ Financial Institutions.'.",
+"link": "https://nsearchives.nseindia.in/corporate/SECURKLOUD_28122026171102_E48_IB_CC_Interest_default_Subsequent_Intimation.pdf"
 },
 {
 "symbol": "SHREDIGCEM",
