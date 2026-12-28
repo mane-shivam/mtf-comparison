@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-28T13:35:01Z",
+"fetchedAt": "2026-12-28T13:45:32Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-28T13:15:25Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T13:45:27Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-28T13:15:26Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T13:45:28Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-28T13:15:31Z",
-"count": 153,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-28T13:45:32Z",
+"count": 157,
+"error": null
 }
 },
 "ban": {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "symbols": [
 "AMBUJACEM",
 "BANDHANBNK",
@@ -2162,6 +2162,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_20521_WebXMLFile_20261221_130925165.xml"
 },
 {
+"symbol": "BILVYAPAR",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from BIL VYAPAR LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was",
+"link": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf"
+},
+{
 "symbol": "BLUESTARCO",
 "date": "2027-01-28",
 "kind": "meeting",
@@ -2485,6 +2493,14 @@
 "title": "Regulatory/tax order",
 "detail": "Hubtown Limited has informed the Exchange about Action(s) initiated by Regulatory Authority",
 "link": "https://nsearchives.nseindia.in/corporate/HUBTOWN_28122026001037_Reg3028122026.pdf"
+},
+{
+"symbol": "ICICIAMC",
+"date": "2027-01-11",
+"kind": "meeting",
+"title": "Results",
+"detail": "ICICI Prudential Asset Management Company Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 202",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26499_20261228_190420268_WEB.html"
 },
 {
 "symbol": "ICICIBANK",
@@ -2814,6 +2830,14 @@
 "title": "Results",
 "detail": "Monomark Engineering (India) Limited has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28278_20261225_150756318_WEB.html"
+},
+{
+"symbol": "MWL",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Mangalam Worldwide Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Com",
+"link": "https://nsearchives.nseindia.in/corporate/MWL_28122026183436_NSEREPLYMERGEDSigned.pdf"
 },
 {
 "symbol": "NAVINFLUOR",
@@ -3182,6 +3206,15 @@
 "title": "Results",
 "detail": "UTI Asset Management Company Limited has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other busin",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18779_20261218_150342991_WEB.html"
+},
+{
+"symbol": "VAML",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Vedanta Aluminium Metal Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/VAML_ROID_106395_KMP_Doc.zip"
 },
 {
 "symbol": "VAML",
