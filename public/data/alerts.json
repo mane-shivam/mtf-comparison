@@ -1,29 +1,5 @@
 [
 {
-"symbol": "JUBLPHARMA",
-"name": "Jubilant Pharmova Limited",
-"level": "good",
-"text": "At a 52-week high (₹1,152.35)",
-"link": null,
-"at": "2026-12-17T07:15:56Z"
-},
-{
-"symbol": "SAILIFE",
-"name": "Sai Life Sciences Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,121.00)",
-"link": null,
-"at": "2026-12-17T07:15:56Z"
-},
-{
-"symbol": "SUNPHARMA",
-"name": "Sun Pharmaceutical Industries Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,083.80)",
-"link": null,
-"at": "2026-12-17T07:15:56Z"
-},
-{
 "symbol": "NAVINFLUOR",
 "name": "Navin Fluorine International Limited",
 "level": "good",
@@ -4798,5 +4774,29 @@
 "text": "Up 5.3% today at ₹3,007.80",
 "link": null,
 "at": "2026-12-28T09:46:46Z"
+},
+{
+"symbol": "INDIGO",
+"name": "InterGlobe Aviation Limited",
+"level": "watch",
+"text": "Regulatory/tax order (28 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_28122026165852_Disclosure_28122026.pdf",
+"at": "2026-12-28T11:35:58Z"
+},
+{
+"symbol": "RATNAVEER",
+"name": "Ratnaveer Precision Engineering Limited",
+"level": "info",
+"text": "Delivery 100% vs 53% average",
+"link": null,
+"at": "2026-12-28T11:35:58Z"
+},
+{
+"symbol": "MONEYVIEW",
+"name": "Moneyview Limited",
+"level": "watch",
+"text": "High volume with high delivery: 3.7× usual volume, 40% delivered (usually 28%)",
+"link": null,
+"at": "2026-12-28T11:35:58Z"
 }
 ]

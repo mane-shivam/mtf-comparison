@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T11:15:33Z",
+"fetchedAt": "2026-12-28T11:34:17Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:15:28Z",
+"fetchedAt": "2026-12-28T11:34:10Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:15:29Z",
+"fetchedAt": "2026-12-28T11:34:11Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T11:15:33Z",
-"count": 131,
+"fetchedAt": "2026-12-28T11:34:17Z",
+"count": 134,
 "error": null
 }
 },
@@ -2379,6 +2379,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_24797_20261224_171946859_WEB.html"
 },
 {
+"symbol": "HDBFS",
+"date": "2027-01-14",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the unaudited financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/HDBF_28122026164614_Prior_Intimation_of_Board_Meeting.pdf"
+},
+{
 "symbol": "HDFCAMC",
 "date": "2027-01-14",
 "kind": "meeting",
@@ -2459,6 +2467,15 @@
 "title": "Results",
 "detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
+},
+{
+"symbol": "INDIGO",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_28122026165852_Disclosure_28122026.pdf"
 },
 {
 "symbol": "INDUSINDBK",
@@ -2880,6 +2897,14 @@
 "title": "Results",
 "detail": "SRG HOUSING FINANCE LIMITED has informed the Exchange about Board Meeting to be held on 31-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_22272_20261224_185411281_WEB.html"
+},
+{
+"symbol": "STARHEALTH",
+"date": "2027-02-04",
+"kind": "meeting",
+"title": "Results",
+"detail": "STAR HEALTH AND ALLIED INSURANCE COMPANY LIMITED has informed the Exchange about Board Meeting to be held on 04-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19799_20261228_165726585_WEB.html"
 },
 {
 "symbol": "STYLAMIND",
