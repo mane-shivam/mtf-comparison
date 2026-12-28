@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T08:15:33Z",
+"fetchedAt": "2026-12-28T08:34:17Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T08:15:28Z",
+"fetchedAt": "2026-12-28T08:34:12Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T08:15:29Z",
+"fetchedAt": "2026-12-28T08:34:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T08:15:33Z",
-"count": 121,
+"fetchedAt": "2026-12-28T08:34:17Z",
+"count": 122,
 "error": null
 }
 },
@@ -2846,6 +2846,14 @@
 "title": "Litigation",
 "detail": "Sunteck Realty Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/SUNTECK_25122026174548_SRL.pdf"
+},
+{
+"symbol": "SUPREMEINF",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Supreme Infrastructure India Limited for the quarter ended 30-Jun-2025 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abo",
+"link": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_26082026165353_clarificationletterwithoutcomeofresults.pdf"
 },
 {
 "symbol": "SUPREMEINF",
