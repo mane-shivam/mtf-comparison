@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T06:00:42Z",
+"fetchedAt": "2026-12-28T06:15:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:00:36Z",
+"fetchedAt": "2026-12-28T06:15:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:00:38Z",
+"fetchedAt": "2026-12-28T06:15:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:00:42Z",
-"count": 110,
+"fetchedAt": "2026-12-28T06:15:31Z",
+"count": 111,
 "error": null
 }
 },
@@ -2704,6 +2704,14 @@
 "title": "Regulatory/tax order",
 "detail": "Rashi Peripherals Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/RASHI2024_25122026164509_BSE_NSE_intimation_Customs_order_25-12-2026.pdf"
+},
+{
+"symbol": "RUDRA",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Rudra Global Infra Products Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abov",
+"link": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf"
 },
 {
 "symbol": "RVNL",
