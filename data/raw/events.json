@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T12:34:20Z",
+"fetchedAt": "2026-12-28T12:45:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:34:14Z",
+"fetchedAt": "2026-12-28T12:45:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:34:15Z",
+"fetchedAt": "2026-12-28T12:45:31Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:34:20Z",
-"count": 145,
+"fetchedAt": "2026-12-28T12:45:37Z",
+"count": 147,
 "error": null
 }
 },
@@ -2283,6 +2283,15 @@
 {
 "symbol": "DRREDDY",
 "date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026181406_SE_intimation_signed.pdf"
+},
+{
+"symbol": "DRREDDY",
+"date": "2026-12-28",
 "kind": "result",
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
@@ -2355,6 +2364,14 @@
 "title": "Director/KMP resigned",
 "detail": "Fusion CX Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/FUSIONCX_ROID_106323_KMP_Doc.zip"
+},
+{
+"symbol": "GLOBUSSPR",
+"date": "2027-01-21",
+"kind": "meeting",
+"title": "Results",
+"detail": "GLOBUS SPIRITS LIMITED has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2904_20261228_181308439_WEB.html"
 },
 {
 "symbol": "GMBREW",
