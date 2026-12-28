@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T12:00:33Z",
+"fetchedAt": "2026-12-28T12:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:00:28Z",
+"fetchedAt": "2026-12-28T12:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:00:29Z",
+"fetchedAt": "2026-12-28T12:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T12:00:33Z",
-"count": 139,
+"fetchedAt": "2026-12-28T12:15:33Z",
+"count": 141,
 "error": null
 }
 },
@@ -2138,12 +2138,29 @@
 "link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF"
 },
 {
+"symbol": "BHARTIARTL",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_28122026173254_BhartiAirtelReg30disclosure.pdf"
+},
+{
 "symbol": "BIKAJI",
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results \u00b7 Scheme",
 "detail": "BIKAJI FOODS INTERNATIONAL LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Scheme of arr",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_20521_WebXMLFile_20261221_130925165.xml"
+},
+{
+"symbol": "BLUESTARCO",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "BLUE STAR LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1898_20261228_174040624_WEB.html"
 },
 {
 "symbol": "BOSCHLTD",
