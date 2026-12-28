@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-28T08:52:00Z",
+  "generatedAt": "2026-12-28T09:01:44Z",
   "surveillance": {
-    "fetchedAt": "2026-12-28T08:50:44Z",
+    "fetchedAt": "2026-12-28T09:00:29Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 420,
-        "fetchedAt": "2026-12-28T08:50:44Z",
+        "fetchedAt": "2026-12-28T09:00:29Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-28T08:50:50Z",
+    "fetchedAt": "2026-12-28T09:00:34Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:50:45Z",
+        "fetchedAt": "2026-12-28T09:00:29Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:50:46Z",
+        "fetchedAt": "2026-12-28T09:00:30Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:50:50Z",
+        "fetchedAt": "2026-12-28T09:00:34Z",
         "count": 123,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-28T08:52:00Z",
+    "fetchedAt": "2026-12-28T09:01:44Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:52:00Z",
+        "fetchedAt": "2026-12-28T09:01:44Z",
         "error": null
       },
       "var": {
-        "status": "ok",
-        "fetchedAt": "2026-12-28T08:49:33Z",
-        "error": null
+        "status": "stale",
+        "fetchedAt": "2026-12-28T06:36:20Z",
+        "error": "no file in the last 6 days"
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:49:34Z",
+        "fetchedAt": "2026-12-28T07:35:04Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:49:34Z",
+        "fetchedAt": "2026-12-28T07:35:05Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:49:36Z",
+        "fetchedAt": "2026-12-28T07:35:06Z",
         "error": null
       },
       "pledge": {
