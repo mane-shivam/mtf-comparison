@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T06:45:36Z",
+"fetchedAt": "2026-12-28T07:00:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:45:31Z",
+"fetchedAt": "2026-12-28T07:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:45:32Z",
+"fetchedAt": "2026-12-28T07:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T06:45:36Z",
-"count": 113,
+"fetchedAt": "2026-12-28T07:00:34Z",
+"count": 114,
 "error": null
 }
 },
@@ -2227,6 +2227,14 @@
 "title": "Director/KMP resigned",
 "detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/DRREDDY_ROID_106327_KMP_Doc.zip"
+},
+{
+"symbol": "DRREDDY",
+"date": "2026-12-28",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above t",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026121542_Clarification_NSE_Final.pdf"
 },
 {
 "symbol": "DRREDDY",

@@ -1,13 +1,5 @@
 [
 {
-"symbol": "SUNPHARMA",
-"name": "Sun Pharmaceutical Industries Limited",
-"level": "alert",
-"text": "Dropped from Kotak Neo MTF (was 5.0×). Convert or close an existing position.",
-"link": null,
-"at": "2026-12-17T05:35:24Z"
-},
-{
 "symbol": "TATACOMM",
 "name": "Tata Communications Limited",
 "level": "watch",
@@ -4798,5 +4790,13 @@
 "text": "Volume 3.2× the 20-day average",
 "link": null,
 "at": "2026-12-28T06:01:52Z"
+},
+{
+"symbol": "CHALET",
+"name": "Chalet Hotels Limited",
+"level": "good",
+"text": "At a 52-week high (₹941.85)",
+"link": null,
+"at": "2026-12-28T07:01:47Z"
 }
 ]
