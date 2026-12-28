@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-28T16:15:32Z",
+"fetchedAt": "2026-12-28T16:34:04Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-28T16:15:26Z",
+"fetchedAt": "2026-12-28T16:33:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-28T16:15:28Z",
+"fetchedAt": "2026-12-28T16:33:59Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-28T16:15:32Z",
-"count": 167,
+"fetchedAt": "2026-12-28T16:34:04Z",
+"count": 168,
 "error": null
 }
 },
@@ -3274,6 +3274,15 @@
 "title": "Results",
 "detail": "UltraTech Cement Limited has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2210_20261201_115717788_WEB.html"
+},
+{
+"symbol": "UNOMINDA",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "UNO Minda Limited has informed the Exchange about Action(s) initiated or orders passed under Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_28122026215345_Intimation28122026.pdf"
 },
 {
 "symbol": "UTIAMC",
