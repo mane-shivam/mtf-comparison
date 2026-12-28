@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-28T13:00:45Z",
+"fetchedAt": "2026-12-28T13:15:31Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-28T12:45:30Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T13:15:25Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-28T12:45:31Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-28T13:15:26Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-28T12:45:37Z",
-"count": 147,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-28T13:15:31Z",
+"count": 153,
+"error": null
 }
 },
 "ban": {
@@ -277,10 +277,6 @@
 "band": 5,
 "series": "BE"
 },
-"BGLOBAL": {
-"band": 5,
-"series": "BZ"
-},
 "BGRENERGY": {
 "band": 5,
 "series": "BE"
@@ -337,17 +333,9 @@
 "band": 5,
 "series": "EQ"
 },
-"CEREBRAINT": {
-"band": 5,
-"series": "BZ"
-},
 "CLCIND": {
 "band": 5,
 "series": "BE"
-},
-"CMICABLES": {
-"band": 5,
-"series": "BZ"
 },
 "COMFINTE": {
 "band": 5,
@@ -424,10 +412,6 @@
 "EBIX": {
 "band": 5,
 "series": "BE"
-},
-"EDUCOMP": {
-"band": 5,
-"series": "BZ"
 },
 "ELCIDIN": {
 "band": 5,
@@ -646,10 +630,6 @@
 "series": "BZ"
 },
 "LANDSMILL": {
-"band": 5,
-"series": "BE"
-},
-"LASA": {
 "band": 5,
 "series": "BE"
 },
@@ -937,10 +917,6 @@
 "band": 5,
 "series": "BE"
 },
-"RAJVIR": {
-"band": 5,
-"series": "BZ"
-},
 "RAMBHAJO": {
 "band": 5,
 "series": "BE"
@@ -1009,10 +985,6 @@
 "band": 5,
 "series": "EQ"
 },
-"SELMC": {
-"band": 5,
-"series": "BZ"
-},
 "SETL": {
 "band": 5,
 "series": "EQ"
@@ -1060,10 +1032,6 @@
 "SKCIL": {
 "band": 5,
 "series": "EQ"
-},
-"SKIL": {
-"band": 5,
-"series": "BZ"
 },
 "SMLT": {
 "band": 5,
@@ -1213,10 +1181,6 @@
 "band": 5,
 "series": "BE"
 },
-"UNIVAFOODS": {
-"band": 5,
-"series": "BE"
-},
 "UPHOT": {
 "band": 5,
 "series": "EQ"
@@ -1260,10 +1224,6 @@
 "VISL": {
 "band": 5,
 "series": "EQ"
-},
-"WARDINMOBI": {
-"band": 5,
-"series": "BZ"
 },
 "WEL": {
 "band": 5,
@@ -1338,6 +1298,10 @@
 "series": "EQ"
 },
 "ARCIL": {
+"band": 10,
+"series": "EQ"
+},
+"ARIHANTCAP": {
 "band": 10,
 "series": "EQ"
 },
@@ -1474,6 +1438,10 @@
 "series": "EQ"
 },
 "GANGAFORGE": {
+"band": 10,
+"series": "EQ"
+},
+"GENCON": {
 "band": 10,
 "series": "EQ"
 },
@@ -1653,6 +1621,10 @@
 "band": 10,
 "series": "EQ"
 },
+"LEXUS": {
+"band": 10,
+"series": "EQ"
+},
 "LGEINDIA": {
 "band": 10,
 "series": "EQ"
@@ -1694,6 +1666,10 @@
 "series": "EQ"
 },
 "MHLXMIRU": {
+"band": 10,
+"series": "EQ"
+},
+"MITTAL": {
 "band": 10,
 "series": "EQ"
 },
@@ -1834,6 +1810,10 @@
 "series": "EQ"
 },
 "SHEKHAWATI": {
+"band": 10,
+"series": "EQ"
+},
+"SHIVAUM": {
 "band": 10,
 "series": "EQ"
 },
@@ -2045,6 +2025,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Akme Fintrade (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the ",
 "link": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf"
+},
+{
+"symbol": "AIIL",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Authum Investment & Infrastructure Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/AIIL_ROID_106390_KMP_Doc.zip"
 },
 {
 "symbol": "AMJLAND",
@@ -2263,6 +2252,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DEEPAKFERT_25122026141813_Intimation_to_Stock_Exchanges.pdf"
 },
 {
+"symbol": "DMART",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Avenue Supermarts Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf"
+},
+{
 "symbol": "DOMS",
 "date": "2026-12-26",
 "kind": "news",
@@ -2405,6 +2403,15 @@
 "title": "Fund raising",
 "detail": "Grasim Industries Limited has informed the Exchange about Board Meeting to be held on 25-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1234_20261222_171437986_WEB.html"
+},
+{
+"symbol": "GREENPLY",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Greenply Industries Limited has informed the Exchange about Action(s) taken or orders passed by the Assistant Commissioner / GSTO Jurisdiction : Ward 89, Zone 8, Delhi, State/UT : Delhi",
+"link": "https://nsearchives.nseindia.in/corporate/GREEN_28122026182240_Intimation_28122026.pdf"
 },
 {
 "symbol": "GTECJAINX",
@@ -2552,6 +2559,15 @@
 "title": "Ex-dividend",
 "detail": "Interim Dividend - Rs 3 Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=IOC"
+},
+{
+"symbol": "IOLCP",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "IOL Chemicals and Pharmaceuticals Limited has informed the Exchange about Update on Ongoing Customs Litigation",
+"link": "https://nsearchives.nseindia.in/corporate/IOLCP_28122026182127_Intimation__003_.pdf"
 },
 {
 "symbol": "IRCON",
@@ -2876,6 +2892,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17681_20261221_105401437_WEB.html"
 },
 {
+"symbol": "PCJEWELLER",
+"date": "2026-12-28",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "PC Jeweller Limited has informed regarding Outcome of the meeting of Qualified Institutions Placement Committee dated December 28, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_28122026182547_QIPCommitteeOutcome28122026.pdf"
+},
+{
 "symbol": "PIIND",
 "date": "2026-12-26",
 "kind": "news",
@@ -2932,6 +2957,14 @@
 "title": "Ex-dividend",
 "detail": "Interim Dividend - Re 1 Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=RVNL"
+},
+{
+"symbol": "SAGCEM",
+"date": "2027-01-08",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Sagar Cements Limited has informed the Exchange about Board Meeting to be held on 08-Jan-2027 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1472_20261228_184343552_WEB.html"
 },
 {
 "symbol": "SARVESHWAR",
