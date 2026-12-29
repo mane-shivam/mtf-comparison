@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T13:00:34Z",
+"fetchedAt": "2026-12-29T13:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T13:00:29Z",
+"fetchedAt": "2026-12-29T13:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T13:00:30Z",
+"fetchedAt": "2026-12-29T13:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T13:00:34Z",
-"count": 203,
+"fetchedAt": "2026-12-29T13:15:33Z",
+"count": 205,
 "error": null
 }
 },
@@ -2520,6 +2520,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2904_20261228_181308439_WEB.html"
 },
 {
+"symbol": "GLOTTIS",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Glottis Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/GLOTTISLTD_29122026183931_Regulation_30_Glottis_Sgd.pdf"
+},
+{
 "symbol": "GMBREW",
 "date": "2027-01-12",
 "kind": "meeting",
@@ -2559,6 +2568,15 @@
 "title": "Results",
 "detail": "GUJARAT VICTORY FORGINGS LIMITED has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_153745295_WEB.html"
+},
+{
+"symbol": "GVPIL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "GE Power India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/GVPIL_ROID_106468_KMP_Doc.zip"
 },
 {
 "symbol": "HCLTECH",
