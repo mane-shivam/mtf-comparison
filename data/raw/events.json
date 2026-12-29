@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T14:00:39Z",
+"fetchedAt": "2026-12-29T14:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T14:00:33Z",
+"fetchedAt": "2026-12-29T14:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T14:00:34Z",
+"fetchedAt": "2026-12-29T14:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T14:00:39Z",
-"count": 212,
+"fetchedAt": "2026-12-29T14:15:34Z",
+"count": 213,
 "error": null
 }
 },
@@ -2494,6 +2494,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Future Consumer Limited has informed the Exchange about List of creditors",
 "link": "https://nsearchives.nseindia.in/corporate/FCEL1_29122026143816_List_of_Creditors_15_dec_2026.pdf"
+},
+{
+"symbol": "FEDERALBNK",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "The Federal Bank Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/FEDERALBNK_29122026193931_FBL_Crisil_Ratings_281226_S.pdf"
 },
 {
 "symbol": "FINEORG",
