@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T11:00:33Z",
+"fetchedAt": "2026-12-29T11:15:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:00:27Z",
+"fetchedAt": "2026-12-29T11:15:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:00:28Z",
+"fetchedAt": "2026-12-29T11:15:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:00:33Z",
-"count": 176,
+"fetchedAt": "2026-12-29T11:15:36Z",
+"count": 179,
 "error": null
 }
 },
@@ -2373,6 +2373,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14314_20261225_145419983_WEB.html"
 },
 {
+"symbol": "ESABINDIA",
+"date": "2027-02-10",
+"kind": "meeting",
+"title": "Results \u00b7 Dividend",
+"detail": "ESAB INDIA LIMITED has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1151_20261229_164103141_WEB.html"
+},
+{
 "symbol": "EUREKAFORB",
 "date": "2026-12-28",
 "kind": "news",
@@ -2471,7 +2479,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "GUJARAT VICTORY FORGINGS LIMITED has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_155230071_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_153745295_WEB.html"
 },
 {
 "symbol": "HCLTECH",
@@ -2597,6 +2605,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13160_20261229_162003660_WEB.html"
 },
 {
+"symbol": "IITL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Industrial Investment Trust Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/IITL_ROID_106442_KMP_Doc.zip"
+},
+{
 "symbol": "INDIACEM",
 "date": "2027-01-16",
 "kind": "meeting",
@@ -2653,6 +2670,15 @@
 "title": "Litigation",
 "detail": "IOL Chemicals and Pharmaceuticals Limited has informed the Exchange about Update on Ongoing Customs Litigation",
 "link": "https://nsearchives.nseindia.in/corporate/IOLCP_28122026182127_Intimation__003_.pdf"
+},
+{
+"symbol": "IOLCP",
+"date": "2026-12-29",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "IOL Chemicals and Pharmaceuticals Limited has informed the Exchange about ANVISA Approval of Additional Active Pharmaceutical Ingredients (APIs)",
+"link": "https://nsearchives.nseindia.in/corporate/IOLCP_29122026164446_Intimation.pdf"
 },
 {
 "symbol": "IRCON",
@@ -2718,7 +2744,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Kohinoor Foods Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_185441947_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_184752850_WEB.html"
 },
 {
 "symbol": "KOTAKBANK",
@@ -3408,7 +3434,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_140345693_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
 },
 {
 "symbol": "VMART",
