@@ -1,30 +1,26 @@
 {
-"fetchedAt": "2026-12-29T15:15:31Z",
+"fetchedAt": "2026-12-29T15:34:18Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T15:15:25Z",
+"fetchedAt": "2026-12-29T15:34:13Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T15:15:27Z",
+"fetchedAt": "2026-12-29T15:34:14Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T15:15:31Z",
-"count": 216,
+"fetchedAt": "2026-12-29T15:34:18Z",
+"count": 219,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-29",
+"date": "2026-12-30",
 "symbols": [
-"AMBUJACEM",
-"BANDHANBNK",
-"KAYNES",
-"MANAPPURAM",
 "SAIL"
 ]
 },
@@ -2637,6 +2633,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_797_20261221_170750800_WEB.html"
 },
 {
+"symbol": "HEGAM",
+"date": "2027-01-01",
+"kind": "meeting",
+"title": "Results",
+"detail": "HEG Advanced Materials Limited has informed the Exchange about Board Meeting to be held on 01-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1202_20261229_205649746_WEB.html"
+},
+{
 "symbol": "HIMATSEIDE",
 "date": "2026-12-28",
 "kind": "meeting",
@@ -2872,6 +2876,14 @@
 "title": "Licence suspended",
 "detail": "Grant of certificate of registration by IRDAI to Jio Allianz General Insurance Limited to commence business as General Insurance Company",
 "link": "https://nsearchives.nseindia.in/corporate/JIOFIN_29122026191414_JFSL.pdf"
+},
+{
+"symbol": "JKCEMENT",
+"date": "2027-01-16",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/JKCEMENT_29122026204629_74_76_Intdt29122026forBM_TW_CC-signed.pdf"
 },
 {
 "symbol": "JSWDULUX",
@@ -3238,6 +3250,15 @@
 "title": "Litigation",
 "detail": "Panacea Biotec Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/PANACEABIO_28122026150145_ReceiptOfDemandOrderbyPBPLSigned27122026.pdf"
+},
+{
+"symbol": "PARAGMILK",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Parag Milk Foods Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/PARAGMILK_29122026205459_Intimation_2.pdf"
 },
 {
 "symbol": "PATANJALI",
