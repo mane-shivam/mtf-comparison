@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T05:15:34Z",
+"fetchedAt": "2026-12-29T05:34:14Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T05:15:29Z",
+"fetchedAt": "2026-12-29T05:34:08Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T05:15:30Z",
+"fetchedAt": "2026-12-29T05:34:10Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T05:15:34Z",
-"count": 143,
+"fetchedAt": "2026-12-29T05:34:14Z",
+"count": 146,
 "error": null
 }
 },
@@ -2214,6 +2214,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_787_20261223_145103012_WEB.html"
 },
 {
+"symbol": "DALMIASUG",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SE",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_29122026105603_Dis2.pdf"
+},
+{
 "symbol": "DMART",
 "date": "2026-12-28",
 "kind": "news",
@@ -2221,6 +2230,15 @@
 "title": "Regulatory/tax order",
 "detail": "Avenue Supermarts Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf"
+},
+{
+"symbol": "DOLATALGO",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dolat Algotech Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_29122026110201_29-12-26-DISC_30-SIGNED.pdf"
 },
 {
 "symbol": "DOMS",
@@ -2537,6 +2555,14 @@
 "title": "Merger",
 "detail": "IRM Energy Limited has informed the Exchange about effectiveness of the Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/IRMENERGY_28122026195703_Intimationeffectiveofscheme.pdf"
+},
+{
+"symbol": "JSWSTEEL",
+"date": "2027-01-29",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider, inter alia, the Un-Audited Standalone & Consolidated Financial Results for the quarter and nine months ended December 31, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/jessydenny_29122026105629_Board_Meeting_Notice.pdf"
 },
 {
 "symbol": "KANSAINER",
