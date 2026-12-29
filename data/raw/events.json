@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T06:00:37Z",
+"fetchedAt": "2026-12-29T06:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T06:00:32Z",
+"fetchedAt": "2026-12-29T06:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T06:00:33Z",
+"fetchedAt": "2026-12-29T06:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T06:00:37Z",
-"count": 147,
+"fetchedAt": "2026-12-29T06:15:34Z",
+"count": 149,
 "error": null
 }
 },
@@ -2869,6 +2869,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20059_20261222_153800246_WEB.html"
 },
 {
+"symbol": "RAMCOIND",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Ramco Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/RAMCOIND_29122026114120_UpdatesonOngoingLitigations_29122026_233lakhs.pdf"
+},
+{
 "symbol": "ROLLT",
 "date": "2026-12-28",
 "kind": "result",
@@ -3106,6 +3115,15 @@
 "title": "Regulatory/tax order",
 "detail": "UNO Minda Limited has informed the Exchange about Action(s) initiated or orders passed under Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_28122026215345_Intimation28122026.pdf"
+},
+{
+"symbol": "USHAMART",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Peterhouse Investments India Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)- Report to Stock Exchange in respect of acquisition made in reliance upon exemption under Regulation 10 of SEBI (SAST) Regulatio",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_29122026112534_Dis8.pdf"
 },
 {
 "symbol": "UTIAMC",
