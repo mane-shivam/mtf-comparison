@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T09:00:36Z",
+"fetchedAt": "2026-12-29T09:11:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:00:30Z",
+"fetchedAt": "2026-12-29T09:11:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:00:31Z",
+"fetchedAt": "2026-12-29T09:11:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:00:36Z",
-"count": 160,
+"fetchedAt": "2026-12-29T09:11:32Z",
+"count": 161,
 "error": null
 }
 },
@@ -2379,6 +2379,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Future Consumer Limited has informed the Exchange about meeting of committee of creditors",
 "link": "https://nsearchives.nseindia.in/corporate/FCEL1_28122026143717_Intimation_of_5th_meeting_of_CoC.pdf"
+},
+{
+"symbol": "FCONSUMER",
+"date": "2026-12-29",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Future Consumer Limited has informed the Exchange about List of creditors",
+"link": "https://nsearchives.nseindia.in/corporate/FCEL1_29122026143816_List_of_Creditors_15_dec_2026.pdf"
 },
 {
 "symbol": "FRACTAL",
