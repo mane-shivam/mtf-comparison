@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T11:45:32Z",
+"fetchedAt": "2026-12-29T12:00:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:45:27Z",
+"fetchedAt": "2026-12-29T12:00:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:45:28Z",
+"fetchedAt": "2026-12-29T12:00:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:45:32Z",
-"count": 185,
+"fetchedAt": "2026-12-29T12:00:32Z",
+"count": 190,
 "error": null
 }
 },
@@ -2010,6 +2010,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ABLBL_29122026164935_SEIntimationDemandOrder25122026.pdf"
 },
 {
+"symbol": "ADANIENSOL",
+"date": "2027-01-19",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ADANITRANS_29122026172102_AESLIntimationBM.pdf"
+},
+{
 "symbol": "ADANIPOWER",
 "date": "2027-01-20",
 "kind": "meeting",
@@ -2033,6 +2041,14 @@
 "title": "Director/KMP resigned",
 "detail": "Authum Investment & Infrastructure Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/AIIL_ROID_106390_KMP_Doc.zip"
+},
+{
+"symbol": "ANANDRATHI",
+"date": "2027-01-07",
+"kind": "meeting",
+"title": "Results",
+"detail": "i. To consider and approve and take on record the Unaudited standalone and consolidated financial results of the Company for the Third quarter and Nine months ended 31st December, 2026 after these results are reviewed by the Audit Committee",
+"link": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_29122026171918_IntimationofBMsd.pdf"
 },
 {
 "symbol": "ANGELONE",
@@ -2954,6 +2970,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28278_20261225_150756318_WEB.html"
 },
 {
+"symbol": "MPHASIS",
+"date": "2027-01-21",
+"kind": "meeting",
+"title": "Results",
+"detail": "MPHASIS LIMITED has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1534_20261229_172555601_WEB.html"
+},
+{
 "symbol": "MUFTI",
 "date": "2026-12-29",
 "kind": "news",
@@ -3163,6 +3187,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Rudra Global Infra Products Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of abov",
 "link": "https://nsearchives.nseindia.in/corporate/RUDRA_28122026113610_clarification.pdf"
+},
+{
+"symbol": "RVNL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/RVNL_29122026171529_Coveringletter29122026_-_Copy.pdf"
 },
 {
 "symbol": "RVNL",
@@ -3463,6 +3496,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Venky's (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf"
+},
+{
+"symbol": "VESUVIUS",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Vesuvius India Limited has informed the Exchange about the disclosure under Regulation 30 of SEBI LODR that the Long Stop Date under the Business Transfer Agreement dated 13 August 2026 has been extended from 31 December 2026 to 30 June 202",
+"link": "https://nsearchives.nseindia.in/corporate/VESUVIUS_29122026172756_VIL_Mehsana_Reg30_Disclosure_LongStopDateExtension.pdf"
 },
 {
 "symbol": "VINDHYATEL",
