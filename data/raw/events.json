@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T07:15:37Z",
+"fetchedAt": "2026-12-29T07:34:08Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T07:15:31Z",
+"fetchedAt": "2026-12-29T07:34:02Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T07:15:32Z",
+"fetchedAt": "2026-12-29T07:34:02Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T07:15:37Z",
-"count": 152,
+"fetchedAt": "2026-12-29T07:34:08Z",
+"count": 154,
 "error": null
 }
 },
@@ -3087,6 +3087,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf"
 },
 {
+"symbol": "TEMPSENS",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Tempsens Instruments (India) Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/TEMPSENS_29122026130100_Outcome.pdf"
+},
+{
 "symbol": "TMCINDIA",
 "date": "2026-12-31",
 "kind": "meeting",
@@ -3227,6 +3236,15 @@
 "title": "Director/KMP resigned",
 "detail": "Vedanta Oil and Gas Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/VOGL_ROID_106403_KMP_Doc.zip"
+},
+{
+"symbol": "WAAREERTL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Waaree Renewable Technologies Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_29122026125337_Disclosure-s.pdf"
 },
 {
 "symbol": "WHIRLPOOL",
