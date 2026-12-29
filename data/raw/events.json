@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T09:33:55Z",
+"fetchedAt": "2026-12-29T09:45:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:33:50Z",
+"fetchedAt": "2026-12-29T09:45:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:33:52Z",
+"fetchedAt": "2026-12-29T09:45:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:33:55Z",
-"count": 161,
+"fetchedAt": "2026-12-29T09:45:31Z",
+"count": 163,
 "error": null
 }
 },
@@ -3009,6 +3009,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SARVESHWAR_28122026174730_REG30-INTERNALAUDITOR-SIGNED.pdf"
 },
 {
+"symbol": "SAURASHCEM",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Saurashtra Cement Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/Saurashtra_29122026151405_LettertoSEordercgst29122026.pdf"
+},
+{
 "symbol": "SBFC",
 "date": "2027-01-23",
 "kind": "meeting",
@@ -3091,6 +3100,15 @@
 "title": "Split",
 "detail": "Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=STYLAMIND"
+},
+{
+"symbol": "SUDARSCHEM",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Sudarshan Chemical Industries Limited has informed the Exchange about public Announcement - Buyback of Shares",
+"link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_29122026150903_SEIntimationPAsubmission29122026Signed.pdf"
 },
 {
 "symbol": "SUPREMEINF",
