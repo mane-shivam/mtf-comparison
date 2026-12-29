@@ -1,61 +1,5 @@
 [
 {
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "info",
-"text": "Bulk deal: QE SECURITIES LLP bought 161,410 shares at ₹463.52",
-"link": null,
-"at": "2026-12-17T13:35:54Z"
-},
-{
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "watch",
-"text": "Bulk deal: QE SECURITIES LLP sold 169,033 shares at ₹463.73",
-"link": null,
-"at": "2026-12-17T13:35:54Z"
-},
-{
-"symbol": "IVALUE",
-"name": "Ivalue Infosolutions Limited",
-"level": "info",
-"text": "Bulk deal: HRTI PRIVATE LIMITED bought 294,963 shares at ₹293.47",
-"link": null,
-"at": "2026-12-17T13:35:54Z"
-},
-{
-"symbol": "IVALUE",
-"name": "Ivalue Infosolutions Limited",
-"level": "watch",
-"text": "Bulk deal: HRTI PRIVATE LIMITED sold 315,476 shares at ₹294.29",
-"link": null,
-"at": "2026-12-17T13:35:54Z"
-},
-{
-"symbol": "RATNAVEER",
-"name": "Ratnaveer Precision Engineering Limited",
-"level": "info",
-"text": "Bulk deal: ARIHANT CAPITAL MARKETS LIMITED bought 501,139 shares at ₹520.02",
-"link": null,
-"at": "2026-12-17T13:35:54Z"
-},
-{
-"symbol": "RATNAVEER",
-"name": "Ratnaveer Precision Engineering Limited",
-"level": "watch",
-"text": "Bulk deal: ARIHANT CAPITAL MARKETS LIMITED sold 497,562 shares at ₹518.91",
-"link": null,
-"at": "2026-12-17T13:35:54Z"
-},
-{
-"symbol": "CDSL",
-"name": "Central Depository Services (India) Limited",
-"level": "good",
-"text": "Rupeezy leverage up 3.8× → 3.9×: you need less margin",
-"link": null,
-"at": "2026-12-18T01:35:35Z"
-},
-{
 "symbol": "AEROFLEX",
 "name": "Aeroflex Industries Limited",
 "level": "good",
@@ -4798,5 +4742,61 @@
 "text": "Down 5.5% today at ₹7,209.00",
 "link": null,
 "at": "2026-12-29T08:36:29Z"
+},
+{
+"symbol": "BAJAJHCARE",
+"name": "Bajaj Healthcare Limited",
+"level": "watch",
+"text": "Kotak Neo leverage cut 2.5× → 2.0×: you need more margin",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
+},
+{
+"symbol": "BAJAJHCARE",
+"name": "Bajaj Healthcare Limited",
+"level": "good",
+"text": "Exchange margin 50% → 24%",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
+},
+{
+"symbol": "TATACONSUM",
+"name": "TATA CONSUMER PRODUCTS LIMITED",
+"level": "info",
+"text": "Volume 3.1× the 20-day average",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
+},
+{
+"symbol": "IVALUE",
+"name": "Ivalue Infosolutions Limited",
+"level": "info",
+"text": "Up 5.2% today at ₹333.80",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
+},
+{
+"symbol": "SHAILY",
+"name": "Shaily Engineering Plastics Limited",
+"level": "good",
+"text": "At a 52-week high (₹3,934.00)",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
+},
+{
+"symbol": "RATNAVEER",
+"name": "Ratnaveer Precision Engineering Limited",
+"level": "alert",
+"text": "Dropped from Kotak Neo MTF (was 2.0×). Convert or close an existing position.",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
+},
+{
+"symbol": "RATNAVEER",
+"name": "Ratnaveer Precision Engineering Limited",
+"level": "watch",
+"text": "Kotak Neo max MTF exposure ₹1 Cr → ₹0.1 Cr",
+"link": null,
+"at": "2026-12-29T08:44:02Z"
 }
 ]
