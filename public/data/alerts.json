@@ -1,13 +1,5 @@
 [
 {
-"symbol": "ACE",
-"name": "Action Construction Equipment Limited",
-"level": "good",
-"text": "At a 52-week high (₹1,381.30)",
-"link": null,
-"at": "2026-12-18T04:01:29Z"
-},
-{
 "symbol": "SUNPHARMA",
 "name": "Sun Pharmaceutical Industries Limited",
 "level": "good",
@@ -4798,5 +4790,13 @@
 "text": "Price band 10% → 5%",
 "link": null,
 "at": "2026-12-29T13:01:50Z"
+},
+{
+"symbol": "BHARTIARTL",
+"name": "Bharti Airtel Limited",
+"level": "watch",
+"text": "Regulatory/tax order (29 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026190022_BhartiAirtelReg30discl.pdf",
+"at": "2026-12-29T13:36:01Z"
 }
 ]
