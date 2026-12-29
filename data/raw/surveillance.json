@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-29T02:45:46Z",
+"fetchedAt": "2026-12-29T03:00:50Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 424,
-"fetchedAt": "2026-12-29T02:45:46Z",
+"fetchedAt": "2026-12-29T03:00:50Z",
 "error": null
 }
 },
@@ -1826,8 +1826,8 @@
 "term": null,
 "stage": "I",
 "desc": "GSM stage I and Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip",
-"since": "2026-12-29",
-"exact": true
+"exact": true,
+"since": "2026-12-29"
 },
 {
 "symbol": "EDUCOMP",
