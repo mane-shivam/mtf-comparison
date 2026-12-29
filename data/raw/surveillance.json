@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-28T20:15:50Z",
+"fetchedAt": "2026-12-29T00:37:45Z",
 "sources": {
 "NSE": {
 "status": "ok",
-"count": 420,
-"fetchedAt": "2026-12-28T20:15:50Z",
+"count": 424,
+"fetchedAt": "2026-12-29T00:37:45Z",
 "error": null
 }
 },
@@ -308,6 +308,16 @@
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
 "exact": true,
 "since": "2026-12-11"
+},
+{
+"symbol": "GRANDOAK",
+"ex": "NSE",
+"list": "ASM",
+"term": "long",
+"stage": "I",
+"desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "GREAVESCOT",
@@ -1140,6 +1150,16 @@
 "since": "2026-12-28"
 },
 {
+"symbol": "AIRPRO",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
+},
+{
 "symbol": "AKI",
 "ex": "NSE",
 "list": "ASM",
@@ -1150,24 +1170,34 @@
 "since": "2026-12-22"
 },
 {
-"symbol": "BAJAJHCARE",
+"symbol": "ARCIIL",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-18"
+"since": "2026-12-29",
+"exact": true
 },
 {
-"symbol": "BPLPHARMA",
+"symbol": "ARIHANTCAP",
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-04"
+"since": "2026-12-29",
+"exact": true
+},
+{
+"symbol": "AVROIND",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "COMSYN",
@@ -1208,16 +1238,6 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-24"
-},
-{
-"symbol": "GRANDOAK",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-18"
 },
 {
 "symbol": "HLEGLAS",
@@ -1278,6 +1298,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-18"
+},
+{
+"symbol": "LEXUS",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "MANAKALUCO",
@@ -1404,10 +1434,10 @@
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
-"stage": "II",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
-"exact": true,
-"since": "2026-12-18"
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "RITEZONE",
@@ -1474,10 +1504,10 @@
 "ex": "NSE",
 "list": "ASM",
 "term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-18"
+"stage": "II",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage II",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "SJVN",
@@ -1530,16 +1560,6 @@
 "since": "2026-12-15"
 },
 {
-"symbol": "SUYOG",
-"ex": "NSE",
-"list": "ASM",
-"term": "short",
-"stage": "I",
-"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"exact": true,
-"since": "2026-12-18"
-},
-{
 "symbol": "SYNCOMF",
 "ex": "NSE",
 "list": "ASM",
@@ -1548,6 +1568,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-08"
+},
+{
+"symbol": "TRUALT",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "VEEFIN",
@@ -1568,6 +1598,16 @@
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
 "exact": true,
 "since": "2026-12-11"
+},
+{
+"symbol": "VPFL",
+"ex": "NSE",
+"list": "ASM",
+"term": "short",
+"stage": "I",
+"desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "WALPAR",

@@ -75,6 +75,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"AIRPRO|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
+},
 "AISL|ESM|None|I": {
 "exact": true,
 "since": "2026-11-18"
@@ -123,9 +127,17 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"ARCIIL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
+},
 "ARENTERP|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"ARIHANTCAP|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
 },
 "ARSHIYA|GSM|None|0": {
 "exact": true,
@@ -175,13 +187,13 @@
 "exact": false,
 "since": "2026-11-04"
 },
+"AVROIND|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
+},
 "BAFNAPH|ESM|None|II": {
 "exact": true,
 "since": "2026-12-03"
-},
-"BAJAJHCARE|ASM|short|I": {
-"exact": true,
-"since": "2026-12-18"
 },
 "BALAJIPHOS|ESM|None|I": {
 "exact": true,
@@ -270,10 +282,6 @@
 "BODALCHEM|ASM|long|III": {
 "exact": true,
 "since": "2026-12-28"
-},
-"BPLPHARMA|ASM|short|I": {
-"exact": true,
-"since": "2026-12-04"
 },
 "BRACEPORT|ESM|None|I": {
 "exact": true,
@@ -543,9 +551,9 @@
 "exact": true,
 "since": "2026-12-04"
 },
-"GRANDOAK|ASM|short|I": {
+"GRANDOAK|ASM|long|I": {
 "exact": true,
-"since": "2026-12-18"
+"since": "2026-12-29"
 },
 "GREAVESCOT|ASM|long|I": {
 "exact": true,
@@ -758,6 +766,10 @@
 "LEMERITE|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"LEXUS|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
 },
 "LGHL|ASM|long|I": {
 "exact": false,
@@ -1067,9 +1079,9 @@
 "exact": true,
 "since": "2026-11-18"
 },
-"PSRAJ|ASM|short|II": {
+"PSRAJ|ASM|short|I": {
 "exact": true,
-"since": "2026-12-18"
+"since": "2026-12-29"
 },
 "PULZ|ESM|None|I": {
 "exact": true,
@@ -1263,9 +1275,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"SHREESIDHI|ASM|short|I": {
+"SHREESIDHI|ASM|short|II": {
 "exact": true,
-"since": "2026-12-18"
+"since": "2026-12-29"
 },
 "SHRENIK|GSM|None|0": {
 "exact": false,
@@ -1407,10 +1419,6 @@
 "exact": true,
 "since": "2026-12-15"
 },
-"SUYOG|ASM|short|I": {
-"exact": true,
-"since": "2026-12-18"
-},
 "SWARNSAR|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -1514,6 +1522,10 @@
 "TREEHOUSE|ASM|long|I": {
 "exact": true,
 "since": "2026-11-18"
+},
+"TRUALT|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
 },
 "TRU|ESM|None|I": {
 "exact": true,
@@ -1622,6 +1634,10 @@
 "VMOBILE|ESM|None|I": {
 "exact": true,
 "since": "2026-12-07"
+},
+"VPFL|ASM|short|I": {
+"exact": true,
+"since": "2026-12-29"
 },
 "VTMLTD|ESM|None|II": {
 "exact": true,
