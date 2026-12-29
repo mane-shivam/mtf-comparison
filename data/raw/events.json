@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T10:15:34Z",
+"fetchedAt": "2026-12-29T10:34:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:15:29Z",
+"fetchedAt": "2026-12-29T10:34:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:15:30Z",
+"fetchedAt": "2026-12-29T10:34:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:15:34Z",
-"count": 168,
+"fetchedAt": "2026-12-29T10:34:34Z",
+"count": 171,
 "error": null
 }
 },
@@ -2005,8 +2005,8 @@
 "date": "2027-01-20",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_28122026211221_APLQ3BMIntimation28122026.pdf"
+"detail": "ADANI POWER LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2027 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2901_20261229_154626946_WEB.html"
 },
 {
 "symbol": "AFIL",
@@ -2067,6 +2067,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "Notice of Ninth Meeting of Committee of Creditors scheduled on 29 December 2026",
 "link": "https://nsearchives.nseindia.in/corporate/ASTRON_29122026133002_Intimation.pdf"
+},
+{
+"symbol": "ATUL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Atul Limited has informed the Exchange regarding Closure of Buy Back with effect from December 29, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ATUL1_29122026155452_Intimation.pdf"
 },
 {
 "symbol": "ATUL",
@@ -2679,6 +2688,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1149_20261228_171656600_WEB.html"
 },
 {
+"symbol": "KFINTECH",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "KFin Technologies Limited has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20641_20261229_155122315_WEB.html"
+},
+{
 "symbol": "KOHINOOR",
 "date": "2027-01-11",
 "kind": "meeting",
@@ -2955,8 +2972,8 @@
 "date": "2027-02-10",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/PGHL_29122026154054_PGHLLettertoSEIntimationofBM.pdf"
+"detail": "PROCTER & GAMBLE HEALTH LIMITED has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_294_20261229_155202303_WEB.html"
 },
 {
 "symbol": "PIIND",
@@ -3325,6 +3342,15 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Venky's (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compan",
 "link": "https://nsearchives.nseindia.in/corporate/VENKEYS_14122026145547_VIL_Clarification_on_XBRL_14_Dec_26__.pdf"
+},
+{
+"symbol": "VINDHYATEL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Vindhya Telelinks Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/VINDHYATEL_29122026154252_SE-Credit_Ratings_29122026.pdf"
 },
 {
 "symbol": "VISHWARAJ",

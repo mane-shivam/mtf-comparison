@@ -1,10 +1,26 @@
 [
  {
-  "symbol": "FINEORG",
-  "name": "Fine Organic Industries Limited",
+  "symbol": "KFINTECH",
+  "name": "Kfin Technologies Limited",
+  "level": "info",
+  "text": "Results on 28 Jan (board meeting announced)",
+  "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20641_20261229_155122315_WEB.html",
+  "at": "2026-12-29T10:36:25Z"
+ },
+ {
+  "symbol": "RATNAVEER",
+  "name": "Ratnaveer Precision Engineering Limited",
+  "level": "alert",
+  "text": "Dropped from Kotak Neo MTF (was 2.0×). Convert or close an existing position.",
+  "link": null,
+  "at": "2026-12-29T10:36:25Z"
+ },
+ {
+  "symbol": "RATNAVEER",
+  "name": "Ratnaveer Precision Engineering Limited",
   "level": "watch",
-  "text": "Credit rating update (29 Dec)",
-  "link": "https://nsearchives.nseindia.in/corporate/FINEORG_29122026153719_FOILCreditintimation.pdf",
-  "at": "2026-12-29T10:16:44Z"
+  "text": "Kotak Neo max MTF exposure ₹1 Cr → ₹0.1 Cr",
+  "link": null,
+  "at": "2026-12-29T10:36:25Z"
  }
 ]
