@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-29T02:37:18Z",
+"fetchedAt": "2026-12-29T02:45:46Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 424,
-"fetchedAt": "2026-12-29T02:37:18Z",
+"fetchedAt": "2026-12-29T02:45:46Z",
 "error": null
 }
 },
@@ -1824,10 +1824,10 @@
 "ex": "NSE",
 "list": "GSM",
 "term": null,
-"stage": "0",
-"desc": "Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip and GSM stage 0",
-"exact": true,
-"since": "2026-12-14"
+"stage": "I",
+"desc": "GSM stage I and Insolvency and Bankruptcy Code (IBC) - Receipt of Disclosure or Recommenced scrip",
+"since": "2026-12-29",
+"exact": true
 },
 {
 "symbol": "EDUCOMP",
