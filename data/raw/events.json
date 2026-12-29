@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T06:45:34Z",
+"fetchedAt": "2026-12-29T07:00:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T06:45:29Z",
+"fetchedAt": "2026-12-29T07:00:30Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T06:45:30Z",
+"fetchedAt": "2026-12-29T07:00:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T06:45:34Z",
-"count": 149,
+"fetchedAt": "2026-12-29T07:00:36Z",
+"count": 152,
 "error": null
 }
 },
@@ -2232,6 +2232,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf"
 },
 {
+"symbol": "DNAMEDIA",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Diligent Media Corporation Limited has informed the Exchange about Pendency of Litigation",
+"link": "https://nsearchives.nseindia.in/corporate/DNAMEDIA_29122026122525_reg30dec292026.pdf"
+},
+{
 "symbol": "DOLATALGO",
 "date": "2026-12-29",
 "kind": "news",
@@ -2458,6 +2467,15 @@
 },
 {
 "symbol": "ICICIGI",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_29122026121836_SE_Intimation_Rajasthan_FY2022-23.pdf"
+},
+{
+"symbol": "ICICIGI",
 "date": "2027-01-13",
 "kind": "meeting",
 "title": "Results",
@@ -2563,6 +2581,15 @@
 "title": "Merger",
 "detail": "IRM Energy Limited has informed the Exchange about effectiveness of the Scheme of Amalgamation",
 "link": "https://nsearchives.nseindia.in/corporate/IRMENERGY_28122026195703_Intimationeffectiveofscheme.pdf"
+},
+{
+"symbol": "JSWDULUX",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "JSW Dulux Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) - receipt order from Odisha GST Dept.",
+"link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_29122026122734_Regulation30Disclosure-Update_29Dec2026_Odisha.pdf"
 },
 {
 "symbol": "JSWSTEEL",
