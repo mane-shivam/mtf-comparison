@@ -27,6 +27,10 @@
 "exact": false,
 "since": "2026-11-08"
 },
+"ACETEC|ASM|short|I": {
+"exact": true,
+"since": "2026-12-30"
+},
 "ACSTECH|ASM|short|I": {
 "exact": true,
 "since": "2026-12-23"
@@ -127,9 +131,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"ARCIIL|ASM|short|I": {
+"ARCIIL|ESM|None|I": {
 "exact": true,
-"since": "2026-12-29"
+"since": "2026-12-30"
 },
 "ARENTERP|ESM|None|I": {
 "exact": false,
@@ -511,6 +515,10 @@
 "exact": true,
 "since": "2026-09-23"
 },
+"GENCON|ASM|short|I": {
+"exact": true,
+"since": "2026-12-30"
+},
 "GENSOL|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
@@ -610,10 +618,6 @@
 "HINDCON|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
-},
-"HLEGLAS|ASM|short|I": {
-"exact": true,
-"since": "2026-12-21"
 },
 "HMAAGRO|ASM|long|I": {
 "exact": true,
@@ -859,10 +863,6 @@
 "exact": true,
 "since": "2026-12-21"
 },
-"MINALIND|ASM|short|I": {
-"exact": true,
-"since": "2026-12-21"
-},
 "MLKFOOD|ESM|None|I": {
 "exact": true,
 "since": "2026-12-10"
@@ -887,9 +887,9 @@
 "exact": true,
 "since": "2026-10-08"
 },
-"MOTISONS|ASM|short|I": {
+"MOTISONS|ASM|long|I": {
 "exact": true,
-"since": "2026-12-28"
+"since": "2026-12-30"
 },
 "MTARTECH|ASM|long|I": {
 "exact": true,
@@ -1199,9 +1199,9 @@
 "exact": false,
 "since": "2026-11-04"
 },
-"SAICAPI|ASM|short|I": {
+"SAICAPI|ESM|None|I": {
 "exact": true,
-"since": "2026-12-24"
+"since": "2026-12-30"
 },
 "SAKAR|ASM|long|I": {
 "exact": false,
@@ -1258,10 +1258,6 @@
 "SHIVAUM|ASM|short|I": {
 "exact": true,
 "since": "2026-12-28"
-},
-"SHKSIL|ASM|short|I": {
-"exact": true,
-"since": "2026-12-21"
 },
 "SHREEDHAR|ESM|None|I": {
 "exact": false,
@@ -1411,10 +1407,6 @@
 "exact": false,
 "since": "2026-11-04"
 },
-"SUPTANERY|ASM|short|I": {
-"exact": true,
-"since": "2026-12-21"
-},
 "SUVIDHAA|ASM|short|I": {
 "exact": true,
 "since": "2026-12-15"
@@ -1422,6 +1414,10 @@
 "SWARNSAR|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
+},
+"SWASTIK|ASM|long|I": {
+"exact": true,
+"since": "2026-12-30"
 },
 "SYNCOMF|ASM|short|I": {
 "exact": true,
@@ -1494,6 +1490,10 @@
 "TICL|ESM|None|I": {
 "exact": true,
 "since": "2026-12-23"
+},
+"TIERAMET|ASM|short|I": {
+"exact": true,
+"since": "2026-12-30"
 },
 "TIJARIA|GSM|None|0": {
 "exact": true,
@@ -1591,10 +1591,6 @@
 "exact": true,
 "since": "2026-12-15"
 },
-"VEEFIN|ASM|short|I": {
-"exact": true,
-"since": "2026-12-07"
-},
 "VEEKAYEM|ESM|None|I": {
 "exact": true,
 "since": "2026-11-26"
@@ -1659,9 +1655,9 @@
 "exact": false,
 "since": "2026-11-04"
 },
-"WOL3D|ASM|short|I": {
+"WOL3D|ESM|None|I": {
 "exact": true,
-"since": "2026-12-22"
+"since": "2026-12-30"
 },
 "WOMANCART|ASM|short|I": {
 "exact": true,

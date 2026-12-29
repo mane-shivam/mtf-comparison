@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T17:17:51Z",
+"fetchedAt": "2026-12-29T22:05:21Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T17:17:46Z",
+"fetchedAt": "2026-12-29T22:05:14Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T17:17:47Z",
+"fetchedAt": "2026-12-29T22:05:15Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T17:17:51Z",
-"count": 221,
+"fetchedAt": "2026-12-29T22:05:21Z",
+"count": 215,
 "error": null
 }
 },
@@ -2371,15 +2371,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_29122026110201_29-12-26-DISC_30-SIGNED.pdf"
 },
 {
-"symbol": "DOMS",
-"date": "2026-12-26",
-"kind": "news",
-"level": "watch",
-"title": "Director/KMP resigned",
-"detail": "DOMS Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/DOMS_ROID_106349_KMP_Doc.zip"
-},
-{
 "symbol": "DPSCLTD",
 "date": "2026-12-28",
 "kind": "news",
@@ -2421,15 +2412,6 @@
 "title": "Results",
 "detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_251_20261222_175948357_WEB.html"
-},
-{
-"symbol": "EIHOTEL",
-"date": "2026-12-26",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "EIH Limited has informed the Exchange about Action(s) initiated or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/EIHOTEL01_26122026181147_EIHSTXorder26122026.pdf"
 },
 {
 "symbol": "EIHOTEL",
@@ -3077,15 +3059,6 @@
 },
 {
 "symbol": "MHRIL",
-"date": "2026-12-26",
-"kind": "news",
-"level": "watch",
-"title": "Litigation",
-"detail": "Mahindra Holidays & Resorts India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/MHRIL_26122026125511_SEFiling.pdf"
-},
-{
-"symbol": "MHRIL",
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results",
@@ -3209,23 +3182,6 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_3034_20261223_182354447_WEB.html"
 },
 {
-"symbol": "NEUEON",
-"date": "2026-12-26",
-"kind": "meeting",
-"title": "Board meeting",
-"detail": "NEUEON CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 26-Dec-2026 to consider Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_7462_20261223_153425417_WEB.html"
-},
-{
-"symbol": "NILAINFRA",
-"date": "2026-12-26",
-"kind": "news",
-"level": "watch",
-"title": "Credit rating update",
-"detail": "Nila Infrastructures Limited has informed the Exchange about Intimation of Withdrawal of Credit Rating",
-"link": "https://nsearchives.nseindia.in/corporate/NILAINFRA_26122026150722_IMG_0001.pdf"
-},
-{
 "symbol": "NILKAMAL",
 "date": "2026-12-29",
 "kind": "news",
@@ -3301,15 +3257,6 @@
 "title": "Results",
 "detail": "PROCTER & GAMBLE HEALTH LIMITED has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_294_20261229_155202303_WEB.html"
-},
-{
-"symbol": "PIIND",
-"date": "2026-12-26",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "PI Industries Limited has informed the Exchange about receipt of an Order under Section 73 from the Department of Goods and Service Tax, Maharashtra",
-"link": "https://nsearchives.nseindia.in/corporate/PIIND_26122026093325_GSTOrderDisclosureFsd.pdf"
 },
 {
 "symbol": "PIONEEREMB",
@@ -3455,6 +3402,15 @@
 "title": "Results",
 "detail": "SBFC Finance Limited has informed the Exchange about Board Meeting to be held on 23-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21352_WebXMLFile_20261228_201802490.xml"
+},
+{
+"symbol": "SCHAEFFLER",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Schaeffler India Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SCHAEFFLERUSER1_29122026233240_Schaeffler_Reg30_IntimationofPenalty_Dec292026.pdf"
 },
 {
 "symbol": "SECURKLOUD",
@@ -3835,15 +3791,6 @@
 "title": "Credit rating update",
 "detail": "Waaree Renewable Technologies Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_29122026125337_Disclosure-s.pdf"
-},
-{
-"symbol": "WHIRLPOOL",
-"date": "2026-12-26",
-"kind": "news",
-"level": "watch",
-"title": "Regulatory/tax order",
-"detail": "Whirlpool of India Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_26122026121101_Disclosure.pdf"
 },
 {
 "symbol": "YESBANK",
