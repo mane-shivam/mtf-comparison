@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-29T12:45:42Z",
+"fetchedAt": "2026-12-29T13:00:34Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-29T12:34:14Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T13:00:29Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-29T12:34:14Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T13:00:30Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-29T12:34:19Z",
-"count": 200,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-29T13:00:34Z",
+"count": 203,
+"error": null
 }
 },
 "ban": {
@@ -173,6 +173,10 @@
 "band": 5,
 "series": "BE"
 },
+"AEROPLANE": {
+"band": 5,
+"series": "EQ"
+},
 "AFFORDABLE": {
 "band": 5,
 "series": "BE"
@@ -180,6 +184,10 @@
 "AGASTYAEN": {
 "band": 5,
 "series": "BE"
+},
+"AGIIL": {
+"band": 5,
+"series": "EQ"
 },
 "AGOL": {
 "band": 5,
@@ -340,6 +348,10 @@
 "COMFINTE": {
 "band": 5,
 "series": "BE"
+},
+"COMSYN": {
+"band": 5,
+"series": "EQ"
 },
 "CPCAP": {
 "band": 5,
@@ -609,6 +621,10 @@
 "band": 5,
 "series": "BE"
 },
+"KBUILD": {
+"band": 5,
+"series": "BE"
+},
 "KMSUGAR": {
 "band": 5,
 "series": "BE"
@@ -705,11 +721,19 @@
 "band": 5,
 "series": "BE"
 },
+"MANAKALUCO": {
+"band": 5,
+"series": "EQ"
+},
 "MANAKSIA": {
 "band": 5,
 "series": "BE"
 },
 "MANAKSTEEL": {
+"band": 5,
+"series": "EQ"
+},
+"MARSONS": {
 "band": 5,
 "series": "EQ"
 },
@@ -724,10 +748,6 @@
 "MEDICAMEQ": {
 "band": 5,
 "series": "EQ"
-},
-"MEHTAHITEC": {
-"band": 5,
-"series": "BE"
 },
 "MELSTAR": {
 "band": 5,
@@ -921,6 +941,10 @@
 "band": 5,
 "series": "BE"
 },
+"RATNAVEER": {
+"band": 5,
+"series": "EQ"
+},
 "RAYMOND": {
 "band": 5,
 "series": "BE"
@@ -1001,6 +1025,10 @@
 "band": 5,
 "series": "EQ"
 },
+"SHREEJISPG": {
+"band": 5,
+"series": "EQ"
+},
 "SHREERAMA": {
 "band": 5,
 "series": "BE"
@@ -1076,6 +1104,10 @@
 "SUMEETINDS": {
 "band": 5,
 "series": "BE"
+},
+"SUNSHINE": {
+"band": 5,
+"series": "EQ"
 },
 "SUPREMEENG": {
 "band": 5,
@@ -1261,14 +1293,6 @@
 "band": 10,
 "series": "EQ"
 },
-"AEROPLANE": {
-"band": 10,
-"series": "EQ"
-},
-"AGIIL": {
-"band": 10,
-"series": "EQ"
-},
 "AJAXENGG": {
 "band": 10,
 "series": "EQ"
@@ -1361,10 +1385,6 @@
 "band": 10,
 "series": "EQ"
 },
-"COMSYN": {
-"band": 10,
-"series": "EQ"
-},
 "CORDELIA": {
 "band": 10,
 "series": "EQ"
@@ -1438,6 +1458,10 @@
 "series": "EQ"
 },
 "GANGAFORGE": {
+"band": 10,
+"series": "EQ"
+},
+"GCSL": {
 "band": 10,
 "series": "EQ"
 },
@@ -1637,10 +1661,6 @@
 "band": 10,
 "series": "EQ"
 },
-"MANAKALUCO": {
-"band": 10,
-"series": "EQ"
-},
 "MANAKCOAT": {
 "band": 10,
 "series": "EQ"
@@ -1650,10 +1670,6 @@
 "series": "EQ"
 },
 "MANUGRAPH": {
-"band": 10,
-"series": "EQ"
-},
-"MARSONS": {
 "band": 10,
 "series": "EQ"
 },
@@ -1705,6 +1721,10 @@
 "band": 10,
 "series": "EQ"
 },
+"ONEPOINT": {
+"band": 10,
+"series": "EQ"
+},
 "ORIENTCABL": {
 "band": 10,
 "series": "EQ"
@@ -1742,10 +1762,6 @@
 "series": "EQ"
 },
 "PRASOLCHEM": {
-"band": 10,
-"series": "EQ"
-},
-"RATNAVEER": {
 "band": 10,
 "series": "EQ"
 },
@@ -1817,10 +1833,6 @@
 "band": 10,
 "series": "EQ"
 },
-"SHREEJISPG": {
-"band": 10,
-"series": "EQ"
-},
 "SIGIND": {
 "band": 10,
 "series": "EQ"
@@ -1885,10 +1897,6 @@
 "band": 10,
 "series": "EQ"
 },
-"SUNSHINE": {
-"band": 10,
-"series": "EQ"
-},
 "SUPERSPIN": {
 "band": 10,
 "series": "EQ"
@@ -1922,6 +1930,10 @@
 "series": "EQ"
 },
 "THOMASCOOK": {
+"band": 10,
+"series": "EQ"
+},
+"TIJARIA": {
 "band": 10,
 "series": "EQ"
 },
@@ -2241,6 +2253,15 @@
 "title": "Ex-dividend",
 "detail": "Interim Dividend - Rs 8.50 Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=CANFINHOME"
+},
+{
+"symbol": "CDSL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "CDSL has informed the Exchange about Action(s) taken or orders passed by the Goods and Services Tax ( GST ) department, Maharashtra.",
+"link": "https://nsearchives.nseindia.in/corporate/CDSL_29122026180725_IntimationofPenalty29122026_SD.pdf"
 },
 {
 "symbol": "CEATLTD",
@@ -2856,6 +2877,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13310_20261224_163331849_WEB.html"
 },
 {
+"symbol": "LATENTVIEW",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pursuant to Regulation 30 read with sub-para 20 of Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, this is to inform that the Company has received an Order-in-Ori",
+"link": "https://nsearchives.nseindia.in/corporate/LATENTVIEW_29122026180355_SEINtimation.pdf"
+},
+{
 "symbol": "LTTS",
 "date": "2027-01-19",
 "kind": "meeting",
@@ -3179,6 +3209,15 @@
 "title": "Regulatory/tax order",
 "detail": "PI Industries Limited has informed the Exchange about receipt of an Order under Section 73 from the Department of Goods and Service Tax, Maharashtra",
 "link": "https://nsearchives.nseindia.in/corporate/PIIND_26122026093325_GSTOrderDisclosureFsd.pdf"
+},
+{
+"symbol": "PIONEEREMB",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Pioneer Embroideries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/PIONEEREMB_29122026180409_Disclosurecoveringlettercreditrating29122026.pdf"
 },
 {
 "symbol": "PLASTIBLEN",
