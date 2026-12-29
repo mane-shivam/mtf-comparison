@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T09:45:31Z",
+"fetchedAt": "2026-12-29T10:00:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:45:26Z",
+"fetchedAt": "2026-12-29T10:00:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:45:27Z",
+"fetchedAt": "2026-12-29T10:00:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T09:45:31Z",
-"count": 163,
+"fetchedAt": "2026-12-29T10:00:45Z",
+"count": 165,
 "error": null
 }
 },
@@ -2882,6 +2882,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/NILAINFRA_26122026150722_IMG_0001.pdf"
 },
 {
+"symbol": "NILKAMAL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Nilkamal Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/NILKAMAL_29122026151744_SE_Letter.pdf"
+},
+{
 "symbol": "ORBTEXP",
 "date": "2026-12-28",
 "kind": "news",
@@ -2948,6 +2957,15 @@
 "title": "Results",
 "detail": "Oravel Stays Limited has informed the Exchange about Board Meeting to be held on 07-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20059_20261222_153800246_WEB.html"
+},
+{
+"symbol": "RAMAPHO",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Rama Phosphates Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/TDRAMA_29122026151646_RplICRARating29122026Upload.pdf"
 },
 {
 "symbol": "RAMCOIND",
