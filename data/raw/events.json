@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T13:45:36Z",
+"fetchedAt": "2026-12-29T14:00:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T13:45:30Z",
+"fetchedAt": "2026-12-29T14:00:33Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T13:45:31Z",
+"fetchedAt": "2026-12-29T14:00:34Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T13:45:36Z",
-"count": 208,
+"fetchedAt": "2026-12-29T14:00:39Z",
+"count": 212,
 "error": null
 }
 },
@@ -2847,6 +2847,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/IRMENERGY_28122026195703_Intimationeffectiveofscheme.pdf"
 },
 {
+"symbol": "JIOFIN",
+"date": "2026-12-29",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Grant of certificate of registration by IRDAI to Jio Allianz General Insurance Limited to commence business as General Insurance Company",
+"link": "https://nsearchives.nseindia.in/corporate/JIOFIN_29122026191414_JFSL.pdf"
+},
+{
 "symbol": "JSWDULUX",
 "date": "2026-12-29",
 "kind": "news",
@@ -2961,6 +2970,15 @@
 "title": "Litigation",
 "detail": "Mahindra Logistics Limited has informed the Exchange about the intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
 "link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_28122026183348_SEintimationforpenaltyunderreg30_UttarakhandSigned.pdf"
+},
+{
+"symbol": "MAHLOG",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Mahindra Logistics Limited has informed the Exchange about the Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_29122026192300_SEintimationforpenaltyunderreg30_Tamil_NaduSigned.pdf"
 },
 {
 "symbol": "MAHLOG",
@@ -3408,6 +3426,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16785_20261221_175018810_WEB.html"
 },
 {
+"symbol": "SMLMAH",
+"date": "2027-01-19",
+"kind": "meeting",
+"title": "Results",
+"detail": "SML MAHINDRA LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_121_20261229_191920463_WEB.html"
+},
+{
 "symbol": "SPANDANA",
 "date": "2026-12-28",
 "kind": "news",
@@ -3463,8 +3489,8 @@
 "date": "2027-01-01",
 "kind": "meeting",
 "title": "Split \u00b7 Fund raising",
-"detail": "To consider stock split of equity shares and Fund Raising",
-"link": "https://nsearchives.nseindia.in/corporate/BSRL2024_29122026185956_Prior_Intimation_of_BM__1_.pdf"
+"detail": "Baazar Style Retail Limited has informed the Exchange about Board Meeting to be held on 01-Jan-2027 to consider and approve Fund raising/Stock split.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_23456_20261229_191808617_WEB.html"
 },
 {
 "symbol": "SUDARSCHEM",
@@ -3548,6 +3574,15 @@
 "title": "Fund raising",
 "detail": "Transwarranty Finance Limited has informed the Exchange about Board Meeting to be held on 01-Jan-2027 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2537_20261229_131357317_WEB.html"
+},
+{
+"symbol": "TIRUMALCHM",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Thirumalai Chemicals Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/TIRUMALCHM_ROID_106476_KMP_Doc.zip"
 },
 {
 "symbol": "TMCINDIA",
