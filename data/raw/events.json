@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T11:15:36Z",
+"fetchedAt": "2026-12-29T11:33:54Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:15:31Z",
+"fetchedAt": "2026-12-29T11:33:49Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:15:32Z",
+"fetchedAt": "2026-12-29T11:33:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T11:15:36Z",
-"count": 179,
+"fetchedAt": "2026-12-29T11:33:54Z",
+"count": 183,
 "error": null
 }
 },
@@ -2001,6 +2001,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ABAN_28122026175154_Uplod.pdf"
 },
 {
+"symbol": "ABLBL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+"link": "https://nsearchives.nseindia.in/corporate/ABLBL_29122026164935_SEIntimationDemandOrder25122026.pdf"
+},
+{
 "symbol": "ADANIPOWER",
 "date": "2027-01-20",
 "kind": "meeting",
@@ -2530,6 +2539,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_191_20261222_152940124_WEB.html"
 },
 {
+"symbol": "HIMATSEIDE",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Himatsingka Seide Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/HIMATSEIDE_ROID_106451_KMP_Doc.zip"
+},
+{
 "symbol": "HINDALCO",
 "date": "2027-02-12",
 "kind": "meeting",
@@ -2611,7 +2629,7 @@
 "level": "watch",
 "title": "Director/KMP resigned",
 "detail": "Industrial Investment Trust Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-"link": "https://nsearchives.nseindia.in/corporate/IITL_ROID_106442_KMP_Doc.zip"
+"link": "https://nsearchives.nseindia.in/corporate/IITL_ROID_106450_KMP_Doc.zip"
 },
 {
 "symbol": "INDIACEM",
@@ -2629,6 +2647,15 @@
 "title": "Regulatory/tax order",
 "detail": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/Indigo1_28122026165852_Disclosure_28122026.pdf"
+},
+{
+"symbol": "INDIGO",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_29122026165641_Disclosure_29122026.pdf"
 },
 {
 "symbol": "INDUSINDBK",
@@ -3026,6 +3053,14 @@
 "title": "Material issue",
 "detail": "PC Jeweller Limited has informed regarding Outcome of the meeting of Qualified Institutions Placement Committee dated December 28, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_28122026182547_QIPCommitteeOutcome28122026.pdf"
+},
+{
+"symbol": "PGHH",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "PROCTER & GAMBLE HYGIENE AND HEALTH CARE LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1062_20261229_164941098_WEB.html"
 },
 {
 "symbol": "PGHL",
