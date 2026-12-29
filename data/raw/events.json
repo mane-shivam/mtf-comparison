@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T10:45:43Z",
+"fetchedAt": "2026-12-29T11:00:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:45:38Z",
+"fetchedAt": "2026-12-29T11:00:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:45:39Z",
+"fetchedAt": "2026-12-29T11:00:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:45:43Z",
-"count": 173,
+"fetchedAt": "2026-12-29T11:00:33Z",
+"count": 176,
 "error": null
 }
 },
@@ -2331,6 +2331,15 @@
 },
 {
 "symbol": "DRREDDY",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_29122026162211_SE_intimation_GST_Penalty_-_AOL_signed.pdf"
+},
+{
+"symbol": "DRREDDY",
 "date": "2027-01-21",
 "kind": "meeting",
 "title": "Results",
@@ -2462,7 +2471,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "GUJARAT VICTORY FORGINGS LIMITED has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_153745295_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_155230071_WEB.html"
 },
 {
 "symbol": "HCLTECH",
@@ -2584,8 +2593,8 @@
 "date": "2027-01-20",
 "kind": "meeting",
 "title": "Results",
-"detail": "To Consider and Approve the Unaudited Standalone and Consolidated Financial Results of the Bank for the quarter and nine months ended December 31, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/IDFCFIRSTB_29122026160220_IDFCFIRSTB_BM_Intimation_Q3_FY27.pdf"
+"detail": "IDFC FIRST BANK LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13160_20261229_162003660_WEB.html"
 },
 {
 "symbol": "INDIACEM",
@@ -2709,7 +2718,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Kohinoor Foods Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_184752850_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_185441947_WEB.html"
 },
 {
 "symbol": "KOTAKBANK",
@@ -2883,6 +2892,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28278_20261225_150756318_WEB.html"
 },
 {
+"symbol": "MUFTI",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Credo Brands Marketing Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CREDONSE_29122026161347_20261229_Intimation_GST_Order.pdf"
+},
+{
 "symbol": "MWL",
 "date": "2026-12-28",
 "kind": "result",
@@ -3007,6 +3025,14 @@
 "title": "Results",
 "detail": "PLASTIBLENDS INDIA LIMITED has informed the Exchange about Board Meeting to be held on 08-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2485_20261228_124133798_WEB.html"
+},
+{
+"symbol": "POONAWALLA",
+"date": "2027-01-11",
+"kind": "meeting",
+"title": "Results",
+"detail": "Poonawalla Fincorp Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2184_20261229_162606673_WEB.html"
 },
 {
 "symbol": "PRISMOYO",
@@ -3382,7 +3408,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_140345693_WEB.html"
 },
 {
 "symbol": "VMART",
