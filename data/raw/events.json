@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-29T08:00:35Z",
+"fetchedAt": "2026-12-29T08:15:33Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-29T07:45:27Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T08:15:27Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-29T07:45:28Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T08:15:28Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-29T07:45:33Z",
-"count": 156,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-29T08:15:33Z",
+"count": 159,
+"error": null
 }
 },
 "ban": {
@@ -2051,6 +2051,24 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_421_20261225_175312759_WEB.html"
 },
 {
+"symbol": "ASIANPAINT",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
+},
+{
+"symbol": "ASTRON",
+"date": "2026-12-29",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Notice of Ninth Meeting of Committee of Creditors scheduled on 29 December 2026",
+"link": "https://nsearchives.nseindia.in/corporate/ASTRON_29122026133002_Intimation.pdf"
+},
+{
 "symbol": "ATUL",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -2309,6 +2327,15 @@
 "title": "Regulatory/tax order",
 "detail": "EIH Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/EIHOTEL01_26122026181147_EIHSTXorder26122026.pdf"
+},
+{
+"symbol": "EIHOTEL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "EIH Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/EIHOTEL01_29122026133141_EIHSTXorder29122026.pdf"
 },
 {
 "symbol": "ENDURANCE",
