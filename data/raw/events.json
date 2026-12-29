@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T08:15:33Z",
+"fetchedAt": "2026-12-29T08:34:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T08:15:27Z",
+"fetchedAt": "2026-12-29T08:34:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T08:15:28Z",
+"fetchedAt": "2026-12-29T08:34:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T08:15:33Z",
-"count": 159,
+"fetchedAt": "2026-12-29T08:34:41Z",
+"count": 160,
 "error": null
 }
 },
@@ -2248,6 +2248,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Dalmia Bharat Sugar and Industries Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SE",
 "link": "https://nsearchives.nseindia.in/corporate/team_jfutak_29122026105603_Dis2.pdf"
+},
+{
+"symbol": "DBOL",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Buyback",
+"detail": "Dhampur Bio Organics Limited has informed the Exchange about Undertaking to NSE regarding Buy Back",
+"link": "https://nsearchives.nseindia.in/corporate/DBOLTD_29122026140306_UndertakingNSE_DBOtoSE.pdf"
 },
 {
 "symbol": "DMART",
