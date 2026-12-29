@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T03:45:36Z",
+"fetchedAt": "2026-12-29T04:33:28Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T03:45:31Z",
+"fetchedAt": "2026-12-29T04:33:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T03:45:32Z",
+"fetchedAt": "2026-12-29T04:33:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T03:45:36Z",
-"count": 141,
+"fetchedAt": "2026-12-29T04:33:28Z",
+"count": 143,
 "error": null
 }
 },
@@ -2173,6 +2173,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2711_20261224_162409603_WEB.html"
 },
 {
+"symbol": "CGPOWER",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "CG Power and Industrial Solutions Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CGPOWER_29122026100151_CG_SEDisclosure_on_order_passed_by_GST_AuthorityRajasthan.pdf"
+},
+{
 "symbol": "CIPLA",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -3121,6 +3130,15 @@
 "title": "Results",
 "detail": "VIVIMED LABS LIMITED has informed the Exchange about Board Meeting to be held on 28-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended June 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2315_20261222_135600876_WEB.html"
+},
+{
+"symbol": "VMART",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "V-Mart Retail Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/VMART_29122026094646_OrderIntimation.pdf"
 },
 {
 "symbol": "VOGL",
