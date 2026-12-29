@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-29T05:45:41Z",
+"fetchedAt": "2026-12-29T06:00:37Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-29T05:34:08Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T06:00:32Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-29T05:34:10Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T06:00:33Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-29T05:34:14Z",
-"count": 146,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-29T06:00:37Z",
+"count": 147,
+"error": null
 }
 },
 "ban": {
@@ -2515,6 +2515,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_180_20261215_153342382_WEB.html"
 },
 {
+"symbol": "INSECTICID",
+"date": "2027-02-01",
+"kind": "meeting",
+"title": "Results",
+"detail": "Insecticides (India) Limited has informed the Exchange about Board Meeting to be held on 01-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2603_20261229_112601001_WEB.html"
+},
+{
 "symbol": "IOC",
 "date": "2026-12-30",
 "kind": "action",
@@ -2561,8 +2569,8 @@
 "date": "2027-01-29",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider, inter alia, the Un-Audited Standalone & Consolidated Financial Results for the quarter and nine months ended December 31, 2026.",
-"link": "https://nsearchives.nseindia.in/corporate/jessydenny_29122026105629_Board_Meeting_Notice.pdf"
+"detail": "JSW STEEL LIMITED has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2266_20261229_112853204_WEB.html"
 },
 {
 "symbol": "KANSAINER",
