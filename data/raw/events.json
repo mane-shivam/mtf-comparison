@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-29T12:15:39Z",
+"fetchedAt": "2026-12-29T12:34:19Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-29T12:00:27Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T12:34:14Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-29T12:00:28Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-29T12:34:14Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-29T12:00:32Z",
-"count": 190,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-29T12:34:19Z",
+"count": 200,
+"error": null
 }
 },
 "ban": {
@@ -2014,8 +2014,8 @@
 "date": "2027-01-19",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/ADANITRANS_29122026172102_AESLIntimationBM.pdf"
+"detail": "ADANI ENERGY SOLUTIONS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_12931_20261229_173230609_WEB.html"
 },
 {
 "symbol": "ADANIPOWER",
@@ -2047,8 +2047,8 @@
 "date": "2027-01-07",
 "kind": "meeting",
 "title": "Results",
-"detail": "i. To consider and approve and take on record the Unaudited standalone and consolidated financial results of the Company for the Third quarter and Nine months ended 31st December, 2026 after these results are reviewed by the Audit Committee",
-"link": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_29122026171918_IntimationofBMsd.pdf"
+"detail": "ANAND RATHI WEALTH LIMITED has informed the Exchange about Board Meeting to be held on 07-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19810_20261229_174327867_WEB.html"
 },
 {
 "symbol": "ANGELONE",
@@ -2083,6 +2083,14 @@
 "title": "Regulatory/tax order",
 "detail": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
 "link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
+},
+{
+"symbol": "ASMS",
+"date": "2026-12-30",
+"kind": "action",
+"title": "Rights",
+"detail": "Rights 22:63 @ Premium Rs 3.60/-",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=ASMS"
 },
 {
 "symbol": "ASTRON",
@@ -2169,6 +2177,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BINANIIND_19122026150746_Outcome1__1_.pdf"
 },
 {
+"symbol": "BIRLACABLE",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Birla Cable Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BIRLACABLE_29122026175507_Creditrating.pdf"
+},
+{
 "symbol": "BKMINDST",
 "date": "2026-12-28",
 "kind": "result",
@@ -2232,6 +2249,14 @@
 "title": "Results",
 "detail": "CEAT Limited has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2711_20261224_162409603_WEB.html"
+},
+{
+"symbol": "CENTRUM",
+"date": "2027-02-05",
+"kind": "meeting",
+"title": "Results",
+"detail": "Centrum Capital Limited has informed the Exchange about Board Meeting to be held on 05-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16042_20261229_175254697_WEB.html"
 },
 {
 "symbol": "CGPOWER",
@@ -2456,6 +2481,14 @@
 "title": "Results",
 "detail": "Fractal Analytics Limited has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26732_20261224_132243571_WEB.html"
+},
+{
+"symbol": "GILLETTE",
+"date": "2027-01-29",
+"kind": "meeting",
+"title": "Results",
+"detail": "Gillette India Limited has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1144_20261229_175857330_WEB.html"
 },
 {
 "symbol": "GLOBUSSPR",
@@ -2740,6 +2773,23 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_17586_20261221_191758222_WEB.html"
 },
 {
+"symbol": "IRCTC",
+"date": "2027-01-01",
+"kind": "action",
+"title": "Ex-dividend",
+"detail": "Interim Dividend - Rs 6/- Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=IRCTC"
+},
+{
+"symbol": "IRFC",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Indian Railway Finance Corporation Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/IRFC_29122026174547_SE29122026.pdf"
+},
+{
 "symbol": "IRMENERGY",
 "date": "2026-12-28",
 "kind": "news",
@@ -2987,6 +3037,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/CREDONSE_29122026161347_20261229_Intimation_GST_Order.pdf"
 },
 {
+"symbol": "MUTHOOTFIN",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Muthoot Finance Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/MUTHOOTFIN_29122026180038_Order.pdf"
+},
+{
 "symbol": "MWL",
 "date": "2026-12-28",
 "kind": "result",
@@ -3001,6 +3060,15 @@
 "title": "Results",
 "detail": "NIPPON LIFE INDIA ASSET MANAGEMENT LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15552_20261229_161442755_WEB.html"
+},
+{
+"symbol": "NAVINFLUOR",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Navin Fluorine International Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/NAVINFLUOR_29122026180211_IntimationunderReg30Rev1signed.pdf"
 },
 {
 "symbol": "NAVINFLUOR",
@@ -3195,7 +3263,7 @@
 "level": "watch",
 "title": "Litigation",
 "detail": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/RVNL_29122026171529_Coveringletter29122026_-_Copy.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/RVNL_29122026175441_Coveringletter.pdf"
 },
 {
 "symbol": "RVNL",
@@ -3320,6 +3388,15 @@
 "date": "2026-12-29",
 "kind": "news",
 "level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sudarshan Chemical Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_29122026174059_SEIntimationGSTOrder29122026Signed.pdf"
+},
+{
+"symbol": "SUDARSCHEM",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
 "title": "Buyback",
 "detail": "Sudarshan Chemical Industries Limited has informed the Exchange about public Announcement - Buyback of Shares",
 "link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_29122026150903_SEIntimationPAsubmission29122026Signed.pdf"
@@ -3412,6 +3489,15 @@
 "title": "Results",
 "detail": "TTK PRESTIGE LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1328_20261223_170906851_WEB.html"
+},
+{
+"symbol": "TVSELECT",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Intimation Under Reg. 30 of SEBI(LODR) - Details of Material Pending Litigation",
+"link": "https://nsearchives.nseindia.in/corporate/TVSELECT_29122026173158_Reg_30_Material_Litigation_291226_sd.pdf"
 },
 {
 "symbol": "TVTODAY",
