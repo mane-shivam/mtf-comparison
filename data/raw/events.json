@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T14:15:34Z",
+"fetchedAt": "2026-12-29T14:34:18Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T14:15:29Z",
+"fetchedAt": "2026-12-29T14:34:12Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T14:15:30Z",
+"fetchedAt": "2026-12-29T14:34:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T14:15:34Z",
-"count": 213,
+"fetchedAt": "2026-12-29T14:34:18Z",
+"count": 214,
 "error": null
 }
 },
@@ -2702,6 +2702,15 @@
 "title": "Results",
 "detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15479_20261223_162616880_WEB.html"
+},
+{
+"symbol": "ICICILIFE",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Life Insurance Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_29122026195446_Disclosure_order_dated_December_28_2026.pdf"
 },
 {
 "symbol": "ICICILIFE",
