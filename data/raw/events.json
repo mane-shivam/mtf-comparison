@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T10:00:45Z",
+"fetchedAt": "2026-12-29T10:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:00:40Z",
+"fetchedAt": "2026-12-29T10:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:00:41Z",
+"fetchedAt": "2026-12-29T10:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T10:00:45Z",
-"count": 165,
+"fetchedAt": "2026-12-29T10:15:34Z",
+"count": 168,
 "error": null
 }
 },
@@ -2390,6 +2390,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/FCEL1_29122026143816_List_of_Creditors_15_dec_2026.pdf"
 },
 {
+"symbol": "FINEORG",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Fine Organic Industries Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/FINEORG_29122026153719_FOILCreditintimation.pdf"
+},
+{
 "symbol": "FRACTAL",
 "date": "2027-02-03",
 "kind": "meeting",
@@ -2437,6 +2446,14 @@
 "title": "Board meeting",
 "detail": "G-TEC JAINX EDUCATION LIMITED has informed the Exchange about Board Meeting to be held on 29-Dec-2026 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15394_20261225_183925526_WEB.html"
+},
+{
+"symbol": "GUJVICTORY",
+"date": "2027-01-02",
+"kind": "meeting",
+"title": "Results",
+"detail": "GUJARAT VICTORY FORGINGS LIMITED has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_153745295_WEB.html"
 },
 {
 "symbol": "HCLTECH",
@@ -2932,6 +2949,14 @@
 "title": "Material issue",
 "detail": "PC Jeweller Limited has informed regarding Outcome of the meeting of Qualified Institutions Placement Committee dated December 28, 2026",
 "link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_28122026182547_QIPCommitteeOutcome28122026.pdf"
+},
+{
+"symbol": "PGHL",
+"date": "2027-02-10",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/PGHL_29122026154054_PGHLLettertoSEIntimationofBM.pdf"
 },
 {
 "symbol": "PIIND",
