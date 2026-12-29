@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-29T07:34:08Z",
+"fetchedAt": "2026-12-29T07:45:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-29T07:34:02Z",
+"fetchedAt": "2026-12-29T07:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-29T07:34:02Z",
+"fetchedAt": "2026-12-29T07:45:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-29T07:34:08Z",
-"count": 154,
+"fetchedAt": "2026-12-29T07:45:33Z",
+"count": 156,
 "error": null
 }
 },
@@ -2125,6 +2125,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf"
 },
 {
+"symbol": "BLUEDART",
+"date": "2026-12-29",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Blue Dart Express Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/pooja_sanghvi_29122026131118_SE_Letter_SCN.pdf"
+},
+{
 "symbol": "BLUESTARCO",
 "date": "2027-01-28",
 "kind": "meeting",
@@ -3094,6 +3103,14 @@
 "title": "Auditor change",
 "detail": "Tempsens Instruments (India) Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/TEMPSENS_29122026130100_Outcome.pdf"
+},
+{
+"symbol": "TFL",
+"date": "2027-01-01",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "Transwarranty Finance Limited has informed the Exchange about Board Meeting to be held on 01-Jan-2027 to consider Fund raising.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2537_20261229_131357317_WEB.html"
 },
 {
 "symbol": "TMCINDIA",
