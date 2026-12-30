@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T11:00:36Z",
+"fetchedAt": "2026-12-30T11:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:00:30Z",
+"fetchedAt": "2026-12-30T11:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:00:31Z",
+"fetchedAt": "2026-12-30T11:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:00:36Z",
-"count": 236,
+"fetchedAt": "2026-12-30T11:15:33Z",
+"count": 239,
 "error": null
 }
 },
@@ -2060,6 +2060,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/AKMEFINTRADE_25122026103618_Clarification.pdf"
 },
 {
+"symbol": "AGL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Allcargo Global Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/AGL_30122026163215_Credit_Rating30122026_signed.pdf"
+},
+{
 "symbol": "AIIL",
 "date": "2026-12-28",
 "kind": "news",
@@ -2168,6 +2177,15 @@
 "title": "Results",
 "detail": "Axis Bank Limited has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1693_20261222_150517948_WEB.html"
+},
+{
+"symbol": "BAJEL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) by Bajel Projects Limited (the Company )",
+"link": "https://nsearchives.nseindia.in/corporate/BAJEL_30122026164024_Reg30LitigationIntimationsigned.pdf"
 },
 {
 "symbol": "BALAXI",
@@ -2386,6 +2404,15 @@
 "title": "Buyback",
 "detail": "Dhampur Bio Organics Limited has informed the Exchange about Undertaking to NSE regarding Buy Back",
 "link": "https://nsearchives.nseindia.in/corporate/DBOLTD_29122026140306_UndertakingNSE_DBOtoSE.pdf"
+},
+{
+"symbol": "DCMSIL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "DCM Shriram International Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/DSIL_30122026163937_stx.pdf"
 },
 {
 "symbol": "DHOOTTRANS",
