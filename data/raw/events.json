@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T07:15:36Z",
+"fetchedAt": "2026-12-30T07:34:28Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:15:31Z",
+"fetchedAt": "2026-12-30T07:34:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:15:32Z",
+"fetchedAt": "2026-12-30T07:34:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:15:36Z",
-"count": 218,
+"fetchedAt": "2026-12-30T07:34:28Z",
+"count": 219,
 "error": null
 }
 },
@@ -3064,6 +3064,15 @@
 "title": "Results",
 "detail": "MAHINDRA HOLIDAYS & RESORTS INDIA LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2895_20261228_155242880_WEB.html"
+},
+{
+"symbol": "MICEL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "MIC Electronics Limited has informed regarding Disclosure of material issue - Litigation",
+"link": "https://nsearchives.nseindia.in/corporate/MICEL_30122026130135_MIC_Reg30_Disclosure_RRK_NCLT_CP89__1_.pdf"
 },
 {
 "symbol": "MILEGEARS",
