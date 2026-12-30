@@ -1,13 +1,5 @@
 [
 {
-"symbol": "WOCKPHARMA",
-"name": "Wockhardt Limited",
-"level": "info",
-"text": "Up 5.6% today at ₹2,374.20",
-"link": null,
-"at": "2026-12-18T09:36:03Z"
-},
-{
 "symbol": "SUNPHARMA",
 "name": "Sun Pharmaceutical Industries Limited",
 "level": "good",
@@ -4798,5 +4790,13 @@
 "text": "At a 52-week high (₹4,659.00)",
 "link": null,
 "at": "2026-12-30T08:47:13Z"
+},
+{
+"symbol": "INDIGO",
+"name": "InterGlobe Aviation Limited",
+"level": "watch",
+"text": "Regulatory/tax order (30 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_30122026142414_Disclosure_30122026.pdf",
+"at": "2026-12-30T09:01:49Z"
 }
 ]

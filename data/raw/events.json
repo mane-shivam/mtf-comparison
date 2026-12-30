@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T08:45:57Z",
+"fetchedAt": "2026-12-30T09:00:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T08:45:52Z",
+"fetchedAt": "2026-12-30T09:00:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T08:45:53Z",
+"fetchedAt": "2026-12-30T09:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T08:45:57Z",
-"count": 224,
+"fetchedAt": "2026-12-30T09:00:33Z",
+"count": 226,
 "error": null
 }
 },
@@ -2785,6 +2785,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/Indigo1_29122026165641_Disclosure_29122026.pdf"
 },
 {
+"symbol": "INDIGO",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "InterGlobe Aviation Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Indigo1_30122026142414_Disclosure_30122026.pdf"
+},
+{
 "symbol": "INDUSINDBK",
 "date": "2027-01-23",
 "kind": "meeting",
@@ -2900,6 +2909,15 @@
 "title": "Results",
 "detail": "J. K. Cement Limited has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2371_20261229_211838911_WEB.html"
+},
+{
+"symbol": "JMA",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Jullundur Motor Agency (Delhi) Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/JMA_30122026142527_DisclosureUnderReg30_30122026.pdf"
 },
 {
 "symbol": "JSWDULUX",
