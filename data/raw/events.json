@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T05:34:43Z",
+"fetchedAt": "2026-12-30T05:45:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T05:34:38Z",
+"fetchedAt": "2026-12-30T05:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T05:34:38Z",
+"fetchedAt": "2026-12-30T05:45:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T05:34:43Z",
-"count": 216,
+"fetchedAt": "2026-12-30T05:45:32Z",
+"count": 217,
 "error": null
 }
 },
@@ -3299,6 +3299,14 @@
 "title": "Results",
 "detail": "Oravel Stays Limited has informed the Exchange about Board Meeting to be held on 07-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20059_20261222_153800246_WEB.html"
+},
+{
+"symbol": "RAIN",
+"date": "2027-02-26",
+"kind": "meeting",
+"title": "Results",
+"detail": "To inter-alia consider and approve the Annual Audited Financial Results (Standalone, Consolidated and Segment) for the Quarter and Financial Year ended December 31, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/RAIN_30122026110854_RAIN_Board_Meeting_Intimation.pdf"
 },
 {
 "symbol": "RAMAPHO",
