@@ -1,29 +1,5 @@
 [
 {
-"symbol": "ZETWERK",
-"name": "Zetwerk Manufacturing Businesses Limited",
-"level": "good",
-"text": "At a 52-week high (₹240.30)",
-"link": null,
-"at": "2026-12-18T09:01:45Z"
-},
-{
-"symbol": "POONAWALLA",
-"name": "Poonawalla Fincorp Limited",
-"level": "good",
-"text": "At a 52-week high (₹541.35)",
-"link": null,
-"at": "2026-12-18T09:01:45Z"
-},
-{
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "info",
-"text": "Up 5.5% today at ₹483.00",
-"link": null,
-"at": "2026-12-18T09:16:35Z"
-},
-{
 "symbol": "SYMBIOTEC",
 "name": "Symbiotec Pharmalab Limited",
 "level": "good",
@@ -4798,5 +4774,29 @@
 "text": "Down 5.1% today at ₹1,131.40",
 "link": null,
 "at": "2026-12-30T08:16:11Z"
+},
+{
+"symbol": "HLEGLAS",
+"name": "HLE Glascoat Limited",
+"level": "watch",
+"text": "Down 5.0% today at ₹473.35",
+"link": null,
+"at": "2026-12-30T08:34:20Z"
+},
+{
+"symbol": "HLEGLAS",
+"name": "HLE Glascoat Limited",
+"level": "alert",
+"text": "At or near the lower circuit (5% band): selling may not fill",
+"link": null,
+"at": "2026-12-30T08:34:20Z"
+},
+{
+"symbol": "CPPLUS",
+"name": "Aditya Infotech Limited",
+"level": "info",
+"text": "Volume 3.3× the 20-day average",
+"link": null,
+"at": "2026-12-30T08:34:20Z"
 }
 ]
