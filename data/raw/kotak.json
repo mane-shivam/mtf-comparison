@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2026-12-30T05:34:11Z",
+"fetchedAt": "2026-12-30T06:34:10Z",
 "count": 1757,
 "rows": [
 {
@@ -77,14 +77,14 @@
 "symbol": "AARTIIND",
 "name": "Aarti Industries Limited",
 "exchange": "NSE",
-"lev": 3.1,
+"lev": 3.11,
 "maxExposureCr": 5.0
 },
 {
 "symbol": "AARTIPHARM",
 "name": "Aarti Pharmalabs Limited",
 "exchange": "NSE",
-"lev": 2.71,
+"lev": 2.72,
 "maxExposureCr": 5.0
 },
 {
@@ -105,7 +105,7 @@
 "symbol": "ABB",
 "name": "Abb India Limited",
 "exchange": "NSE",
-"lev": 4.39,
+"lev": 4.41,
 "maxExposureCr": 50.0
 },
 {
@@ -1204,14 +1204,14 @@
 "symbol": "BAJAJ-AUTO",
 "name": "Bajaj Auto Limited",
 "exchange": "NSE",
-"lev": 4.9,
+"lev": 4.93,
 "maxExposureCr": 75.0
 },
 {
 "symbol": "BAJAJCON",
 "name": "Bajaj Consumer Care Limited",
 "exchange": "NSE",
-"lev": 2.73,
+"lev": 2.72,
 "maxExposureCr": 5.0
 },
 {
@@ -1225,7 +1225,7 @@
 "symbol": "BAJFINANCE",
 "name": "Bajaj Finance Limited",
 "exchange": "NSE",
-"lev": 4.42,
+"lev": 4.44,
 "maxExposureCr": 50.0
 },
 {
@@ -1309,7 +1309,7 @@
 "symbol": "BALUFORGE",
 "name": "Balu Forge Industries Limited",
 "exchange": "NSE",
-"lev": 2.63,
+"lev": 2.62,
 "maxExposureCr": 5.0
 },
 {
@@ -1323,7 +1323,7 @@
 "symbol": "BANDHANBNK",
 "name": "Bandhan Bank Limited",
 "exchange": "NSE",
-"lev": 3.7,
+"lev": 2.86,
 "maxExposureCr": 25.0
 },
 {
@@ -4256,7 +4256,7 @@
 "symbol": "HBLENGINE",
 "name": "Hbl Engineering Limited",
 "exchange": "NSE",
-"lev": 2.82,
+"lev": 2.81,
 "maxExposureCr": 10.0
 },
 {
@@ -4284,7 +4284,7 @@
 "symbol": "HDFCAMC",
 "name": "Hdfc Asset Management Company Limited",
 "exchange": "NSE",
-"lev": 4.37,
+"lev": 4.39,
 "maxExposureCr": 50.0
 },
 {
@@ -5628,7 +5628,7 @@
 "symbol": "JINDALSTEL",
 "name": "Jindal Steel & Power Limited",
 "exchange": "NSE",
-"lev": 4.63,
+"lev": 4.65,
 "maxExposureCr": 50.0
 },
 {
@@ -7021,7 +7021,7 @@
 "symbol": "MINDACORP",
 "name": "Minda Corporation Limited",
 "exchange": "NSE",
-"lev": 3.22,
+"lev": 3.23,
 "maxExposureCr": 5.0
 },
 {
@@ -7987,7 +7987,7 @@
 "symbol": "NUVAMA",
 "name": "Nuvama Wealth Management Limited",
 "exchange": "NSE",
-"lev": 3.07,
+"lev": 3.06,
 "maxExposureCr": 5.0
 },
 {
@@ -8057,7 +8057,7 @@
 "symbol": "MOBIKWIK",
 "name": "One Mobikwik Systems Ltd",
 "exchange": "NSE",
-"lev": 2.63,
+"lev": 2.64,
 "maxExposureCr": 2.0
 },
 {
@@ -8078,7 +8078,7 @@
 "symbol": "ONESOURCE",
 "name": "Onesource Specialty Pharma Ltd",
 "exchange": "NSE",
-"lev": 3.02,
+"lev": 3.01,
 "maxExposureCr": 5.0
 },
 {
@@ -9933,7 +9933,7 @@
 "symbol": "SBCL",
 "name": "Shivalik Bimetal Controls Limited(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
-"lev": 2.47,
+"lev": 2.48,
 "maxExposureCr": 1.0
 },
 {
@@ -9975,8 +9975,8 @@
 "symbol": "SHREEJISPG",
 "name": "Shreeji Shipping Global Limited",
 "exchange": "NSE",
-"lev": 2.0,
-"maxExposureCr": 1.0
+"lev": 2.86,
+"maxExposureCr": 2.0
 },
 {
 "symbol": "SHRINGARMS",
@@ -10003,7 +10003,7 @@
 "symbol": "SHRIPISTON",
 "name": "Shriram Pistons & Rings Limited",
 "exchange": "NSE",
-"lev": 3.06,
+"lev": 3.05,
 "maxExposureCr": 5.0
 },
 {
@@ -10038,7 +10038,7 @@
 "symbol": "SIEMENS",
 "name": "Siemens Limited",
 "exchange": "NSE",
-"lev": 4.33,
+"lev": 4.31,
 "maxExposureCr": 50.0
 },
 {
@@ -10052,7 +10052,7 @@
 "symbol": "SIGNATURE",
 "name": "Signatureglobal (India) Limited",
 "exchange": "NSE",
-"lev": 3.19,
+"lev": 3.18,
 "maxExposureCr": 10.0
 },
 {
@@ -11158,14 +11158,14 @@
 "symbol": "TIRUMALCHM",
 "name": "Thirumalai Chemicals Limited",
 "exchange": "NSE",
-"lev": 2.83,
+"lev": 2.82,
 "maxExposureCr": 2.0
 },
 {
 "symbol": "THOMASCOOK",
 "name": "Thomas Cook  (India)  Limited",
 "exchange": "NSE",
-"lev": 2.6,
+"lev": 2.61,
 "maxExposureCr": 5.0
 },
 {
