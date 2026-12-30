@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T11:34:40Z",
+"fetchedAt": "2026-12-30T11:45:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:34:35Z",
+"fetchedAt": "2026-12-30T11:45:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:34:36Z",
+"fetchedAt": "2026-12-30T11:45:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:34:40Z",
-"count": 242,
+"fetchedAt": "2026-12-30T11:45:42Z",
+"count": 245,
 "error": null
 }
 },
@@ -2133,8 +2133,8 @@
 "kind": "news",
 "level": "watch",
 "title": "Regulatory/tax order",
-"detail": "find enclosed communication in this regard",
-"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
+"detail": "Find enclosed details with respect to Order dated 29th December 2026 passed by Additional Commissioner of Central Tax, Bengaluru, Karnataka imposing penalty.",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
 },
 {
 "symbol": "ASMS",
@@ -3001,6 +3001,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/JMA_30122026142527_DisclosureUnderReg30_30122026.pdf"
 },
 {
+"symbol": "JSWCEMENT",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, please find attached disclosure.",
+"link": "https://nsearchives.nseindia.in/corporate/JSWCL_30122026171158_SEINTIMATION.pdf"
+},
+{
 "symbol": "JSWDULUX",
 "date": "2026-12-29",
 "kind": "news",
@@ -3056,6 +3065,15 @@
 "title": "Results",
 "detail": "DR. LAL PATH LABS LTD. has informed the Exchange about Board Meeting to be held on 02-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13310_20261224_163331849_WEB.html"
+},
+{
+"symbol": "LANCORHOL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Lancor Holdings Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/LANCOR2023_30122026161226_Disclosure_for_twoFloorS.pdf"
 },
 {
 "symbol": "LATENTVIEW",
@@ -3158,6 +3176,15 @@
 "title": "Merger",
 "detail": "Mangalam Drugs And Organics Limited has informed the Exchange about Amalgamation/Merger",
 "link": "https://nsearchives.nseindia.in/corporate/MANGALAM_28122026172139_SE54__2_.pdf"
+},
+{
+"symbol": "MANIKA",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Manika Plastech Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_30122026170609_Reg_30_Credit_rating.pdf"
 },
 {
 "symbol": "MANKIND",
