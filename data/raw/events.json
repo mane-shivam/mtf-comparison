@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T14:45:35Z",
+"fetchedAt": "2026-12-30T15:00:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T14:45:30Z",
+"fetchedAt": "2026-12-30T15:00:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T14:45:31Z",
+"fetchedAt": "2026-12-30T15:00:34Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T14:45:35Z",
-"count": 271,
+"fetchedAt": "2026-12-30T15:00:38Z",
+"count": 272,
 "error": null
 }
 },
@@ -3120,6 +3120,15 @@
 "title": "Regulatory/tax order",
 "detail": "Jullundur Motor Agency (Delhi) Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/JMA_30122026142527_DisclosureUnderReg30_30122026.pdf"
+},
+{
+"symbol": "JPL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Jio Platforms Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/JPL2026_30122026202411_SE_CreditRating.pdf"
 },
 {
 "symbol": "JSWCEMENT",
