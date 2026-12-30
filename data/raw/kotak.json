@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2026-12-30T04:34:53Z",
+"fetchedAt": "2026-12-30T05:34:11Z",
 "count": 1757,
 "rows": [
 {
@@ -77,14 +77,14 @@
 "symbol": "AARTIIND",
 "name": "Aarti Industries Limited",
 "exchange": "NSE",
-"lev": 3.11,
+"lev": 3.1,
 "maxExposureCr": 5.0
 },
 {
 "symbol": "AARTIPHARM",
 "name": "Aarti Pharmalabs Limited",
 "exchange": "NSE",
-"lev": 2.72,
+"lev": 2.71,
 "maxExposureCr": 5.0
 },
 {
@@ -105,7 +105,7 @@
 "symbol": "ABB",
 "name": "Abb India Limited",
 "exchange": "NSE",
-"lev": 4.41,
+"lev": 4.39,
 "maxExposureCr": 50.0
 },
 {
@@ -238,7 +238,7 @@
 "symbol": "ABCAPITAL",
 "name": "Aditya Birla Capital Limited",
 "exchange": "NSE",
-"lev": 4.29,
+"lev": 4.31,
 "maxExposureCr": 50.0
 },
 {
@@ -266,7 +266,7 @@
 "symbol": "ABSLAMC",
 "name": "Aditya Birla Sun Life Amc Limited",
 "exchange": "NSE",
-"lev": 3.13,
+"lev": 3.12,
 "maxExposureCr": 5.0
 },
 {
@@ -385,7 +385,7 @@
 "symbol": "AFFLE",
 "name": "Affle (India) Limited",
 "exchange": "NSE",
-"lev": 3.11,
+"lev": 3.1,
 "maxExposureCr": 10.0
 },
 {
@@ -588,7 +588,7 @@
 "symbol": "AMBUJACEM",
 "name": "Ambuja Cements Limited",
 "exchange": "NSE",
-"lev": 3.32,
+"lev": 4.55,
 "maxExposureCr": 50.0
 },
 {
@@ -854,7 +854,7 @@
 "symbol": "ASAHIINDIA",
 "name": "Asahi India Glass Limited",
 "exchange": "NSE",
-"lev": 3.26,
+"lev": 3.27,
 "maxExposureCr": 5.0
 },
 {
@@ -1141,7 +1141,7 @@
 "symbol": "ITAXIS",
 "name": "Axisamc-Itaxis",
 "exchange": "NSE",
-"lev": 3.52,
+"lev": 3.42,
 "maxExposureCr": 1.0
 },
 {
@@ -1309,7 +1309,7 @@
 "symbol": "BALUFORGE",
 "name": "Balu Forge Industries Limited",
 "exchange": "NSE",
-"lev": 2.62,
+"lev": 2.63,
 "maxExposureCr": 5.0
 },
 {
@@ -1323,7 +1323,7 @@
 "symbol": "BANDHANBNK",
 "name": "Bandhan Bank Limited",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 3.7,
 "maxExposureCr": 25.0
 },
 {
@@ -1407,7 +1407,7 @@
 "symbol": "BELRISE",
 "name": "Belrise Industries Limited",
 "exchange": "NSE",
-"lev": 3.05,
+"lev": 3.06,
 "maxExposureCr": 10.0
 },
 {
@@ -1806,7 +1806,7 @@
 "symbol": "FIRSTCRY",
 "name": "Brainbees Solutions Ltd",
 "exchange": "NSE",
-"lev": 2.89,
+"lev": 2.88,
 "maxExposureCr": 10.0
 },
 {
@@ -2030,7 +2030,7 @@
 "symbol": "CELLO",
 "name": "Cello World Ltd",
 "exchange": "NSE",
-"lev": 3.17,
+"lev": 3.18,
 "maxExposureCr": 5.0
 },
 {
@@ -2044,7 +2044,7 @@
 "symbol": "CENTRALBK",
 "name": "Central Bank Of India",
 "exchange": "NSE",
-"lev": 3.31,
+"lev": 3.32,
 "maxExposureCr": 10.0
 },
 {
@@ -2170,7 +2170,7 @@
 "symbol": "CHOLAFIN",
 "name": "Cholamandalam Investment And Finance Company Limited",
 "exchange": "NSE",
-"lev": 4.26,
+"lev": 4.27,
 "maxExposureCr": 50.0
 },
 {
@@ -2254,7 +2254,7 @@
 "symbol": "COHANCE",
 "name": "Cohance Lifesciences Limited",
 "exchange": "NSE",
-"lev": 2.78,
+"lev": 2.79,
 "maxExposureCr": 5.0
 },
 {
@@ -2415,21 +2415,21 @@
 "symbol": "CUPID",
 "name": "Cupid Limited(Fresh Mtf Buying Is Not Allowed)*",
 "exchange": "NSE",
-"lev": 2.47,
+"lev": 2.48,
 "maxExposureCr": 1.0
 },
 {
 "symbol": "CYIENTDLM",
 "name": "Cyient Dlm Ltd",
 "exchange": "NSE",
-"lev": 2.39,
+"lev": 2.3,
 "maxExposureCr": 2.0
 },
 {
 "symbol": "CYIENT",
 "name": "Cyient Limited",
 "exchange": "NSE",
-"lev": 3.03,
+"lev": 3.04,
 "maxExposureCr": 10.0
 },
 {
@@ -2912,7 +2912,7 @@
 "symbol": "ECLERX",
 "name": "Eclerx Services Limited",
 "exchange": "NSE",
-"lev": 2.82,
+"lev": 2.81,
 "maxExposureCr": 10.0
 },
 {
@@ -3038,7 +3038,7 @@
 "symbol": "ELECTCAST",
 "name": "Electrosteel Castings Limited",
 "exchange": "NSE",
-"lev": 2.83,
+"lev": 2.84,
 "maxExposureCr": 2.0
 },
 {
@@ -3430,7 +3430,7 @@
 "symbol": "FORTIS",
 "name": "Fortis Healthcare Limited",
 "exchange": "NSE",
-"lev": 4.44,
+"lev": 4.46,
 "maxExposureCr": 50.0
 },
 {
@@ -3500,7 +3500,7 @@
 "symbol": "GABRIEL",
 "name": "Gabriel India Limited",
 "exchange": "NSE",
-"lev": 2.62,
+"lev": 2.63,
 "maxExposureCr": 2.0
 },
 {
@@ -3577,7 +3577,7 @@
 "symbol": "GRSE",
 "name": "Garden Reach Shipbuilders & Engineers Limited",
 "exchange": "NSE",
-"lev": 2.81,
+"lev": 2.82,
 "maxExposureCr": 5.0
 },
 {
@@ -3633,7 +3633,7 @@
 "symbol": "GENESYS",
 "name": "Genesys International Corporation Ltd",
 "exchange": "NSE",
-"lev": 2.14,
+"lev": 2.15,
 "maxExposureCr": 1.0
 },
 {
@@ -3696,7 +3696,7 @@
 "symbol": "GLAND",
 "name": "Gland Pharma Limited",
 "exchange": "NSE",
-"lev": 3.27,
+"lev": 3.28,
 "maxExposureCr": 10.0
 },
 {
@@ -3850,7 +3850,7 @@
 "symbol": "GOKEX",
 "name": "Gokaldas Exports Limited",
 "exchange": "NSE",
-"lev": 2.64,
+"lev": 2.65,
 "maxExposureCr": 5.0
 },
 {
@@ -3934,7 +3934,7 @@
 "symbol": "GRAVITA",
 "name": "Gravita India Limited",
 "exchange": "NSE",
-"lev": 3.05,
+"lev": 3.06,
 "maxExposureCr": 10.0
 },
 {
@@ -4102,7 +4102,7 @@
 "symbol": "FLUOROCHEM",
 "name": "Gujarat Fluorochemicals Limited",
 "exchange": "NSE",
-"lev": 3.31,
+"lev": 3.29,
 "maxExposureCr": 10.0
 },
 {
@@ -4256,7 +4256,7 @@
 "symbol": "HBLENGINE",
 "name": "Hbl Engineering Limited",
 "exchange": "NSE",
-"lev": 2.81,
+"lev": 2.82,
 "maxExposureCr": 10.0
 },
 {
@@ -4284,7 +4284,7 @@
 "symbol": "HDFCAMC",
 "name": "Hdfc Asset Management Company Limited",
 "exchange": "NSE",
-"lev": 4.39,
+"lev": 4.37,
 "maxExposureCr": 50.0
 },
 {
@@ -4550,7 +4550,7 @@
 "symbol": "HAL",
 "name": "Hindustan Aeronautics Limited",
 "exchange": "NSE",
-"lev": 4.57,
+"lev": 4.55,
 "maxExposureCr": 50.0
 },
 {
@@ -4564,7 +4564,7 @@
 "symbol": "HINDCOPPER",
 "name": "Hindustan Copper Limited",
 "exchange": "NSE",
-"lev": 2.75,
+"lev": 2.76,
 "maxExposureCr": 5.0
 },
 {
@@ -4956,7 +4956,7 @@
 "symbol": "IDBI",
 "name": "Idbi Bank Limited",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 2.87,
 "maxExposureCr": 10.0
 },
 {
@@ -5159,7 +5159,7 @@
 "symbol": "IREDA",
 "name": "Indian Renewable Energy Development Agency Ltd",
 "exchange": "NSE",
-"lev": 3.13,
+"lev": 3.12,
 "maxExposureCr": 10.0
 },
 {
@@ -5187,7 +5187,7 @@
 "symbol": "ICIL",
 "name": "Indo Count Industries Limited(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
-"lev": 2.45,
+"lev": 2.46,
 "maxExposureCr": 1.0
 },
 {
@@ -5306,14 +5306,14 @@
 "symbol": "INOXINDIA",
 "name": "Inox India Ltd",
 "exchange": "NSE",
-"lev": 2.83,
+"lev": 2.84,
 "maxExposureCr": 2.0
 },
 {
 "symbol": "INOXWIND",
 "name": "Inox Wind Limited",
 "exchange": "NSE",
-"lev": 3.33,
+"lev": 2.79,
 "maxExposureCr": 10.0
 },
 {
@@ -5355,7 +5355,7 @@
 "symbol": "IGIL",
 "name": "Internatio Gemm Ins (I) L",
 "exchange": "NSE",
-"lev": 3.01,
+"lev": 3.02,
 "maxExposureCr": 5.0
 },
 {
@@ -5404,7 +5404,7 @@
 "symbol": "IRCON",
 "name": "Ircon International Limited",
 "exchange": "NSE",
-"lev": 2.96,
+"lev": 2.97,
 "maxExposureCr": 5.0
 },
 {
@@ -5446,7 +5446,7 @@
 "symbol": "ITI",
 "name": "Iti Limited",
 "exchange": "NSE",
-"lev": 2.78,
+"lev": 2.79,
 "maxExposureCr": 2.0
 },
 {
@@ -5775,7 +5775,7 @@
 "symbol": "JUBLINGREA",
 "name": "Jubilant Ingrevia Limited",
 "exchange": "NSE",
-"lev": 2.97,
+"lev": 2.98,
 "maxExposureCr": 5.0
 },
 {
@@ -6251,7 +6251,7 @@
 "symbol": "KRBL",
 "name": "Krbl Limited",
 "exchange": "NSE",
-"lev": 3.0,
+"lev": 3.01,
 "maxExposureCr": 5.0
 },
 {
@@ -6424,7 +6424,7 @@
 },
 {
 "symbol": "LAURUSLABS",
-"name": "Laurus Labs Limited",
+"name": "Laurus Labs Limited(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 4.0,
 "maxExposureCr": 25.0
@@ -6566,7 +6566,7 @@
 "symbol": "LTFOODS",
 "name": "Lt Foods Limited",
 "exchange": "NSE",
-"lev": 3.1,
+"lev": 3.11,
 "maxExposureCr": 5.0
 },
 {
@@ -6580,7 +6580,7 @@
 "symbol": "LUMAXTECH",
 "name": "Lumax Auto Technologies Limited",
 "exchange": "NSE",
-"lev": 2.62,
+"lev": 2.63,
 "maxExposureCr": 2.0
 },
 {
@@ -6783,7 +6783,7 @@
 "symbol": "MANAPPURAM",
 "name": "Manappuram Finance Limited",
 "exchange": "NSE",
-"lev": 3.01,
+"lev": 3.97,
 "maxExposureCr": 25.0
 },
 {
@@ -7280,7 +7280,7 @@
 "symbol": "MOSCHIP",
 "name": "Moschip Technologies Ltd",
 "exchange": "NSE",
-"lev": 2.66,
+"lev": 2.67,
 "maxExposureCr": 5.0
 },
 {
@@ -7336,7 +7336,7 @@
 "symbol": "MOCAPITAL",
 "name": "Motilalamc - Mocapital",
 "exchange": "NSE",
-"lev": 3.75,
+"lev": 3.76,
 "maxExposureCr": 1.0
 },
 {
@@ -7665,7 +7665,7 @@
 "symbol": "NETWEB",
 "name": "Netweb Technologies India Limited",
 "exchange": "NSE",
-"lev": 2.57,
+"lev": 2.58,
 "maxExposureCr": 5.0
 },
 {
@@ -7686,7 +7686,7 @@
 "symbol": "NEULANDLAB",
 "name": "Neuland Laboratories Limited",
 "exchange": "NSE",
-"lev": 2.98,
+"lev": 2.99,
 "maxExposureCr": 5.0
 },
 {
@@ -7987,7 +7987,7 @@
 "symbol": "NUVAMA",
 "name": "Nuvama Wealth Management Limited",
 "exchange": "NSE",
-"lev": 3.06,
+"lev": 3.07,
 "maxExposureCr": 5.0
 },
 {
@@ -8057,7 +8057,7 @@
 "symbol": "MOBIKWIK",
 "name": "One Mobikwik Systems Ltd",
 "exchange": "NSE",
-"lev": 2.64,
+"lev": 2.63,
 "maxExposureCr": 2.0
 },
 {
@@ -8078,7 +8078,7 @@
 "symbol": "ONESOURCE",
 "name": "Onesource Specialty Pharma Ltd",
 "exchange": "NSE",
-"lev": 3.01,
+"lev": 3.02,
 "maxExposureCr": 5.0
 },
 {
@@ -8246,7 +8246,7 @@
 "symbol": "PARADEEP",
 "name": "Paradeep Phosphates Limited",
 "exchange": "NSE",
-"lev": 2.87,
+"lev": 2.88,
 "maxExposureCr": 5.0
 },
 {
@@ -8323,7 +8323,7 @@
 "symbol": "POLICYBZR",
 "name": "Pb Fintech Limited",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 2.87,
 "maxExposureCr": 10.0
 },
 {
@@ -8337,7 +8337,7 @@
 "symbol": "PCBL",
 "name": "Pcbl Limited",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 2.87,
 "maxExposureCr": 5.0
 },
 {
@@ -8400,7 +8400,7 @@
 "symbol": "PIIND",
 "name": "Pi Industries Limited",
 "exchange": "NSE",
-"lev": 3.66,
+"lev": 3.68,
 "maxExposureCr": 50.0
 },
 {
@@ -8421,7 +8421,7 @@
 "symbol": "PINELABS",
 "name": "Pine Labs Limited",
 "exchange": "NSE",
-"lev": 2.9,
+"lev": 2.91,
 "maxExposureCr": 10.0
 },
 {
@@ -8477,7 +8477,7 @@
 "symbol": "PNCINFRA",
 "name": "Pnc Infratech Limited",
 "exchange": "NSE",
-"lev": 2.8,
+"lev": 2.81,
 "maxExposureCr": 2.0
 },
 {
@@ -8498,7 +8498,7 @@
 "symbol": "POLYMED",
 "name": "Poly Medicure Limited",
 "exchange": "NSE",
-"lev": 2.97,
+"lev": 2.98,
 "maxExposureCr": 5.0
 },
 {
@@ -9478,7 +9478,7 @@
 "symbol": "SANDUMA",
 "name": "Sandur Manganese & Iron Ores Limited",
 "exchange": "NSE",
-"lev": 2.83,
+"lev": 2.84,
 "maxExposureCr": 5.0
 },
 {
@@ -9751,7 +9751,7 @@
 "symbol": "SENORES",
 "name": "Senores Pharmaceuticals Ltd",
 "exchange": "NSE",
-"lev": 2.9,
+"lev": 2.91,
 "maxExposureCr": 5.0
 },
 {
@@ -9933,7 +9933,7 @@
 "symbol": "SBCL",
 "name": "Shivalik Bimetal Controls Limited(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
-"lev": 2.48,
+"lev": 2.47,
 "maxExposureCr": 1.0
 },
 {
@@ -9975,8 +9975,8 @@
 "symbol": "SHREEJISPG",
 "name": "Shreeji Shipping Global Limited",
 "exchange": "NSE",
-"lev": 2.86,
-"maxExposureCr": 2.0
+"lev": 2.0,
+"maxExposureCr": 1.0
 },
 {
 "symbol": "SHRINGARMS",
@@ -10003,7 +10003,7 @@
 "symbol": "SHRIPISTON",
 "name": "Shriram Pistons & Rings Limited",
 "exchange": "NSE",
-"lev": 3.05,
+"lev": 3.06,
 "maxExposureCr": 5.0
 },
 {
@@ -10038,7 +10038,7 @@
 "symbol": "SIEMENS",
 "name": "Siemens Limited",
 "exchange": "NSE",
-"lev": 4.31,
+"lev": 4.33,
 "maxExposureCr": 50.0
 },
 {
@@ -10052,7 +10052,7 @@
 "symbol": "SIGNATURE",
 "name": "Signatureglobal (India) Limited",
 "exchange": "NSE",
-"lev": 3.18,
+"lev": 3.19,
 "maxExposureCr": 10.0
 },
 {
@@ -10178,7 +10178,7 @@
 "symbol": "SMLMAH",
 "name": "Sml Mahindra Limited",
 "exchange": "NSE",
-"lev": 2.4,
+"lev": 2.41,
 "maxExposureCr": 5.0
 },
 {
@@ -10255,7 +10255,7 @@
 "symbol": "SONATSOFTW",
 "name": "Sonata Software Limited",
 "exchange": "NSE",
-"lev": 2.8,
+"lev": 2.81,
 "maxExposureCr": 5.0
 },
 {
@@ -10647,7 +10647,7 @@
 "symbol": "SWANCORP",
 "name": "Swan Corp Limited",
 "exchange": "NSE",
-"lev": 2.85,
+"lev": 2.86,
 "maxExposureCr": 5.0
 },
 {
@@ -10668,7 +10668,7 @@
 "symbol": "SWIGGY",
 "name": "Swiggy Limited",
 "exchange": "NSE",
-"lev": 3.36,
+"lev": 3.37,
 "maxExposureCr": 25.0
 },
 {
@@ -10703,7 +10703,7 @@
 "symbol": "SYNGENE",
 "name": "Syngene International Limited",
 "exchange": "NSE",
-"lev": 3.13,
+"lev": 3.14,
 "maxExposureCr": 10.0
 },
 {
@@ -10738,7 +10738,7 @@
 "symbol": "TMB",
 "name": "Tamilnad Merca Bank Ltd",
 "exchange": "NSE",
-"lev": 3.19,
+"lev": 3.21,
 "maxExposureCr": 5.0
 },
 {
@@ -10808,14 +10808,14 @@
 "symbol": "TATACONSUM",
 "name": "Tata Consumer Products Limited",
 "exchange": "NSE",
-"lev": 4.93,
+"lev": 4.9,
 "maxExposureCr": 50.0
 },
 {
 "symbol": "TATAELXSI",
 "name": "Tata Elxsi Limited",
 "exchange": "NSE",
-"lev": 4.17,
+"lev": 4.18,
 "maxExposureCr": 50.0
 },
 {
@@ -10850,14 +10850,14 @@
 "symbol": "TATASTEEL",
 "name": "Tata Steel Limited",
 "exchange": "NSE",
-"lev": 4.65,
+"lev": 4.67,
 "maxExposureCr": 50.0
 },
 {
 "symbol": "TATATECH",
 "name": "Tata Technologies Limited",
 "exchange": "NSE",
-"lev": 3.3,
+"lev": 3.31,
 "maxExposureCr": 25.0
 },
 {
@@ -10917,7 +10917,7 @@
 "maxExposureCr": 0.1
 },
 {
-"symbol": "TCIEXP",
+"symbol": "TCIEXG",
 "name": "Tci Express Limited",
 "exchange": "NSE",
 "lev": 1.0,
@@ -10948,7 +10948,7 @@
 "symbol": "TECHM",
 "name": "Tech Mahindra Limited",
 "exchange": "NSE",
-"lev": 4.5,
+"lev": 4.52,
 "maxExposureCr": 50.0
 },
 {
@@ -10983,7 +10983,7 @@
 "symbol": "TEJASNET",
 "name": "Tejas Networks Limited",
 "exchange": "NSE",
-"lev": 2.58,
+"lev": 2.57,
 "maxExposureCr": 5.0
 },
 {
@@ -11081,7 +11081,7 @@
 "symbol": "J&KBANK",
 "name": "The Jammu & Kashmir Bank Limited",
 "exchange": "NSE",
-"lev": 2.78,
+"lev": 2.79,
 "maxExposureCr": 2.0
 },
 {
@@ -11277,7 +11277,7 @@
 "symbol": "TARIL",
 "name": "Transformers & Rectifiers India Ltd",
 "exchange": "NSE",
-"lev": 2.58,
+"lev": 2.59,
 "maxExposureCr": 2.0
 },
 {
@@ -11291,7 +11291,7 @@
 "symbol": "TRANSRAILL",
 "name": "Transrail Lighting Ltd",
 "exchange": "NSE",
-"lev": 3.01,
+"lev": 3.02,
 "maxExposureCr": 5.0
 },
 {
@@ -11312,7 +11312,7 @@
 "symbol": "TRIDENT",
 "name": "Trident Limited",
 "exchange": "NSE",
-"lev": 3.28,
+"lev": 3.29,
 "maxExposureCr": 5.0
 },
 {
@@ -11340,7 +11340,7 @@
 "symbol": "TRUALT",
 "name": "Trualt Bioenergy Limited",
 "exchange": "NSE",
-"lev": 2.5,
+"lev": 2.0,
 "maxExposureCr": 1.0
 },
 {
@@ -11669,7 +11669,7 @@
 "symbol": "WABAG",
 "name": "Va Tech Wabag Limited",
 "exchange": "NSE",
-"lev": 2.88,
+"lev": 2.89,
 "maxExposureCr": 10.0
 },
 {
@@ -11746,7 +11746,7 @@
 "symbol": "VAML",
 "name": "Vedanta Aluminium Metal Limited",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 2.85,
 "maxExposureCr": 2.0
 },
 {
@@ -11844,7 +11844,7 @@
 "symbol": "VIKRAMSOLR",
 "name": "Vikram Solar Limited",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 2.87,
 "maxExposureCr": 5.0
 },
 {
@@ -11858,7 +11858,7 @@
 "symbol": "VIMTALABS",
 "name": "Vimta Labs Limited",
 "exchange": "NSE",
-"lev": 2.7,
+"lev": 2.71,
 "maxExposureCr": 2.0
 },
 {
@@ -11935,7 +11935,7 @@
 "symbol": "VOLTAMP",
 "name": "Voltamp Transformers Limited",
 "exchange": "NSE",
-"lev": 2.98,
+"lev": 2.99,
 "maxExposureCr": 5.0
 },
 {
@@ -12026,7 +12026,7 @@
 "symbol": "WELSPUNLIV",
 "name": "Welspun Living Limited",
 "exchange": "NSE",
-"lev": 2.75,
+"lev": 2.76,
 "maxExposureCr": 10.0
 },
 {
@@ -12082,7 +12082,7 @@
 "symbol": "WHIRLPOOL",
 "name": "Whirlpool Of India Limited",
 "exchange": "NSE",
-"lev": 3.02,
+"lev": 3.03,
 "maxExposureCr": 5.0
 },
 {
@@ -12187,7 +12187,7 @@
 "symbol": "ZAGGLE",
 "name": "Zaggle Prepaid Ocean Services Ltd",
 "exchange": "NSE",
-"lev": 2.48,
+"lev": 2.49,
 "maxExposureCr": 5.0
 },
 {
@@ -12201,7 +12201,7 @@
 "symbol": "ZENTEC",
 "name": "Zen Technologies Limited",
 "exchange": "NSE",
-"lev": 2.88,
+"lev": 2.89,
 "maxExposureCr": 5.0
 },
 {
