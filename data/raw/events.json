@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T07:45:32Z",
+"fetchedAt": "2026-12-30T08:00:35Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:45:27Z",
+"fetchedAt": "2026-12-30T08:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:45:28Z",
+"fetchedAt": "2026-12-30T08:00:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:45:32Z",
-"count": 221,
+"fetchedAt": "2026-12-30T08:00:35Z",
+"count": 223,
 "error": null
 }
 },
@@ -2034,6 +2034,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2901_20261229_154626946_WEB.html"
 },
 {
+"symbol": "ADOR",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ador Welding Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ADORWELD_30122026131943_Coverlettercreditrating.pdf"
+},
+{
 "symbol": "AFIL",
 "date": "2026-12-28",
 "kind": "result",
@@ -2547,6 +2556,15 @@
 "title": "Merger",
 "detail": "GOODLUCK INDIA LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider Amalgamation.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_11300_20261226_234755024_WEB.html"
+},
+{
+"symbol": "GOODLUCK",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Goodluck India Limited has informed the Exchange about Board Approval for Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/GOODLUCK_30122026132253_BM_Outcome_30122026.pdf"
 },
 {
 "symbol": "GREENPLY",
