@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T10:15:33Z",
+"fetchedAt": "2026-12-30T10:34:14Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T10:15:28Z",
+"fetchedAt": "2026-12-30T10:34:09Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T10:15:28Z",
+"fetchedAt": "2026-12-30T10:34:10Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T10:15:33Z",
-"count": 231,
+"fetchedAt": "2026-12-30T10:34:14Z",
+"count": 233,
 "error": null
 }
 },
@@ -2119,6 +2119,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
 },
 {
+"symbol": "ASIANPAINT",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "find enclosed communication in this regard",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
+},
+{
 "symbol": "ASMS",
 "date": "2026-12-30",
 "kind": "action",
@@ -2413,6 +2422,15 @@
 "title": "Insolvency (CIRP)",
 "detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process-Cessation of Director/Whole-time Director upon non-passing of resolution for re-appointment at the 106th Annual General Meeting (AGM)",
 "link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_28122026202743_IntimationofCessationofWTDUnderReg30ofSEBI_LODR_28122026.pdf"
+},
+{
+"symbol": "DPSCLTD",
+"date": "2026-12-30",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "DPSC Limited has informed the Exchange about Corporate Insolvency Resolution Process- Closure of Trading Window",
+"link": "https://nsearchives.nseindia.in/corporate/DPSCLTD_30122026160154_TradingWindowDisclosure30122026.pdf"
 },
 {
 "symbol": "DRREDDY",
