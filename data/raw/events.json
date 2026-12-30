@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T16:15:33Z",
+"fetchedAt": "2026-12-30T16:34:04Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T16:15:27Z",
+"fetchedAt": "2026-12-30T16:33:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T16:15:28Z",
+"fetchedAt": "2026-12-30T16:34:00Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T16:15:33Z",
-"count": 277,
+"fetchedAt": "2026-12-30T16:34:04Z",
+"count": 278,
 "error": null
 }
 },
@@ -3558,6 +3558,15 @@
 "title": "Regulatory/tax order",
 "detail": "Nilkamal Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/NILKAMAL_29122026151744_SE_Letter.pdf"
+},
+{
+"symbol": "NTPCGREEN",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "NTPC Green Energy Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/gauravrai02_30122026214515_DisclosureCreditRating.pdf"
 },
 {
 "symbol": "ORBTEXP",
