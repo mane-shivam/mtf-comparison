@@ -1,21 +1,5 @@
 [
 {
-"symbol": "IVALUE",
-"name": "Ivalue Infosolutions Limited",
-"level": "good",
-"text": "Exited ST-ASM I",
-"link": null,
-"at": "2026-12-21T01:36:14Z"
-},
-{
-"symbol": "IVALUE",
-"name": "Ivalue Infosolutions Limited",
-"level": "good",
-"text": "Exchange margin 50% → 23%",
-"link": null,
-"at": "2026-12-21T01:36:14Z"
-},
-{
 "symbol": "MILKYMIST",
 "name": "Milky Mist Dairy Food Limited",
 "level": "good",
@@ -4798,5 +4782,21 @@
 "text": "Credit rating update (30 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf",
 "at": "2026-12-30T13:17:10Z"
+},
+{
+"symbol": "DIVISLAB",
+"name": "Divi's Laboratories Limited",
+"level": "info",
+"text": "Block deal: SOCIETE GENERALE bought 75,000 shares at ₹12,655.97 (₹94.9 Cr)",
+"link": null,
+"at": "2026-12-30T13:36:36Z"
+},
+{
+"symbol": "DIVISLAB",
+"name": "Divi's Laboratories Limited",
+"level": "watch",
+"text": "Block deal: MORGAN STANLEY ASIA SINGAPORE PTE sold 75,000 shares at ₹12,655.97 (₹94.9 Cr)",
+"link": null,
+"at": "2026-12-30T13:36:36Z"
 }
 ]

@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T13:15:52Z",
+"fetchedAt": "2026-12-30T13:34:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:15:46Z",
+"fetchedAt": "2026-12-30T13:34:36Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:15:48Z",
+"fetchedAt": "2026-12-30T13:34:37Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:15:52Z",
-"count": 261,
+"fetchedAt": "2026-12-30T13:34:41Z",
+"count": 265,
 "error": null
 }
 },
@@ -34,6 +34,10 @@
 "series": "BE"
 },
 "BLUECHIP": {
+"band": 2,
+"series": "BE"
+},
+"CLCIND": {
 "band": 2,
 "series": "BE"
 },
@@ -229,10 +233,6 @@
 "band": 5,
 "series": "BE"
 },
-"ARCOTECH": {
-"band": 5,
-"series": "EQ"
-},
 "ARENTERP": {
 "band": 5,
 "series": "BE"
@@ -336,10 +336,6 @@
 "CASHIETF": {
 "band": 5,
 "series": "EQ"
-},
-"CLCIND": {
-"band": 5,
-"series": "BE"
 },
 "COMFINTE": {
 "band": 5,
@@ -569,6 +565,10 @@
 "band": 5,
 "series": "BZ"
 },
+"HUBTOWN": {
+"band": 5,
+"series": "EQ"
+},
 "IL&FSENGG": {
 "band": 5,
 "series": "BZ"
@@ -774,6 +774,10 @@
 "series": "BE"
 },
 "MODISONLTD": {
+"band": 5,
+"series": "EQ"
+},
+"MOMSBELIEF": {
 "band": 5,
 "series": "EQ"
 },
@@ -988,6 +992,10 @@
 "SADHNANIQ": {
 "band": 5,
 "series": "EQ"
+},
+"SAICAPI": {
+"band": 5,
+"series": "BE"
 },
 "SALASAR": {
 "band": 5,
@@ -1321,6 +1329,10 @@
 "band": 10,
 "series": "EQ"
 },
+"ARCOTECH": {
+"band": 10,
+"series": "EQ"
+},
 "ARIHANTCAP": {
 "band": 10,
 "series": "EQ"
@@ -1354,6 +1366,10 @@
 "series": "EQ"
 },
 "BIRLAPREC": {
+"band": 10,
+"series": "EQ"
+},
+"BLSPOLY": {
 "band": 10,
 "series": "EQ"
 },
@@ -1525,10 +1541,6 @@
 "band": 10,
 "series": "EQ"
 },
-"HUBTOWN": {
-"band": 10,
-"series": "EQ"
-},
 "ICDSLTD": {
 "band": 10,
 "series": "EQ"
@@ -1685,10 +1697,6 @@
 "band": 10,
 "series": "EQ"
 },
-"MOMSBELIEF": {
-"band": 10,
-"series": "EQ"
-},
 "MONEYBOXX": {
 "band": 10,
 "series": "EQ"
@@ -1733,6 +1741,10 @@
 "band": 10,
 "series": "EQ"
 },
+"PANORAMA": {
+"band": 10,
+"series": "EQ"
+},
 "PAR": {
 "band": 10,
 "series": "EQ"
@@ -1770,10 +1782,6 @@
 "series": "EQ"
 },
 "SAATVIKGL": {
-"band": 10,
-"series": "EQ"
-},
-"SAICAPI": {
 "band": 10,
 "series": "EQ"
 },
@@ -1986,7 +1994,7 @@
 "series": "EQ"
 },
 "CAMLIN-RE1": {
-"band": 40,
+"band": 20,
 "series": "BE"
 }
 },
@@ -2298,6 +2306,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1898_20261228_174040624_WEB.html"
 },
 {
+"symbol": "BOROSCI",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Borosil Scientific Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BOROSCI_30122026190137_SEIntimation_CreditRating.pdf"
+},
+{
 "symbol": "BOSCHLTD",
 "date": "2027-02-03",
 "kind": "meeting",
@@ -2321,6 +2338,15 @@
 "title": "Regulatory/tax order",
 "detail": "Butterfly Gandhimathi Appliances Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/BUTTERFLY_30122026175827_Order_Passed.pdf"
+},
+{
+"symbol": "CAMPUS",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Campus Activewear Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CAMPUSSHOES_30122026185208_final_credit_rating_intimation.pdf"
 },
 {
 "symbol": "CAMS",
@@ -2788,6 +2814,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1230_20261222_173126439_WEB.html"
 },
 {
+"symbol": "HIRECT",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Hirect Limited has informed the Exchange about Action(s) initiated or orders passed by GST Officer",
+"link": "https://nsearchives.nseindia.in/corporate/HIRECT_30122026185451_SE_Intimation.pdf"
+},
+{
 "symbol": "HSCL",
 "date": "2026-12-30",
 "kind": "news",
@@ -2948,6 +2983,15 @@
 "title": "Results",
 "detail": "Insecticides (India) Limited has informed the Exchange about Board Meeting to be held on 01-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2603_20261229_112601001_WEB.html"
+},
+{
+"symbol": "INTERARCH",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Announcement under Regulation 30 of SEBI(LODR) Regulations, 2015-regarding final assessment order from Income Tax Department",
+"link": "https://nsearchives.nseindia.in/corporate/INTERARCH1983_30122026184718_Income_Tax_Order_30122026.pdf"
 },
 {
 "symbol": "IOC",
@@ -3905,8 +3949,8 @@
 "kind": "news",
 "level": "watch",
 "title": "Stake/pledge disclosure",
-"detail": "Suryalakshmi Cotton Mills Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST)",
-"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026183220_SURYALAXMI106.pdf"
+"detail": "L.N. Agarwal Family Trust has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulat",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026182921_SURYALAXMI.pdf"
 },
 {
 "symbol": "TATATECH",
