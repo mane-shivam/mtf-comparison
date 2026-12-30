@@ -1,82 +1,82 @@
 {
-  "generatedAt": "2026-12-30T09:16:54Z",
+  "generatedAt": "2026-12-30T09:35:58Z",
   "surveillance": {
-    "fetchedAt": "2026-12-30T09:15:30Z",
+    "fetchedAt": "2026-12-30T09:33:59Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 423,
-        "fetchedAt": "2026-12-30T09:15:30Z",
+        "fetchedAt": "2026-12-30T09:33:59Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-30T09:15:36Z",
+    "fetchedAt": "2026-12-30T09:34:04Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-30T09:15:31Z",
+        "fetchedAt": "2026-12-30T09:33:59Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-30T09:15:31Z",
+        "fetchedAt": "2026-12-30T09:34:00Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-30T09:15:36Z",
-        "count": 226,
+        "fetchedAt": "2026-12-30T09:34:04Z",
+        "count": 227,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-30T09:16:54Z",
+    "fetchedAt": "2026-12-30T09:35:58Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-30T09:16:54Z",
+        "fetchedAt": "2026-12-30T09:35:52Z",
         "error": null
       },
       "var": {
-        "status": "stale",
-        "fetchedAt": "2026-12-30T07:36:20Z",
-        "error": "no file in the last 6 days"
+        "status": "ok",
+        "fetchedAt": "2026-12-30T09:35:54Z",
+        "error": null
       },
       "mwpl": {
-        "status": "stale",
-        "fetchedAt": "2026-12-30T07:36:20Z",
-        "error": "no file in the last 6 days"
+        "status": "ok",
+        "fetchedAt": "2026-12-30T09:35:55Z",
+        "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-30T08:34:20Z",
+        "fetchedAt": "2026-12-30T09:35:55Z",
         "error": null
       },
       "deals": {
-        "status": "stale",
-        "fetchedAt": "2026-12-30T07:36:22Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/bulk.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-30T09:35:56Z",
+        "error": null
       },
       "pledge": {
-        "status": "stale",
-        "fetchedAt": "2026-12-30T07:36:25Z",
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-pledged-data"
+        "status": "ok",
+        "fetchedAt": "2026-12-30T09:35:58Z",
+        "error": null
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-12-30T07:33:56Z",
+      "fetchedAt": "2026-12-30T09:33:32Z",
       "count": 1757,
-      "status": "stale",
-      "error": "502 for https://www.kotakneo.com/margin-requirement/margin-trading/48/?v=184929866",
+      "status": "ok",
+      "error": null,
       "matched": 1757
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-30T08:32:32Z",
+      "fetchedAt": "2026-12-30T09:33:55Z",
       "count": 2248,
       "status": "ok",
       "error": null,

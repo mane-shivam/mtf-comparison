@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T09:15:36Z",
+"fetchedAt": "2026-12-30T09:34:04Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T09:15:31Z",
+"fetchedAt": "2026-12-30T09:33:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T09:15:31Z",
+"fetchedAt": "2026-12-30T09:34:00Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T09:15:36Z",
-"count": 226,
+"fetchedAt": "2026-12-30T09:34:04Z",
+"count": 227,
 "error": null
 }
 },
@@ -3133,6 +3133,14 @@
 "title": "Results",
 "detail": "MILESTONE GEARS LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve the Half Yearly Unaudited Financial results of the Company for the period ended September 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27332_20261219_175620726_WEB.html"
+},
+{
+"symbol": "MILEGEARS",
+"date": "2026-12-30",
+"kind": "result",
+"title": "Results out",
+"detail": "Milestone Gears Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026150036_BMOutcome30122026_.pdf"
 },
 {
 "symbol": "MINDACORP",
