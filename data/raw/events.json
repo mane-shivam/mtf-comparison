@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T07:00:34Z",
+"fetchedAt": "2026-12-30T07:15:36Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:00:29Z",
+"fetchedAt": "2026-12-30T07:15:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:00:30Z",
+"fetchedAt": "2026-12-30T07:15:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T07:00:34Z",
-"count": 217,
+"fetchedAt": "2026-12-30T07:15:36Z",
+"count": 218,
 "error": null
 }
 },
@@ -3113,6 +3113,14 @@
 "title": "Results",
 "detail": "Monomark Engineering (India) Limited has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28278_20261225_150756318_WEB.html"
+},
+{
+"symbol": "MONOMARK",
+"date": "2026-12-30",
+"kind": "result",
+"title": "Results out",
+"detail": "Monomark Engineering (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/MONOMARK_30122026124159_Outcome_of_Board_Meeting.pdf"
 },
 {
 "symbol": "MPHASIS",
