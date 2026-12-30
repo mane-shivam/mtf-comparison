@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T14:00:34Z",
+"fetchedAt": "2026-12-30T14:15:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T14:00:29Z",
+"fetchedAt": "2026-12-30T14:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T14:00:30Z",
+"fetchedAt": "2026-12-30T14:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T14:00:34Z",
-"count": 266,
+"fetchedAt": "2026-12-30T14:15:32Z",
+"count": 270,
 "error": null
 }
 },
@@ -2432,6 +2432,15 @@
 },
 {
 "symbol": "DABUR",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dabur India Limited has informed the Exchange about Action(s) taken or orders under Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/DABURA_30122026193359_Imposition_of_penalty_under_GST.pdf"
+},
+{
+"symbol": "DABUR",
 "date": "2027-01-29",
 "kind": "meeting",
 "title": "Results",
@@ -3146,6 +3155,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20641_20261229_155122315_WEB.html"
 },
 {
+"symbol": "KIRLOSENG",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Kirloskar Oil Engines Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_30122026194213_SE_FinesPenalties.pdf"
+},
+{
 "symbol": "KOHINOOR",
 "date": "2027-01-11",
 "kind": "meeting",
@@ -3676,6 +3694,22 @@
 "title": "Litigation",
 "detail": "Ramco Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/RAMCOIND_29122026114120_UpdatesonOngoingLitigations_29122026_233lakhs.pdf"
+},
+{
+"symbol": "RANEHOLDIN",
+"date": "2027-02-12",
+"kind": "meeting",
+"title": "Results",
+"detail": "RANE HOLDINGS LTD. has informed that the meeting of the Board of Directors of the Company is scheduled on February 12,2027, inter alia, to consider and approve the Un-Audited Financial Results for the quarter and nine months ending December",
+"link": "https://nsearchives.nseindia.in/corporate/RANEHOLDIN_30122026192938_RHLSETWCDec2026_SD.pdf"
+},
+{
+"symbol": "RML",
+"date": "2027-01-25",
+"kind": "meeting",
+"title": "Results",
+"detail": "Rane (Madras) Ltd. has informed that the meeting of the Board of Directors of the Company is scheduled on January 25, 2026, inter alia, to consider and approve the Un-Audited Financial Results for the quarter and nine months ending December",
+"link": "https://nsearchives.nseindia.in/corporate/RML_30122026193957_RMLSETWCDec2026_SD.pdf"
 },
 {
 "symbol": "ROLLT",
