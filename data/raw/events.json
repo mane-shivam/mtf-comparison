@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T13:00:37Z",
+"fetchedAt": "2026-12-30T13:15:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:00:32Z",
+"fetchedAt": "2026-12-30T13:15:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:00:32Z",
+"fetchedAt": "2026-12-30T13:15:48Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:00:37Z",
-"count": 257,
+"fetchedAt": "2026-12-30T13:15:52Z",
+"count": 261,
 "error": null
 }
 },
@@ -2154,6 +2154,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ASTRON_29122026133002_Intimation.pdf"
 },
 {
+"symbol": "ATGL",
+"date": "2027-01-19",
+"kind": "meeting",
+"title": "Results",
+"detail": "ADANI TOTAL GAS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16864_20261230_183259449_WEB.html"
+},
+{
 "symbol": "ATUL",
 "date": "2026-12-29",
 "kind": "news",
@@ -2431,6 +2439,14 @@
 "title": "Regulatory/tax order",
 "detail": "Dhoot Transmission Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/DTL_30122026152134_SE_intimation_GST_search_signed.pdf"
+},
+{
+"symbol": "DJML",
+"date": "2026-12-30",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Dj Mediaprint & Logistics Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above ",
+"link": "https://nsearchives.nseindia.in/corporate/DJML_30122026154210_Date_22__1_.pdf"
 },
 {
 "symbol": "DMART",
@@ -3764,6 +3780,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_121_20261229_191920463_WEB.html"
 },
 {
+"symbol": "SOLARA",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Solara Active Pharma Sciences Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf"
+},
+{
 "symbol": "SPANDANA",
 "date": "2026-12-28",
 "kind": "news",
@@ -3873,6 +3898,15 @@
 "title": "Board meeting",
 "detail": "To consider other business matters",
 "link": "https://nsearchives.nseindia.in/corporate/SUPREMEINF_24122026171323_BM_Intimation__2_.pdf"
+},
+{
+"symbol": "SURYALAXMI",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Suryalakshmi Cotton Mills Limited has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST)",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026183220_SURYALAXMI106.pdf"
 },
 {
 "symbol": "TATATECH",
