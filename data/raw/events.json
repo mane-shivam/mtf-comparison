@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T08:00:35Z",
+"fetchedAt": "2026-12-30T08:14:55Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T08:00:29Z",
+"fetchedAt": "2026-12-30T08:14:50Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T08:00:30Z",
+"fetchedAt": "2026-12-30T08:14:51Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T08:00:35Z",
-"count": 223,
+"fetchedAt": "2026-12-30T08:14:55Z",
+"count": 224,
 "error": null
 }
 },
@@ -3589,6 +3589,15 @@
 "title": "Buyback",
 "detail": "Sudarshan Chemical Industries Limited has informed the Exchange about public Announcement - Buyback of Shares",
 "link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_29122026150903_SEIntimationPAsubmission29122026Signed.pdf"
+},
+{
+"symbol": "SUKHJITS",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sukhjit Starch & Chemicals Limited has informed the Exchange regarding receipt of the order of The Hon'ble Telangana High Court, Single Bench, disallowing our appeal against the order of Andhra Pradesh Northern Power Distribution Company Li",
+"link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_30122026133100_DISCLOSURE_UNDER_REG_30_LODR-Telangana_HC_Order.pdf"
 },
 {
 "symbol": "SUPREMEINF",
