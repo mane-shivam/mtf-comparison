@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T11:45:42Z",
+"fetchedAt": "2026-12-30T12:00:41Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:45:37Z",
+"fetchedAt": "2026-12-30T12:00:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:45:38Z",
+"fetchedAt": "2026-12-30T12:00:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:45:42Z",
-"count": 245,
+"fetchedAt": "2026-12-30T12:00:41Z",
+"count": 247,
 "error": null
 }
 },
@@ -3446,6 +3446,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_28122026182547_QIPCommitteeOutcome28122026.pdf"
 },
 {
+"symbol": "PFIZER",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Pfizer Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/PFIZER_30122026171519_SE.pdf"
+},
+{
 "symbol": "PGHH",
 "date": "2027-01-28",
 "kind": "meeting",
@@ -3900,6 +3909,14 @@
 "title": "Results",
 "detail": "UJIN PHARMA LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28802_20261224_175235712_WEB.html"
+},
+{
+"symbol": "UJINPHARMA",
+"date": "2026-12-30",
+"kind": "result",
+"title": "Results out",
+"detail": "Ujin Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
