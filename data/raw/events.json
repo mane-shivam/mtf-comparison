@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T13:45:37Z",
+"fetchedAt": "2026-12-30T14:00:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:45:30Z",
+"fetchedAt": "2026-12-30T14:00:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:45:31Z",
+"fetchedAt": "2026-12-30T14:00:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T13:45:37Z",
-"count": 265,
+"fetchedAt": "2026-12-30T14:00:34Z",
+"count": 266,
 "error": null
 }
 },
@@ -2287,6 +2287,14 @@
 "title": "Results out",
 "detail": "The Exchange had sought clarification from Bkm Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company",
 "link": "https://nsearchives.nseindia.in/corporate/BKMINDST_16122026191731_BKM_Consolidated_Results_with_Intimation_31-10-2026.pdf"
+},
+{
+"symbol": "BKMINDST",
+"date": "2027-01-02",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "To consider fixing the date of 10th Annual General Meeting (Post CIRP)",
+"link": "https://nsearchives.nseindia.in/corporate/BKMINDST_30122026192310_Exchange_Intimations-S.pdf"
 },
 {
 "symbol": "BLUEDART",
