@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-30T17:00:39Z",
+"fetchedAt": "2026-12-30T21:55:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T17:00:32Z",
+"fetchedAt": "2026-12-30T21:55:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T17:00:33Z",
+"fetchedAt": "2026-12-30T21:55:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T17:00:39Z",
-"count": 280,
+"fetchedAt": "2026-12-30T21:55:33Z",
+"count": 282,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-30",
+"date": "2026-12-31",
 "symbols": [
 "SAIL"
 ]
@@ -2138,6 +2138,15 @@
 },
 {
 "symbol": "ARE&M",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Amara Raja Energy & Mobility Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/AMARARAJA_30122026231651_Reg_30_covering_letter_GST.pdf"
+},
+{
+"symbol": "ARE&M",
 "date": "2027-02-05",
 "kind": "meeting",
 "title": "Results",
@@ -2916,7 +2925,7 @@
 "level": "watch",
 "title": "Regulatory/tax order",
 "detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_30122026182223_SE_Intimation_Bihar_FY2022-23.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_30122026231628_SE_Intimation_Jharkhand_FY2022-23.pdf"
 },
 {
 "symbol": "ICICIGI",
@@ -3249,6 +3258,15 @@
 "title": "Regulatory/tax order",
 "detail": "Pursuant to Regulation 30 read with sub-para 20 of Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, this is to inform that the Company has received an Order-in-Ori",
 "link": "https://nsearchives.nseindia.in/corporate/LATENTVIEW_29122026180355_SEINtimation.pdf"
+},
+{
+"symbol": "LEMONTREE",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Lemon Tree Hotels Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/LEMONTREE_30122026223631_Intimation_GST_SIGNED.pdf"
 },
 {
 "symbol": "LTTS",
