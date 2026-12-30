@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T11:15:33Z",
+"fetchedAt": "2026-12-30T11:34:40Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:15:28Z",
+"fetchedAt": "2026-12-30T11:34:35Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:15:29Z",
+"fetchedAt": "2026-12-30T11:34:36Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T11:15:33Z",
-"count": 239,
+"fetchedAt": "2026-12-30T11:34:40Z",
+"count": 242,
 "error": null
 }
 },
@@ -3135,6 +3135,15 @@
 },
 {
 "symbol": "MAHLOG",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Mahindra Logistics Limited has informed the Exchange about intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST Order. Detailed intimation in this regard is attached.",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLOG24_30122026164314_SEintimationforpenaltyunderreg30_Tamil_NadustateFY24Signed.pdf"
+},
+{
+"symbol": "MAHLOG",
 "date": "2027-01-25",
 "kind": "meeting",
 "title": "Results",
@@ -3631,6 +3640,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16785_20261221_175018810_WEB.html"
 },
 {
+"symbol": "SILLVERTON",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sillverton Industries Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SILLVERTON_30122026164859_Reply-NSE_30122026_.pdf"
+},
+{
 "symbol": "SMLMAH",
 "date": "2027-01-19",
 "kind": "meeting",
@@ -4010,6 +4028,15 @@
 "title": "Fund raising",
 "detail": "YES Bank Limited has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider Fund raising.",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2304_WebXMLFile_20261228_143333831.xml"
+},
+{
+"symbol": "YESBANK",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Open offer",
+"detail": "J P Morgan India Private Ltd has submitted to the Exchange a copy of Public Announcement for the attention of the public shareholders of the company under regulation 3(1) and Regulation 4 Read with Regulation 13(2), Regulation 14(1) and Reg",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026164949_YESBANK.zip"
 }
 ]
 }
