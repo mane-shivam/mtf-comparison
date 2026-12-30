@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T15:15:37Z",
+"fetchedAt": "2026-12-30T15:34:05Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T15:15:31Z",
+"fetchedAt": "2026-12-30T15:33:58Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T15:15:32Z",
+"fetchedAt": "2026-12-30T15:33:59Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T15:15:37Z",
-"count": 274,
+"fetchedAt": "2026-12-30T15:34:05Z",
+"count": 276,
 "error": null
 }
 },
@@ -2815,6 +2815,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1202_20261229_205649746_WEB.html"
 },
 {
+"symbol": "HEXT",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Hexaware Technologies Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/HEXAWARETECH_30122026204700_Intimation.pdf"
+},
+{
 "symbol": "HIMATSEIDE",
 "date": "2026-12-28",
 "kind": "meeting",
@@ -4020,6 +4029,14 @@
 "title": "Stake/pledge disclosure",
 "detail": "L.N. Agarwal Family Trust has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulat",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026182921_SURYALAXMI.pdf"
+},
+{
+"symbol": "TARC",
+"date": "2027-01-02",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "TARC LIMITED has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to consider and approve Fund raising/Alteration of date of payment of interest or redemption amount/Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19007_20261230_210347108_WEB.html"
 },
 {
 "symbol": "TATATECH",
