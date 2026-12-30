@@ -1,21 +1,5 @@
 [
 {
-"symbol": "AEROFLEX",
-"name": "Aeroflex Industries Limited",
-"level": "info",
-"text": "Up 5.2% today at ₹500.35",
-"link": null,
-"at": "2026-12-18T04:35:13Z"
-},
-{
-"symbol": "BAJAJHCARE",
-"name": "Bajaj Healthcare Limited",
-"level": "info",
-"text": "Up 6.0% today at ₹485.45",
-"link": null,
-"at": "2026-12-18T04:35:13Z"
-},
-{
 "symbol": "BSE",
 "name": "BSE Limited",
 "level": "info",
@@ -4798,5 +4782,21 @@
 "text": "Rupeezy leverage up 3.2× → 3.7×: you need less margin",
 "link": null,
 "at": "2026-12-30T01:37:18Z"
+},
+{
+"symbol": "LAURUSLABS",
+"name": "Laurus Labs Limited",
+"level": "alert",
+"text": "Exchange margin 18% → 100%: a broker leverage cut may follow",
+"link": null,
+"at": "2026-12-30T02:36:22Z"
+},
+{
+"symbol": "HLEGLAS",
+"name": "HLE Glascoat Limited",
+"level": "good",
+"text": "Exchange margin 50% → 28%",
+"link": null,
+"at": "2026-12-30T02:36:22Z"
 }
 ]
