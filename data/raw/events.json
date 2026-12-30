@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T10:34:14Z",
+"fetchedAt": "2026-12-30T10:45:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T10:34:09Z",
+"fetchedAt": "2026-12-30T10:45:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T10:34:10Z",
+"fetchedAt": "2026-12-30T10:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T10:34:14Z",
-"count": 233,
+"fetchedAt": "2026-12-30T10:45:34Z",
+"count": 236,
 "error": null
 }
 },
@@ -2195,6 +2195,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_769_20261223_132431313_WEB.html"
 },
 {
+"symbol": "BHARATRAS",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Bharat Rasayan Limited has informed the Exchange about Amalgamation/Merger",
+"link": "https://nsearchives.nseindia.in/corporate/BHARATRAS_30122026160404_Intimation_Letter_30-12-2026__BHARATRAS.pdf"
+},
+{
 "symbol": "BHARTIARTL",
 "date": "2026-12-28",
 "kind": "news",
@@ -2465,6 +2474,15 @@
 "title": "Results",
 "detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_251_20261222_175948357_WEB.html"
+},
+{
+"symbol": "EFCIL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Demerger",
+"detail": "EFC (I) Limited has informed the Exchange about Certified True Copy of the order passed by the Hon'ble National Company Law Tribunal, Mumbai Bench-I (NCLT)",
+"link": "https://nsearchives.nseindia.in/corporate/EFCILTD_30122026161210_SE_Intimation_Order_CTC.pdf"
 },
 {
 "symbol": "EIHOTEL",
@@ -3202,6 +3220,15 @@
 "title": "Board meeting",
 "detail": "MMP INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 30-Dec-2026 to consider and approve Increase in authorised capital/Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_16079_WebXMLFile_20261222_183936653.xml"
+},
+{
+"symbol": "MOIL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Tax Demand from IT Department",
+"link": "https://nsearchives.nseindia.in/corporate/MOIL_30122026160952_MOIL_30122026_Tax.pdf"
 },
 {
 "symbol": "MONEYBOXX",
