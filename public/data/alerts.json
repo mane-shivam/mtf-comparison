@@ -1,21 +1,5 @@
 [
 {
-"symbol": "CENTUM",
-"name": "Centum Electronics Limited",
-"level": "good",
-"text": "At a 52-week high (₹5,282.10)",
-"link": null,
-"at": "2026-12-18T06:01:26Z"
-},
-{
-"symbol": "PARAGMILK",
-"name": "Parag Milk Foods Limited",
-"level": "info",
-"text": "Up 5.6% today at ₹379.50",
-"link": null,
-"at": "2026-12-18T06:01:26Z"
-},
-{
 "symbol": "URBANCO",
 "name": "Urban Company Limited",
 "level": "info",
@@ -4798,5 +4782,21 @@
 "text": "At a 52-week high (₹2,172.80)",
 "link": null,
 "at": "2026-12-30T05:01:54Z"
+},
+{
+"symbol": "FLUOROCHEM",
+"name": "Gujarat Fluorochemicals Limited",
+"level": "info",
+"text": "Up 5.0% today at ₹5,518.10",
+"link": null,
+"at": "2026-12-30T05:16:50Z"
+},
+{
+"symbol": "SETL",
+"name": "Standard Engineering Technology Limited",
+"level": "alert",
+"text": "At or near the lower circuit (5% band): selling may not fill",
+"link": null,
+"at": "2026-12-30T05:16:50Z"
 }
 ]
