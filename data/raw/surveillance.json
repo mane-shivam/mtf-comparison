@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-29T22:05:13Z",
+"fetchedAt": "2026-12-30T01:34:41Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 423,
-"fetchedAt": "2026-12-29T22:05:13Z",
+"fetchedAt": "2026-12-30T01:34:41Z",
 "error": null
 }
 },
@@ -596,8 +596,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "MTARTECH",
@@ -1006,8 +1006,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "TBZ",
@@ -1156,8 +1156,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "ACSTECH",
@@ -1266,8 +1266,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "INTENTECH",
@@ -1546,8 +1546,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "TRUALT",
@@ -2556,8 +2556,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "ARENTERP",
@@ -3716,8 +3716,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "SALASAR",
@@ -4216,8 +4216,8 @@
 "term": null,
 "stage": "I",
 "desc": "Enhanced Surveillance Measure (ESM) - Stage I",
-"since": "2026-12-30",
-"exact": true
+"exact": true,
+"since": "2026-12-30"
 },
 {
 "symbol": "ZEAL",
