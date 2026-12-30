@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T16:34:04Z",
+"fetchedAt": "2026-12-30T17:00:39Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T16:33:59Z",
+"fetchedAt": "2026-12-30T17:00:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T16:34:00Z",
+"fetchedAt": "2026-12-30T17:00:33Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T16:34:04Z",
-"count": 278,
+"fetchedAt": "2026-12-30T17:00:39Z",
+"count": 280,
 "error": null
 }
 },
@@ -2060,6 +2060,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ADORWELD_30122026131943_Coverlettercreditrating.pdf"
 },
 {
+"symbol": "ADVANCE",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, please find attached disclosure.",
+"link": "https://nsearchives.nseindia.in/corporate/ADVANCE_30122026221132_Intimation__2_.pdf"
+},
+{
 "symbol": "AFIL",
 "date": "2026-12-28",
 "kind": "result",
@@ -3602,6 +3611,15 @@
 "title": "Credit rating update",
 "detail": "Parag Milk Foods Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/PARAGMILK_29122026205459_Intimation_2.pdf"
+},
+{
+"symbol": "PARASHLTH",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Paras Healthcare Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/PARASHEALTH_30122026221522_Disclosure_-_Reg_30_-_Dec_30_2026_-_Final.pdf"
 },
 {
 "symbol": "PATANJALI",
