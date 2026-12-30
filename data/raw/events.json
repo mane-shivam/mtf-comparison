@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-30T12:45:31Z",
+"fetchedAt": "2026-12-30T13:00:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-30T12:45:26Z",
+"fetchedAt": "2026-12-30T13:00:32Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-30T12:45:27Z",
+"fetchedAt": "2026-12-30T13:00:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-30T12:45:31Z",
-"count": 254,
+"fetchedAt": "2026-12-30T13:00:37Z",
+"count": 257,
 "error": null
 }
 },
@@ -2517,8 +2517,8 @@
 "kind": "news",
 "level": "watch",
 "title": "Demerger",
-"detail": "EFC (I) Limited has informed the Exchange about Certified True Copy of the order passed by the Hon'ble National Company Law Tribunal, Mumbai Bench-I (NCLT)",
-"link": "https://nsearchives.nseindia.in/corporate/EFCILTD_30122026161210_SE_Intimation_Order_CTC.pdf"
+"detail": "EFC (I) Limited has informed the Exchange about Demerger",
+"link": "https://nsearchives.nseindia.in/corporate/EFCILTD_30122026182122_Intimation_of_Effective_Date_signed.pdf"
 },
 {
 "symbol": "EIHOTEL",
@@ -2579,6 +2579,14 @@
 "title": "Insolvency (CIRP)",
 "detail": "Future Consumer Limited has informed the Exchange about List of creditors",
 "link": "https://nsearchives.nseindia.in/corporate/FCEL1_29122026143816_List_of_Creditors_15_dec_2026.pdf"
+},
+{
+"symbol": "FCONSUMER",
+"date": "2026-12-30",
+"kind": "result",
+"title": "Results out",
+"detail": "Financial results for the quarter and period ended 31st March 2026",
+"link": "https://nsearchives.nseindia.in/corporate/FCEL1_30122026182219_Financial_results_31_March_2026_with_covering_letter_signed_compressed.pdf"
 },
 {
 "symbol": "FEDERALBNK",
@@ -2764,6 +2772,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1230_20261222_173126439_WEB.html"
 },
 {
+"symbol": "HSCL",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Himadri Speciality Chemical Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/HSCL_30122026182752_RatingbyICRA30122026.pdf"
+},
+{
 "symbol": "HUBTOWN",
 "date": "2026-12-28",
 "kind": "news",
@@ -2796,6 +2813,15 @@
 "title": "Regulatory/tax order",
 "detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/ICICIGI_29122026121836_SE_Intimation_Rajasthan_FY2022-23.pdf"
+},
+{
+"symbol": "ICICIGI",
+"date": "2026-12-30",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_30122026182223_SE_Intimation_Bihar_FY2022-23.pdf"
 },
 {
 "symbol": "ICICIGI",
