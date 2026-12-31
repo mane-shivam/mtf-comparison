@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T11:33:52Z",
+"fetchedAt": "2026-12-31T11:45:27Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:33:47Z",
+"fetchedAt": "2026-12-31T11:45:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:33:48Z",
+"fetchedAt": "2026-12-31T11:45:23Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:33:52Z",
-"count": 337,
+"fetchedAt": "2026-12-31T11:45:27Z",
+"count": 340,
 "error": null
 }
 },
@@ -2207,6 +2207,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
 },
 {
+"symbol": "ASIANPAINT",
+"date": "2027-01-19",
+"kind": "meeting",
+"title": "Results",
+"detail": "This is to inform you that a meeting of the Board of Directors of the Company will be held on Tuesday, 19th January 2027, inter alia, to consider the following: 1. Approval of audited standalone financial results of the Company for the quar",
+"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026171248_SEintimation1901.pdf"
+},
+{
 "symbol": "ASMS",
 "date": "2026-12-30",
 "kind": "action",
@@ -2607,6 +2615,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DSIL_30122026163937_stx.pdf"
 },
 {
+"symbol": "DEVYANI",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Devyani International Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DEVYANI_31122026170703_Intimation.pdf"
+},
+{
 "symbol": "DHOOTTRANS",
 "date": "2026-12-30",
 "kind": "news",
@@ -2786,6 +2803,15 @@
 "title": "Results",
 "detail": "EXIDE INDUSTRIES LIMITED has informed the Exchange about Board Meeting to be held on 29-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_129_20261228_155222038_WEB.html"
+},
+{
+"symbol": "FAZE3Q",
+"date": "2026-12-31",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Faze Three Limited has informed the Exchange about the Application for Migration to Round-4 under Production Linked Incentive (PLI) Scheme of Government of India",
+"link": "https://nsearchives.nseindia.in/corporate/FAZETHREE_31122026171209_Intimation.pdf"
 },
 {
 "symbol": "FCONSUMER",
