@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T12:00:31Z",
+"fetchedAt": "2026-12-31T12:15:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T12:00:26Z",
+"fetchedAt": "2026-12-31T12:15:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T12:00:27Z",
+"fetchedAt": "2026-12-31T12:15:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T12:00:31Z",
-"count": 344,
+"fetchedAt": "2026-12-31T12:15:29Z",
+"count": 345,
 "error": null
 }
 },
@@ -2196,6 +2196,15 @@
 "title": "Results",
 "detail": "Amara Raja Energy & Mobility Limited has informed the Exchange about Board Meeting to be held on 05-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_421_20261225_175312759_WEB.html"
+},
+{
+"symbol": "ARIHANTSUP",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Arihant Superstructures Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ARIHANTSUP_31122026174350_ASL_Rating_Intimation.pdf"
 },
 {
 "symbol": "ASIANPAINT",
