@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2026-12-31T09:34:14Z",
+"fetchedAt": "2026-12-31T09:45:33Z",
 "sources": {
 "ban": {
-"status": "stale",
-"fetchedAt": "2026-12-31T09:15:27Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/fo/fo_secban.csv"
+"status": "ok",
+"fetchedAt": "2026-12-31T09:45:25Z",
+"error": null
 },
 "bands": {
-"status": "stale",
-"fetchedAt": "2026-12-31T09:15:28Z",
-"error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/sec_list.csv"
+"status": "ok",
+"fetchedAt": "2026-12-31T09:45:27Z",
+"error": null
 },
 "events": {
-"status": "stale",
-"fetchedAt": "2026-12-31T09:15:32Z",
-"count": 306,
-"error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-event-calendar"
+"status": "ok",
+"fetchedAt": "2026-12-31T09:45:33Z",
+"count": 308,
+"error": null
 }
 },
 "ban": {
@@ -2104,6 +2104,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/AGL_30122026163215_Credit_Rating30122026_signed.pdf"
 },
 {
+"symbol": "AHLUCONT",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ahluwalia Contracts (India) Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/532811_31122026151011_Credit_Rating.pdf"
+},
+{
 "symbol": "AIIL",
 "date": "2026-12-28",
 "kind": "news",
@@ -2256,6 +2265,15 @@
 "title": "Credit rating update",
 "detail": "BALAXI PHARMACEUTICALS LIMITED has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/BALAXI_28122026151306_NSE_Announcement_28122026.pdf"
+},
+{
+"symbol": "BANARISUG",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bannari Amman Sugars Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BANARISUG_31122026144501_Credit_Rating.pdf"
 },
 {
 "symbol": "BASF",

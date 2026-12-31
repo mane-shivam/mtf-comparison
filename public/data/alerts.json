@@ -1,29 +1,5 @@
 [
 {
-"symbol": "ACUTAAS",
-"name": "Acutaas Chemicals Limited",
-"level": "good",
-"text": "At a 52-week high (₹4,381.10)",
-"link": null,
-"at": "2026-12-21T07:01:33Z"
-},
-{
-"symbol": "SMT",
-"name": "Sahajanand Medical Technologies Limited",
-"level": "info",
-"text": "Volume 3.2× the 20-day average",
-"link": null,
-"at": "2026-12-21T07:01:33Z"
-},
-{
-"symbol": "SBCL",
-"name": "Shivalik Bimetal Controls Limited",
-"level": "alert",
-"text": "At or near the lower circuit (10% band): selling may not fill",
-"link": null,
-"at": "2026-12-21T07:01:33Z"
-},
-{
 "symbol": "AKUMS",
 "name": "Akums Drugs and Pharmaceuticals Limited",
 "level": "good",
@@ -4798,5 +4774,29 @@
 "text": "At a 52-week high (₹2,879.00)",
 "link": null,
 "at": "2026-12-31T09:36:03Z"
+},
+{
+"symbol": "POWERINDIA",
+"name": "Hitachi Energy India Limited",
+"level": "info",
+"text": "Up 5.0% today at ₹30,355.00",
+"link": null,
+"at": "2026-12-31T09:46:50Z"
+},
+{
+"symbol": "MILKYMIST",
+"name": "Milky Mist Dairy Food Limited",
+"level": "info",
+"text": "At or near the upper circuit (5% band)",
+"link": null,
+"at": "2026-12-31T09:46:50Z"
+},
+{
+"symbol": "MEESHO",
+"name": "Meesho Limited",
+"level": "good",
+"text": "At a 52-week high (₹279.55)",
+"link": null,
+"at": "2026-12-31T09:46:50Z"
 }
 ]
