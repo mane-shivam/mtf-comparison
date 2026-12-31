@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T08:18:07Z",
+"fetchedAt": "2026-12-31T08:33:57Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:17:59Z",
+"fetchedAt": "2026-12-31T08:33:51Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:18:00Z",
+"fetchedAt": "2026-12-31T08:33:52Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:18:07Z",
-"count": 298,
+"fetchedAt": "2026-12-31T08:33:57Z",
+"count": 302,
 "error": null
 }
 },
@@ -2476,6 +2476,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_25932_20261224_170309041_WEB.html"
 },
 {
+"symbol": "CROMPTON",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/Crompton123_31122026135443_LODR-GST-Order.pdf"
+},
+{
 "symbol": "DABUR",
 "date": "2026-12-30",
 "kind": "news",
@@ -2509,6 +2518,15 @@
 "title": "Buyback",
 "detail": "Dhampur Bio Organics Limited has informed the Exchange about Undertaking to NSE regarding Buy Back",
 "link": "https://nsearchives.nseindia.in/corporate/DBOLTD_29122026140306_UndertakingNSE_DBOtoSE.pdf"
+},
+{
+"symbol": "DBSTOCKBRO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Shiv Narayan Daga has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 20",
+"link": "https://nsearchives.nseindia.in/corporate/team_bbodade_31122026135616_DBSTOCKBRO10.pdf"
 },
 {
 "symbol": "DCMSIL",
@@ -3958,6 +3976,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1472_20261228_184343552_WEB.html"
 },
 {
+"symbol": "SAPPHIRE",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Sapphire Foods India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_31122026135032_UpdateofGSTLitigation31122026.pdf"
+},
+{
 "symbol": "SARVESHWAR",
 "date": "2026-12-28",
 "kind": "news",
@@ -4222,6 +4249,14 @@
 "title": "Results \u00b7 Dividend",
 "detail": "TATA CONSULTANCY SERVICES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2212_20261223_172003514_WEB.html"
+},
+{
+"symbol": "TECHM",
+"date": "2027-01-14",
+"kind": "meeting",
+"title": "Results",
+"detail": "TECH MAHINDRA LIMITED has informed the Exchange about Board Meeting to be held on 14-Jan-2027 to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2421_20261231_140326244_WEB.html"
 },
 {
 "symbol": "TECILCHEM",

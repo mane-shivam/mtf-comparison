@@ -1,82 +1,124 @@
 {
-  "generatedAt": "2026-12-31T08:19:25Z",
+  "generatedAt": "2026-12-31T08:35:54Z",
   "surveillance": {
-    "fetchedAt": "2026-12-31T08:17:58Z",
+    "fetchedAt": "2026-12-31T08:33:51Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 419,
-        "fetchedAt": "2026-12-31T08:17:58Z",
+        "fetchedAt": "2026-12-31T08:33:51Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-31T08:18:07Z",
+    "fetchedAt": "2026-12-31T08:33:57Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T08:17:59Z",
+        "fetchedAt": "2026-12-31T08:33:51Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T08:18:00Z",
+        "fetchedAt": "2026-12-31T08:33:52Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T08:18:07Z",
-        "count": 298,
+        "fetchedAt": "2026-12-31T08:33:57Z",
+        "count": 302,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-31T08:19:25Z",
+    "fetchedAt": "2026-12-31T08:35:54Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T08:19:25Z",
+        "fetchedAt": "2026-12-31T08:35:45Z",
         "error": null
       },
       "var": {
-        "status": "ok",
+        "status": "stale",
         "fetchedAt": "2026-12-31T07:35:58Z",
-        "error": null
+        "error": "VaR retrieval failed: unexpected_http=6",
+        "attemptedAt": "2026-12-31T08:35:50Z",
+        "attempts": {
+          "unexpected_http": 6
+        },
+        "failures": [
+          {
+            "date": "2026-12-31",
+            "batch": 6,
+            "kind": "unexpected_http",
+            "httpStatus": 302
+          },
+          {
+            "date": "2026-12-31",
+            "batch": 5,
+            "kind": "unexpected_http",
+            "httpStatus": 302
+          },
+          {
+            "date": "2026-12-31",
+            "batch": 4,
+            "kind": "unexpected_http",
+            "httpStatus": 302
+          },
+          {
+            "date": "2026-12-31",
+            "batch": 3,
+            "kind": "unexpected_http",
+            "httpStatus": 302
+          },
+          {
+            "date": "2026-12-31",
+            "batch": 2,
+            "kind": "unexpected_http",
+            "httpStatus": 302
+          },
+          {
+            "date": "2026-12-31",
+            "batch": 1,
+            "kind": "unexpected_http",
+            "httpStatus": 302
+          }
+        ]
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T07:35:58Z",
+        "fetchedAt": "2026-12-31T08:35:51Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T07:35:59Z",
+        "fetchedAt": "2026-12-31T08:35:51Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T07:36:00Z",
+        "fetchedAt": "2026-12-31T08:35:52Z",
         "error": null
       },
       "pledge": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T07:36:02Z",
+        "fetchedAt": "2026-12-31T08:35:54Z",
         "error": null
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-12-31T07:33:34Z",
+      "fetchedAt": "2026-12-31T08:33:24Z",
       "count": 1754,
       "status": "ok",
       "error": null,
       "matched": 1754
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-31T07:33:56Z",
+      "fetchedAt": "2026-12-31T08:33:47Z",
       "count": 2248,
       "status": "ok",
       "error": null,
