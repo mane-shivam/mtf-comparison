@@ -185,11 +185,26 @@ def parse_results_out(rows: list) -> list[dict]:
         is_result = ("integrated filing- financial" in cat or "financial result" in cat
                      or ("outcome of board meeting" in cat and "result" in text.lower()))
         sym, when = (r.get("symbol") or "").upper(), iso((r.get("an_dt") or "")[:11])
-        if not is_result or not sym or not when or (sym, when) in seen:
+        if not is_result or not sym or not when:
             continue
-        seen.add((sym, when))
-        out.append({"symbol": sym, "date": when, "kind": "result", "title": "Results out",
-                    "detail": text[:240], "link": r.get("attchmntFile") or QUOTE.format(sym=sym)})
+        # A clarification about previously filed results is not a new result.
+        # Require explicit category or exchange-request/reply wording rather than
+        # generic mentions of financial results or the word clarification alone.
+        clarification = ("clarification" in cat or re.search(
+            r"\b(?:exchange\s+(?:(?:has|had)\s+)?(?:sought|requested|asked\s+for)\s+clarification"
+            r"|(?:reply|response)\s+to\s+(?:the\s+)?(?:exchange\s+)?clarification)\b",
+            text.lower()) is not None)
+        kind = "news" if clarification else "result"
+        title = "Financial-results clarification — verify" if clarification else "Results out"
+        key = (sym, when, kind, title)
+        if key in seen:
+            continue
+        seen.add(key)
+        event = {"symbol": sym, "date": when, "kind": kind, "title": title,
+                 "detail": text[:240], "link": r.get("attchmntFile") or QUOTE.format(sym=sym)}
+        if clarification:
+            event["level"] = "watch"
+        out.append(event)
     return out
 
 
