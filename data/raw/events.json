@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T11:45:27Z",
+"fetchedAt": "2026-12-31T12:00:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:45:22Z",
+"fetchedAt": "2026-12-31T12:00:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:45:23Z",
+"fetchedAt": "2026-12-31T12:00:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:45:27Z",
-"count": 340,
+"fetchedAt": "2026-12-31T12:00:31Z",
+"count": 344,
 "error": null
 }
 },
@@ -2045,6 +2045,15 @@
 },
 {
 "symbol": "ADANIENSOL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Adani Energy Solutions Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ADANITRANS_31122026172122_AESL_-_Credit_Rating_Intimation__002_.pdf"
+},
+{
+"symbol": "ADANIENSOL",
 "date": "2027-01-19",
 "kind": "meeting",
 "title": "Results",
@@ -2211,8 +2220,8 @@
 "date": "2027-01-19",
 "kind": "meeting",
 "title": "Results",
-"detail": "This is to inform you that a meeting of the Board of Directors of the Company will be held on Tuesday, 19th January 2027, inter alia, to consider the following: 1. Approval of audited standalone financial results of the Company for the quar",
-"link": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_31122026171248_SEintimation1901.pdf"
+"detail": "ASIAN PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_288_WebXMLFile_20261231_172041550.xml"
 },
 {
 "symbol": "ASMS",
@@ -2808,8 +2817,8 @@
 "symbol": "FAZE3Q",
 "date": "2026-12-31",
 "kind": "news",
-"level": "alert",
-"title": "Licence suspended",
+"level": "watch",
+"title": "Licence/approval disclosure \u2014 verify",
 "detail": "Faze Three Limited has informed the Exchange about the Application for Migration to Round-4 under Production Linked Incentive (PLI) Scheme of Government of India",
 "link": "https://nsearchives.nseindia.in/corporate/FAZETHREE_31122026171209_Intimation.pdf"
 },
@@ -2973,10 +2982,19 @@
 "symbol": "GPIL",
 "date": "2026-12-31",
 "kind": "news",
-"level": "alert",
-"title": "Licence suspended",
+"level": "watch",
+"title": "Environmental clearance disclosure \u2014 verify",
 "detail": "Godawari Power And Ispat limited has informed the Exchange about Grant of Environmental Clearance to Godawari Power and Ispat Limited for Proposed Integrated Steel Plant situated at Village- Sarora, Tahsil- Tilda, District- Raipur, Chhattis",
 "link": "https://nsearchives.nseindia.in/corporate/GPIL_31122026164954_GPILNSEBSEECISP31122026.pdf"
+},
+{
+"symbol": "GPIL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Licence/approval disclosure \u2014 verify",
+"detail": "Godawari Power And Ispat limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+"link": "https://nsearchives.nseindia.in/corporate/GPIL_31122026133045_GPILNSEBSEWATERAPPROVAL31122026.pdf"
 },
 {
 "symbol": "GRAVITA",
@@ -3340,8 +3358,8 @@
 "symbol": "IOLCP",
 "date": "2026-12-29",
 "kind": "news",
-"level": "alert",
-"title": "Licence suspended",
+"level": "watch",
+"title": "Licence/approval disclosure \u2014 verify",
 "detail": "IOL Chemicals and Pharmaceuticals Limited has informed the Exchange about ANVISA Approval of Additional Active Pharmaceutical Ingredients (APIs)",
 "link": "https://nsearchives.nseindia.in/corporate/IOLCP_29122026164446_Intimation.pdf"
 },
@@ -3417,8 +3435,8 @@
 "symbol": "JIOFIN",
 "date": "2026-12-29",
 "kind": "news",
-"level": "alert",
-"title": "Licence suspended",
+"level": "watch",
+"title": "Licence/approval disclosure \u2014 verify",
 "detail": "Grant of certificate of registration by IRDAI to Jio Allianz General Insurance Limited to commence business as General Insurance Company",
 "link": "https://nsearchives.nseindia.in/corporate/JIOFIN_29122026191414_JFSL.pdf"
 },
@@ -4173,6 +4191,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_358_20261230_194804354_WEB.html"
 },
 {
+"symbol": "RICOAUTO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Rico Auto Industries Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/RICOAUTO_31122026172256_Intimation.pdf"
+},
+{
 "symbol": "RML",
 "date": "2027-01-25",
 "kind": "meeting",
@@ -4787,6 +4814,15 @@
 "title": "Litigation",
 "detail": "Intimation regarding Execution of Settlement Agreement and resolution of longstanding Joint Venture Disputes",
 "link": "https://nsearchives.nseindia.in/corporate/VARROC_28122026141444_Intimation_Reg_30_settlement_Litigation.pdf"
+},
+{
+"symbol": "VEEFIN",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Veefin Solutions Limited has informed regarding the Order of the Regional Director confirming the Scheme of Amalgamation between Nityo Tech Private Limited (NTPL or Transferor Company) with White Rivers Media Solutions Limited (WRM or Trans",
+"link": "https://nsearchives.nseindia.in/corporate/VEEFIN_31122026172028_Reg_30_-_Intimation_to__stock_exchange_Signed.pdf"
 },
 {
 "symbol": "VENKEYS",
