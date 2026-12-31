@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T11:00:30Z",
+"fetchedAt": "2026-12-31T11:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:00:25Z",
+"fetchedAt": "2026-12-31T11:15:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:00:26Z",
+"fetchedAt": "2026-12-31T11:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:00:30Z",
-"count": 332,
+"fetchedAt": "2026-12-31T11:15:34Z",
+"count": 334,
 "error": null
 }
 },
@@ -2309,6 +2309,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BANARISUG_31122026144501_Credit_Rating.pdf"
 },
 {
+"symbol": "BANSALWIRE",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bansal Wire Industries Limited has informed the Exchange regarding upgradation of Credit Ratings issued by CRISIL Ratings Limited",
+"link": "https://nsearchives.nseindia.in/corporate/BANSALWIRE_31122026163642_Credit_Rating.pdf"
+},
+{
 "symbol": "BASF",
 "date": "2027-02-10",
 "kind": "meeting",
@@ -2724,8 +2733,8 @@
 "date": "2027-01-13",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
-"link": "https://nsearchives.nseindia.in/corporate/ELECON_31122026162415_IntimationBM31122026.pdf"
+"detail": "ELECON ENGINEERING COMPANY LIMITED has informed the Exchange about Board Meeting to be held on 13-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_133_20261231_163302643_WEB.html"
 },
 {
 "symbol": "ENDURANCE",
@@ -4023,6 +4032,15 @@
 "title": "Results",
 "detail": "PLASTIBLENDS INDIA LIMITED has informed the Exchange about Board Meeting to be held on 08-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2485_20261228_124133798_WEB.html"
+},
+{
+"symbol": "PNCINFRA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "PNC Infratech Limited has informed the Exchange about Credit Rating- Others",
+"link": "https://nsearchives.nseindia.in/corporate/PNCINFRA_31122026164325_IntimationofESGRating.pdf"
 },
 {
 "symbol": "POONAWALLA",
