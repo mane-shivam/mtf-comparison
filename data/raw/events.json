@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T06:45:32Z",
+"fetchedAt": "2026-12-31T07:00:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:45:27Z",
+"fetchedAt": "2026-12-31T07:00:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:45:27Z",
+"fetchedAt": "2026-12-31T07:00:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:45:32Z",
-"count": 290,
+"fetchedAt": "2026-12-31T07:00:29Z",
+"count": 292,
 "error": null
 }
 },
@@ -4229,6 +4229,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/TIRUMALCHM_ROID_106476_KMP_Doc.zip"
 },
 {
+"symbol": "TIRUMALCHM",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Thirumalai Chemicals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/TIRUMALCHM1_31122026121341_IntimationSD.pdf"
+},
+{
 "symbol": "TMCINDIA",
 "date": "2026-12-31",
 "kind": "meeting",
@@ -4328,6 +4337,15 @@
 "title": "Regulatory/tax order",
 "detail": "UNO Minda Limited has informed the Exchange about Action(s) initiated or orders passed under Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_29122026222616_Intimation29122026UMKL.pdf"
+},
+{
+"symbol": "URBANCO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Urban Company Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of order from GST Authorities",
+"link": "https://nsearchives.nseindia.in/corporate/URBANCO_31122026121511_SE_Disclosure_GST_Order_UC_30122026.pdf"
 },
 {
 "symbol": "USHAMART",
