@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T15:15:29Z",
+"fetchedAt": "2026-12-31T15:34:42Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T15:15:23Z",
+"fetchedAt": "2026-12-31T15:34:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T15:15:24Z",
+"fetchedAt": "2026-12-31T15:34:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T15:15:29Z",
-"count": 374,
+"fetchedAt": "2026-12-31T15:34:42Z",
+"count": 375,
 "error": null
 }
 },
@@ -5139,6 +5139,14 @@
 "title": "Credit rating update",
 "detail": "Vindhya Telelinks Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/VINDHYATEL_29122026154252_SE-Credit_Ratings_29122026.pdf"
+},
+{
+"symbol": "VIPIND",
+"date": "2027-01-05",
+"kind": "meeting",
+"title": "Fund raising",
+"detail": "This is further to our intimation on the outcome of the meeting of the Board of Directors of the Company ( Board ) dated December 3, 2026, wherein the issue of fully paid-up equity shares of face value of &#8377;2 each of the Company as dec",
+"link": "https://nsearchives.nseindia.in/corporate/VIPINDUSTRIES_31122026205528_SEUploadLOF.pdf"
 },
 {
 "symbol": "VISHWARAJ",
