@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T06:00:32Z",
+"fetchedAt": "2026-12-31T06:15:34Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:00:27Z",
+"fetchedAt": "2026-12-31T06:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:00:28Z",
+"fetchedAt": "2026-12-31T06:15:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:00:32Z",
-"count": 282,
+"fetchedAt": "2026-12-31T06:15:34Z",
+"count": 284,
 "error": null
 }
 },
@@ -2675,6 +2675,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/FCEL1_30122026182219_Financial_results_31_March_2026_with_covering_letter_signed_compressed.pdf"
 },
 {
+"symbol": "FDC",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "FDC Limited has informed regarding Disclosure of material issue",
+"link": "https://nsearchives.nseindia.in/corporate/FDC_31122026114133_Reg_30_Intimation_of_tax_penalty_31122026_S.pdf"
+},
+{
 "symbol": "FEDERALBNK",
 "date": "2026-12-29",
 "kind": "news",
@@ -4149,6 +4158,14 @@
 "title": "Regulatory/tax order",
 "detail": "Thomas Cook (India) Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/THOMASCOOK_30122026203400_penalty.pdf"
+},
+{
+"symbol": "TIPSFILMS",
+"date": "2027-01-06",
+"kind": "meeting",
+"title": "Results",
+"detail": "TIPS FILMS LIMITED has informed the Exchange about Board Meeting to be held on 06-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20744_20261231_114520877_WEB.html"
 },
 {
 "symbol": "TIRUMALCHM",
