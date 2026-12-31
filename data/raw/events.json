@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T08:00:33Z",
+"fetchedAt": "2026-12-31T08:15:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:00:28Z",
+"fetchedAt": "2026-12-31T08:15:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:00:29Z",
+"fetchedAt": "2026-12-31T08:15:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:00:33Z",
-"count": 295,
+"fetchedAt": "2026-12-31T08:15:30Z",
+"count": 298,
 "error": null
 }
 },
@@ -2035,6 +2035,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ABLBL_30122026150330_SEIntimationDemandOrder.pdf"
 },
 {
+"symbol": "ABLBL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Aditya Birla Lifestyle Brands Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ABLBL_31122026133741_SEIntimationDemandOrder.pdf"
+},
+{
 "symbol": "ADANIENSOL",
 "date": "2027-01-19",
 "kind": "meeting",
@@ -2794,6 +2803,15 @@
 "title": "Merger",
 "detail": "Goodluck India Limited has informed the Exchange about Board Approval for Amalgamation/Merger",
 "link": "https://nsearchives.nseindia.in/corporate/GOODLUCK_30122026132253_BM_Outcome_30122026.pdf"
+},
+{
+"symbol": "GPIL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "alert",
+"title": "Licence suspended",
+"detail": "Godawari Power And Ispat limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+"link": "https://nsearchives.nseindia.in/corporate/GPIL_31122026133045_GPILNSEBSEWATERAPPROVAL31122026.pdf"
 },
 {
 "symbol": "GREENPLY",
@@ -3819,6 +3837,15 @@
 "title": "Results",
 "detail": "Oravel Stays Limited has informed the Exchange about Board Meeting to be held on 07-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20059_20261222_153800246_WEB.html"
+},
+{
+"symbol": "QUESS",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Quess Corp Limited has informed the Exchange about the order passed by Dispute Resolution Panel.",
+"link": "https://nsearchives.nseindia.in/corporate/Quesscorp_31122026133440_SE_DRPDirection_30122026_.pdf"
 },
 {
 "symbol": "RAIN",
