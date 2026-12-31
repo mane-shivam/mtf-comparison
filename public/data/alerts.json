@@ -1,21 +1,5 @@
 [
 {
-"symbol": "URBANCO",
-"name": "Urban Company Limited",
-"level": "good",
-"text": "Kotak Neo leverage up 2.8× → 2.9×: you need less margin",
-"link": null,
-"at": "2026-12-21T07:42:01Z"
-},
-{
-"symbol": "GREAVESCOT",
-"name": "Greaves Cotton Limited",
-"level": "good",
-"text": "Kotak Neo leverage up 2.0× → 2.6×: you need less margin",
-"link": null,
-"at": "2026-12-21T07:42:01Z"
-},
-{
 "symbol": "ACUTAAS",
 "name": "Acutaas Chemicals Limited",
 "level": "good",
@@ -4798,5 +4782,21 @@
 "text": "Regulatory/tax order (31 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/GRAVITA_31122026161120_penalty31122026.pdf",
 "at": "2026-12-31T10:46:44Z"
+},
+{
+"symbol": "HAPPYFORGE",
+"name": "Happy Forgings Limited",
+"level": "watch",
+"text": "High volume with high delivery: 2.9× usual volume, 81% delivered (usually 54%)",
+"link": null,
+"at": "2026-12-31T11:35:42Z"
+},
+{
+"symbol": "GMMPFAUDLR",
+"name": "GMM Pfaudler Limited",
+"level": "info",
+"text": "Delivery 55% vs 36% average",
+"link": null,
+"at": "2026-12-31T11:35:42Z"
 }
 ]

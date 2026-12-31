@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T11:15:34Z",
+"fetchedAt": "2026-12-31T11:33:52Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:15:29Z",
+"fetchedAt": "2026-12-31T11:33:47Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:15:30Z",
+"fetchedAt": "2026-12-31T11:33:48Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T11:15:34Z",
-"count": 334,
+"fetchedAt": "2026-12-31T11:33:52Z",
+"count": 337,
 "error": null
 }
 },
@@ -2849,6 +2849,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26732_20261224_132243571_WEB.html"
 },
 {
+"symbol": "GALAXYSURF",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/GALAXYSURF_31122026164447_GIDCds.pdf"
+},
+{
 "symbol": "GANGAFORGE",
 "date": "2026-12-31",
 "kind": "news",
@@ -2940,8 +2949,8 @@
 "kind": "news",
 "level": "alert",
 "title": "Licence suspended",
-"detail": "Godawari Power And Ispat limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
-"link": "https://nsearchives.nseindia.in/corporate/GPIL_31122026133045_GPILNSEBSEWATERAPPROVAL31122026.pdf"
+"detail": "Godawari Power And Ispat limited has informed the Exchange about Grant of Environmental Clearance to Godawari Power and Ispat Limited for Proposed Integrated Steel Plant situated at Village- Sarora, Tahsil- Tilda, District- Raipur, Chhattis",
+"link": "https://nsearchives.nseindia.in/corporate/GPIL_31122026164954_GPILNSEBSEECISP31122026.pdf"
 },
 {
 "symbol": "GRAVITA",
@@ -3438,7 +3447,7 @@
 "level": "watch",
 "title": "Litigation",
 "detail": "JSW Dulux Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_31122026161454_Regulation30Disclosure_31Dec2026_Karnataka_Update.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_31122026165414_Regulation30Disclosure_31Dec2026_Gujarat_Update.pdf"
 },
 {
 "symbol": "JSWSTEEL",
@@ -3861,6 +3870,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2606_20261223_170848478_WEB.html"
 },
 {
+"symbol": "NDL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Nandan Denim Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/NDL_31122026164900_intimation.pdf"
+},
+{
 "symbol": "NESTLEIND",
 "date": "2027-01-29",
 "kind": "meeting",
@@ -4177,6 +4195,15 @@
 "title": "Ex-dividend",
 "detail": "Interim Dividend - Re 1 Per Share",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=RVNL"
+},
+{
+"symbol": "RVNL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/RVNL_31122026165325_Coveringlettersigned.pdf"
 },
 {
 "symbol": "SADBHAV",
