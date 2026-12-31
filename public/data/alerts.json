@@ -1,29 +1,5 @@
 [
 {
-"symbol": "MAHABANK",
-"name": "Bank of Maharashtra",
-"level": "watch",
-"text": "Down 5.3% today at ₹89.03",
-"link": null,
-"at": "2026-12-21T05:46:34Z"
-},
-{
-"symbol": "SMT",
-"name": "Sahajanand Medical Technologies Limited",
-"level": "info",
-"text": "Up 7.8% today at ₹572.00",
-"link": null,
-"at": "2026-12-21T06:01:34Z"
-},
-{
-"symbol": "HEGAM",
-"name": "HEG Advanced Materials Limited",
-"level": "watch",
-"text": "Down 5.0% today at ₹343.95",
-"link": null,
-"at": "2026-12-21T06:01:34Z"
-},
-{
 "symbol": "SBCL",
 "name": "Shivalik Bimetal Controls Limited",
 "level": "watch",
@@ -4798,5 +4774,29 @@
 "text": "At a 52-week high (₹951.30)",
 "link": null,
 "at": "2026-12-31T06:37:41Z"
+},
+{
+"symbol": "SMT",
+"name": "Sahajanand Medical Technologies Limited",
+"level": "watch",
+"text": "Regulatory/tax order (31 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_31122026121139_36_VCL_Demand_Order_30-12-2026.pdf",
+"at": "2026-12-31T06:46:50Z"
+},
+{
+"symbol": "NELCAST",
+"name": "Nelcast Limited",
+"level": "info",
+"text": "Volume 3.1× the 20-day average",
+"link": null,
+"at": "2026-12-31T06:46:50Z"
+},
+{
+"symbol": "SYRMA",
+"name": "Syrma SGS Technology Limited",
+"level": "watch",
+"text": "Down 5.0% today at ₹1,622.70",
+"link": null,
+"at": "2026-12-31T06:46:50Z"
 }
 ]

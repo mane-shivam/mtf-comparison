@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T06:35:03Z",
+"fetchedAt": "2026-12-31T06:45:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:34:57Z",
+"fetchedAt": "2026-12-31T06:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:34:57Z",
+"fetchedAt": "2026-12-31T06:45:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T06:35:03Z",
-"count": 286,
+"fetchedAt": "2026-12-31T06:45:32Z",
+"count": 290,
 "error": null
 }
 },
@@ -2069,6 +2069,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ADVANCE_30122026221132_Intimation__2_.pdf"
 },
 {
+"symbol": "AEGISVOPAK",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Aegis Vopak Terminals Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/AVTL_31122026120852_AVTL_ESG_Intimation_Signed.pdf"
+},
+{
 "symbol": "AFIL",
 "date": "2026-12-28",
 "kind": "result",
@@ -2630,6 +2639,15 @@
 "title": "Results \u00b7 Dividend",
 "detail": "ESAB INDIA LIMITED has informed the Exchange about Board Meeting to be held on 10-Feb-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1151_20261229_164103141_WEB.html"
+},
+{
+"symbol": "ESCORTS",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Escorts Kubota Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ESCORTS2_31122026121130_2026_12_31_IDT_Penalty_Intimation_Signed.pdf"
 },
 {
 "symbol": "EUREKAFORB",
@@ -3328,6 +3346,15 @@
 },
 {
 "symbol": "MAHLIFE",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Mahindra Lifespace Developers Limited has informed the Exchange about Credit Rating- ESG",
+"link": "https://nsearchives.nseindia.in/corporate/MAHLIFE1_31122026120736_IntimationOfESGRatingBPsg.pdf"
+},
+{
+"symbol": "MAHLIFE",
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results",
@@ -3979,6 +4006,15 @@
 "title": "Results",
 "detail": "SML MAHINDRA LIMITED has informed the Exchange about Board Meeting to be held on 19-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_121_20261229_191920463_WEB.html"
+},
+{
+"symbol": "SMT",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of an Order-in-Original dated December 30, 2026, for Vascular Concepts Limited (\"VCL\" now merged with the Company) issued under the provisions of Karnataka Good",
+"link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_31122026121139_36_VCL_Demand_Order_30-12-2026.pdf"
 },
 {
 "symbol": "SOLARA",
