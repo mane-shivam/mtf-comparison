@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2026-12-31T01:34:57Z",
+"fetchedAt": "2026-12-31T01:45:27Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 419,
-"fetchedAt": "2026-12-31T01:34:57Z",
+"fetchedAt": "2026-12-31T01:45:27Z",
 "error": null
 }
 },
@@ -546,8 +546,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2026-12-31",
-"exact": true
+"exact": true,
+"since": "2026-12-31"
 },
 {
 "symbol": "MEDICO",
@@ -1226,8 +1226,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-31",
-"exact": true
+"exact": true,
+"since": "2026-12-31"
 },
 {
 "symbol": "COMSYN",
@@ -1246,8 +1246,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-31",
-"exact": true
+"exact": true,
+"since": "2026-12-31"
 },
 {
 "symbol": "DHRUV",
@@ -1396,8 +1396,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2026-12-31",
-"exact": true
+"exact": true,
+"since": "2026-12-31"
 },
 {
 "symbol": "PSRAJ",
