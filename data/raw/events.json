@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T10:45:27Z",
+"fetchedAt": "2026-12-31T11:00:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:45:21Z",
+"fetchedAt": "2026-12-31T11:00:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:45:22Z",
+"fetchedAt": "2026-12-31T11:00:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:45:27Z",
-"count": 326,
+"fetchedAt": "2026-12-31T11:00:30Z",
+"count": 332,
 "error": null
 }
 },
@@ -2720,6 +2720,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1349_20261231_141909780_WEB.html"
 },
 {
+"symbol": "ELECON",
+"date": "2027-01-13",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026 and other business matters",
+"link": "https://nsearchives.nseindia.in/corporate/ELECON_31122026162415_IntimationBM31122026.pdf"
+},
+{
 "symbol": "ENDURANCE",
 "date": "2027-02-10",
 "kind": "meeting",
@@ -2752,6 +2760,15 @@
 "title": "Litigation",
 "detail": "Eureka Forbes Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/SHILPAJAIN_28122026124815_Regulation_30_-_UP_GST_-_Order_copy-_Final__signed.pdf"
+},
+{
+"symbol": "EVEREADY",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Eveready Industries India Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/EVEREADY_ROID_106571_KMP_Doc.zip"
 },
 {
 "symbol": "EXIDEIND",
@@ -2821,6 +2838,15 @@
 "title": "Results",
 "detail": "Fractal Analytics Limited has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_26732_20261224_132243571_WEB.html"
+},
+{
+"symbol": "GANGAFORGE",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Ganga Forging Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/GANGAFORGE_31122026162117_Intimation_to_NSE_for_Resignation_of_Internal_Auditor_Signed.pdf"
 },
 {
 "symbol": "GANGAFORGE",
@@ -3395,6 +3421,15 @@
 "title": "Litigation",
 "detail": "JSW Dulux Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) - receipt of order from West Bengal GST Dept",
 "link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_29122026122928_Regulation30Disclosure-Update_29Dec2026_West_Bengal.pdf"
+},
+{
+"symbol": "JSWDULUX",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "JSW Dulux Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/AKZOINDIA_31122026161454_Regulation30Disclosure_31Dec2026_Karnataka_Update.pdf"
 },
 {
 "symbol": "JSWSTEEL",
@@ -4283,6 +4318,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/SOLARA_30122026183325_SE_Signed.pdf"
 },
 {
+"symbol": "SOTL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Savita Oil Technologies Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SOTL_31122026161634_gstorder31122026.pdf"
+},
+{
 "symbol": "SPANDANA",
 "date": "2026-12-28",
 "kind": "news",
@@ -4768,6 +4812,15 @@
 "title": "Director/KMP resigned",
 "detail": "Windsor Machines Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/WINDMACHIN_ROID_106556_KMP_Doc.zip"
+},
+{
+"symbol": "WIPRO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Wipro Limited has informed the Exchange that Wipro Connected Services Engineering Corp. (formerly known as Harman Connected Services Engineering Corp.), (step-down subsidiary) has merged with and into Wipro Connected Services, Inc. (formerl",
+"link": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_31122026162235_Merger.pdf"
 },
 {
 "symbol": "YESBANK",
