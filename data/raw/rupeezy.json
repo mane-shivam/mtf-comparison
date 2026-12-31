@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2026-12-31T03:33:50Z",
+"fetchedAt": "2026-12-31T04:32:40Z",
 "count": 2248,
 "rows": [
 {
@@ -13495,6 +13495,15 @@
 "ownPct": 35.09
 },
 {
+"symbol": "PATANJALI",
+"name": "PATANJALI FOODS LIMITED",
+"isin": "INE619A01035",
+"exchange": "NSE",
+"type": "equity",
+"lev": 2.84,
+"ownPct": 35.21
+},
+{
 "symbol": "PAISALO",
 "name": "PAISALO DIGITAL LIMITED",
 "isin": "INE420C01059",
@@ -18056,15 +18065,6 @@
 "type": "equity",
 "lev": 2.51,
 "ownPct": 39.84
-},
-{
-"symbol": "PATANJALI",
-"name": "PATANJALI FOODS LIMITED",
-"isin": "INE619A01035",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.5,
-"ownPct": 40.0
 },
 {
 "symbol": "EASEMYTRIP",
