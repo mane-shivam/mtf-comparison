@@ -53,3 +53,44 @@ def test_parse_announcements_keeps_risky_categories_only():
 def test_parse_sec_list():
     text = "Symbol,Series,Security Name,Band,Remarks\nAAA,EQ,A,20,-\nBBB,EQ,B,5,-\nCCC,BE,C,2,-\nDDD,SM,D,5,-\nEEE,EQ,E,No Band,-\n"
     assert events.parse_sec_list(text) == {"BBB": {"band": 5, "series": "EQ"}, "CCC": {"band": 2, "series": "BE"}}
+
+
+def test_licence_category_is_not_a_confirmed_suspension():
+    for detail, expected in [
+        ("Grant of Environmental Clearance for proposed plant", events.ENV_VERIFY),
+        ("", events.LICENCE_VERIFY),
+        ("Grant of environmental clearance but cancellation is pending", events.LICENCE_VERIFY),
+        ("No grant of environmental clearance", events.LICENCE_VERIFY),
+        ("Licence was suspended", events.LICENCE_VERIFY),
+    ]:
+        row = {"symbol": "GPIL", "an_dt": "31-Dec-2026 16:49:54",
+               "desc": "Suspension of key licenses", "attchmntText": detail, "attchmntFile": events.GPIL_EC_LINK}
+        e, = events.parse_announcements([row])
+        assert (e["title"], e["level"], e["link"]) == (expected, "watch", events.GPIL_EC_LINK)
+
+
+def test_legacy_gpil_correction_exact_source_only():
+    old = {"symbol": "GPIL", "date": "2026-12-31", "kind": "news", "title": "Licence suspended",
+           "level": "alert", "detail": "Grant of Environmental Clearance for proposed plant",
+           "link": events.GPIL_EC_LINK}
+    fixed = events.correct_legacy_licence_event(old)
+    assert fixed == {**old, "title": events.ENV_VERIFY, "level": "watch"}
+    assert events.correct_legacy_licence_event(fixed) == fixed
+    other = {**old, "link": "https://example.test/other.pdf"}
+    assert events.correct_legacy_licence_event(other) == other
+
+
+def test_legacy_faze_pli_correction_exact_source_only():
+    old = {"symbol": "FAZE3Q", "date": "2026-12-31", "kind": "news", "title": "Licence suspended",
+           "level": "alert", "detail": "Application for Migration to Round-4 under Production Linked Incentive (PLI) Scheme of Government of India",
+           "link": events.FAZE_PLI_LINK}
+    fixed = events.correct_legacy_licence_event(old)
+    assert fixed == {**old, "title": events.LICENCE_VERIFY, "level": "watch"}
+    assert events.correct_legacy_licence_event(fixed) == fixed
+    for other in [{**old, "link": "https://example.test/other.pdf"},
+                  {**old, "symbol": "GPIL"}, {**old, "date": "2027-01-01"}]:
+        assert events.correct_legacy_licence_event(other) == other
+    row = {"symbol": "FAZE3Q", "an_dt": "31-Dec-2026 17:12:09",
+           "desc": "Suspension of key licenses", "attchmntText": old["detail"], "attchmntFile": events.FAZE_PLI_LINK}
+    parsed, = events.parse_announcements([row])
+    assert (parsed["title"], parsed["level"], parsed["link"]) == (events.LICENCE_VERIFY, "watch", events.FAZE_PLI_LINK)

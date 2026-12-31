@@ -163,3 +163,20 @@ def test_leverage_wobbles_are_quiet_and_each_direction_is_told_once_a_day(monkey
     assert [a["text"] for a in alerts.diff("NEOGEN", last, nxt, {"kotak"})] == ["Kotak Neo leverage up 2.0× → 2.6×: you need less margin"]
     # Dropped from MTF is always told.
     assert [a["level"] for a in alerts.diff("NEOGEN", last, {**snap(None), "lev": {"kotak": None, "rupeezy": None}}, {"kotak"})] == ["alert"]
+
+
+def test_licence_title_correction_same_source_is_not_new_alert():
+    old = {"kind": "news", "date": "2026-12-31", "title": "Licence suspended",
+           "level": "alert", "link": "https://example.test/same.pdf"}
+    new = {**old, "title": "Environmental clearance disclosure — verify", "level": "watch"}
+    assert texts(snap(events=[old]), snap(events=[new])) == []
+    assert len(texts(snap(events=[old]), snap(events=[{**new, "link": "https://example.test/other.pdf"}]))) == 1
+    assert len(texts(snap(events=[old]), snap(events=[{**new, "date": "2027-01-01"}]))) == 1
+
+
+def test_generic_licence_title_correction_same_source_is_not_new_alert():
+    old = {"kind": "news", "date": "2026-12-31", "title": "Licence suspended",
+           "level": "alert", "link": "https://nsearchives.nseindia.in/corporate/FAZETHREE_31122026171209_Intimation.pdf"}
+    new = {**old, "title": "Licence/approval disclosure — verify", "level": "watch"}
+    assert texts(snap(events=[old]), snap(events=[new])) == []
+    assert len(texts(snap(events=[old]), snap(events=[{**new, "link": "https://example.test/other.pdf"}]))) == 1

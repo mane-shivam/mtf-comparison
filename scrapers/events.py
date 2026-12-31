@@ -115,7 +115,7 @@ NEWS_RULES = [
     ("resignation of statutory auditor", "Auditor resigned", "alert"),
     ("action(s) taken or orders passed", "Regulatory/tax order", "watch"),
     ("action(s) initiated or orders passed", "Regulatory/tax order", "watch"),
-    ("suspension of key licenses", "Licence suspended", "alert"),
+    ("suspension of key licenses", "Licence/approval disclosure — verify", "watch"),
     ("fraud", "Fraud", "alert"),
     ("winding up", "Winding up", "alert"),
     ("delist", "Delisting", "alert"),
@@ -133,6 +133,28 @@ NEWS_RULES = [
 ]
 
 
+LICENCE_VERIFY = "Licence/approval disclosure — verify"
+ENV_VERIFY = "Environmental clearance disclosure — verify"
+GPIL_EC_LINK = "https://nsearchives.nseindia.in/corporate/GPIL_31122026164954_GPILNSEBSEECISP31122026.pdf"
+FAZE_PLI_LINK = "https://nsearchives.nseindia.in/corporate/FAZETHREE_31122026171209_Intimation.pdf"
+
+
+def licence_title(detail):
+    t = " ".join((detail or "").casefold().split())
+    positive = re.search(r"\bgrant of environmental clearance\b", t)
+    adverse = re.search(r"\b(?:suspend\w*|suspension|revok\w*|revocation|cancel\w*|reject\w*|refus\w*|deni\w*|deny\w*|withdraw\w*|stay\w*|not|no)\b", t)
+    return ENV_VERIFY if positive and not adverse else LICENCE_VERIFY
+
+
+def correct_legacy_licence_event(e):
+    identity = (e.get("symbol"), e.get("date"), e.get("kind"), e.get("title"), e.get("link"))
+    if identity in (
+            ("GPIL", "2026-12-31", "news", "Licence suspended", GPIL_EC_LINK),
+            ("FAZE3Q", "2026-12-31", "news", "Licence suspended", FAZE_PLI_LINK)):
+        return {**e, "title": licence_title(e.get("detail")), "level": "watch"}
+    return e
+
+
 def parse_announcements(rows: list) -> list[dict]:
     out, seen = [], set()
     for r in rows or []:
@@ -142,12 +164,14 @@ def parse_announcements(rows: list) -> list[dict]:
         when = iso((r.get("an_dt") or "")[:11])
         if not rule or not sym or not when:
             continue
-        key = (sym, when, rule[1])
+        detail = " ".join((r.get("attchmntText") or "").split())
+        title = licence_title(detail) if rule[0] == "suspension of key licenses" else rule[1]
+        key = (sym, when, title)
         if key in seen:
             continue
         seen.add(key)
-        text = " ".join((r.get("attchmntText") or r.get("desc") or "").split())
-        out.append({"symbol": sym, "date": when, "kind": "news", "level": rule[2], "title": rule[1],
+        text = detail or " ".join((r.get("desc") or "").split())
+        out.append({"symbol": sym, "date": when, "kind": "news", "level": rule[2], "title": title,
                     "detail": text[:240], "link": r.get("attchmntFile") or QUOTE.format(sym=sym)})
     return out
 
@@ -226,6 +250,7 @@ def main() -> int:
         events = prev.get("events", [])
         sources["events"] = {**prev["sources"].get("events", {}), "status": "stale" if events else "failed", "error": str(e)[:300]}
 
+    events = [correct_legacy_licence_event(e) for e in events]
     cutoff = (today - timedelta(days=LOOKBACK_DAYS)).isoformat()
     events = sorted((e for e in events if e["date"] >= cutoff), key=lambda e: (e["symbol"], e["date"]))
     OUT.write_text(json.dumps({"fetchedAt": now_iso(), "sources": sources, "ban": ban, "bands": bands, "events": events},

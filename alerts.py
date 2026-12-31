@@ -200,6 +200,14 @@ def diff(sym: str, prev: dict, cur: dict, live_brokers: set[str] | None = None) 
     for k, e in cur["events"].items():
         if k in prev.get("events", {}):
             continue
+        # A same-source correction of a prior category-only licence title is not a new event.
+        if (e.get("kind") == "news" and e.get("level") == "watch"
+                and e.get("title") in ("Licence/approval disclosure — verify", "Environmental clearance disclosure — verify")
+                and e.get("link") and any(
+                    old.get("kind") == "news" and old.get("date") == e.get("date")
+                    and old.get("title") == "Licence suspended" and old.get("link") == e.get("link")
+                    for old in prev.get("events", {}).values())):
+            continue
         when = _date(e["date"])
         if e["kind"] == "result":
             add("info", f"Results out ({when}): read the filing", e["link"])
