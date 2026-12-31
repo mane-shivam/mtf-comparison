@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T10:34:05Z",
+"fetchedAt": "2026-12-31T10:45:27Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:33:59Z",
+"fetchedAt": "2026-12-31T10:45:21Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:34:00Z",
+"fetchedAt": "2026-12-31T10:45:22Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:34:05Z",
-"count": 324,
+"fetchedAt": "2026-12-31T10:45:27Z",
+"count": 326,
 "error": null
 }
 },
@@ -2840,6 +2840,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1144_20261229_175857330_WEB.html"
 },
 {
+"symbol": "GLAXO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_31122026161001_Disclosure_under_Regulation_30_-_31_December_2026.pdf"
+},
+{
 "symbol": "GLOBUSSPR",
 "date": "2027-01-21",
 "kind": "meeting",
@@ -2898,6 +2907,15 @@
 "title": "Licence suspended",
 "detail": "Godawari Power And Ispat limited has informed the Exchange about Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
 "link": "https://nsearchives.nseindia.in/corporate/GPIL_31122026133045_GPILNSEBSEWATERAPPROVAL31122026.pdf"
+},
+{
+"symbol": "GRAVITA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Gravita India Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GRAVITA_31122026161120_penalty31122026.pdf"
 },
 {
 "symbol": "GREENPLY",
@@ -4601,7 +4619,7 @@
 "level": "watch",
 "title": "Regulatory/tax order",
 "detail": "UNO Minda Limited has informed the Exchange about Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
-"link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_31122026154301_Intimation31122026UML.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_31122026154530_Intimation31122026HFL.pdf"
 },
 {
 "symbol": "URBANCO",
