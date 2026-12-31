@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T07:34:05Z",
+"fetchedAt": "2026-12-31T07:45:37Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T07:34:00Z",
+"fetchedAt": "2026-12-31T07:45:31Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T07:34:01Z",
+"fetchedAt": "2026-12-31T07:45:32Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T07:34:05Z",
-"count": 292,
+"fetchedAt": "2026-12-31T07:45:37Z",
+"count": 294,
 "error": null
 }
 },
@@ -2761,6 +2761,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_806_20261223_120136894_WEB.html"
 },
 {
+"symbol": "GODIGIT",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Go Digit General Insurance Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/GODIGITGI_31122026131127_GDGIL_CreditLetter_31122026.pdf"
+},
+{
 "symbol": "GOODLUCK",
 "date": "2026-12-30",
 "kind": "meeting",
@@ -3620,6 +3629,15 @@
 "title": "Stake/pledge disclosure",
 "detail": "Reliance Industries Ltd has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulatio",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026175026_NETWORK18.pdf"
+},
+{
+"symbol": "NGLFINE",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "NGL Fine-Chem Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/NGL2022_31122026130328_Reg_30_Update_on_Show_Cause_Notice_Order_under_Section_73_31122026.pdf"
 },
 {
 "symbol": "NILKAMAL",
