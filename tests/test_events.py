@@ -131,3 +131,68 @@ def test_results_with_non_exchange_clarification_are_not_misclassified():
     assert event["kind"] == "result" and event["title"] == "Results out" and "level" not in event
     assert events.parse_results_out([{**row, "desc": "Other business",
                                      "attchmntText": "The Exchange sought clarification"}]) == []
+
+
+def _osia_window_row():
+    return {"symbol": "OSIAHYPER", "an_dt": "31-Dec-2026 19:47:05",
+            "desc": "Corporate Insolvency Resolution Process",
+            "attchmntText": events.OSIA_WINDOW_DETAIL, "attchmntFile": events.OSIA_WINDOW_LINK}
+
+
+def test_reviewed_osia_window_exact_identity_and_content_only():
+    base = _osia_window_row()
+    for detail in (events.OSIA_WINDOW_DETAIL, "  " + events.OSIA_WINDOW_DETAIL.upper() + "  "):
+        event, = events.parse_announcements([{**base, "attchmntText": detail}])
+        assert event == {"symbol": "OSIAHYPER", "date": "2026-12-31", "kind": "news",
+                         "title": events.CIRP_TRADING_WINDOW_VERIFY, "level": "watch",
+                         "detail": " ".join(detail.split()), "link": events.OSIA_WINDOW_LINK}
+    for changed in ({"symbol": "OTHER"}, {"an_dt": "01-Jan-2027 19:47:05"},
+                    {"attchmntFile": "https://example.test/other.pdf"},
+                    {"attchmntText": "Trading window closure, company in CIRP"},
+                    {"attchmntText": ""}, {"attchmntFile": ""}):
+        event, = events.parse_announcements([{**base, **changed}])
+        assert event["title"] == "Insolvency (CIRP)" and event["level"] == "alert"
+
+
+def test_all_additional_material_clauses_stay_alert_without_denylist():
+    base = _osia_window_row()
+    for clause in (" CIRP extended by 90 days.", " Resolution plan approved.",
+                   " Resolution professional replaced.", " Insolvency terminated.",
+                   " Withdrawal allowed.", " IAA order received.", " NCLAT order received.",
+                   " NCLT admission order.", " Outcome of CoC meeting.",
+                   " Further material change disclosed.", " Any unknown additional clause."):
+        event, = events.parse_announcements([{**base, "attchmntText": events.OSIA_WINDOW_DETAIL + clause}])
+        assert event["title"] == "Insolvency (CIRP)" and event["level"] == "alert"
+
+
+def test_osia_window_and_material_update_same_day_both_survive():
+    window = _osia_window_row()
+    material = {**window, "attchmntText": "CIRP extended 90 days by NCLT",
+                "attchmntFile": "https://example.test/cirp.pdf"}
+    for rows in ([window, material, window], [material, window, material]):
+        output = events.parse_announcements(rows)
+        assert len(output) == 2
+        assert {e["level"] for e in output} == {"watch", "alert"}
+        assert {e["link"] for e in output} == {window["attchmntFile"], material["attchmntFile"]}
+
+
+def test_osia_guard_does_not_modify_other_announcement_classes():
+    event, = events.parse_announcements([{**_osia_window_row(), "desc": "Credit Rating"}])
+    assert event["title"] == "Credit rating update" and event["level"] == "watch"
+
+
+def test_osia_exact_category_no_extension_or_alternate_spelling():
+    base = _osia_window_row()
+    for desc in ("Corporate Insolvency Resolution Process",
+                 "  CORPORATE  INSOLVENCY  RESOLUTION  PROCESS  "):
+        event, = events.parse_announcements([{**base, "desc": desc}])
+        assert event["title"] == events.CIRP_TRADING_WINDOW_VERIFY and event["level"] == "watch"
+    for desc in ("Corporate Insolvency Resolution Process - Resolution Professional replacement",
+                 "Corporate Insolvency Resolution Process: extended by 90 days",
+                 "Corporate Insolvency Resolution Process / approval of resolution plan",
+                 "Corporate Insolvency Resolution Process - NCLT order",
+                 "Corporate Insolvency Resolution Process withdrawal",
+                 "Corporate Insolvency Resolution Process update",
+                 "Insolvency"):
+        event, = events.parse_announcements([{**base, "desc": desc}])
+        assert event["title"] == "Insolvency (CIRP)" and event["level"] == "alert"

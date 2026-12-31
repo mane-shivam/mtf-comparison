@@ -155,6 +155,20 @@ def correct_legacy_licence_event(e):
     return e
 
 
+CIRP_TRADING_WINDOW_VERIFY = "Trading-window notice — existing CIRP context"
+OSIA_WINDOW_LINK = "https://nsearchives.nseindia.in/corporate/OSIAHYPER_31122026194705_Trading_Window_Closure_OSIA_Dec-26.pdf"
+OSIA_WINDOW_DETAIL = ("Intimation for Closing of Trading Window in terms of SEBI "
+                      "(Prohibition of Insider Trading), Regulation 2015- Osia Hyper Retail Limited Undergoing CIRP.")
+
+
+def is_known_routine_cirp_window(sym, when, category, detail, link):
+    """Exact routine-notice identity and exact base category; extensions retain the original alert."""
+    normal = lambda x: " ".join((x or "").casefold().split())
+    return ((sym, when, link) == ("OSIAHYPER", "2026-12-31", OSIA_WINDOW_LINK)
+            and normal(category) == "corporate insolvency resolution process"
+            and normal(detail) == normal(OSIA_WINDOW_DETAIL))
+
+
 def parse_announcements(rows: list) -> list[dict]:
     out, seen = [], set()
     for r in rows or []:
@@ -166,12 +180,15 @@ def parse_announcements(rows: list) -> list[dict]:
             continue
         detail = " ".join((r.get("attchmntText") or "").split())
         title = licence_title(detail) if rule[0] == "suspension of key licenses" else rule[1]
+        level = rule[2]
+        if rule[0] == "insolvency" and is_known_routine_cirp_window(sym, when, cat, detail, r.get("attchmntFile")):
+            title, level = CIRP_TRADING_WINDOW_VERIFY, "watch"
         key = (sym, when, title)
         if key in seen:
             continue
         seen.add(key)
         text = detail or " ".join((r.get("desc") or "").split())
-        out.append({"symbol": sym, "date": when, "kind": "news", "level": rule[2], "title": title,
+        out.append({"symbol": sym, "date": when, "kind": "news", "level": level, "title": title,
                     "detail": text[:240], "link": r.get("attchmntFile") or QUOTE.format(sym=sym)})
     return out
 
