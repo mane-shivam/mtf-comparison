@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T08:59:44Z",
+"fetchedAt": "2026-12-31T09:15:32Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:59:39Z",
+"fetchedAt": "2026-12-31T09:15:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:59:40Z",
+"fetchedAt": "2026-12-31T09:15:28Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:59:44Z",
-"count": 304,
+"fetchedAt": "2026-12-31T09:15:32Z",
+"count": 306,
 "error": null
 }
 },
@@ -3858,6 +3858,15 @@
 },
 {
 "symbol": "PRISMOYO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Oravel Stays Limited has informed the Exchange about Credit Rating- Revision",
+"link": "https://nsearchives.nseindia.in/corporate/OYO_31122026144006_Fitch_Rating_Upgrade_Intimation.pdf"
+},
+{
+"symbol": "PRISMOYO",
 "date": "2027-01-07",
 "kind": "meeting",
 "title": "Results",
@@ -4417,6 +4426,15 @@
 "title": "Regulatory/tax order",
 "detail": "UltraTech Cement Limited has informed the Exchange about order passed by Assistant Commissioner, CGST & Central Excise, Ranchi South Division, Jharkhand",
 "link": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_30122026105832_GST_order.pdf"
+},
+{
+"symbol": "ULTRACEMCO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "UltraTech Cement Limited has informed the Exchange about order passed by Joint Commissioner CGST & Central Excise, Ujjain Commissionerate, Madhya Pradesh",
+"link": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf"
 },
 {
 "symbol": "ULTRACEMCO",
