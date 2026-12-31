@@ -91,9 +91,11 @@ class Tests(unittest.TestCase):
         self.assertEqual(s["attempts"],{"not_found":3,"validated":1})
     def test_bad_newer_file_then_valid_stale(self):
         v,s,calls=self.refresh({url(4):(200,b"<HTML>Error</HTML>"),url(3):(200,payload(mkrow()))})
-        self.assertEqual(s["status"],"stale")
-        self.assertEqual(s["attempts"]["validation_error"],1)
-        self.assertEqual(v["provenance"]["batch"],3)
+        # Non-404 at batch 4 closes this scheduled attempt; batch 3 must not be fetched.
+        self.assertEqual(s["status"],"failed")
+        self.assertEqual(s["attempts"],{"not_found":2,"validation_error":1})
+        self.assertEqual(v,{})
+        self.assertEqual(calls,[url(6),url(5),url(4)])
     def test_forbidden_stops_and_retains(self):
         prior=self.validate(payload(mkrow()))
         v,s,calls=self.refresh({url(6):(403,b"")},previous=prior,previous_source={"fetchedAt":"earlier"})
@@ -145,7 +147,7 @@ class Tests(unittest.TestCase):
             return Response(200,payload(mkrow()),u.replace("nsearchives.nseindia.com","evil.example"))
         v,s=refresh_var(get,DAY,clock=lambda:NOW,lookback=0,min_selected=1)
         self.assertEqual(v,{})
-        self.assertEqual(s["attempts"]["validation_error"],6)
+        self.assertEqual(s["attempts"]["validation_error"],1)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

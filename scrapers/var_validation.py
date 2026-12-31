@@ -143,6 +143,8 @@ def refresh_var(get, expected_date, previous=None, previous_source=None, *,
     a requests-like response with status_code/content/url. Supply last exchange
     trading date as expected_date if closed; do not invent a trading calendar.
     Alternate templates must be supplied only after source route verification.
+    A 404 is the only unsuccessful outcome allowing further discovery; all
+    other unsuccessful outcomes retain the prior receipt until next schedule.
     """
     previous = previous or {}
     previous_source = previous_source or {}
@@ -157,8 +159,11 @@ def refresh_var(get, expected_date, previous=None, previous_source=None, *,
     started = time.monotonic()
     total_attempts = 0
     exhausted = False
+    route_blocked = False
     prior_date = previous.get("date")
     prior_batch = (previous.get("provenance") or {}).get("batch")
+    if prior_batch is None and previous_source.get("date") == prior_date:
+        prior_batch = previous_source.get("batch")
     prior_count = len(previous.get("rows") or {})
     minimum = max(min_selected, int(prior_count * min_retained_ratio))
     uncertain_newer = False
@@ -185,7 +190,8 @@ def refresh_var(get, expected_date, previous=None, previous_source=None, *,
                     attempts["transport_error"] += 1
                     failures.append({"date": day.isoformat(), "batch": batch, "kind": "transport_error", "reason": type(exc).__name__})
                     unresolved = True
-                    continue
+                    route_blocked = True
+                    break
                 status = response.status_code
                 if status == 404:
                     attempts["not_found"] += 1
@@ -197,10 +203,11 @@ def refresh_var(get, expected_date, previous=None, previous_source=None, *,
                     attempts[kind] += 1
                     failures.append({"date": day.isoformat(), "batch": batch, "kind": kind, "httpStatus": status})
                     unresolved = True
-                    # Avoid hammering an explicitly rate-limited/denying route.
-                    if status in (401, 403, 429):
-                        continue
-                    continue
+                    # Only a confirmed 404 permits a search for another batch.
+                    # Redirect, denial, rate limit and upstream errors all close
+                    # this scheduled attempt without another route or batch.
+                    route_blocked = True
+                    break
                 try:
                     final_url = getattr(response, "url", url) or url
                     found = validate_var(response.content, day, batch, final_url, clock(), allowed_hosts)
@@ -210,18 +217,19 @@ def refresh_var(get, expected_date, previous=None, previous_source=None, *,
                     attempts["validation_error"] += 1
                     failures.append({"date": day.isoformat(), "batch": batch, "kind": "validation_error", "reason": str(exc)[:160] if isinstance(exc, VarValidationError) else type(exc).__name__})
                     unresolved = True
-                    continue
+                    route_blocked = True
+                    break
                 candidate = found
                 attempts["validated"] += 1
                 break
             if candidate is not None:
                 break
             uncertain_newer = uncertain_newer or unresolved
-            if exhausted or attempts["rate_limited"] or attempts["access_denied"]:
-                # Failed access is not evidence of absence; stop after a
-                # full candidate route group, then retain the last good file.
+            if exhausted or route_blocked:
+                # Failure is not evidence of absence; do not consult another
+                # route or batch during this scheduled attempt.
                 break
-        if candidate is not None or exhausted or attempts["rate_limited"] or attempts["access_denied"]:
+        if candidate is not None or exhausted or route_blocked:
             break
 
     def retained(reason):

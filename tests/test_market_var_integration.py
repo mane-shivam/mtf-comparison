@@ -79,8 +79,8 @@ class Integration(TestCase):
         self.assertNotEqual(source["fetchedAt"],PRIOR["sources"]["var"]["fetchedAt"])
 
     def test_uncertain_higher_does_not_trigger_new_margin_change(self):
-        # Use prior with known older batch so inner validator can return actual
-        # validated fallback, but adapter must retain old rows when status stale.
+        # Non-404 at higher batch closes the scheduled collector attempt.
+        # The adapter retains the old rows, receipt and hash.
         prior={"var":{**PRIOR["var"],"provenance":{"batch":2}},
                "sources":{"var":{**PRIOR["sources"]["var"],"batch":2,"date":"2026-12-31","sha256":"old"}}}
         with patch.object(market,"collect_var",side_effect=actual_format_fixture(uncertain=True)):
@@ -89,7 +89,7 @@ class Integration(TestCase):
         self.assertEqual(source["status"],"stale")
         self.assertEqual(source["fetchedAt"],prior["sources"]["var"]["fetchedAt"])
         self.assertEqual(source["sha256"],"old")
-        self.assertEqual(source["attemptedCandidate"]["batch"],3)
+        self.assertNotIn("attemptedCandidate",source)
         self.assertEqual(source["attempts"]["upstream_error"],1)
 
     def test_missing_provenance_does_not_claim_success(self):
