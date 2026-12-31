@@ -94,3 +94,40 @@ def test_legacy_faze_pli_correction_exact_source_only():
            "desc": "Suspension of key licenses", "attchmntText": old["detail"], "attchmntFile": events.FAZE_PLI_LINK}
     parsed, = events.parse_announcements([row])
     assert (parsed["title"], parsed["level"], parsed["link"]) == (events.LICENCE_VERIFY, "watch", events.FAZE_PLI_LINK)
+
+
+def test_financial_results_clarification_is_neutral_and_preserves_source():
+    text = ("The Exchange has sought clarification from Ansal Properties & Infrastructure "
+            "Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the "
+            "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis o")
+    for desc in ("Reply to Clarification- Financial results", "Financial Results"):
+        row = {"symbol": "ANSALAPI", "an_dt": "31-Dec-2026 18:00:00",
+               "desc": desc, "attchmntText": text, "attchmntFile": "-"}
+        event, = events.parse_results_out([row])
+        assert event == {"symbol": "ANSALAPI", "date": "2026-12-31", "kind": "news",
+                         "title": "Financial-results clarification — verify", "level": "watch",
+                         "detail": text[:240], "link": "-"}
+
+
+def test_results_and_clarification_same_day_do_not_hide_each_other():
+    result = {"symbol": "AAA", "an_dt": "31-Dec-2026 18:00:00",
+              "desc": "Financial Results", "attchmntText": "Board approved unaudited financial results.",
+              "attchmntFile": "https://example.test/results.pdf"}
+    request = {**result, "desc": "Financial Results",
+               "attchmntText": "The Exchange had requested clarification from the Company.",
+               "attchmntFile": "https://example.test/clarification.pdf"}
+    for rows in ([request, result, request, result], [result, request, result, request]):
+        out = events.parse_results_out(rows)
+        assert len(out) == 2
+        assert {e["kind"] for e in out} == {"news", "result"}
+        assert {e["link"] for e in out} == {result["attchmntFile"], request["attchmntFile"]}
+
+
+def test_results_with_non_exchange_clarification_are_not_misclassified():
+    row = {"symbol": "AAA", "an_dt": "31-Dec-2026 18:00:00", "desc": "Financial Results",
+           "attchmntText": "Board approved results with clarification of an accounting policy.",
+           "attchmntFile": "https://example.test/results.pdf"}
+    event, = events.parse_results_out([row])
+    assert event["kind"] == "result" and event["title"] == "Results out" and "level" not in event
+    assert events.parse_results_out([{**row, "desc": "Other business",
+                                     "attchmntText": "The Exchange sought clarification"}]) == []
