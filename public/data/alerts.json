@@ -1,29 +1,5 @@
 [
 {
-"symbol": "GREAVESCOT",
-"name": "Greaves Cotton Limited",
-"level": "good",
-"text": "Rupeezy leverage up 1.6× → 2.6×: you need less margin",
-"link": null,
-"at": "2026-12-21T01:36:14Z"
-},
-{
-"symbol": "GREAVESCOT",
-"name": "Greaves Cotton Limited",
-"level": "good",
-"text": "Exited ST-ASM I",
-"link": null,
-"at": "2026-12-21T01:36:14Z"
-},
-{
-"symbol": "GREAVESCOT",
-"name": "Greaves Cotton Limited",
-"level": "good",
-"text": "Exchange margin 50% → 24%",
-"link": null,
-"at": "2026-12-21T01:36:14Z"
-},
-{
 "symbol": "AETHER",
 "name": "Aether Industries Limited",
 "level": "good",
@@ -4798,5 +4774,29 @@
 "text": "Regulatory/tax order (30 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/KIRLOSENG_30122026194213_SE_FinesPenalties.pdf",
 "at": "2026-12-30T14:16:50Z"
+},
+{
+"symbol": "BAJAJHCARE",
+"name": "Bajaj Healthcare Limited",
+"level": "watch",
+"text": "Entered ST-ASM I",
+"link": null,
+"at": "2026-12-31T01:36:59Z"
+},
+{
+"symbol": "COHANCE",
+"name": "Cohance Lifesciences Limited",
+"level": "watch",
+"text": "Rupeezy leverage cut 2.8× → 1.1×: you need more margin",
+"link": null,
+"at": "2026-12-31T01:36:59Z"
+},
+{
+"symbol": "COHANCE",
+"name": "Cohance Lifesciences Limited",
+"level": "alert",
+"text": "Exchange margin 22% → 75%: a broker leverage cut may follow",
+"link": null,
+"at": "2026-12-31T01:36:59Z"
 }
 ]
