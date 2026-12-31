@@ -28,7 +28,7 @@ from urllib.parse import quote
 if __package__ in (None, ""):
     sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent.parent))
 from scrapers.common import RAW_DIR, ROOT, PoliteSession, now_iso
-from scrapers.holidays import FILE as HOLIDAYS_FILE
+from scrapers.holidays import FILE as HOLIDAYS_FILE, calendar_year_verified, calendar_day_state
 from scrapers.var_validation import collect_var
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -203,37 +203,17 @@ def latest(s: PoliteSession, url_for, today: date):
 
 
 def expected_var_session(today: date, calendar: dict, now: datetime) -> date:
-    """Conservative session date from the existing NSE CM holiday calendar.
-    Missing/stale calendar is not evidence that the exchange is open.
-    """
-    if not isinstance(calendar, dict) or not isinstance(calendar.get("days"), dict):
-        raise ValueError("missing NSE CM holiday calendar")
-    days = calendar["days"]
-    stamp = calendar.get("at")
-    if not isinstance(stamp, str):
-        raise ValueError("missing NSE CM calendar timestamp")
-    updated = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
-    if updated.utcoffset() is None or now.utcoffset() is None:
-        raise ValueError("invalid NSE CM calendar timestamp")
-    age = now - updated
-    if age < -timedelta(minutes=5) or age > timedelta(hours=36):
-        raise ValueError("NSE CM holiday calendar is stale")
-    # Require dated coverage for the year; older holiday lists cannot prove a
-    # new year's weekdays are trading days. Retain previous on uncertainty.
-    def has_year(d: date) -> bool:
-        return sum(isinstance(k, str) and len(k) == 10 and k.startswith(f"{d.year:04d}-")
-                   for k in days) >= 5
-
+    """Conservative session date from verified current-year NSE CM provenance."""
+    if type(today) is not date or now.utcoffset() is None:
+        raise ValueError("invalid NSE CM expected session input")
     for back in range(15):
         day = today - timedelta(days=back)
-        if not has_year(day):
-            raise ValueError("NSE CM holiday calendar lacks session-year coverage")
-        reason = days.get(day.isoformat())
-        if reason and ("muhurat" in str(reason).lower() or str(reason).rstrip().endswith("*")):
-            # The current holiday schema cannot prove a special session's
-            # opening status. Leave VaR stale rather than infer it.
-            raise ValueError("NSE special trading session requires verification")
-        if day.weekday() < 5 and day.isoformat() not in days:
+        if not calendar_year_verified(calendar, day.year, now=now):
+            raise ValueError("NSE CM holiday calendar lacks verified session-year provenance")
+        state=calendar_day_state(day,calendar,now=now)
+        if state is None:
+            raise ValueError("NSE special/unknown trading session requires verification")
+        if state:
             return day
     raise ValueError("no verified recent NSE trading session")
 
@@ -244,15 +224,22 @@ def collect_market_var(session, today: date, previous: dict, *,
     prior = previous.get("var") or {}
     prior_source = (previous.get("sources") or {}).get("var") or {}
 
-    def retain(reason, diagnostics=None):
+    def retain(reason, diagnostics=None, *, calendar_gate=False):
         # Consumers of market.json expect date/rows and source metadata. Never
         # replace them with an unverified latest batch or shift fetchedAt.
         status = "stale" if prior.get("rows") else "failed"
         source = {k: v for k, v in prior_source.items()
                   if k not in ("attempts", "failures", "attemptedCandidate", "attemptedAt")}
+        checked=now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         source.update(status=status, error=reason,
-                      lastSuccessAt=prior_source.get("lastSuccessAt") or prior_source.get("fetchedAt"),
-                      attemptedAt=now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"))
+                      lastSuccessAt=prior_source.get("lastSuccessAt") or prior_source.get("fetchedAt"))
+        if calendar_gate:
+            # A calendar assessment is not an HTTP C_VAR1 attempt.
+            source.update(assessmentAt=checked,sourceAttempted=False)
+            if prior_source.get("attemptedAt"):source["attemptedAt"]=prior_source["attemptedAt"]
+        else:
+            source["attemptedAt"]=checked
+            source.pop("assessmentAt",None);source.pop("sourceAttempted",None)
         if diagnostics:
             for key in ("attemptedAt", "attempts", "failures"):
                 if key in diagnostics:
@@ -268,7 +255,7 @@ def collect_market_var(session, today: date, previous: dict, *,
     try:
         session_date = expected_var_session(today, calendar, now)
     except (ValueError, TypeError, OverflowError):
-        return retain("NSE CM session date unverified; retain last good VaR")
+        return retain("NSE CM session date unverified; retain last good VaR",calendar_gate=True)
     try:
         value, source = collect_var(session, session_date, prior, prior_source)
     except Exception as exc:  # noqa: BLE001 - one failed source does not stop the full refresh

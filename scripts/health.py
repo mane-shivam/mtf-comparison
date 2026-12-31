@@ -85,6 +85,22 @@ def stuck(items, now: datetime) -> list[dict]:
     return out
 
 
+def calendar_health(calendar: dict, now: datetime) -> tuple[str, datetime | None]:
+    """Current-year CM proof and retained receipt age are independent of an HTTP attempt."""
+    from scrapers.holidays import calendar_year_verified
+    if not isinstance(calendar, dict):
+        calendar = {}
+    year = now.astimezone(IST).year
+    receipt = _ts(calendar.get("at"))
+    if receipt is not None and (receipt.utcoffset() is None or receipt > now + timedelta(minutes=5)):
+        receipt = None
+    if calendar_year_verified(calendar, year, now=now):
+        return "verified", receipt
+    if receipt is not None and now - receipt > timedelta(days=3):
+        return "retained_age_stale", receipt
+    return "current_year_pending", receipt
+
+
 def main(now: datetime | None = None) -> int:
     now = now or datetime.now(timezone.utc)
     OUT.unlink(missing_ok=True)
@@ -93,9 +109,19 @@ def main(now: datetime | None = None) -> int:
     items = sources(json.loads(META.read_text())) if META.exists() else []
     if NEWS.exists():
         items += news(json.loads(NEWS.read_text()))
-    # The trading-holiday list (fetched daily): a few days without it means NSE changed its reply.
-    if HOLIDAYS.exists():
-        items.append(("NSE holiday list", _ts(json.loads(HOLIDAYS.read_text()).get("at")), None, timedelta(days=3)))
+    # Calendar evidence pending is not an observed provider attempt/failure.
+    try:
+        calendar = json.loads(HOLIDAYS.read_text()) if HOLIDAYS.exists() else {}
+    except (OSError, ValueError):
+        calendar = {}
+    calendar_state, calendar_receipt = calendar_health(calendar, now)
+    if calendar_state == "retained_age_stale":
+        items.append(("NSE holiday list", calendar_receipt,
+                      "Retained receipt exceeds three days; current-year CM schedule unverified",
+                      timedelta(days=3)))
+    else:
+        # A fresh receipt can still be an old-year or wrong-segment calendar.
+        print(f"[health] NSE CM calendar: {calendar_state}; retained receipt {calendar_receipt}")
     passphrase = os.environ.get("POSITIONS_PASSPHRASE", "").strip()
     if passphrase and BROKER.exists():
         try:

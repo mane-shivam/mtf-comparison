@@ -84,13 +84,20 @@ def test_movers_parse_skips_the_index_row_and_ranks():
 
 
 def test_nse_holidays_parse_and_trading_days(monkeypatch):
-    from datetime import date
+    import json
+    from datetime import date, datetime, timezone
     from scrapers import holidays as h
     j = {"CM": [{"tradingDate": "25-Dec-2026", "weekDay": "Friday", "description": "Christmas", "Sr_no": 1},
                 {"tradingDate": "26-Jan-2027", "description": "Republic Day"}],
          "FO": [{"tradingDate": "01-Jan-2027", "description": "only F&O"}]}
     assert h.parse(j) == {"2026-12-25": "Christmas", "2027-01-26": "Republic Day"}
-    monkeypatch.setattr(h, "_cache", {"2026-12-25": "Christmas"})
+    raw=json.dumps({"CM":[{"tradingDate":f"{d}-Dec-2026","description":"Synthetic"} for d in (1,2,3,4,25)]}).encode()
+    cal=h.build_calendar({},raw,h.API,"2026-12-24T00:00:00Z",2026)
+    class Clock(datetime):
+        @classmethod
+        def now(cls,tz=None):return datetime(2026,12,24,1,tzinfo=timezone.utc)
+    monkeypatch.setattr(h,"datetime",Clock)
+    monkeypatch.setattr(h, "_cache", cal)
     assert not h.is_trading_day(date(2026, 12, 25)) and h.is_trading_day(date(2026, 12, 24))
     assert h.next_trading(date(2026, 12, 24)) == date(2026, 12, 28)  # past the holiday and the weekend
     assert h.prev_trading(date(2026, 12, 28)) == date(2026, 12, 24)

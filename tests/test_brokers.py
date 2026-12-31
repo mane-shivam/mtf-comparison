@@ -1,5 +1,6 @@
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -190,7 +191,7 @@ def test_rupeezy_signed_out_notifies_once_a_day(tmp_path, monkeypatch):
     assert not brokers.signin_notice(other, {"NOTIFY_SIGNIN": "1"}, morning.replace(day=21))
 
 
-def test_fills_log_keeps_each_days_fills_across_syncs():
+def test_fills_log_keeps_each_days_fills_across_syncs(monkeypatch):
     from datetime import datetime, timezone
 
     k = {"trades": {"data": [
@@ -215,9 +216,15 @@ def test_fills_log_keeps_each_days_fills_across_syncs():
     # Older than 45 days drops out.
     old = [{**log[0], "id": "x", "d": "2026-09-01"}]
     assert brokers.merge_fills(old, [], "2026-11-17") == []
-    assert brokers.session_day(datetime(2026, 11, 18, 1, 30, tzinfo=timezone.utc)) == "2026-11-17"  # 07:00 IST
-    assert brokers.session_day(datetime(2026, 11, 16, 1, 30, tzinfo=timezone.utc)) == "2026-11-13"  # Monday 07:00: Friday
-    assert brokers.session_day(datetime(2026, 11, 18, 5, 0, tzinfo=timezone.utc)) == "2026-11-18"
+    # Historical synthetic CM evidence must be contemporaneous with each test.
+    from scrapers import holidays as cm
+    for checked, expected in ((datetime(2026, 11, 18, 1, 30, tzinfo=timezone.utc), "2026-11-17"),
+                              (datetime(2026, 11, 16, 1, 30, tzinfo=timezone.utc), "2026-11-13"),
+                              (datetime(2026, 11, 18, 5, 0, tzinfo=timezone.utc), "2026-11-18")):
+        rows=[{"tradingDate":f"2026-{d}","description":"Synthetic"} for d in ("01-26","02-05","03-03","04-03","12-25")]
+        calendar=cm.build_calendar({},json.dumps({"CM":rows}).encode(),cm.API,checked.isoformat(),2026)
+        monkeypatch.setattr(cm,"_cache",calendar)
+        assert brokers.session_day(checked) == expected
 
 
 def test_sync_keeps_the_fills_log_in_the_snapshot(tmp_path, monkeypatch):
@@ -287,3 +294,44 @@ def test_kotak_feed_session_is_saved_encrypted_without_the_rest_token(tmp_path, 
     feed = portfolio.decrypt(PASS, json.loads(text))
     assert {k: feed[k] for k in ("url", "user", "sid")} == {"url": "wss://feed.kotaksecurities.com/apifeed", "user": "ABC12", "sid": "s2"}
     assert "edit-token" not in json.dumps(feed)
+
+def test_unknown_cm_does_not_fabricate_prev_session_or_prune_fills(monkeypatch):
+    from scrapers import holidays as cm
+    checked=datetime(2027,1,1,5,0,tzinfo=timezone.utc)
+    old_time=datetime(2026,12,31,1,35,tzinfo=timezone.utc)
+    rows=[{"tradingDate":f"2026-{d}","description":"Synthetic"} for d in ("01-26","02-05","03-03","04-03","12-25")]
+    old=cm.build_calendar({},json.dumps({"CM":rows}).encode(),cm.API,old_time.isoformat(),2026)
+    monkeypatch.setattr(cm,"_cache",old)
+    assert brokers.session_day(checked) is None
+    prior={"fills":[{"id":"retained","d":"2026-10-01","sym":"OLD","side":"B","qty":1,"px":10}],
+           "fillsSession":"2026-12-31"}
+    for name in ("kotak","rupeezy"):
+        fills,meta=brokers.project_account_fills(name,{"fresh":"raw"},prior,checked)
+        assert fills==prior["fills"]
+        assert meta["fillsStatus"]=="calendar_pending"
+        assert meta["lastFillsSession"]=="2026-12-31"
+        assert "fillsSession" not in meta
+    rows += [{"tradingDate":f"2027-{d}","description":"Synthetic"} for d in ("01-26","02-05","03-03","04-03","12-25")]
+    current=cm.build_calendar(old,json.dumps({"CM":rows}).encode(),cm.API,checked.isoformat(),2027)
+    monkeypatch.setattr(cm,"_cache",current)
+    assert brokers.session_day(checked)=="2027-01-01"
+    fills,meta=brokers.project_account_fills("kotak",{},prior,checked)
+    assert fills==[] and meta["fillsStatus"]=="scheduled_session_verified" and meta["fillsSession"]=="2027-01-01"
+
+
+def test_unknown_cm_sync_keeps_fresh_account_and_prior_fills(tmp_path, monkeypatch):
+    from scrapers import holidays as cm
+    monkeypatch.setattr(cm,"_cache",{})
+    monkeypatch.setattr(brokers,"OUT",tmp_path/"broker.enc.json")
+    prior={"id":"past","d":"2026-12-31","sym":"OLD","qty":1,"side":"B","px":10}
+    env={"POSITIONS_PASSPHRASE":"synthetic","SYNTHETIC_KEY":"synthetic"}
+    old={"brokers":{"kotak":{"ok":True,"at":"2026-12-31T01:00:00Z","fills":[prior],"fillsSession":"2026-12-31","raw":{"limits":{"old":True}}}}}
+    brokers.OUT.write_text(json.dumps(brokers.encrypt(env["POSITIONS_PASSPHRASE"],old)))
+    raw={"limits":{"new":True},"trades":{"data":[{"trdSym":"TEST","fldQty":1,"avgPrc":10}]}}
+    monkeypatch.setattr(brokers,"BROKERS",{"kotak":(lambda env:raw,["SYNTHETIC_KEY"])})
+    monkeypatch.setattr(brokers,"signin_notice",lambda *args:None)
+    monkeypatch.setattr(brokers,"pin_held",lambda *args:None)
+    assert brokers.main(env)==0
+    out=portfolio.decrypt(env["POSITIONS_PASSPHRASE"],json.loads(brokers.OUT.read_text()))["brokers"]["kotak"]
+    assert out["ok"] and out["raw"]==raw and out["fills"]==[prior]
+    assert out["fillsStatus"]=="calendar_pending" and "error" not in out and "failedAt" not in out

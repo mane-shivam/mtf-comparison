@@ -19,6 +19,8 @@ import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from scrapers.holidays import calendar_day_state  # noqa: E402
 
 # Refresh slots in UTC (hour, minute): every 15 minutes 07:00-22:00 IST, none overnight (Kotak's funds API
 # is down for maintenance and the Rupeezy session has ended by then). The :30 slot (the hour in IST) is a
@@ -38,15 +40,16 @@ FAST_GAP = timedelta(minutes=15)     # the 5-minute check, in market hours
 REFRESH_GAP = timedelta(minutes=40)  # the 15-minute refresh, 07:00-22:00 IST
 
 
-def holidays() -> set[str]:
+def holidays() -> dict:
     try:
-        return set((json.loads(HOLIDAYS.read_text()).get("days") or {}).keys())
+        value=json.loads(HOLIDAYS.read_text())
+        return value if isinstance(value,dict) else {}
     except (OSError, ValueError):
-        return set()
+        return {}
 
 
-def trading_day(d) -> bool:
-    return d.weekday() < 5 and d.isoformat() not in holidays()
+def trading_day(d, now=None) -> bool:
+    return calendar_day_state(d,holidays(),now=now or datetime.now(timezone.utc)) is True
 
 
 def next_slot(after: datetime) -> datetime:
@@ -55,7 +58,7 @@ def next_slot(after: datetime) -> datetime:
     for d in range(3):
         base = (day + timedelta(days=d)).replace(hour=0, minute=0)
         # Slots are UTC; 03:50-09:55 UTC is the same IST date.
-        fast = FAST_SLOTS if trading_day(base.date()) else []
+        fast = FAST_SLOTS if trading_day(base.date(),after) else []
         for h, m in sorted(SLOTS + fast):
             t = base.replace(hour=h, minute=m)
             if t > after:
@@ -95,7 +98,7 @@ def stalled(now: datetime) -> str | None:
     on trading days (from 09:35, after its first runs), the refresh 07:30-22:00 IST."""
     ist = now.astimezone(IST)
     hm = (ist.hour, ist.minute)
-    if trading_day(ist.date()) and (9, 35) <= hm <= (15, 30):
+    if trading_day(ist.date(),now) and (9, 35) <= hm <= (15, 30):
         last = last_finished("fastcheck.yml")
         if last is None or now - last > FAST_GAP:
             return f"The 5-minute margin and news check last finished {ago(last, now)}."

@@ -88,8 +88,13 @@ def test_news_on_several_held_stocks_is_one_message_each_with_its_own_link(tmp_p
 
 def test_event_reminders_today_and_next_trading_day_once_a_day(tmp_path, monkeypatch):
     import json
-    from datetime import datetime, timezone
+    from datetime import datetime, timezone, timedelta
 
+    def synthetic_next(d):
+        d+=timedelta(days=1)
+        while d.weekday()>=5:d+=timedelta(days=1)
+        return d
+    monkeypatch.setattr(notify,"_next_trading",synthetic_next)
     for name in ("HELD", "EVENTS", "PINS", "REMINDED"):
         monkeypatch.setattr(notify, name, tmp_path / name)
     (tmp_path / "HELD").write_text(json.dumps({"BOSCHLTD": ["kotak"]}))
@@ -139,3 +144,14 @@ def test_movers_message_once_per_list_with_latest_headline(tmp_path, monkeypatch
                                  "NIFTY 50 losers:", "▼ CIPLA 💼 -3.2%: no news found",
                                  "NIFTY 500 gainers:", "▲ RATEGAIN +9.8%: no news found"]
     assert notify.movers("https://x/") == []  # the same list isn't sent twice
+
+
+def test_unverified_calendar_keeps_reminders_pending(tmp_path,monkeypatch):
+    from datetime import datetime,timezone
+    monkeypatch.setattr(notify,"REMINDED",tmp_path/"reminded.json")
+    monkeypatch.setattr(notify,"EVENTS",tmp_path/"events.json")
+    (tmp_path/"events.json").write_text("{}")
+    def unknown(_):raise ValueError("NSE CM session unverified")
+    monkeypatch.setattr(notify,"_next_trading",unknown)
+    assert notify.reminders(datetime(2027,1,1,2,tzinfo=timezone.utc))==[]
+    assert not (tmp_path/"reminded.json").exists()

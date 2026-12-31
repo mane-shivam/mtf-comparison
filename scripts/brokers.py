@@ -223,14 +223,27 @@ def _prev_trading(d: date) -> date:
     return prev_trading(d)
 
 
-def session_day(t: datetime) -> str:
-    """The latest session that had opened by t (IST): before 09:15 or at a weekend, an earlier day."""
+def session_day(t: datetime) -> str | None:
+    """Latest verified scheduled CM session by t; unknown is never a closed day."""
+    from scrapers.holidays import _load_calendar, calendar_day_state
+    if t.utcoffset() is None:
+        return None
     i = t.astimezone(IST)
     d = i.date()
-    from scrapers.holidays import is_trading_day
-    if not is_trading_day(d) or i.hour * 60 + i.minute < 9 * 60 + 15:
-        d = _prev_trading(d)
-    return d.isoformat()
+    calendar = _load_calendar()
+    state = calendar_day_state(d, calendar, now=t)
+    if state is None:
+        return None
+    if state and i.hour * 60 + i.minute >= 9 * 60 + 15:
+        return d.isoformat()
+    for _ in range(15):
+        d -= timedelta(days=1)
+        state = calendar_day_state(d, calendar, now=t)
+        if state is None:
+            return None
+        if state:
+            return d.isoformat()
+    return None
 
 
 def _fill_date(v) -> str | None:
@@ -511,6 +524,22 @@ def encrypt(passphrase: str, payload: dict) -> dict:
     return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": 200_000, "salt": b(salt), "iv": b(iv), "data": b(data)}
 
 
+def project_account_fills(name: str, raw: dict, prior: dict, checked: datetime) -> tuple[list, dict]:
+    """Account read success is independent of missing scheduled CM session evidence."""
+    day = session_day(checked)
+    at = checked.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    previous = prior.get("fills") or []
+    last_day = prior.get("fillsSession") or prior.get("lastFillsSession")
+    if day is None:
+        return previous, {"fillsStatus": "calendar_pending", "fillsAssessmentAt": at,
+                          **({"lastFillsSession": last_day} if last_day else {})}
+    fills = merge_fills(previous, fills_of(name, raw, day), day)
+    if name == "rupeezy":
+        fills = merge_report_fills(fills, report_fills(raw.get("reports") or {}), day)
+    return fills, {"fillsStatus": "scheduled_session_verified", "fillsAssessmentAt": at,
+                   "fillsSession": day, "lastFillsSession": day}
+
+
 def main(env: dict | None = None) -> int:
     env = dict(os.environ if env is None else env)
     passphrase = env.get("POSITIONS_PASSPHRASE", "").strip()
@@ -549,13 +578,12 @@ def main(env: dict | None = None) -> int:
                 if part in last:
                     raw[part] = last[part]
                     raw.setdefault("_stale", {})[part] = (last.get("_stale") or {}).get(part) or prev[name].get("at")
-            day = session_day(datetime.now(timezone.utc))
-            fills = merge_fills((prev.get(name) or {}).get("fills") or [], fills_of(name, raw, day), day)
-            if name == "rupeezy":
-                fills = merge_report_fills(fills, report_fills(raw.get("reports") or {}), day)
+            fills, fill_meta = project_account_fills(name, raw, prev.get(name) or {}, datetime.now(timezone.utc))
+            if fill_meta["fillsStatus"] == "calendar_pending":
+                print(f"[brokers] {name}: CM session unverified; account read succeeded; fill history retained")
             figure = "limits" if name == "kotak" else "funds"
             px = px_now if figure not in raw.get("_errors", {}) else (prev.get(name) or {}).get("px")
-            snapshot["brokers"][name] = {"ok": True, "at": now, "raw": raw, "fills": fills, **({"px": px} if px else {})}
+            snapshot["brokers"][name] = {"ok": True, "at": now, "raw": raw, "fills": fills, **fill_meta, **({"px": px} if px else {})}
             for part, err in raw.get("_errors", {}).items():
                 print(f"[brokers] {name} {part}: failed: {err}")
             print(f"[brokers] {name}: ok; response shape (names and types only):")
@@ -568,6 +596,8 @@ def main(env: dict | None = None) -> int:
             snapshot["brokers"][name] = {"ok": False, "at": last.get("at"), "error": msg, "failedAt": now,
                                          **({"raw": last["raw"]} if last.get("raw") else {}),
                                          **({"fills": last["fills"]} if last.get("fills") else {}),
+                                         **({k: last[k] for k in ("fillsAssessmentAt", "lastFillsSession") if k in last}),
+                                         "fillsStatus": "account_stale",
                                          **({"px": last["px"]} if last.get("px") else {})}
             print(f"[brokers] {name}: failed: {msg}")
     OUT.write_text(json.dumps(encrypt(passphrase, snapshot)) + "\n")

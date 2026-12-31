@@ -265,8 +265,12 @@ def reminders(now: datetime, site: str | None = None) -> list[tuple]:
     seen = json.loads(REMINDED.read_text()) if REMINDED.exists() else {}
     if ist.hour < REMIND_FROM_HOUR or seen.get("date") == day.isoformat() or not EVENTS.exists():
         return []
+    try:
+        nxt = _next_trading(day)
+    except ValueError:
+        print("[notify] NSE CM next session unverified; leaving reminders pending")
+        return []
     REMINDED.write_text(json.dumps({"date": day.isoformat()}) + "\n")
-    nxt = _next_trading(day)
     held = json.loads(HELD.read_text()) if HELD.exists() else {}
     pins = set((json.loads(PINS.read_text()) if PINS.exists() else {}).get("pins") or []) | set(held)
     events = (json.loads(EVENTS.read_text()).get("events") or {})

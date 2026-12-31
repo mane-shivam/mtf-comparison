@@ -402,3 +402,18 @@ def test_risk_check_before_the_open():
     dropped = pf.risk_check({"CDSL": {"kotak"}}, pos[:1], {"CDSL": {"p": 1500}}, {}, _d(2026, 12, 23), {}, {}, {}, {}, {},
                             {}, {}, _dt(2026, 12, 23, 3, 35, tzinfo=_tz.utc))
     assert dropped["lines"][0] == "CDSL: Kotak no longer funds it: full value needed"
+
+def test_calendar_health_distinguishes_current_year_pending_from_age(monkeypatch):
+    from scrapers import holidays as cm
+    import health
+    checked=datetime(2027,1,1,5,0,tzinfo=timezone.utc)
+    old={"at":"2026-12-31T01:35:04Z","days":{"2026-01-26":"Historical"}}
+    state,receipt=health.calendar_health(old,checked)
+    assert state=="current_year_pending" and receipt.isoformat()=="2026-12-31T01:35:04+00:00"
+    assert health.calendar_health(old,datetime(2027,1,5,5,0,tzinfo=timezone.utc))[0]=="retained_age_stale"
+    assert health.calendar_health({},checked)==("current_year_pending",None)
+    assert health.calendar_health({"at":"2027-01-02T00:00:00Z"},checked)==("current_year_pending",None)
+    rows=[{"tradingDate":f"2027-{d}","description":"Synthetic"} for d in ("01-26","02-05","03-03","04-03","12-25")]
+    calendar=cm.build_calendar({},json.dumps({"CM":rows}).encode(),cm.API,checked.isoformat(),2027)
+    assert health.calendar_health(calendar,checked)[0]=="verified"
+    assert health.calendar_health(calendar,datetime(2027,1,3,1,0,tzinfo=timezone.utc))[0]=="current_year_pending"
