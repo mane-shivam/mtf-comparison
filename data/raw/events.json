@@ -1,19 +1,19 @@
 {
-"fetchedAt": "2026-12-31T14:45:29Z",
+"fetchedAt": "2026-12-31T15:00:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:45:24Z",
+"fetchedAt": "2026-12-31T15:00:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:45:25Z",
+"fetchedAt": "2026-12-31T15:00:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:45:29Z",
+"fetchedAt": "2026-12-31T15:00:30Z",
 "count": 374,
 "error": null
 }
@@ -4200,8 +4200,8 @@
 "symbol": "OSIAHYPER",
 "date": "2026-12-31",
 "kind": "news",
-"level": "alert",
-"title": "Insolvency (CIRP)",
+"level": "watch",
+"title": "Trading-window notice \u2014 existing CIRP context",
 "detail": "Intimation for Closing of Trading Window in terms of SEBI (Prohibition of Insider Trading), Regulation 2015- Osia Hyper Retail Limited Undergoing CIRP.",
 "link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_31122026194705_Trading_Window_Closure_OSIA_Dec-26.pdf"
 },
