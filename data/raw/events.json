@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T16:34:26Z",
+"fetchedAt": "2026-12-31T17:06:24Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T16:34:19Z",
+"fetchedAt": "2026-12-31T17:06:18Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T16:34:20Z",
+"fetchedAt": "2026-12-31T17:06:19Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T16:34:26Z",
-"count": 378,
+"fetchedAt": "2026-12-31T17:06:24Z",
+"count": 380,
 "error": null
 }
 },
@@ -3147,6 +3147,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GREEN_28122026182240_Intimation_28122026.pdf"
 },
 {
+"symbol": "GREENPLY",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Greenply Industries Limited has informed the Exchange about Action(s) taken or orders passed in respect of Company's wholly owned subsidiary i.e. Greenply Sandila Private Limited was passed by the Deputy Commissioner, Jurisdiction: Hardoi, ",
+"link": "https://nsearchives.nseindia.in/corporate/GREEN_31122026223445_Intimation_31122026.pdf"
+},
+{
 "symbol": "GTECJAINX",
 "date": "2026-12-29",
 "kind": "meeting",
@@ -3374,6 +3383,15 @@
 "title": "Regulatory/tax order",
 "detail": "ICICI Life Insurance Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_29122026195446_Disclosure_order_dated_December_28_2026.pdf"
+},
+{
+"symbol": "ICICILIFE",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Life Insurance Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_31122026220428_SE_Intimation_December_31_2026.pdf"
 },
 {
 "symbol": "ICICILIFE",
