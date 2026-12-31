@@ -28,6 +28,8 @@ from urllib.parse import quote
 if __package__ in (None, ""):
     sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent.parent))
 from scrapers.common import RAW_DIR, ROOT, PoliteSession, now_iso
+from scrapers.holidays import FILE as HOLIDAYS_FILE
+from scrapers.var_validation import collect_var
 
 IST = timezone(timedelta(hours=5, minutes=30))
 OUT = RAW_DIR / "market.json"
@@ -199,6 +201,96 @@ def latest(s: PoliteSession, url_for, today: date):
     raise RuntimeError("no file in the last %d days" % LOOKBACK)
 
 
+
+def expected_var_session(today: date, calendar: dict, now: datetime) -> date:
+    """Conservative session date from the existing NSE CM holiday calendar.
+    Missing/stale calendar is not evidence that the exchange is open.
+    """
+    if not isinstance(calendar, dict) or not isinstance(calendar.get("days"), dict):
+        raise ValueError("missing NSE CM holiday calendar")
+    days = calendar["days"]
+    stamp = calendar.get("at")
+    if not isinstance(stamp, str):
+        raise ValueError("missing NSE CM calendar timestamp")
+    updated = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    if updated.utcoffset() is None or now.utcoffset() is None:
+        raise ValueError("invalid NSE CM calendar timestamp")
+    age = now - updated
+    if age < -timedelta(minutes=5) or age > timedelta(hours=36):
+        raise ValueError("NSE CM holiday calendar is stale")
+    # Require dated coverage for the year; older holiday lists cannot prove a
+    # new year's weekdays are trading days. Retain previous on uncertainty.
+    def has_year(d: date) -> bool:
+        return sum(isinstance(k, str) and len(k) == 10 and k.startswith(f"{d.year:04d}-")
+                   for k in days) >= 5
+
+    for back in range(15):
+        day = today - timedelta(days=back)
+        if not has_year(day):
+            raise ValueError("NSE CM holiday calendar lacks session-year coverage")
+        reason = days.get(day.isoformat())
+        if reason and ("muhurat" in str(reason).lower() or str(reason).rstrip().endswith("*")):
+            # The current holiday schema cannot prove a special session's
+            # opening status. Leave VaR stale rather than infer it.
+            raise ValueError("NSE special trading session requires verification")
+        if day.weekday() < 5 and day.isoformat() not in days:
+            return day
+    raise ValueError("no verified recent NSE trading session")
+
+
+def collect_market_var(session, today: date, previous: dict, *,
+                       calendar: dict, now: datetime) -> tuple[dict, dict]:
+    """Bridge validated C_VAR1 collector to market.json's established shape."""
+    prior = previous.get("var") or {}
+    prior_source = (previous.get("sources") or {}).get("var") or {}
+
+    def retain(reason, diagnostics=None):
+        # Consumers of market.json expect date/rows and source metadata. Never
+        # replace them with an unverified latest batch or shift fetchedAt.
+        status = "stale" if prior.get("rows") else "failed"
+        source = {k: v for k, v in prior_source.items()
+                  if k not in ("attempts", "failures", "attemptedCandidate", "attemptedAt")}
+        source.update(status=status, error=reason,
+                      attemptedAt=now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"))
+        if diagnostics:
+            for key in ("attemptedAt", "attempts", "failures"):
+                if key in diagnostics:
+                    source[key] = diagnostics[key]
+            if ("sourceUrl" in diagnostics and "sha256" in diagnostics and diagnostics.get("date")
+                    and (diagnostics.get("sha256"), diagnostics.get("batch"), diagnostics.get("date"))
+                    != (prior_source.get("sha256"), prior_source.get("batch"), prior_source.get("date"))):
+                candidate = {k: diagnostics[k] for k in ("sourceUrl", "batch", "date", "sha256", "count", "fetchedAt")
+                             if k in diagnostics}
+                source["attemptedCandidate"] = candidate
+        return prior, source
+
+    try:
+        session_date = expected_var_session(today, calendar, now)
+    except (ValueError, TypeError, OverflowError):
+        return retain("NSE CM session date unverified; retain last good VaR")
+    try:
+        value, source = collect_var(session, session_date, prior, prior_source)
+    except Exception as exc:  # noqa: BLE001 - one failed source does not stop the full refresh
+        return retain(f"VaR collector failed: {type(exc).__name__}")
+    if not isinstance(value, dict) or not isinstance(source, dict):
+        return retain("VaR collector returned invalid data/metadata")
+    if source.get("status") == "ok":
+        prov = value.get("provenance") or {}
+        if (value.get("date") != session_date.isoformat() or not value.get("rows")
+                or prov.get("validated") is not True or not prov.get("sha256")
+                or source.get("count") != len(value["rows"])
+                or prov.get("selectedCount") != len(value["rows"])
+                or (source.get("date"), source.get("sha256"), source.get("batch"), source.get("fetchedAt"))
+                    != (value.get("date"), prov.get("sha256"), prov.get("batch"), prov.get("fetchedAt"))):
+            return retain("VaR collector success lacks matching validated provenance")
+    # The public merge's alert engine consumes VaR rows regardless of source
+    # metadata. On an uncertain higher batch, keep last-good rows to avoid
+    # treating a fallback as a new market-margin change.
+    if source.get("status") != "ok" and prior.get("rows"):
+        return retain(source.get("error") or "latest VaR batch unverified", source)
+    return value, source
+
+
 def main() -> int:
     today = datetime.now(IST).date()
     prev = json.loads(OUT.read_text()) if OUT.exists() else {}
@@ -255,10 +347,6 @@ def main() -> int:
         return got
 
     ns = PoliteSession(referer="https://www.nseindia.com/")
-
-    def var():
-        d, r = latest(ns, lambda d: [VAR.format(d=d, v=v) for v in (6, 5, 4, 3, 2, 1)], today)
-        return {"date": d, "rows": parse_var(r.text)}
 
     def mwpl():
         d, r = latest(ns, lambda d: [MWPL.format(d=d)], today)
@@ -324,7 +412,15 @@ def main() -> int:
             out[k] = prev.get(k, [] if k in ("deals", "pledge") else {})
             sources[k] = (prev.get("sources") or {}).get(k, {"status": "stale", "fetchedAt": None, "error": None})
     else:
-        part("var", var, {})
+        try:
+            calendar = json.loads(HOLIDAYS_FILE.read_text())
+        except (OSError, ValueError):
+            calendar = {}
+        out["var"], sources["var"] = collect_market_var(
+            ns.s, today, prev, calendar=calendar, now=datetime.now(timezone.utc)
+        )
+        if sources["var"].get("status") != "ok":
+            print(f"[market] var {sources['var'].get('status')}: {sources['var'].get('error')}")
         part("mwpl", mwpl, {})
         part("deliv", deliv, {})
         part("deals", deals, [])
