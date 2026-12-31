@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T16:15:30Z",
+"fetchedAt": "2026-12-31T16:34:26Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T16:15:24Z",
+"fetchedAt": "2026-12-31T16:34:19Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T16:15:24Z",
+"fetchedAt": "2026-12-31T16:34:20Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T16:15:30Z",
-"count": 377,
+"fetchedAt": "2026-12-31T16:34:26Z",
+"count": 378,
 "error": null
 }
 },
@@ -4169,6 +4169,15 @@
 "title": "Litigation",
 "detail": "NGL Fine-Chem Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/NGL2022_31122026130328_Reg_30_Update_on_Show_Cause_Notice_Order_under_Section_73_31122026.pdf"
+},
+{
+"symbol": "NH",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Merger",
+"detail": "Narayana Hrudayalaya Ltd. has informed the Exchange about Amalgamation/Merger- Intimation of Effective Date of the Scheme of Arrangement ( Scheme ) between Meridian Medical Research and Hospital Limited ( Transferor Company ) and Narayana H",
+"link": "https://nsearchives.nseindia.in/corporate/Narayana_31122026215459_SEIntimationEffectivedateofscheme.pdf"
 },
 {
 "symbol": "NILKAMAL",
