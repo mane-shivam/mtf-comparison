@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T13:15:27Z",
+"fetchedAt": "2026-12-31T13:34:26Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T13:15:22Z",
+"fetchedAt": "2026-12-31T13:34:20Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T13:15:23Z",
+"fetchedAt": "2026-12-31T13:34:21Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T13:15:27Z",
-"count": 358,
+"fetchedAt": "2026-12-31T13:34:26Z",
+"count": 361,
 "error": null
 }
 },
@@ -2468,6 +2468,15 @@
 "level": "watch"
 },
 {
+"symbol": "BIOCON",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Biocon Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BIOCON_31122026184702_SEIntimationCreditRating.pdf"
+},
+{
 "symbol": "BIRLACABLE",
 "date": "2026-12-29",
 "kind": "news",
@@ -4680,6 +4689,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026182921_SURYALAXMI.pdf"
 },
 {
+"symbol": "SUVIDHAA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Suvidhaa Infoserve Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/SUVIDHAA_ROID_106620_KMP_Doc.zip"
+},
+{
 "symbol": "TARC",
 "date": "2027-01-02",
 "kind": "meeting",
@@ -4787,6 +4805,14 @@
 "title": "Results",
 "detail": "TMC Transformers (India) Limited has informed the Exchange about Board Meeting to be held on 31-Dec-2026 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28863_20261228_204511934_WEB.html"
+},
+{
+"symbol": "TMCINDIA",
+"date": "2026-12-31",
+"kind": "result",
+"title": "Results out",
+"detail": "TMC Transformers (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+"link": "https://nsearchives.nseindia.in/corporate/TMC1234_31122026190005_Outcome_of_BM_Financials_signed.pdf"
 },
 {
 "symbol": "TRF",
