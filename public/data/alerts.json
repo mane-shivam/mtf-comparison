@@ -1,13 +1,5 @@
 [
 {
-"symbol": "AETHER",
-"name": "Aether Industries Limited",
-"level": "good",
-"text": "At a 52-week high (₹2,029.00)",
-"link": null,
-"at": "2026-12-21T03:46:36Z"
-},
-{
 "symbol": "DATAPATTNS",
 "name": "Data Patterns (India) Limited",
 "level": "good",
@@ -4798,5 +4790,13 @@
 "text": "Exchange margin 22% → 75%: a broker leverage cut may follow",
 "link": null,
 "at": "2026-12-31T01:36:59Z"
+},
+{
+"symbol": "COHANCE",
+"name": "Cohance Lifesciences Limited",
+"level": "good",
+"text": "Exchange margin 75% → 22%",
+"link": null,
+"at": "2026-12-31T03:36:05Z"
 }
 ]
