@@ -1,25 +1,25 @@
 {
-"fetchedAt": "2026-12-31T12:45:31Z",
+"fetchedAt": "2026-12-31T13:00:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T12:45:26Z",
+"fetchedAt": "2026-12-31T13:00:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T12:45:28Z",
+"fetchedAt": "2026-12-31T13:00:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T12:45:31Z",
-"count": 352,
+"fetchedAt": "2026-12-31T13:00:31Z",
+"count": 355,
 "error": null
 }
 },
 "ban": {
-"date": "2026-12-31",
+"date": "2027-01-01",
 "symbols": [
 "SAIL"
 ]
@@ -2394,6 +2394,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_203_20261225_145304552_WEB.html"
 },
 {
+"symbol": "BASML",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Stake/pledge disclosure",
+"detail": "Smt A Umadevi has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011.",
+"link": "https://nsearchives.nseindia.in/corporate/team_jfutak_31122026181851_Dis4.pdf"
+},
+{
 "symbol": "BBL",
 "date": "2027-01-29",
 "kind": "meeting",
@@ -3262,6 +3271,15 @@
 },
 {
 "symbol": "ICICIGI",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_31122026181820_SE_Intimation_Telangana_FY2022-23.pdf"
+},
+{
+"symbol": "ICICIGI",
 "date": "2027-01-13",
 "kind": "meeting",
 "title": "Results",
@@ -3653,6 +3671,15 @@
 "title": "Regulatory/tax order",
 "detail": "Pursuant to Regulation 30 read with sub-para 20 of Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, this is to inform that the Company has received an Order-in-Ori",
 "link": "https://nsearchives.nseindia.in/corporate/LATENTVIEW_29122026180355_SEINtimation.pdf"
+},
+{
+"symbol": "LATENTVIEW",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Latent View Analytics Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/LATENTVIEW_ROID_106606_KMP_Doc.zip"
 },
 {
 "symbol": "LEMONTREE",
