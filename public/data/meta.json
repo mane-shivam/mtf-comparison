@@ -1,94 +1,95 @@
 {
-  "generatedAt": "2026-12-31T10:16:45Z",
+  "generatedAt": "2026-12-31T10:35:56Z",
   "surveillance": {
-    "fetchedAt": "2026-12-31T10:15:22Z",
+    "fetchedAt": "2026-12-31T10:33:59Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 419,
-        "fetchedAt": "2026-12-31T10:15:22Z",
+        "fetchedAt": "2026-12-31T10:33:59Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-31T10:15:27Z",
+    "fetchedAt": "2026-12-31T10:34:05Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T10:15:22Z",
+        "fetchedAt": "2026-12-31T10:33:59Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T10:15:23Z",
+        "fetchedAt": "2026-12-31T10:34:00Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T10:15:27Z",
-        "count": 315,
+        "fetchedAt": "2026-12-31T10:34:05Z",
+        "count": 324,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-31T10:16:45Z",
+    "fetchedAt": "2026-12-31T10:35:56Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T10:16:45Z",
+        "fetchedAt": "2026-12-31T10:35:51Z",
         "error": null
       },
       "var": {
         "status": "stale",
         "fetchedAt": "2026-12-31T07:35:58Z",
-        "error": "VaR retrieval failed: access_denied=1",
-        "attemptedAt": "2026-12-31T09:36:02Z",
+        "error": "Latest expected VaR batch not verified; validated fallback retained",
+        "attemptedAt": "2026-12-31T10:35:52Z",
         "attempts": {
-          "access_denied": 1
+          "unexpected_http": 1,
+          "validated": 1
         },
         "failures": [
           {
             "date": "2026-12-31",
             "batch": 6,
-            "kind": "access_denied",
-            "httpStatus": 403
+            "kind": "unexpected_http",
+            "httpStatus": 302
           }
         ]
       },
       "mwpl": {
-        "status": "stale",
-        "fetchedAt": "2026-12-31T08:35:51Z",
-        "error": "no file in the last 6 days"
+        "status": "ok",
+        "fetchedAt": "2026-12-31T10:35:53Z",
+        "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T09:36:03Z",
+        "fetchedAt": "2026-12-31T10:35:53Z",
         "error": null
       },
       "deals": {
-        "status": "stale",
-        "fetchedAt": "2026-12-31T08:35:52Z",
-        "error": "403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/equities/bulk.csv"
+        "status": "ok",
+        "fetchedAt": "2026-12-31T10:35:54Z",
+        "error": null
       },
       "pledge": {
-        "status": "stale",
-        "fetchedAt": "2026-12-31T08:35:54Z",
-        "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/companies-listing/corporate-filings-pledged-data"
+        "status": "ok",
+        "fetchedAt": "2026-12-31T10:35:56Z",
+        "error": null
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-12-31T09:33:48Z",
+      "fetchedAt": "2026-12-31T10:33:33Z",
       "count": 1754,
       "status": "ok",
       "error": null,
       "matched": 1754
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-31T09:34:11Z",
+      "fetchedAt": "2026-12-31T10:33:55Z",
       "count": 2248,
       "status": "ok",
       "error": null,

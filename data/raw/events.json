@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T10:15:27Z",
+"fetchedAt": "2026-12-31T10:34:05Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:15:22Z",
+"fetchedAt": "2026-12-31T10:33:59Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:15:23Z",
+"fetchedAt": "2026-12-31T10:34:00Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T10:15:27Z",
-"count": 315,
+"fetchedAt": "2026-12-31T10:34:05Z",
+"count": 324,
 "error": null
 }
 },
@@ -2142,8 +2142,8 @@
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_31122026154245_Intimation_BM_TW_311226.pdf"
+"detail": "ANANT RAJ LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2434_20261231_155728077_WEB.html"
 },
 {
 "symbol": "ANGELONE",
@@ -2232,6 +2232,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_16864_20261230_183259449_WEB.html"
 },
 {
+"symbol": "ATLASCYCLE",
+"date": "2026-12-31",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Atlas Cycles (Haryana) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the",
+"link": "https://nsearchives.nseindia.in/corporate/ATLASCYCLE_24122026204232_NSE_FR_clarification.pdf"
+},
+{
 "symbol": "ATUL",
 "date": "2026-12-29",
 "kind": "news",
@@ -2256,6 +2264,14 @@
 "title": "Results",
 "detail": "ATUL LTD has informed the Exchange about Board Meeting to be held on 22-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_205_20261228_161425912_WEB.html"
+},
+{
+"symbol": "AVL",
+"date": "2026-12-31",
+"kind": "result",
+"title": "Results out",
+"detail": "The Exchange had sought clarification from Aditya Vision Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_28122026175636_Financial_Filed_merged.pdf"
 },
 {
 "symbol": "AXISBANK",
@@ -2334,6 +2350,15 @@
 "title": "Regulatory/tax order",
 "detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026190022_BhartiAirtelReg30discl.pdf"
+},
+{
+"symbol": "BHARTIARTL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf"
 },
 {
 "symbol": "BIKAJI",
@@ -2892,6 +2917,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15394_20261225_183925526_WEB.html"
 },
 {
+"symbol": "GUJENERGY",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "GUJARAT ENERGY LIMITED has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/GUJGASLTD_31122026155313_1650SEIESGRATING30122026.pdf"
+},
+{
 "symbol": "GUJVICTORY",
 "date": "2027-01-02",
 "kind": "meeting",
@@ -3095,6 +3129,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/IDEA_28122026132140_SEIntimationGSTPenalty28122026signed.pdf"
 },
 {
+"symbol": "IDEA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Vodafone Idea Limited has informed the Exchange about the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/IDEA_31122026155209_SEIntimationGSTPenalty30122026signed.pdf"
+},
+{
 "symbol": "IDFCFIRSTB",
 "date": "2027-01-20",
 "kind": "meeting",
@@ -3118,6 +3161,15 @@
 "title": "Results",
 "detail": "THE INDIA CEMENTS LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_293_20261201_142740838_WEB.html"
+},
+{
+"symbol": "INDIAGLYCO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "India Glycols Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/INDIAGLYCO_31122026154912_Reg_30_GST_Final.pdf"
 },
 {
 "symbol": "INDIGO",
@@ -3248,6 +3300,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/IRMENERGY_28122026195703_Intimationeffectiveofscheme.pdf"
 },
 {
+"symbol": "ITI",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "ITI Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/ITI_31122026154742_SE_Intimation_Credit_Rating_Signed.pdf"
+},
+{
 "symbol": "J&KBANK",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -3332,6 +3393,15 @@
 "title": "Buyback",
 "detail": "Buy Back",
 "link": "https://www.nseindia.com/get-quotes/equity?symbol=KAMAHOLD"
+},
+{
+"symbol": "KANPRPLA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Kanpur Plastipack Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/KANPRPLA_31122026155320_Intimation_Credit_Rating31-12-2026.pdf"
 },
 {
 "symbol": "KANSAINER",
@@ -4523,6 +4593,15 @@
 "title": "Regulatory/tax order",
 "detail": "UNO Minda Limited has informed the Exchange about Action(s) initiated or orders passed under Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_29122026222616_Intimation29122026UMKL.pdf"
+},
+{
+"symbol": "UNOMINDA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "UNO Minda Limited has informed the Exchange about Regulation 30 read with Sub-Para 20 of Para A of Part A of Schedule Ill of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/MINDAIND1_31122026154301_Intimation31122026UML.pdf"
 },
 {
 "symbol": "URBANCO",
