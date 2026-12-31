@@ -38,14 +38,19 @@ class OutageTests(unittest.TestCase):
         self.assertEqual(s["status"],"stale")
         self.assertEqual(s["attempts"],{"unexpected_http":1})
         self.assertEqual(s["failures"][0]["httpStatus"],302)
-    def test_redirect_does_not_try_other_alias(self):
-        a,b,v,s,c=self.run_fixture(lambda u:Response(302,b"",u),templates=(PRIMARY,ALTERNATE))
-        self.assertEqual(c,[URL(6)])
-        self.assertEqual(v,a)
+    def test_public_collector_rejects_alternate_before_any_get(self):
+        calls=[]
+        def get(u):
+            calls.append(u)
+            raise AssertionError("alternate must never be requested")
+        for templates in ((PRIMARY,ALTERNATE),(ALTERNATE,)):
+            with self.subTest(templates=templates),self.assertRaisesRegex(ValueError,"manual alternatives"):
+                refresh_var(get,DAY,clock=lambda:NOW,min_selected=1,lookback=0,templates=templates)
+        self.assertEqual(calls,[])
     def test_denial_and_rate_limit_stop_before_other_alias(self):
         for status in (401,403,429):
             with self.subTest(status=status):
-                a,b,v,s,c=self.run_fixture(lambda u:Response(status,b"",u),templates=(PRIMARY,ALTERNATE))
+                a,b,v,s,c=self.run_fixture(lambda u:Response(status,b"",u))
                 self.assertEqual(c,[URL(6)])
                 self.assertEqual(v,a)
                 self.assertEqual(s["fetchedAt"],b["fetchedAt"])
@@ -80,7 +85,7 @@ class OutageTests(unittest.TestCase):
     def test_5xx_and_malformed_200_stop_before_lower_or_alias(self):
         for status,raw in ((500,b""),(503,b""),(200,b"<html>not a DAT</html>")):
             with self.subTest(status=status):
-                a,b,v,s,c=self.run_fixture(lambda u:Response(status,raw,u),templates=(PRIMARY,ALTERNATE))
+                a,b,v,s,c=self.run_fixture(lambda u:Response(status,raw,u))
                 self.assertEqual(c,[URL(6)])
                 self.assertEqual(v,a)
                 self.assertEqual(s["fetchedAt"],b["fetchedAt"])
@@ -88,7 +93,7 @@ class OutageTests(unittest.TestCase):
     def test_transport_failure_stops_before_lower_or_alias(self):
         def fail(u):
             raise TimeoutError("synthetic")
-        a,b,v,s,c=self.run_fixture(fail,templates=(PRIMARY,ALTERNATE))
+        a,b,v,s,c=self.run_fixture(fail)
         self.assertEqual(c,[URL(6)])
         self.assertEqual(v,a)
         self.assertEqual(s["fetchedAt"],b["fetchedAt"])

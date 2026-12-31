@@ -251,6 +251,7 @@ def collect_market_var(session, today: date, previous: dict, *,
         source = {k: v for k, v in prior_source.items()
                   if k not in ("attempts", "failures", "attemptedCandidate", "attemptedAt")}
         source.update(status=status, error=reason,
+                      lastSuccessAt=prior_source.get("lastSuccessAt") or prior_source.get("fetchedAt"),
                       attemptedAt=now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"))
         if diagnostics:
             for key in ("attemptedAt", "attempts", "failures"):
