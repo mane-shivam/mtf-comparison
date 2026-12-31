@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T08:33:57Z",
+"fetchedAt": "2026-12-31T08:45:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:33:51Z",
+"fetchedAt": "2026-12-31T08:45:27Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:33:52Z",
+"fetchedAt": "2026-12-31T08:45:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T08:33:57Z",
-"count": 302,
+"fetchedAt": "2026-12-31T08:45:33Z",
+"count": 303,
 "error": null
 }
 },
@@ -2482,7 +2482,7 @@
 "level": "watch",
 "title": "Regulatory/tax order",
 "detail": "Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
-"link": "https://nsearchives.nseindia.in/corporate/Crompton123_31122026135443_LODR-GST-Order.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/Crompton123_31122026140927_IntimationforOrderspassed.pdf"
 },
 {
 "symbol": "DABUR",
@@ -4036,6 +4036,15 @@
 "title": "Regulatory/tax order",
 "detail": "Share India Securities Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/SISL_28122026175440_Reg30Penalty28122026signed.pdf"
+},
+{
+"symbol": "SHEMAROO",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Shemaroo Entertainment Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SHEMAROO_31122026141036_Disclosure_Order_30122026_-_Final.pdf"
 },
 {
 "symbol": "SHREDIGCEM",
