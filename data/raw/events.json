@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T14:00:31Z",
+"fetchedAt": "2026-12-31T14:15:45Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:00:25Z",
+"fetchedAt": "2026-12-31T14:15:40Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:00:26Z",
+"fetchedAt": "2026-12-31T14:15:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:00:31Z",
-"count": 365,
+"fetchedAt": "2026-12-31T14:15:45Z",
+"count": 368,
 "error": null
 }
 },
@@ -2390,6 +2390,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BANARISUG_31122026144501_Credit_Rating.pdf"
 },
 {
+"symbol": "BANKBARODA",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bank Of Baroda has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/BANKBARODA_31122026193733_SECR.pdf"
+},
+{
 "symbol": "BANSALWIRE",
 "date": "2026-12-31",
 "kind": "news",
@@ -3374,6 +3383,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13160_20261229_162003660_WEB.html"
 },
 {
+"symbol": "IIFL",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "IIFL Finance Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/IIFL_31122026192258_SE_Intimation.pdf"
+},
+{
 "symbol": "IITL",
 "date": "2026-12-29",
 "kind": "news",
@@ -4010,6 +4028,15 @@
 "title": "Results",
 "detail": "MPHASIS LIMITED has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Audited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1534_20261229_172555601_WEB.html"
+},
+{
+"symbol": "MUFIN",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Mufin Green Finance Limited has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/MUFIN_31122026193605_SEBI_Warning_Letter_Signed.pdf"
 },
 {
 "symbol": "MUFTI",

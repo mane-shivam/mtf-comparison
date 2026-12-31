@@ -1,13 +1,5 @@
 [
 {
-"symbol": "IVALUE",
-"name": "Ivalue Infosolutions Limited",
-"level": "info",
-"text": "Volume 3.0× the 20-day average",
-"link": null,
-"at": "2026-12-21T08:35:16Z"
-},
-{
 "symbol": "RAYMOND",
 "name": "RAYMOND",
 "level": "alert",
@@ -4798,5 +4790,13 @@
 "text": "Credit rating update (31 Dec)",
 "link": "https://nsearchives.nseindia.in/corporate/BIOCON_31122026184702_SEIntimationCreditRating.pdf",
 "at": "2026-12-31T13:36:16Z"
+},
+{
+"symbol": "BANKBARODA",
+"name": "Bank of Baroda",
+"level": "watch",
+"text": "Credit rating update (31 Dec)",
+"link": "https://nsearchives.nseindia.in/corporate/BANKBARODA_31122026193733_SECR.pdf",
+"at": "2026-12-31T14:17:03Z"
 }
 ]
