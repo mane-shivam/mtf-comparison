@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2026-12-31T14:15:45Z",
+"fetchedAt": "2026-12-31T14:34:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:15:40Z",
+"fetchedAt": "2026-12-31T14:34:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:15:41Z",
+"fetchedAt": "2026-12-31T14:34:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2026-12-31T14:15:45Z",
-"count": 368,
+"fetchedAt": "2026-12-31T14:34:30Z",
+"count": 371,
 "error": null
 }
 },
@@ -2827,6 +2827,15 @@
 },
 {
 "symbol": "DRREDDY",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Dr. Reddy's Laboratories Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/DRREDDY_31122026195229_SE_intimation_GST_TG_signed.pdf"
+},
+{
+"symbol": "DRREDDY",
 "date": "2027-01-21",
 "kind": "meeting",
 "title": "Results",
@@ -3651,6 +3660,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2266_20261229_112853204_WEB.html"
 },
 {
+"symbol": "JUBLFOOD",
+"date": "2026-12-31",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Jubilant FoodWorks Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+"link": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_31122026194615_STX_TAX_311226.pdf"
+},
+{
 "symbol": "KAMAHOLD",
 "date": "2027-01-01",
 "kind": "action",
@@ -4168,6 +4186,15 @@
 "title": "Credit rating update",
 "detail": "Orbit Exports Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/ORBTEXP_28122026171740_Credit_Rating_Orbit.pdf"
+},
+{
+"symbol": "OSIAHYPER",
+"date": "2026-12-31",
+"kind": "news",
+"level": "alert",
+"title": "Insolvency (CIRP)",
+"detail": "Intimation for Closing of Trading Window in terms of SEBI (Prohibition of Insider Trading), Regulation 2015- Osia Hyper Retail Limited Undergoing CIRP.",
+"link": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_31122026194705_Trading_Window_Closure_OSIA_Dec-26.pdf"
 },
 {
 "symbol": "PAKKA",
