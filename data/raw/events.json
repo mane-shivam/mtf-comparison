@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T07:15:48Z",
+"fetchedAt": "2027-01-01T07:33:46Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T07:15:43Z",
+"fetchedAt": "2027-01-01T07:33:41Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T07:15:44Z",
+"fetchedAt": "2027-01-01T07:33:41Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T07:15:48Z",
-"count": 354,
+"fetchedAt": "2027-01-01T07:33:46Z",
+"count": 355,
 "error": null
 }
 },
@@ -3450,6 +3450,15 @@
 "title": "Regulatory/tax order",
 "detail": "Announcement under Regulation 30 of SEBI(LODR) Regulations, 2015-regarding final assessment order from Income Tax Department",
 "link": "https://nsearchives.nseindia.in/corporate/INTERARCH1983_30122026184718_Income_Tax_Order_30122026.pdf"
+},
+{
+"symbol": "INVENTURE",
+"date": "2027-01-01",
+"kind": "news",
+"title": "Financial-results clarification \u2014 verify",
+"detail": "The Exchange had sought clarification from Inventure Growth & Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of ab",
+"link": "https://nsearchives.nseindia.in/corporate/INVENTURE_01012027115846_Clarification.pdf",
+"level": "watch"
 },
 {
 "symbol": "IOC",
