@@ -27,6 +27,7 @@ jobs:
         with:
           sparse-checkout: |
             scripts/keeper.py
+            scrapers/holidays.py
             public/data/holidays.json
           sparse-checkout-cone-mode: false
       - name: Start each refresh on time
