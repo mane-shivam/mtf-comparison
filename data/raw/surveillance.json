@@ -1,10 +1,10 @@
 {
-"fetchedAt": "2027-01-01T02:33:34Z",
+"fetchedAt": "2027-01-01T02:45:24Z",
 "sources": {
 "NSE": {
 "status": "ok",
 "count": 426,
-"fetchedAt": "2027-01-01T02:33:34Z",
+"fetchedAt": "2027-01-01T02:45:24Z",
 "error": null
 }
 },
@@ -76,8 +76,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "ATHERENERG",
@@ -196,8 +196,8 @@
 "term": "long",
 "stage": "I",
 "desc": "Long Term Additional Surveillance Measure (LTASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "COOLCAPS",
@@ -1216,8 +1216,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "ARCOTECH",
@@ -1226,8 +1226,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "ARIHANTCAP",
@@ -1266,8 +1266,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "CYIENTDLM",
@@ -1316,8 +1316,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "INTENTECH",
@@ -1346,8 +1346,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "KITEX",
@@ -1446,8 +1446,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "PATANJALI",
@@ -1456,8 +1456,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "PSRAJ",
@@ -1476,8 +1476,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "RKFAL",
@@ -1626,8 +1626,8 @@
 "term": "short",
 "stage": "I",
 "desc": "Short Term Additional Surveillance Measure (STASM) - Stage I",
-"since": "2027-01-01",
-"exact": true
+"exact": true,
+"since": "2027-01-01"
 },
 {
 "symbol": "AGSTRA",
@@ -2305,7 +2305,7 @@
 "list": "GSM",
 "term": null,
 "stage": "0",
-"desc": "STASM Stage I and GSM Stage 0",
+"desc": "LTASM Stage I and GSM Stage 0",
 "exact": true,
 "since": "2022-04-08"
 },
