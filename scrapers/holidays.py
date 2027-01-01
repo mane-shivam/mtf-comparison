@@ -11,6 +11,7 @@ import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -24,19 +25,69 @@ CM_MAX_AGE = timedelta(hours=36)
 IST = timezone(timedelta(hours=5, minutes=30))
 _cache: dict | None = None
 
+# Fixed diagnostic enums only. Never log original response body/URL, cookies or exception text.
+DIAGNOSTIC_CODES = frozenset({
+    "SESSION_SETUP_FAILED", "PAGE_REQUEST_FAILED", "API_REQUEST_FAILED",
+    "HTTP_STATUS_NOT_OK", "ORIGINAL_URI_INVALID", "ORIGINAL_BODY_INVALID",
+    "ASSESSMENT_YEAR_INVALID", "RECEIPT_TIME_INVALID", "RECEIPT_TIME_REGRESSED",
+    "RECEIPT_YEAR_MISMATCH", "MALFORMED_JSON", "DUPLICATE_JSON_KEY",
+    "CM_MISSING_OR_EMPTY", "CM_ROW_NOT_OBJECT", "CM_ROW_FIELDS_MISSING",
+    "CM_DATE_INVALID", "CM_DATE_DUPLICATE", "CURRENT_YEAR_CM_COUNT_INSUFFICIENT",
+    "PROVENANCE_CHECK_FAILED", "BUILD_UNCLASSIFIED_FAILED",
+})
+ENDPOINT_CODES = frozenset({"EXACT_API", "EXACT_PAGE", "OFFICIAL_IN_SAME_PATH_QUERY", "FINAL_URL_MISSING",
+                            "FINAL_URL_INVALID", "FINAL_HOST_MISMATCH", "FINAL_PATH_QUERY_MISMATCH"})
+
+class CalendarEvidenceError(ValueError):
+    def __init__(self, code: str, *, current_year_rows: int | None = None):
+        super().__init__(code if code in DIAGNOSTIC_CODES else "BUILD_UNCLASSIFIED_FAILED")
+        self.code = code if code in DIAGNOSTIC_CODES else "BUILD_UNCLASSIFIED_FAILED"
+        self.current_year_rows = current_year_rows if type(current_year_rows) is int and 0 <= current_year_rows <= 100000 else None
+
+def endpoint_class(url, expected_url=API) -> str:
+    # Classification is diagnostic only; an .in redirect is NOT accepted by build_calendar.
+    if url is None or url == "": return "FINAL_URL_MISSING"
+    if type(url) is not str or len(url) > 4096 or any(ord(c) < 33 or ord(c) > 126 for c in url):
+        return "FINAL_URL_INVALID"
+    if expected_url not in (API,PAGE): return "FINAL_URL_INVALID"
+    if url == expected_url: return "EXACT_API" if expected_url==API else "EXACT_PAGE"
+    try:
+        actual=urlsplit(url); expected=urlsplit(expected_url)
+        if actual.scheme!="https" or actual.username or actual.password or actual.port is not None or actual.fragment:
+            return "FINAL_URL_INVALID"
+        if actual.netloc not in ("www.nseindia.com", "www.nseindia.in"):
+            return "FINAL_HOST_MISMATCH"
+        if (actual.path,actual.query)!=(expected.path,expected.query):
+            return "FINAL_PATH_QUERY_MISMATCH"
+        return "OFFICIAL_IN_SAME_PATH_QUERY" if actual.netloc=="www.nseindia.in" else "FINAL_URL_INVALID"
+    except (ValueError,TypeError,AttributeError): return "FINAL_URL_INVALID"
+
+def sanitized_status(value):
+    return value if type(value) is int and 100 <= value <= 599 else None
+
+def diagnostic(code, *, endpoint=None, status=None, page_endpoint=None, page_status=None, year=None, current_year_rows=None):
+    record={"code": code if code in DIAGNOSTIC_CODES else "BUILD_UNCLASSIFIED_FAILED",
+            "final_endpoint": endpoint if endpoint in ENDPOINT_CODES else None,
+            "http_status": sanitized_status(status),
+            "page_final_endpoint": page_endpoint if page_endpoint in ENDPOINT_CODES else None,
+            "page_http_status": sanitized_status(page_status),
+            "assessment_year": year if type(year) is int and 2000 <= year <= 2100 else None,
+            "current_year_cm_rows": current_year_rows if type(current_year_rows) is int and 0 <= current_year_rows <= 100000 else None}
+    print("[holidays] NSE CM failed, keeping last list: "+json.dumps(record,sort_keys=True,separators=(",",":")))
+
 
 def parse(j) -> dict[str, str]:
     """Strictly parse the official CM list; another segment cannot substitute."""
     if not isinstance(j, dict) or not isinstance(j.get("CM"), list) or not j["CM"]:
-        raise ValueError("missing NSE CM holiday list")
+        raise CalendarEvidenceError("CM_MISSING_OR_EMPTY")
     out = {}
     for r in j["CM"]:
         if not isinstance(r, dict):
-            raise ValueError("malformed NSE CM holiday row")
+            raise CalendarEvidenceError("CM_ROW_NOT_OBJECT")
         raw = r.get("tradingDate") or r.get("date")
         description = r.get("description")
         if not isinstance(raw, str) or not isinstance(description, str) or not description.strip():
-            raise ValueError("missing NSE CM holiday date/description")
+            raise CalendarEvidenceError("CM_ROW_FIELDS_MISSING")
         parsed = None
         for fmt in ("%d-%b-%Y", "%d-%B-%Y", "%Y-%m-%d", "%d/%m/%Y"):
             try:
@@ -44,8 +95,8 @@ def parse(j) -> dict[str, str]:
                 break
             except ValueError:
                 continue
-        if parsed is None or parsed in out:
-            raise ValueError("invalid or duplicate NSE CM holiday date")
+        if parsed is None: raise CalendarEvidenceError("CM_DATE_INVALID")
+        if parsed in out: raise CalendarEvidenceError("CM_DATE_DUPLICATE")
         out[parsed] = description.strip()
     return out
 
@@ -90,28 +141,33 @@ def calendar_year_verified(calendar: dict, year: int, *, now: datetime | None = 
 
 def build_calendar(old: dict, raw: bytes, source_url: str, observed_at: str, current_year: int) -> dict:
     """Bind annual CM projection to original response bytes; no source call here."""
-    if source_url != API or not isinstance(raw,bytes) or not 0<len(raw)<=2_000_000 or type(current_year) is not int:
-        raise ValueError("unverified NSE CM response identity")
-    t=_time(observed_at)
+    if source_url != API: raise CalendarEvidenceError("ORIGINAL_URI_INVALID")
+    if not isinstance(raw,bytes) or not 0<len(raw)<=2_000_000: raise CalendarEvidenceError("ORIGINAL_BODY_INVALID")
+    if type(current_year) is not int: raise CalendarEvidenceError("ASSESSMENT_YEAR_INVALID")
+    try: t=_time(observed_at)
+    except (ValueError,TypeError,AttributeError,OverflowError): raise CalendarEvidenceError("RECEIPT_TIME_INVALID") from None
     if isinstance(old,dict) and old.get('at'):
         try:prior_time=_time(old['at'])
         except (TypeError,ValueError):prior_time=None
-        if prior_time is not None and t<prior_time:raise ValueError('regressed NSE CM calendar receipt')
+        if prior_time is not None and t<prior_time:raise CalendarEvidenceError('RECEIPT_TIME_REGRESSED')
     if t.astimezone(IST).year!=current_year:
-        raise ValueError("NSE CM response year/time mismatch")
+        raise CalendarEvidenceError("RECEIPT_YEAR_MISMATCH")
     def unique(pairs):
         d={}
         for k,v in pairs:
-            if k in d:raise ValueError("duplicate JSON key")
+            if k in d:raise CalendarEvidenceError("DUPLICATE_JSON_KEY")
             d[k]=v
         return d
-    days=parse(json.loads(raw.decode("utf-8-sig"),object_pairs_hook=unique))
+    try: payload=json.loads(raw.decode("utf-8-sig"),object_pairs_hook=unique)
+    except CalendarEvidenceError: raise
+    except (ValueError,UnicodeDecodeError): raise CalendarEvidenceError("MALFORMED_JSON") from None
+    days=parse(payload)
     by_year={}
     for k,v in days.items():
         by_year.setdefault(int(k[:4]),{})[k]=v
     eligible={y:v for y,v in by_year.items() if len(v)>=5}
     if current_year not in eligible:
-        raise ValueError("NSE CM response lacks current-year coverage")
+        raise CalendarEvidenceError("CURRENT_YEAR_CM_COUNT_INSUFFICIENT",current_year_rows=len(by_year.get(current_year,{})))
     # Retain historical display dates but not unproven year metadata. Replace each
     # newly received eligible year's dates, rather than keep obsolete listed holidays.
     merged=dict(old.get("days") or {}) if isinstance(old,dict) and isinstance(old.get("days"),dict) else {}
@@ -128,7 +184,7 @@ def build_calendar(old: dict, raw: bytes, source_url: str, observed_at: str, cur
         confirmed[str(y)]={"segment":"CM","sourceUrl":API,"responseSha256":digest,"yearDaysSha256":hashlib.sha256(json.dumps(rows,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode()).hexdigest(),"at":observed_at,"dayCount":len(rows)}
     result={"at":observed_at,"days":dict(sorted(merged.items())),"cm_years":confirmed}
     if not calendar_year_verified(result,current_year,now=t):
-        raise ValueError("NSE CM provenance invalid")
+        raise CalendarEvidenceError("PROVENANCE_CHECK_FAILED")
     return result
 
 
@@ -191,17 +247,29 @@ def main(force: bool = False) -> int:
     if not force and calendar_year_verified(old,year,now=now,max_age=MAX_AGE):
         print("[holidays] verified current-year CM calendar fresh enough: skipped")
         return 0
-    from scrapers.common import PoliteSession, now_iso
+    stage="SESSION_SETUP_FAILED"; final_endpoint=None; status=None; page_endpoint=None; page_status=None
     try:
+        from scrapers.common import PoliteSession, now_iso
         s=PoliteSession(referer=PAGE)
         s.s.headers["Accept"]="application/json, text/plain, */*"
-        s.get(PAGE)
-        response=s.get(API)
+        stage="PAGE_REQUEST_FAILED"; page_response=s.get(PAGE)
+        try:
+            page_status=sanitized_status(getattr(page_response,"status_code",None))
+            page_endpoint=endpoint_class(getattr(page_response,"url",None),PAGE)
+        except Exception:  # diagnostic only; old collector ignored page metadata
+            page_status=None; page_endpoint=None
+        stage="API_REQUEST_FAILED"; response=s.get(API)
+        stage="BUILD_UNCLASSIFIED_FAILED"
+        status=sanitized_status(getattr(response,"status_code",None))
+        final_endpoint=endpoint_class(getattr(response,"url",None))
         if getattr(response,"status_code",None)!=200:
-            raise ValueError("NSE CM HTTP response not OK")
+            raise CalendarEvidenceError("HTTP_STATUS_NOT_OK")
         calendar=build_calendar(old,response.content,getattr(response,"url",None),now_iso(),year)
-    except Exception as e:  # noqa: BLE001
-        print(f"[holidays] NSE CM failed, keeping last list: {type(e).__name__}")
+    except CalendarEvidenceError as e:
+        diagnostic(e.code,endpoint=final_endpoint,status=status,page_endpoint=page_endpoint,page_status=page_status,year=year,current_year_rows=e.current_year_rows)
+        return 1
+    except Exception:  # noqa: BLE001 - stage enum only, no raw exception or source content
+        diagnostic(stage,endpoint=final_endpoint,status=status,page_endpoint=page_endpoint,page_status=page_status,year=year)
         return 1
     # Preserve prior bytes if a write fails before the atomic same-directory replace.
     temp=None
