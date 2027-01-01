@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T10:15:53Z",
+"fetchedAt": "2027-01-01T10:18:18Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:15:46Z",
+"fetchedAt": "2027-01-01T10:18:13Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:15:47Z",
+"fetchedAt": "2027-01-01T10:18:13Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:15:53Z",
-"count": 366,
+"fetchedAt": "2027-01-01T10:18:18Z",
+"count": 367,
 "error": null
 }
 },
@@ -4783,6 +4783,14 @@
 "title": "Director/KMP resigned",
 "detail": "Suvidhaa Infoserve Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/SUVIDHAA_ROID_106620_KMP_Doc.zip"
+},
+{
+"symbol": "SWARAJENG",
+"date": "2027-01-12",
+"kind": "meeting",
+"title": "Results",
+"detail": "SWARAJ ENGINES LIMITED has informed the Exchange about Board Meeting to be held on 12-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1301_20270101_154802397_WEB.html"
 },
 {
 "symbol": "TARC",
