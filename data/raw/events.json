@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T13:15:29Z",
+"fetchedAt": "2027-01-01T13:34:21Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:15:24Z",
+"fetchedAt": "2027-01-01T13:34:15Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:15:25Z",
+"fetchedAt": "2027-01-01T13:34:16Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:15:29Z",
-"count": 380,
+"fetchedAt": "2027-01-01T13:34:21Z",
+"count": 382,
 "error": null
 }
 },
@@ -4019,6 +4019,15 @@
 },
 {
 "symbol": "MHRIL",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Mahindra Holidays & Resorts India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/MHRIL_01012027184748_SEFiling.pdf"
+},
+{
+"symbol": "MHRIL",
 "date": "2027-01-28",
 "kind": "meeting",
 "title": "Results",
@@ -4147,8 +4156,8 @@
 "date": "2027-01-25",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the unaudited financial results for the Quarter and Nine-months ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/MUTHOOTCAPS_01012027184037_Prior_Intimation_BM_MCSL.pdf"
+"detail": "Muthoot Capital Services Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_13008_20270101_185449606_WEB.html"
 },
 {
 "symbol": "MUTHOOTFIN",
@@ -4860,6 +4869,14 @@
 "title": "Stake/pledge disclosure",
 "detail": "L.N. Agarwal Family Trust has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulat",
 "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026182921_SURYALAXMI.pdf"
+},
+{
+"symbol": "SURYODAY",
+"date": "2027-01-21",
+"kind": "meeting",
+"title": "Results",
+"detail": "Suryoday Small Finance Bank Limited has informed the Exchange about Board Meeting to be held on 21-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_18777_20270101_185801627_WEB.html"
 },
 {
 "symbol": "SUTLEJTEX",
