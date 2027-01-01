@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T08:33:46Z",
+"fetchedAt": "2027-01-01T08:45:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T08:33:38Z",
+"fetchedAt": "2027-01-01T08:45:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T08:33:39Z",
+"fetchedAt": "2027-01-01T08:45:23Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T08:33:46Z",
-"count": 356,
+"fetchedAt": "2027-01-01T08:45:29Z",
+"count": 358,
 "error": null
 }
 },
@@ -2632,6 +2632,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/lakshmits_31122026214144_Reg30intimation.pdf"
 },
 {
+"symbol": "CIFL",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Capital India Finance Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/CIFL_01012027140838_SE.pdf"
+},
+{
 "symbol": "CIPLA",
 "date": "2027-01-22",
 "kind": "meeting",
@@ -5002,6 +5011,15 @@
 "title": "Regulatory/tax order",
 "detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/VMMP2024_31122026153116_Intimation_-_SE.pdf"
+},
+{
+"symbol": "VOLTAS",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+"link": "https://nsearchives.nseindia.in/corporate/VOLTAS_RB_01012027135856_RSElettersigned.pdf"
 },
 {
 "symbol": "VRAJ",
