@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2027-01-01T08:33:12Z",
+"fetchedAt": "2027-01-01T09:33:01Z",
 "count": 1754,
 "rows": [
 {
@@ -4522,7 +4522,7 @@
 "symbol": "HINDALCO",
 "name": "Hindalco Industries Limited",
 "exchange": "NSE",
-"lev": 4.65,
+"lev": 4.61,
 "maxExposureCr": 50.0
 },
 {
@@ -4536,7 +4536,7 @@
 "symbol": "HAL",
 "name": "Hindustan Aeronautics Limited",
 "exchange": "NSE",
-"lev": 4.52,
+"lev": 4.5,
 "maxExposureCr": 50.0
 },
 {
@@ -4550,7 +4550,7 @@
 "symbol": "HINDCOPPER",
 "name": "Hindustan Copper Limited",
 "exchange": "NSE",
-"lev": 2.75,
+"lev": 2.72,
 "maxExposureCr": 5.0
 },
 {
@@ -8232,7 +8232,7 @@
 "symbol": "PARAGMILK",
 "name": "Parag Milk Foods Limited",
 "exchange": "NSE",
-"lev": 2.55,
+"lev": 2.53,
 "maxExposureCr": 5.0
 },
 {
@@ -8246,7 +8246,7 @@
 "symbol": "PARAS",
 "name": "Paras Defence And Space Technologies Ltd",
 "exchange": "NSE",
-"lev": 2.56,
+"lev": 2.57,
 "maxExposureCr": 2.0
 },
 {
@@ -9094,7 +9094,7 @@
 "name": "Relcapamc - Netfgilt5y(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "RIIL",
@@ -11558,49 +11558,49 @@
 "name": "Utiamc-Silveretf",
 "exchange": "NSE",
 "lev": 2.5,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "BANKBETA",
 "name": "Utiamc-Utibanketf",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "NEXT50BETA",
 "name": "Utiamc-Utinext50",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "NIFTYBETA",
 "name": "Utiamc-Utiniftetf",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "SENSEXBETA",
 "name": "Utiamc-Utisensetf",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "SNXT50BETA",
 "name": "Utiamc-Utisxn50",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "GOLDBETA",
 "name": "Utimutualfund-Utigol",
 "exchange": "NSE",
 "lev": 3.33,
-"maxExposureCr": 10.0
+"maxExposureCr": 1.0
 },
 {
 "symbol": "UTKARSHBNK",
