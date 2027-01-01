@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T03:15:30Z",
+"fetchedAt": "2027-01-01T03:33:56Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T03:15:24Z",
+"fetchedAt": "2027-01-01T03:33:50Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T03:15:25Z",
+"fetchedAt": "2027-01-01T03:33:50Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T03:15:30Z",
-"count": 339,
+"fetchedAt": "2027-01-01T03:33:56Z",
+"count": 340,
 "error": null
 }
 },
@@ -4906,6 +4906,15 @@
 "title": "Merger",
 "detail": "Wipro Limited has informed the Exchange that Wipro Connected Services Engineering Corp. (formerly known as Harman Connected Services Engineering Corp.), (step-down subsidiary) has merged with and into Wipro Connected Services, Inc. (formerl",
 "link": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_31122026162235_Merger.pdf"
+},
+{
+"symbol": "XTGLOBAL",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Material issue",
+"detail": "Appointment of Mr. Rajesh Khanna as Global Chief Executive Officer of wholly owned subsidiary, XTGlobal, Inc., USA",
+"link": "https://nsearchives.nseindia.in/corporate/XTGLOBAL_01012027085742_Intimation_of_appointment_of_Rajesh_Khanna.pdf"
 },
 {
 "symbol": "YESBANK",
