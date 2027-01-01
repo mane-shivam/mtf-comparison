@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T12:15:29Z",
+"fetchedAt": "2027-01-01T12:34:25Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T12:15:24Z",
+"fetchedAt": "2027-01-01T12:34:19Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T12:15:25Z",
+"fetchedAt": "2027-01-01T12:34:20Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T12:15:29Z",
-"count": 376,
+"fetchedAt": "2027-01-01T12:34:25Z",
+"count": 377,
 "error": null
 }
 },
@@ -2257,6 +2257,15 @@
 "title": "Credit rating update",
 "detail": "Arihant Superstructures Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/ARIHANTSUP_31122026174350_ASL_Rating_Intimation.pdf"
+},
+{
+"symbol": "ARSSBL",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Anand Rathi Share and Stock Brokers Limited has informed the Exchange about Action(s) taken or orders passed by the National Stock Exchange of India Limited.",
+"link": "https://nsearchives.nseindia.in/corporate/ARSSBL_2024_01012027175438_Intimation_sd.pdf"
 },
 {
 "symbol": "ARVSMART",
