@@ -1,21 +1,5 @@
 [
 {
-"symbol": "SMT",
-"name": "Sahajanand Medical Technologies Limited",
-"level": "info",
-"text": "Volume 5.2× the 20-day average",
-"link": null,
-"at": "2026-12-21T14:01:32Z"
-},
-{
-"symbol": "ENDURANCE",
-"name": "Endurance Technologies Limited",
-"level": "alert",
-"text": "Default (21 Dec)",
-"link": "https://nsearchives.nseindia.in/corporate/ENDURANCE_21122026194631_Intimation.pdf",
-"at": "2026-12-21T14:35:42Z"
-},
-{
 "symbol": "ENDURANCE",
 "name": "Endurance Technologies Limited",
 "level": "watch",
@@ -4798,5 +4782,21 @@
 "text": "At a 52-week high (₹2,905.00)",
 "link": null,
 "at": "2027-01-01T08:02:14Z"
+},
+{
+"symbol": "ICIL",
+"name": "Indo Count Industries Limited",
+"level": "good",
+"text": "At a 52-week high (₹725.85)",
+"link": null,
+"at": "2027-01-01T08:35:37Z"
+},
+{
+"symbol": "SGRL",
+"name": "Shree Ganesh Remedies Limited",
+"level": "info",
+"text": "Up 5.3% today at ₹824.95",
+"link": null,
+"at": "2027-01-01T08:35:37Z"
 }
 ]

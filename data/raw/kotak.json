@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2027-01-01T07:33:14Z",
+"fetchedAt": "2027-01-01T08:33:12Z",
 "count": 1754,
 "rows": [
 {
@@ -3892,7 +3892,7 @@
 "symbol": "GRANULES",
 "name": "Granules India Limited",
 "exchange": "NSE",
-"lev": 3.31,
+"lev": 3.32,
 "maxExposureCr": 5.0
 },
 {
@@ -3920,7 +3920,7 @@
 "symbol": "GRAVITA",
 "name": "Gravita India Limited",
 "exchange": "NSE",
-"lev": 3.06,
+"lev": 3.07,
 "maxExposureCr": 10.0
 },
 {
@@ -3977,21 +3977,21 @@
 "name": "Groww Mutual Fund - Groww Bse Power Etf",
 "exchange": "NSE",
 "lev": 1.0,
-"maxExposureCr": 0.1
+"maxExposureCr": 10.0
 },
 {
 "symbol": "GROWWSLVR",
 "name": "Groww Mutual Fund - Groww Silver Etf",
 "exchange": "NSE",
 "lev": 2.5,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "GROWWDEFNC",
 "name": "Growwamc - Growwdefnc",
 "exchange": "NSE",
 "lev": 1.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "GROWWEV",
@@ -4522,7 +4522,7 @@
 "symbol": "HINDALCO",
 "name": "Hindalco Industries Limited",
 "exchange": "NSE",
-"lev": 4.61,
+"lev": 4.65,
 "maxExposureCr": 50.0
 },
 {
@@ -4536,7 +4536,7 @@
 "symbol": "HAL",
 "name": "Hindustan Aeronautics Limited",
 "exchange": "NSE",
-"lev": 4.5,
+"lev": 4.52,
 "maxExposureCr": 50.0
 },
 {
@@ -4550,7 +4550,7 @@
 "symbol": "HINDCOPPER",
 "name": "Hindustan Copper Limited",
 "exchange": "NSE",
-"lev": 2.72,
+"lev": 2.75,
 "maxExposureCr": 5.0
 },
 {
@@ -7778,76 +7778,76 @@
 "name": "Nipindetfgoldbees",
 "exchange": "NSE",
 "lev": 3.33,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "HNGSNGBEES",
 "name": "Nipindetfhangsengbees",
 "exchange": "NSE",
 "lev": 4.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "INFRABEES",
 "name": "Nipindetfinfrabees",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "ITBEES",
 "name": "Nipindetfit",
 "exchange": "NSE",
 "lev": 3.65,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "JUNIORBEES",
 "name": "Nipindetfjuniorbees",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "MID150BEES",
 "name": "Nipindetfmidcap150",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NIF100BEES",
 "name": "Nipindetfnifty100",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NIFTYBEES",
 "name": "Nipindetfniftybees",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "PSUBNKBEES",
 "name": "Nipindetfpsubankbees",
 "exchange": "NSE",
 "lev": 3.7,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "LIQGRWBEES",
 "name": "Nippon India Mutual Fund-Nippon India Nifty 1d Rate Liquid Etf-Growth(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NAM-INDIA",
 "name": "Nippon Life India Asset Management Limited",
 "exchange": "NSE",
-"lev": 3.86,
+"lev": 3.88,
 "maxExposureCr": 25.0
 },
 {
@@ -7855,21 +7855,21 @@
 "name": "Nipponamc-Netfauto",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "PHARMABEES",
 "name": "Nipponamc-Netfpharma",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "SILVERBEES",
 "name": "Nipponamc-Silverbees",
 "exchange": "NSE",
 "lev": 2.5,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NITCO",
@@ -8183,7 +8183,7 @@
 "symbol": "PACEDIGITK",
 "name": "Pace Digitek Limited",
 "exchange": "NSE",
-"lev": 3.04,
+"lev": 3.03,
 "maxExposureCr": 5.0
 },
 {
@@ -8232,7 +8232,7 @@
 "symbol": "PARAGMILK",
 "name": "Parag Milk Foods Limited",
 "exchange": "NSE",
-"lev": 2.53,
+"lev": 2.55,
 "maxExposureCr": 5.0
 },
 {
@@ -8246,7 +8246,7 @@
 "symbol": "PARAS",
 "name": "Paras Defence And Space Technologies Ltd",
 "exchange": "NSE",
-"lev": 2.57,
+"lev": 2.56,
 "maxExposureCr": 2.0
 },
 {
