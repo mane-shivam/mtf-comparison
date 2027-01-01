@@ -31,10 +31,6 @@
 "exact": true,
 "since": "2026-12-30"
 },
-"ACSTECH|ASM|short|I": {
-"exact": true,
-"since": "2026-12-23"
-},
 "ADISOFT|ESM|None|I": {
 "exact": false,
 "since": "2026-11-08"
@@ -111,6 +107,14 @@
 "exact": true,
 "since": "2026-10-09"
 },
+"AONESTEELS|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
+},
+"APOORVA|ASM|long|I": {
+"exact": true,
+"since": "2027-01-01"
+},
 "APRAMEYA|ESM|None|I": {
 "exact": true,
 "since": "2026-11-20"
@@ -130,6 +134,10 @@
 "ARCIIL|ESM|None|I": {
 "exact": true,
 "since": "2026-12-30"
+},
+"ARCOTECH|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
 },
 "ARENTERP|ESM|None|I": {
 "exact": false,
@@ -251,6 +259,10 @@
 "exact": true,
 "since": "2026-06-30"
 },
+"BLSPOLY|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
+},
 "BLUECHIP|GSM|None|II": {
 "exact": true,
 "since": "2026-12-16"
@@ -335,9 +347,9 @@
 "exact": false,
 "since": "2026-11-08"
 },
-"COMSYN|ASM|short|I": {
+"COMSYN|ASM|long|I": {
 "exact": true,
-"since": "2026-12-28"
+"since": "2027-01-01"
 },
 "COOLCAPS|ASM|long|I": {
 "exact": true,
@@ -398,10 +410,6 @@
 "DEVX|ASM|long|I": {
 "exact": true,
 "since": "2026-10-13"
-},
-"DHRUV|ASM|short|I": {
-"exact": true,
-"since": "2026-12-23"
 },
 "DHTL|ASM|long|I": {
 "exact": false,
@@ -643,6 +651,10 @@
 "exact": true,
 "since": "2026-12-21"
 },
+"ICELCO|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
+},
 "ICIL|ASM|long|I": {
 "exact": true,
 "since": "2026-12-14"
@@ -718,6 +730,10 @@
 "KAYA|ESM|None|I": {
 "exact": true,
 "since": "2026-12-21"
+},
+"KCK|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
 },
 "KEEPLEARN|GSM|None|0": {
 "exact": true,
@@ -999,9 +1015,17 @@
 "exact": true,
 "since": "2026-12-21"
 },
+"PANORAMA|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
+},
 "PASHUPATI|ASM|long|I": {
 "exact": true,
 "since": "2026-12-14"
+},
+"PATANJALI|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
 },
 "PCCL|ESM|None|I": {
 "exact": false,
@@ -1131,6 +1155,10 @@
 "exact": true,
 "since": "2026-12-23"
 },
+"REXPIPES|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
+},
 "RFBL|ESM|None|I": {
 "exact": true,
 "since": "2026-12-11"
@@ -1142,10 +1170,6 @@
 "RHFL|GSM|None|0": {
 "exact": true,
 "since": "2026-06-25"
-},
-"RITEZONE|ASM|short|I": {
-"exact": true,
-"since": "2026-12-01"
 },
 "RKFAL|ASM|short|I": {
 "exact": true,
@@ -1650,6 +1674,10 @@
 "YASHO|ASM|long|I": {
 "exact": true,
 "since": "2026-08-14"
+},
+"YOGIRAJ|ASM|short|I": {
+"exact": true,
+"since": "2027-01-01"
 },
 "YUDIZ|ASM|long|I": {
 "exact": false,

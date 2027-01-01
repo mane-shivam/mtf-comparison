@@ -1,135 +1,97 @@
 {
-  "generatedAt": "2026-12-31T21:47:59Z",
+  "generatedAt": "2027-01-01T02:35:31Z",
   "surveillance": {
-    "fetchedAt": "2026-12-31T21:46:33Z",
+    "fetchedAt": "2027-01-01T02:33:34Z",
     "sources": {
       "NSE": {
         "status": "ok",
-        "count": 419,
-        "fetchedAt": "2026-12-31T21:46:33Z",
+        "count": 426,
+        "fetchedAt": "2027-01-01T02:33:34Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2026-12-31T21:46:40Z",
+    "fetchedAt": "2027-01-01T02:33:39Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T21:46:34Z",
+        "fetchedAt": "2027-01-01T02:33:34Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T21:46:35Z",
+        "fetchedAt": "2027-01-01T02:33:35Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T21:46:40Z",
+        "fetchedAt": "2027-01-01T02:33:39Z",
         "count": 339,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2026-12-31T21:47:59Z",
+    "fetchedAt": "2027-01-01T02:35:31Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T21:47:59Z",
+        "fetchedAt": "2027-01-01T02:35:27Z",
         "error": null
       },
       "var": {
         "status": "stale",
         "fetchedAt": "2026-12-31T15:36:29Z",
-        "error": "VaR retrieval failed: unexpected_http=6",
+        "error": "NSE CM session date unverified; retain last good VaR",
         "sourceUrl": "https://nsearchives.nseindia.com/archives/nsccl/var/C_VAR1_31122026_6.DAT",
         "batch": 6,
         "date": "2026-12-31",
         "sha256": "b217a687cc3ef82e598bfce08a0e8d3020bfb6e521e3473543c5699cf5e40189",
         "count": 5013,
-        "attemptedAt": "2026-12-31T16:36:18Z",
-        "attempts": {
-          "unexpected_http": 6
-        },
-        "failures": [
-          {
-            "date": "2026-12-31",
-            "batch": 6,
-            "kind": "unexpected_http",
-            "httpStatus": 302
-          },
-          {
-            "date": "2026-12-31",
-            "batch": 5,
-            "kind": "unexpected_http",
-            "httpStatus": 302
-          },
-          {
-            "date": "2026-12-31",
-            "batch": 4,
-            "kind": "unexpected_http",
-            "httpStatus": 302
-          },
-          {
-            "date": "2026-12-31",
-            "batch": 3,
-            "kind": "unexpected_http",
-            "httpStatus": 302
-          },
-          {
-            "date": "2026-12-31",
-            "batch": 2,
-            "kind": "unexpected_http",
-            "httpStatus": 302
-          },
-          {
-            "date": "2026-12-31",
-            "batch": 1,
-            "kind": "unexpected_http",
-            "httpStatus": 302
-          }
-        ]
+        "lastSuccessAt": "2026-12-31T15:36:29Z",
+        "assessmentAt": "2027-01-01T02:35:27Z",
+        "sourceAttempted": false,
+        "attemptedAt": "2026-12-31T16:36:18Z"
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T16:36:18Z",
+        "fetchedAt": "2027-01-01T02:35:28Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T16:36:18Z",
+        "fetchedAt": "2027-01-01T02:35:28Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T16:36:19Z",
+        "fetchedAt": "2027-01-01T02:35:29Z",
         "error": null
       },
       "pledge": {
         "status": "ok",
-        "fetchedAt": "2026-12-31T16:36:21Z",
+        "fetchedAt": "2027-01-01T02:35:31Z",
         "error": null
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2026-12-31T16:33:53Z",
+      "fetchedAt": "2027-01-01T02:33:08Z",
       "count": 1754,
       "status": "ok",
       "error": null,
       "matched": 1754
     },
     "rupeezy": {
-      "fetchedAt": "2026-12-31T16:34:15Z",
+      "fetchedAt": "2027-01-01T02:33:30Z",
       "count": 2248,
       "status": "ok",
       "error": null,
       "matched": 2248
     }
   },
-  "total": 2255,
+  "total": 2251,
   "unmatched": 0
 }
