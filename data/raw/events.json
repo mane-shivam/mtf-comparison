@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T09:33:35Z",
+"fetchedAt": "2027-01-01T09:45:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:33:28Z",
+"fetchedAt": "2027-01-01T09:45:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:33:29Z",
+"fetchedAt": "2027-01-01T09:45:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:33:35Z",
-"count": 360,
+"fetchedAt": "2027-01-01T09:45:29Z",
+"count": 362,
 "error": null
 }
 },
@@ -3280,6 +3280,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/HSCL_30122026182752_RatingbyICRA30122026.pdf"
 },
 {
+"symbol": "HUHTAMAKI",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Huhtamaki India Limited has informed the Exchange about Order dated December 31, 2026 issued by the Office of Deputy Commissioner of Income Tax , Transfer Pricing",
+"link": "https://nsearchives.nseindia.in/corporate/HUHTAMAKI1_01012027151400_HILDisclosure_31122026signed.pdf"
+},
+{
 "symbol": "ICICIAMC",
 "date": "2027-01-11",
 "kind": "meeting",
@@ -4106,6 +4115,15 @@
 "title": "Regulatory/tax order",
 "detail": "NBCC (India) Limited has informed the Exchange about Action(s) taken or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/NBCC_31122026192110_IntimationofOrderGSTO30122026.pdf"
+},
+{
+"symbol": "NBIFIN",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "N. B. I. Industrial Finance Company Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/NBIFIN_01012027150633_NBI_Disc_I_tax_order.pdf"
 },
 {
 "symbol": "NDL",
