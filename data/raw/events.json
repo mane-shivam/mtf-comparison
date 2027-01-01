@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T11:33:32Z",
+"fetchedAt": "2027-01-01T11:45:26Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T11:33:27Z",
+"fetchedAt": "2027-01-01T11:45:21Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T11:33:28Z",
+"fetchedAt": "2027-01-01T11:45:22Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T11:33:32Z",
-"count": 372,
+"fetchedAt": "2027-01-01T11:45:26Z",
+"count": 374,
 "error": null
 }
 },
@@ -2554,6 +2554,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_249_20261216_113632729_WEB.html"
 },
 {
+"symbol": "BRNL",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Bharat Road Network Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/BRNL_01012027170933_Announcement_Fine_BSE_and_NSE_Signed.pdf"
+},
+{
 "symbol": "BUTTERFLY",
 "date": "2026-12-30",
 "kind": "news",
@@ -4471,6 +4480,15 @@
 "title": "Results",
 "detail": "RANE (MADRAS) LIMITED has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2317_20261230_194900483_WEB.html"
+},
+{
+"symbol": "RPPL",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Rajshree Polypack Limited has informed the Exchange that the credit ratings assigned to the Company are placed on Rating Watch, with no change in the Ratings.",
+"link": "https://nsearchives.nseindia.in/corporate/RPPL_01012027171330_RPPL_NSE_Intimation_-_Credit_Ratings.pdf"
 },
 {
 "symbol": "RVNL",
