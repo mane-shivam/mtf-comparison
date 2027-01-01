@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2027-01-01T03:33:23Z",
+"fetchedAt": "2027-01-01T04:33:22Z",
 "count": 1754,
 "rows": [
 {
@@ -371,14 +371,14 @@
 "symbol": "AFCONS",
 "name": "Afcons Infrastructure Ltd",
 "exchange": "NSE",
-"lev": 2.86,
+"lev": 3.08,
 "maxExposureCr": 5.0
 },
 {
 "symbol": "AFFLE",
 "name": "Affle (India) Limited",
 "exchange": "NSE",
-"lev": 3.09,
+"lev": 3.1,
 "maxExposureCr": 10.0
 },
 {
@@ -392,7 +392,7 @@
 "symbol": "AGI",
 "name": "Agi Greenpac Limited",
 "exchange": "NSE",
-"lev": 2.85,
+"lev": 2.86,
 "maxExposureCr": 2.0
 },
 {
@@ -1596,7 +1596,7 @@
 "symbol": "BIOCON",
 "name": "Biocon Limited",
 "exchange": "NSE",
-"lev": 4.63,
+"lev": 4.59,
 "maxExposureCr": 50.0
 },
 {
@@ -1618,42 +1618,42 @@
 "name": "Birlaslamc - Abslliquid(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "ABSLBANETF",
 "name": "Birlaslamc-Abslbanetf",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "ABSLNN50ET",
 "name": "Birlaslamc-Abslnn50et",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "BSLSENETFG",
 "name": "Birlaslamc-Bslsenetfg",
 "exchange": "NSE",
 "lev": 1.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "HEALTHY",
 "name": "Birlaslamc-Healthy",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "SILVER",
 "name": "Birlaslamc-Silver",
 "exchange": "NSE",
 "lev": 2.5,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "BSOFT",
@@ -1771,7 +1771,7 @@
 "symbol": "BORORENEW",
 "name": "Borosil Renewables Ltd",
 "exchange": "NSE",
-"lev": 2.96,
+"lev": 2.97,
 "maxExposureCr": 5.0
 },
 {
@@ -2325,7 +2325,7 @@
 "name": "Cpseetf",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "CRAFTSMAN",
@@ -2367,7 +2367,7 @@
 "name": "Crisil Limited",
 "exchange": "NSE",
 "lev": 3.33,
-"maxExposureCr": 10.0
+"maxExposureCr": 5.0
 },
 {
 "symbol": "CRIZAC",
@@ -2408,7 +2408,7 @@
 "symbol": "CYIENTDLM",
 "name": "Cyient Dlm Ltd",
 "exchange": "NSE",
-"lev": 2.3,
+"lev": 2.0,
 "maxExposureCr": 2.0
 },
 {
@@ -5216,7 +5216,7 @@
 "name": "Indraprastha Gas Limited",
 "exchange": "NSE",
 "lev": 3.33,
-"maxExposureCr": 10.0
+"maxExposureCr": 5.0
 },
 {
 "symbol": "INDRAMEDCO",
@@ -5593,8 +5593,8 @@
 "symbol": "JINDALSAW",
 "name": "Jindal Saw Limited",
 "exchange": "NSE",
-"lev": 2.76,
-"maxExposureCr": 10.0
+"lev": 2.75,
+"maxExposureCr": 5.0
 },
 {
 "symbol": "JSL",
@@ -5635,8 +5635,8 @@
 "symbol": "JKCEMENT",
 "name": "Jk Cement Limited",
 "exchange": "NSE",
-"lev": 3.38,
-"maxExposureCr": 10.0
+"lev": 3.33,
+"maxExposureCr": 5.0
 },
 {
 "symbol": "JKLAKSHMI",
@@ -5663,7 +5663,7 @@
 "symbol": "JMFINANCIL",
 "name": "Jm Financial Limited",
 "exchange": "NSE",
-"lev": 3.01,
+"lev": 3.02,
 "maxExposureCr": 5.0
 },
 {
@@ -6119,84 +6119,84 @@
 "name": "Kotak Nifty 100 Low Volatility 30 Etf",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "PSUBANK",
 "name": "Kotakmahindramutualfun",
 "exchange": "NSE",
-"lev": 3.69,
-"maxExposureCr": 1.0
+"lev": 3.7,
+"maxExposureCr": 10.0
 },
 {
 "symbol": "LIQUID1",
 "name": "Kotakmamc - Kotakliq(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "MIDCAP",
 "name": "Kotakmamc - Kotakmid50",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "SILVER1",
 "name": "Kotakmamc - Kotaksilve",
 "exchange": "NSE",
 "lev": 2.5,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "ALPHA",
 "name": "Kotakmamc-Kotakalpha",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "BANKNIFTY1",
 "name": "Kotakmamc-Kotakbketf",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "IT",
 "name": "Kotakmamc-Kotakit",
 "exchange": "NSE",
 "lev": 3.62,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "MNC",
 "name": "Kotakmamc-Kotakmnc",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NV20",
 "name": "Kotakmamc-Ktknv20etf",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "GOLD1",
 "name": "Kotakmutualfund-Gold",
 "exchange": "NSE",
 "lev": 3.33,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NIFTY1",
 "name": "Kotakniftyetf",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "KOTHARIPET",

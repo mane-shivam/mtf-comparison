@@ -1,6 +1,6 @@
 {
 "broker": "rupeezy",
-"fetchedAt": "2027-01-01T03:33:46Z",
+"fetchedAt": "2027-01-01T04:34:04Z",
 "count": 2248,
 "rows": [
 {
@@ -18283,15 +18283,6 @@
 "ownPct": 40.16
 },
 {
-"symbol": "TECHNOCRAF",
-"name": "TECHNOCRAFT VENTURES LTD",
-"isin": "INE1D0W01018",
-"exchange": "NSE",
-"type": "equity",
-"lev": 2.49,
-"ownPct": 40.16
-},
-{
 "symbol": "ZAGGLE",
 "name": "ZAGGLE PREPA OCEAN SER L",
 "isin": "INE07K301024",
@@ -19744,6 +19735,15 @@
 "symbol": "ELITECON",
 "name": "ELITECON INTERNATIONAL L",
 "isin": "INE669R01026",
+"exchange": "NSE",
+"type": "equity",
+"lev": 1.0,
+"ownPct": 100.0
+},
+{
+"symbol": "TECHNOCRAF",
+"name": "TECHNOCRAFT VENTURES LTD",
+"isin": "INE1D0W01018",
 "exchange": "NSE",
 "type": "equity",
 "lev": 1.0,
