@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T16:33:58Z",
+"fetchedAt": "2027-01-01T18:26:16Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T16:33:52Z",
+"fetchedAt": "2027-01-01T18:26:09Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T16:33:54Z",
+"fetchedAt": "2027-01-01T18:26:10Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T16:33:58Z",
-"count": 389,
+"fetchedAt": "2027-01-01T18:26:16Z",
+"count": 390,
 "error": null
 }
 },
@@ -2420,6 +2420,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_205_20261228_161425912_WEB.html"
 },
 {
+"symbol": "AURIONPRO",
+"date": "2027-01-27",
+"kind": "meeting",
+"title": "Results",
+"detail": "AURIONPRO SOLUTIONS LIMITED has informed the Exchange about Board Meeting to be held on 27-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2329_20270101_222331411_WEB.html"
+},
+{
 "symbol": "AVL",
 "date": "2026-12-31",
 "kind": "news",
@@ -4450,8 +4458,8 @@
 "kind": "news",
 "level": "watch",
 "title": "Material issue",
-"detail": "PC Jeweller Limited has informed regarding Outcome of the meeting of QIP Committee regarding closure of the Issue, Issue Price etc.",
-"link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_01012027204622_QIPCommitteeOutcome.pdf"
+"detail": "PC Jeweller Limited has informed regarding allotment of 36,73,46,936 equity shares & consequential changes in the paid-up equity share capital",
+"link": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_01012027224630_QIPCommitteeOutcomeAllotment.pdf"
 },
 {
 "symbol": "PFIZER",
