@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T10:01:43Z",
+"fetchedAt": "2027-01-01T10:15:53Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:01:37Z",
+"fetchedAt": "2027-01-01T10:15:46Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:01:38Z",
+"fetchedAt": "2027-01-01T10:15:47Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:01:43Z",
-"count": 364,
+"fetchedAt": "2027-01-01T10:15:53Z",
+"count": 366,
 "error": null
 }
 },
@@ -2112,6 +2112,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/AVTL_31122026120852_AVTL_ESG_Intimation_Signed.pdf"
 },
 {
+"symbol": "AETHER",
+"date": "2027-01-18",
+"kind": "meeting",
+"title": "Results",
+"detail": "Aether Industries Limited has informed the Exchange about Board Meeting to be held on Monday, January 18, 2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended on December 31, 2026 and ot",
+"link": "https://nsearchives.nseindia.in/corporate/AETHER_01012027153915_56.pdf"
+},
+{
 "symbol": "AGL",
 "date": "2026-12-30",
 "kind": "news",
@@ -3778,6 +3786,15 @@
 "title": "Director/KMP resigned",
 "detail": "Latent View Analytics Limited has informed the Exchange about Resignation of Director/KMP/SMP",
 "link": "https://nsearchives.nseindia.in/corporate/LATENTVIEW_ROID_106606_KMP_Doc.zip"
+},
+{
+"symbol": "LAXMIINDIA",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Laxmi India Finance Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/LAXMIINDIA_01012027153230_Credit_rating_intimation.pdf"
 },
 {
 "symbol": "LEMONTREE",
