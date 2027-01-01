@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T13:00:31Z",
+"fetchedAt": "2027-01-01T13:15:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:00:25Z",
+"fetchedAt": "2027-01-01T13:15:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:00:26Z",
+"fetchedAt": "2027-01-01T13:15:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:00:31Z",
-"count": 377,
+"fetchedAt": "2027-01-01T13:15:29Z",
+"count": 380,
 "error": null
 }
 },
@@ -2797,6 +2797,14 @@
 "level": "watch"
 },
 {
+"symbol": "DMART",
+"date": "2027-01-09",
+"kind": "meeting",
+"title": "Results",
+"detail": "AVENUE SUPERMARTS LIMITED has informed the Exchange about Board Meeting to be held on 09-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_14711_20270101_183845937_WEB.html"
+},
+{
 "symbol": "DNAMEDIA",
 "date": "2026-12-29",
 "kind": "news",
@@ -4135,6 +4143,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/CREDONSE_29122026161347_20261229_Intimation_GST_Order.pdf"
 },
 {
+"symbol": "MUTHOOTCAP",
+"date": "2027-01-25",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the unaudited financial results for the Quarter and Nine-months ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/MUTHOOTCAPS_01012027184037_Prior_Intimation_BM_MCSL.pdf"
+},
+{
 "symbol": "MUTHOOTFIN",
 "date": "2026-12-29",
 "kind": "news",
@@ -4489,6 +4505,15 @@
 "title": "Results",
 "detail": "RANE HOLDINGS LIMITED has informed the Exchange about Board Meeting to be held on 12-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_358_20261230_194804354_WEB.html"
+},
+{
+"symbol": "RHL",
+"date": "2027-01-01",
+"kind": "news",
+"title": "Financial-results clarification \u2014 verify",
+"detail": "The Exchange had sought clarification from Robust Hotels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company ",
+"link": "https://nsearchives.nseindia.in/corporate/ROBUSTHOTELS_15122026124443_NSEqueryclarification14022026signed.pdf",
+"level": "watch"
 },
 {
 "symbol": "RICOAUTO",
