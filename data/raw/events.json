@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T10:18:18Z",
+"fetchedAt": "2027-01-01T10:34:02Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:18:13Z",
+"fetchedAt": "2027-01-01T10:33:56Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:18:13Z",
+"fetchedAt": "2027-01-01T10:33:57Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T10:18:18Z",
-"count": 367,
+"fetchedAt": "2027-01-01T10:34:02Z",
+"count": 368,
 "error": null
 }
 },
@@ -2116,8 +2116,8 @@
 "date": "2027-01-18",
 "kind": "meeting",
 "title": "Results",
-"detail": "Aether Industries Limited has informed the Exchange about Board Meeting to be held on Monday, January 18, 2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended on December 31, 2026 and ot",
-"link": "https://nsearchives.nseindia.in/corporate/AETHER_01012027153915_56.pdf"
+"detail": "Aether Industries Limited has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_20333_20270101_154928752_WEB.html"
 },
 {
 "symbol": "AGL",
@@ -3451,6 +3451,15 @@
 "title": "Regulatory/tax order",
 "detail": "India Glycols Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/INDIAGLYCO_31122026154912_Reg_30_GST_Final.pdf"
+},
+{
+"symbol": "INDIANHUME",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Indian Hume Pipe Company Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/SHARES_01012027155851_INTIMATIONGSTORDERPUNEREGULATION30-31-12-2026.pdf"
 },
 {
 "symbol": "INDIGO",
