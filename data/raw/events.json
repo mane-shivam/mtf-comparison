@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T06:15:27Z",
+"fetchedAt": "2027-01-01T06:34:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:15:22Z",
+"fetchedAt": "2027-01-01T06:34:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:15:23Z",
+"fetchedAt": "2027-01-01T06:34:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:15:27Z",
-"count": 348,
+"fetchedAt": "2027-01-01T06:34:29Z",
+"count": 353,
 "error": null
 }
 },
@@ -2207,6 +2207,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ANURAS_30122026201311_ARILSLDSTX20261230086CreditRatingIntimation.pdf"
 },
 {
+"symbol": "APTECHT",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Director/KMP resigned",
+"detail": "Aptech Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+"link": "https://nsearchives.nseindia.in/corporate/APTECHT_ROID_106665_KMP_Doc.zip"
+},
+{
 "symbol": "ARE&M",
 "date": "2026-12-30",
 "kind": "news",
@@ -2736,6 +2745,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_29122026110201_29-12-26-DISC_30-SIGNED.pdf"
 },
 {
+"symbol": "DOLATALGO",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Dolat Algotech Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_01012027114701_01-01-2027-CP-CREDIT_RATING-signed.pdf"
+},
+{
 "symbol": "DPSCLTD",
 "date": "2026-12-30",
 "kind": "news",
@@ -2907,6 +2925,15 @@
 "title": "Credit rating update",
 "detail": "Fine Organic Industries Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/FINEORG_29122026153719_FOILCreditintimation.pdf"
+},
+{
+"symbol": "FINKURVE",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Finkurve Financial Services Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/FINKURVE_01012027120139_Credit_Rating.pdf"
 },
 {
 "symbol": "FRACTAL",
@@ -3918,6 +3945,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/MOIL_30122026160952_MOIL_30122026_Tax.pdf"
 },
 {
+"symbol": "MONARCH",
+"date": "2027-01-11",
+"kind": "action",
+"title": "Split",
+"detail": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=MONARCH"
+},
+{
 "symbol": "MONEYBOXX",
 "date": "2026-12-30",
 "kind": "meeting",
@@ -4399,6 +4434,14 @@
 "title": "Regulatory/tax order",
 "detail": "Schaeffler India Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/SCHAEFFLERUSER1_29122026233240_Schaeffler_Reg30_IntimationofPenalty_Dec292026.pdf"
+},
+{
+"symbol": "SCPL",
+"date": "2027-01-07",
+"kind": "action",
+"title": "Split",
+"detail": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+"link": "https://www.nseindia.com/get-quotes/equity?symbol=SCPL"
 },
 {
 "symbol": "SECMARK",
