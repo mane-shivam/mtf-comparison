@@ -1,6 +1,6 @@
 {
 "broker": "kotak",
-"fetchedAt": "2027-01-01T09:33:01Z",
+"fetchedAt": "2027-01-01T10:01:11Z",
 "count": 1754,
 "rows": [
 {
@@ -9094,7 +9094,7 @@
 "name": "Relcapamc - Netfgilt5y(Fresh Mtf Buying Is Not Allowed)",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "RIIL",
@@ -11558,49 +11558,49 @@
 "name": "Utiamc-Silveretf",
 "exchange": "NSE",
 "lev": 2.5,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "BANKBETA",
 "name": "Utiamc-Utibanketf",
 "exchange": "NSE",
 "lev": 3.77,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NEXT50BETA",
 "name": "Utiamc-Utinext50",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "NIFTYBETA",
 "name": "Utiamc-Utiniftetf",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "SENSEXBETA",
 "name": "Utiamc-Utisensetf",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "SNXT50BETA",
 "name": "Utiamc-Utisxn50",
 "exchange": "NSE",
 "lev": 5.0,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "GOLDBETA",
 "name": "Utimutualfund-Utigol",
 "exchange": "NSE",
 "lev": 3.33,
-"maxExposureCr": 1.0
+"maxExposureCr": 10.0
 },
 {
 "symbol": "UTKARSHBNK",

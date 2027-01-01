@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T09:45:29Z",
+"fetchedAt": "2027-01-01T10:01:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:45:24Z",
+"fetchedAt": "2027-01-01T10:01:37Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:45:25Z",
+"fetchedAt": "2027-01-01T10:01:38Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:45:29Z",
-"count": 362,
+"fetchedAt": "2027-01-01T10:01:43Z",
+"count": 364,
 "error": null
 }
 },
@@ -2198,6 +2198,15 @@
 "level": "watch"
 },
 {
+"symbol": "ANSALAPI",
+"date": "2027-01-01",
+"kind": "news",
+"title": "Financial-results clarification \u2014 verify",
+"detail": "The Exchange had sought clarification from Ansal Properties & Infrastructure Limited for the quarter ended 30-Jun-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis o",
+"link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_24122026125716_delay_in_FR_signed.pdf",
+"level": "watch"
+},
+{
 "symbol": "ANURAS",
 "date": "2026-12-30",
 "kind": "news",
@@ -4194,6 +4203,15 @@
 "title": "Results",
 "detail": "NUVOCO VISTAS CORPORATION LIMITED has informed the Exchange about Board Meeting to be held on 20-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_19867_20261231_120356778_WEB.html"
+},
+{
+"symbol": "OLECTRA",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Olectra Greentech Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/OLECTRA_01012027152602_creditrating.pdf"
 },
 {
 "symbol": "OSIAHYPER",
