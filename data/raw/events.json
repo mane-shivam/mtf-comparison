@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T15:45:47Z",
+"fetchedAt": "2027-01-01T16:00:26Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T15:45:41Z",
+"fetchedAt": "2027-01-01T16:00:20Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T15:45:42Z",
+"fetchedAt": "2027-01-01T16:00:21Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T15:45:47Z",
-"count": 388,
+"fetchedAt": "2027-01-01T16:00:26Z",
+"count": 389,
 "error": null
 }
 },
@@ -3259,7 +3259,7 @@
 "kind": "meeting",
 "title": "Results",
 "detail": "GUJARAT VICTORY FORGINGS LIMITED has informed the Exchange about Board Meeting to be held on 02-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_153745295_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_28283_20261229_155230071_WEB.html"
 },
 {
 "symbol": "GVPIL",
@@ -3869,7 +3869,7 @@
 "kind": "meeting",
 "title": "Fund raising",
 "detail": "Kohinoor Foods Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to consider and approve Fund raising/Other business.",
-"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_184752850_WEB.html"
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_374_20261223_185441947_WEB.html"
 },
 {
 "symbol": "KOKUYOCMLN",
@@ -5148,6 +5148,15 @@
 "title": "Litigation",
 "detail": "TVS Electronics Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
 "link": "https://nsearchives.nseindia.in/corporate/TVSELECT_29122026204330_Update_Pending_Litigation_PF_29122026_sd.pdf"
+},
+{
+"symbol": "TVSSCS",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Tvs Supply Chain Solutions Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_01012027212715_SE_Disclosure___SCS__December_31___orders_signed.pdf"
 },
 {
 "symbol": "TVSSCS",
