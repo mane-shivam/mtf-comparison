@@ -6,7 +6,7 @@ from unittest import TestCase
 
 from scrapers.var_validation import (AlternateBatch, VarValidationError, refresh_var,
                                      review_manual_import, validate_var)
-from test_var_validation import DAY, NOW, Response, mkrow, url
+from tests.test_var_validation import DAY, NOW, Response, mkrow, url
 
 
 def reviewed(batch=6, **kwargs):
