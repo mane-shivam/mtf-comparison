@@ -1,13 +1,5 @@
 [
 {
-"symbol": "ZETWERK",
-"name": "Zetwerk Manufacturing Businesses Limited",
-"level": "good",
-"text": "At a 52-week high (₹244.76)",
-"link": null,
-"at": "2026-12-22T03:46:32Z"
-},
-{
 "symbol": "SBCL",
 "name": "Shivalik Bimetal Controls Limited",
 "level": "watch",
@@ -4798,5 +4790,13 @@
 "text": "High volume with high delivery: 2.2× usual volume, 52% delivered (usually 41%)",
 "link": null,
 "at": "2027-01-01T11:35:27Z"
+},
+{
+"symbol": "SBIN",
+"name": "State Bank of India",
+"level": "watch",
+"text": "Regulatory/tax order (1 Jan)",
+"link": "https://nsearchives.nseindia.in/corporate/SBIN1_01012027203506_BSE_NSE_01012027_dsc.pdf",
+"at": "2027-01-01T15:16:46Z"
 }
 ]

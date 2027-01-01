@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T15:00:30Z",
+"fetchedAt": "2027-01-01T15:15:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T15:00:23Z",
+"fetchedAt": "2027-01-01T15:15:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T15:00:24Z",
+"fetchedAt": "2027-01-01T15:15:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T15:00:30Z",
-"count": 385,
+"fetchedAt": "2027-01-01T15:15:29Z",
+"count": 386,
 "error": null
 }
 },
@@ -4702,6 +4702,15 @@
 "title": "Results",
 "detail": "SBFC Finance Limited has informed the Exchange about Board Meeting to be held on 23-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21352_WebXMLFile_20261228_201802490.xml"
+},
+{
+"symbol": "SBIN",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "State Bank Of India has informed the Exchange about Action(s) initiated or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/SBIN1_01012027203506_BSE_NSE_01012027_dsc.pdf"
 },
 {
 "symbol": "SCHAEFFLER",
