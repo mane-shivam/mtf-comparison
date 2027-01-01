@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T09:00:33Z",
+"fetchedAt": "2027-01-01T09:15:28Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:00:28Z",
+"fetchedAt": "2027-01-01T09:15:23Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:00:29Z",
+"fetchedAt": "2027-01-01T09:15:24Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T09:00:33Z",
-"count": 358,
+"fetchedAt": "2027-01-01T09:15:28Z",
+"count": 359,
 "error": null
 }
 },
@@ -3208,6 +3208,14 @@
 "title": "Results",
 "detail": "HEG Advanced Materials Limited has informed the Exchange about Board Meeting to be held on 01-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended September 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1202_20261229_205649746_WEB.html"
+},
+{
+"symbol": "HEGAM",
+"date": "2027-01-01",
+"kind": "result",
+"title": "Results out",
+"detail": "HEG Advanced Materials Limited has informed the Exchange regarding Outcome of Board Meeting held on January 01, 2027 pertaining to approval of revised Unaudited Consolidated Financial Results of the Company for the quarter and half year end",
+"link": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027144113_BM_outcome01012027.pdf"
 },
 {
 "symbol": "HEGRAPHITE",
