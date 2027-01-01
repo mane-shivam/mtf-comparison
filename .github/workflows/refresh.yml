@@ -4,10 +4,11 @@ on:
   schedule:
     # Every 15 minutes 07:00-22:00 IST, none overnight (Kotak's funds API is down for maintenance then, and
     # the Rupeezy session ends overnight). GitHub cron is UTC (IST - 5:30) and often starts a few minutes late.
-    # The :30 run is a full refresh; the others are light (see "Full or light" below).
-    - cron: "30,45 1 * * *"         # 07:00, 07:15 IST
-    - cron: "0,15,30,45 2-15 * * *" # 07:30-21:45 IST
-    - cron: "0,15,30 16 * * *"      # 21:30-22:00 IST
+    # Separate cron identities preserve intended mode even when GitHub starts a runner late.
+    - cron: "30 1-16 * * *"         # Full: 07:00-22:00 IST on the hour
+    - cron: "45 1 * * *"            # Light: 07:15 IST
+    - cron: "0,15,45 2-15 * * *"    # Light: 07:30-21:15 IST
+    - cron: "0,15 16 * * *"         # Light: 21:30-21:45 IST
   workflow_dispatch:       # the keeper, the site's Refresh button, or GitHub's "Run workflow"
     inputs:
       full:
@@ -42,9 +43,25 @@ jobs:
       # rarely change within the hour, and fetching them every 15 minutes risks being blocked.
       - name: Full or light
         id: mode
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE_EXPR: ${{ github.event.schedule }}
+          REQUESTED_FULL: ${{ inputs.full }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then full="${{ inputs.full }}"
-          else m=$(date -u +%M); m=$((10#$m)); if [ $m -ge 25 ] && [ $m -le 40 ]; then full=true; else full=false; fi; fi
+          case "$EVENT_NAME" in
+            workflow_dispatch)
+              case "$REQUESTED_FULL" in
+                true|false) full="$REQUESTED_FULL" ;;
+                *) echo "Unknown explicit refresh mode" >&2; exit 1 ;;
+              esac ;;
+            schedule)
+              case "$SCHEDULE_EXPR" in
+                "30 1-16 * * *") full=true ;;
+                "45 1 * * *"|"0,15,45 2-15 * * *"|"0,15 16 * * *") full=false ;;
+                *) echo "Unknown refresh schedule" >&2; exit 1 ;;
+              esac ;;
+            *) echo "Unknown refresh event" >&2; exit 1 ;;
+          esac
           echo "full=$full" >> "$GITHUB_OUTPUT"
           echo "Full refresh: $full"
 
