@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T04:34:13Z",
+"fetchedAt": "2027-01-01T04:45:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T04:34:08Z",
+"fetchedAt": "2027-01-01T04:45:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T04:34:09Z",
+"fetchedAt": "2027-01-01T04:45:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T04:34:13Z",
-"count": 341,
+"fetchedAt": "2027-01-01T04:45:29Z",
+"count": 344,
 "error": null
 }
 },
@@ -3371,6 +3371,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2603_20261229_112601001_WEB.html"
 },
 {
+"symbol": "INTEGRIS",
+"date": "2027-01-01",
+"kind": "news",
+"title": "Financial-results clarification \u2014 verify",
+"detail": "The Exchange has sought clarification from Integris Medtech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Compa",
+"link": "-",
+"level": "watch"
+},
+{
 "symbol": "INTERARCH",
 "date": "2026-12-30",
 "kind": "news",
@@ -3481,6 +3490,14 @@
 "title": "Credit rating update",
 "detail": "Jio Platforms Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/JPL2026_30122026202411_SE_CreditRating.pdf"
+},
+{
+"symbol": "JPPOWER",
+"date": "2027-01-18",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/JPPOWER_01012027101147_Intimation.pdf"
 },
 {
 "symbol": "JSWCEMENT",
@@ -3931,6 +3948,15 @@
 "title": "Regulatory/tax order",
 "detail": "Muthoot Finance Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/MUTHOOTFIN_29122026180038_Order.pdf"
+},
+{
+"symbol": "NAGAFERT",
+"date": "2027-01-01",
+"kind": "news",
+"title": "Financial-results clarification \u2014 verify",
+"detail": "The Exchange has sought clarification from Nagarjuna Fertilizers and Chemicals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis",
+"link": "-",
+"level": "watch"
 },
 {
 "symbol": "NAM-INDIA",
