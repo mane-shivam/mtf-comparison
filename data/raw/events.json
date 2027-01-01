@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T13:34:21Z",
+"fetchedAt": "2027-01-01T13:45:28Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:34:15Z",
+"fetchedAt": "2027-01-01T13:45:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:34:16Z",
+"fetchedAt": "2027-01-01T13:45:23Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T13:34:21Z",
-"count": 382,
+"fetchedAt": "2027-01-01T13:45:28Z",
+"count": 383,
 "error": null
 }
 },
@@ -3038,6 +3038,15 @@
 "title": "Regulatory/tax order",
 "detail": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
 "link": "https://nsearchives.nseindia.in/corporate/GALAXYSURF_31122026164447_GIDCds.pdf"
+},
+{
+"symbol": "GANECOS",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Ganesha Ecosphere Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/GANECOS_01012027190513_intimation_s.pdf"
 },
 {
 "symbol": "GANGAFORGE",
