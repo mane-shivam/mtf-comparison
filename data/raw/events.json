@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T04:45:29Z",
+"fetchedAt": "2027-01-01T05:00:27Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T04:45:25Z",
+"fetchedAt": "2027-01-01T05:00:21Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T04:45:26Z",
+"fetchedAt": "2027-01-01T05:00:22Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T04:45:29Z",
-"count": 344,
+"fetchedAt": "2027-01-01T05:00:27Z",
+"count": 345,
 "error": null
 }
 },
@@ -3235,6 +3235,15 @@
 },
 {
 "symbol": "ICICIGI",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "ICICI Lombard General Insurance Company Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/ICICIGI_01012027101355_SE_Intimation_Tamil_Nadu.pdf"
+},
+{
+"symbol": "ICICIGI",
 "date": "2027-01-13",
 "kind": "meeting",
 "title": "Results",
@@ -3496,8 +3505,8 @@
 "date": "2027-01-18",
 "kind": "meeting",
 "title": "Results",
-"detail": "To consider and approve the financial results for the period ended December 31, 2026",
-"link": "https://nsearchives.nseindia.in/corporate/JPPOWER_01012027101147_Intimation.pdf"
+"detail": "JAIPRAKASH POWER VENTURES LIMITED has informed the Exchange about Board Meeting to be held on 18-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2272_20270101_102044874_WEB.html"
 },
 {
 "symbol": "JSWCEMENT",
