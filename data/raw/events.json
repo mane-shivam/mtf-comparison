@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T06:34:29Z",
+"fetchedAt": "2027-01-01T06:45:31Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:34:23Z",
+"fetchedAt": "2027-01-01T06:45:26Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:34:24Z",
+"fetchedAt": "2027-01-01T06:45:27Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:34:29Z",
-"count": 353,
+"fetchedAt": "2027-01-01T06:45:31Z",
+"count": 354,
 "error": null
 }
 },
@@ -2509,6 +2509,15 @@
 "title": "Results",
 "detail": "BLUE STAR LIMITED has informed the Exchange about Board Meeting to be held on 28-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1898_20261228_174040624_WEB.html"
+},
+{
+"symbol": "BOMDYEING",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Bombay Dyeing & Mfg Company Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/Savita_01012027120512_SE_Disclosure_Signed.pdf"
 },
 {
 "symbol": "BOROSCI",
