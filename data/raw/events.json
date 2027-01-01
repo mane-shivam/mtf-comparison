@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-01T06:00:42Z",
+"fetchedAt": "2027-01-01T06:15:27Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:00:37Z",
+"fetchedAt": "2027-01-01T06:15:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:00:38Z",
+"fetchedAt": "2027-01-01T06:15:23Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-01T06:00:42Z",
-"count": 346,
+"fetchedAt": "2027-01-01T06:15:27Z",
+"count": 348,
 "error": null
 }
 },
@@ -2961,6 +2961,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_31122026161001_Disclosure_under_Regulation_30_-_31_December_2026.pdf"
 },
 {
+"symbol": "GLAXO",
+"date": "2027-01-01",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "GlaxoSmithKline Pharmaceuticals Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/GLAXO1924_01012027113507_Disclosure_under_Regulation_30_-_Uttar_Pradesh_FY_2022-23.pdf"
+},
+{
 "symbol": "GLOBUSSPR",
 "date": "2027-01-21",
 "kind": "meeting",
@@ -4390,6 +4399,15 @@
 "title": "Regulatory/tax order",
 "detail": "Schaeffler India Limited has informed the Exchange about Action(s) initiated or orders passed",
 "link": "https://nsearchives.nseindia.in/corporate/SCHAEFFLERUSER1_29122026233240_Schaeffler_Reg30_IntimationofPenalty_Dec292026.pdf"
+},
+{
+"symbol": "SECMARK",
+"date": "2027-01-01",
+"kind": "news",
+"title": "Financial-results clarification \u2014 verify",
+"detail": "The Exchange had sought clarification from Secmark Consultancy Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Co",
+"link": "https://nsearchives.nseindia.in/corporate/SECMARK_31122026181110_20261231_SCL_NSE_Query.pdf",
+"level": "watch"
 },
 {
 "symbol": "SETL",
