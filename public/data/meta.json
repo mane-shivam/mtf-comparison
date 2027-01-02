@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2027-01-02T02:46:44Z",
+  "generatedAt": "2027-01-02T03:02:12Z",
   "surveillance": {
-    "fetchedAt": "2027-01-02T02:45:22Z",
+    "fetchedAt": "2027-01-02T03:00:47Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 426,
-        "fetchedAt": "2027-01-02T02:45:22Z",
+        "fetchedAt": "2027-01-02T03:00:47Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2027-01-02T02:45:26Z",
+    "fetchedAt": "2027-01-02T03:00:54Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T02:45:23Z",
+        "fetchedAt": "2027-01-02T03:00:47Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T02:45:24Z",
+        "fetchedAt": "2027-01-02T03:00:48Z",
         "error": null
       },
       "events": {
-        "status": "stale",
-        "fetchedAt": "2027-01-01T21:55:56Z",
+        "status": "ok",
+        "fetchedAt": "2027-01-02T03:00:54Z",
         "count": 329,
-        "error": "Expecting value: line 2 column 1 (char 1)"
+        "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2027-01-02T02:46:44Z",
+    "fetchedAt": "2027-01-02T03:02:12Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T02:46:44Z",
+        "fetchedAt": "2027-01-02T03:02:12Z",
         "error": null
       },
       "var": {
