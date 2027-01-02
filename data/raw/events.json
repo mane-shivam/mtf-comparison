@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T06:00:28Z",
+"fetchedAt": "2027-01-02T06:15:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T06:00:22Z",
+"fetchedAt": "2027-01-02T06:15:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T06:00:23Z",
+"fetchedAt": "2027-01-02T06:15:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T06:00:28Z",
-"count": 334,
+"fetchedAt": "2027-01-02T06:15:33Z",
+"count": 335,
 "error": null
 }
 },
@@ -2520,7 +2520,7 @@
 "level": "watch",
 "title": "Litigation",
 "detail": "Birla Corporation Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-"link": "https://nsearchives.nseindia.in/corporate/BIRLACORP1_02012027112019_SE_intimation02012027_RCCPL.pdf"
+"link": "https://nsearchives.nseindia.in/corporate/BIRLACORP1_02012027113400_SE_intimation__02012027.pdf"
 },
 {
 "symbol": "BKMINDST",
@@ -3635,6 +3635,15 @@
 "title": "Results",
 "detail": "Kotak Mahindra Bank Limited has informed the Exchange about Board Meeting to be held on 23-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1118_20261224_174535780_WEB.html"
+},
+{
+"symbol": "KTKBANK",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "The Karnataka Bank Limited has informed the Exchange about imposition of monetary penalty by RBI",
+"link": "https://nsearchives.nseindia.in/corporate/KTKBANK_02012027114243_PenaltySD.pdf"
 },
 {
 "symbol": "LALPATHLAB",
