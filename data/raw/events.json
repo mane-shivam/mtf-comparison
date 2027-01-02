@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T07:00:28Z",
+"fetchedAt": "2027-01-02T07:15:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T07:00:22Z",
+"fetchedAt": "2027-01-02T07:15:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T07:00:24Z",
+"fetchedAt": "2027-01-02T07:15:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T07:00:28Z",
-"count": 335,
+"fetchedAt": "2027-01-02T07:15:29Z",
+"count": 336,
 "error": null
 }
 },
@@ -2960,6 +2960,15 @@
 "title": "Auditor change",
 "detail": "Ganga Forging Limited has informed the Exchange regarding Change in Auditors of the company.",
 "link": "https://nsearchives.nseindia.in/corporate/GANGAFORGE_31122026162117_Intimation_to_NSE_for_Resignation_of_Internal_Auditor_Signed.pdf"
+},
+{
+"symbol": "GAYAHWS",
+"date": "2027-01-02",
+"kind": "news",
+"level": "alert",
+"title": "Payment default",
+"detail": "Gayatri Highways Limited has informed the Exchange about Disclosure of defaults on payment of interest/ repayment of principal amount on loans from financial institutions",
+"link": "https://nsearchives.nseindia.in/corporate/GAYAHWS_02012027123253_GHL_-_Bank_repayment_default_intimation_Quarterly_31122026.pdf"
 },
 {
 "symbol": "GERMAN",
