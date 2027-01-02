@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T10:15:27Z",
+"fetchedAt": "2027-01-02T10:34:05Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T10:15:23Z",
+"fetchedAt": "2027-01-02T10:34:00Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T10:15:24Z",
+"fetchedAt": "2027-01-02T10:34:01Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T10:15:27Z",
-"count": 339,
+"fetchedAt": "2027-01-02T10:34:05Z",
+"count": 340,
 "error": null
 }
 },
@@ -4325,6 +4325,15 @@
 "title": "Credit rating update",
 "detail": "Rajshree Polypack Limited has informed the Exchange that the credit ratings assigned to the Company are placed on Rating Watch, with no change in the Ratings.",
 "link": "https://nsearchives.nseindia.in/corporate/RPPL_01012027171330_RPPL_NSE_Intimation_-_Credit_Ratings.pdf"
+},
+{
+"symbol": "RPTECH",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Rashi Peripherals Limited has informed the Exchange about order passed on 31st December, 2026 by Additional Commissioner of Customs, Adjudication (Import), which was received by the Company on 1st January, 2027, as per details attached.",
+"link": "https://nsearchives.nseindia.in/corporate/RASHI2024_02012027155859_BSE_NSE_intimation_Customs_order_02-01-2027.pdf"
 },
 {
 "symbol": "RVNL",
