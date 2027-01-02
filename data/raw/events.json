@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T14:45:30Z",
+"fetchedAt": "2027-01-02T15:00:33Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T14:45:25Z",
+"fetchedAt": "2027-01-02T15:00:28Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T14:45:26Z",
+"fetchedAt": "2027-01-02T15:00:29Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T14:45:30Z",
-"count": 347,
+"fetchedAt": "2027-01-02T15:00:33Z",
+"count": 348,
 "error": null
 }
 },
@@ -3637,6 +3637,14 @@
 "title": "Results",
 "detail": "KANSAI NEROLAC PAINTS LIMITED has informed the Exchange about Board Meeting to be held on 03-Feb-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_1149_20261228_171656600_WEB.html"
+},
+{
+"symbol": "KARURVYSYA",
+"date": "2027-01-28",
+"kind": "meeting",
+"title": "Results",
+"detail": "To consider and approve the financial results for the period ended December 31, 2026",
+"link": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_02012027202312_Prior_Intimation_of_Board_Meeting_DSC.pdf"
 },
 {
 "symbol": "KFINTECH",
