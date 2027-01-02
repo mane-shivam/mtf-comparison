@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T08:35:28Z",
+"fetchedAt": "2027-01-02T08:45:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T08:35:22Z",
+"fetchedAt": "2027-01-02T08:45:25Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T08:35:23Z",
+"fetchedAt": "2027-01-02T08:45:26Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T08:35:28Z",
-"count": 338,
+"fetchedAt": "2027-01-02T08:45:30Z",
+"count": 339,
 "error": null
 }
 },
@@ -3662,6 +3662,14 @@
 "title": "Regulatory/tax order",
 "detail": "The Karnataka Bank Limited has informed the Exchange about imposition of monetary penalty by RBI",
 "link": "https://nsearchives.nseindia.in/corporate/KTKBANK_02012027114243_PenaltySD.pdf"
+},
+{
+"symbol": "LALBABA",
+"date": "2027-01-06",
+"kind": "meeting",
+"title": "Results",
+"detail": "LALBABA ENGINEERING LIMITED has informed the Exchange about Board Meeting to be held on 06-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Half Yearly ended September 2026 .",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_27052_20270102_140854667_WEB.html"
 },
 {
 "symbol": "LALPATHLAB",
