@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T05:45:26Z",
+"fetchedAt": "2027-01-02T06:00:28Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T05:45:21Z",
+"fetchedAt": "2027-01-02T06:00:22Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T05:45:22Z",
+"fetchedAt": "2027-01-02T06:00:23Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T05:45:26Z",
-"count": 331,
+"fetchedAt": "2027-01-02T06:00:28Z",
+"count": 334,
 "error": null
 }
 },
@@ -2514,6 +2514,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/BIOCON_31122026184702_SEIntimationCreditRating.pdf"
 },
 {
+"symbol": "BIRLACORPN",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Litigation",
+"detail": "Birla Corporation Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+"link": "https://nsearchives.nseindia.in/corporate/BIRLACORP1_02012027112019_SE_intimation02012027_RCCPL.pdf"
+},
+{
 "symbol": "BKMINDST",
 "date": "2027-01-02",
 "kind": "meeting",
@@ -3553,6 +3562,14 @@
 "link": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_31122026194615_STX_TAX_311226.pdf"
 },
 {
+"symbol": "KABRAEXTRU",
+"date": "2027-01-15",
+"kind": "meeting",
+"title": "Results",
+"detail": "KABRA EXTRUSION TECHNIK LIMITED has informed the Exchange about Board Meeting to be held on 15-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_690_20270102_112450962_WEB.html"
+},
+{
 "symbol": "KAMAHOLD",
 "date": "2027-01-01",
 "kind": "action",
@@ -3737,6 +3754,15 @@
 "title": "Results",
 "detail": "Mahindra Logistics Limited has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_15563_20261228_132101311_WEB.html"
+},
+{
+"symbol": "MAITHANALL",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Maithan Alloys Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/MAITHANALL_02012027112511_CARERating.pdf"
 },
 {
 "symbol": "MANIKA",
