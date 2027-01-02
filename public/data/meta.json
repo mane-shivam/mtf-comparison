@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2027-01-02T06:16:51Z",
+  "generatedAt": "2027-01-02T06:35:58Z",
   "surveillance": {
-    "fetchedAt": "2027-01-02T06:15:27Z",
+    "fetchedAt": "2027-01-02T06:34:00Z",
     "sources": {
       "NSE": {
         "status": "ok",
         "count": 426,
-        "fetchedAt": "2027-01-02T06:15:27Z",
+        "fetchedAt": "2027-01-02T06:34:00Z",
         "error": null
       }
     }
   },
   "events": {
-    "fetchedAt": "2027-01-02T06:15:33Z",
+    "fetchedAt": "2027-01-02T06:34:07Z",
     "sources": {
       "ban": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T06:15:28Z",
+        "fetchedAt": "2027-01-02T06:34:00Z",
         "error": null
       },
       "bands": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T06:15:29Z",
+        "fetchedAt": "2027-01-02T06:34:01Z",
         "error": null
       },
       "events": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T06:15:33Z",
+        "fetchedAt": "2027-01-02T06:34:07Z",
         "count": 335,
         "error": null
       }
     }
   },
   "market": {
-    "fetchedAt": "2027-01-02T06:16:51Z",
+    "fetchedAt": "2027-01-02T06:35:58Z",
     "sources": {
       "prices": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T06:16:51Z",
+        "fetchedAt": "2027-01-02T06:35:54Z",
         "error": null
       },
       "var": {
@@ -50,35 +50,35 @@
         "sha256": "b217a687cc3ef82e598bfce08a0e8d3020bfb6e521e3473543c5699cf5e40189",
         "count": 5013,
         "lastSuccessAt": "2026-12-31T15:36:29Z",
-        "assessmentAt": "2027-01-02T05:37:16Z",
+        "assessmentAt": "2027-01-02T06:35:54Z",
         "sourceAttempted": false,
         "attemptedAt": "2026-12-31T16:36:18Z"
       },
       "mwpl": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T05:37:17Z",
+        "fetchedAt": "2027-01-02T06:35:55Z",
         "error": null
       },
       "deliv": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T05:37:17Z",
+        "fetchedAt": "2027-01-02T06:35:55Z",
         "error": null
       },
       "deals": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T05:37:18Z",
+        "fetchedAt": "2027-01-02T06:35:56Z",
         "error": null
       },
       "pledge": {
         "status": "ok",
-        "fetchedAt": "2027-01-02T05:37:20Z",
+        "fetchedAt": "2027-01-02T06:35:58Z",
         "error": null
       }
     }
   },
   "brokers": {
     "kotak": {
-      "fetchedAt": "2027-01-02T05:34:45Z",
+      "fetchedAt": "2027-01-02T06:33:32Z",
       "count": 1754,
       "status": "ok",
       "error": null,
@@ -88,7 +88,7 @@
       "fetchedAt": "2027-01-02T04:33:56Z",
       "count": 2250,
       "status": "stale",
-      "error": "502 for https://rupeezy.in/api/mtf-stocks?page=21&pageSize=100&search=",
+      "error": "502 for https://rupeezy.in/api/mtf-stocks?page=10&pageSize=100&search=",
       "matched": 2250
     }
   },
