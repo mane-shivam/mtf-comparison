@@ -1,21 +1,21 @@
 {
-"fetchedAt": "2027-01-01T21:55:56Z",
+"fetchedAt": "2027-01-02T01:34:43Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-01T21:55:51Z",
+"fetchedAt": "2027-01-02T01:34:39Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-01T21:55:52Z",
+"fetchedAt": "2027-01-02T01:34:40Z",
 "error": null
 },
 "events": {
-"status": "ok",
+"status": "stale",
 "fetchedAt": "2027-01-01T21:55:56Z",
 "count": 329,
-"error": null
+"error": "Expecting value: line 2 column 1 (char 1)"
 }
 },
 "ban": {
