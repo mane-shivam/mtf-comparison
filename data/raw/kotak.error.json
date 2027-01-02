@@ -1,0 +1,5 @@
+{
+ "broker": "kotak",
+ "attemptedAt": "2027-01-02T12:30:24Z",
+ "error": "HTTPSConnectionPool(host='www.kotakneo.com', port=443): Read timed out. (read timeout=30)"
+}
