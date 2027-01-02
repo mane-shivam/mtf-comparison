@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T12:45:29Z",
+"fetchedAt": "2027-01-02T13:00:30Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T12:45:23Z",
+"fetchedAt": "2027-01-02T13:00:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T12:45:25Z",
+"fetchedAt": "2027-01-02T13:00:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T12:45:29Z",
-"count": 345,
+"fetchedAt": "2027-01-02T13:00:30Z",
+"count": 346,
 "error": null
 }
 },
@@ -4914,6 +4914,15 @@
 "title": "Material issue",
 "detail": "Veefin Solutions Limited has informed regarding the Order of the Regional Director confirming the Scheme of Amalgamation between Nityo Tech Private Limited (NTPL or Transferor Company) with White Rivers Media Solutions Limited (WRM or Trans",
 "link": "https://nsearchives.nseindia.in/corporate/VEEFIN_31122026172028_Reg_30_-_Intimation_to__stock_exchange_Signed.pdf"
+},
+{
+"symbol": "VEEGALAND",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Auditor change",
+"detail": "Veegaland Developers Limited has informed the Exchange regarding Change in Auditors of the company.",
+"link": "https://nsearchives.nseindia.in/corporate/VEEGALAND_02012027181649_Sec_Auditor_Appointment_SD.pdf"
 },
 {
 "symbol": "VINNY",
