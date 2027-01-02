@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T11:00:30Z",
+"fetchedAt": "2027-01-02T11:15:50Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T11:00:25Z",
+"fetchedAt": "2027-01-02T11:15:44Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T11:00:26Z",
+"fetchedAt": "2027-01-02T11:15:45Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T11:00:30Z",
-"count": 341,
+"fetchedAt": "2027-01-02T11:15:50Z",
+"count": 342,
 "error": null
 }
 },
@@ -4239,6 +4239,14 @@
 "title": "Board meeting",
 "detail": "PRAKASH STEELAGE LIMITED has informed the Exchange about Board Meeting to be held on 05-Jan-2027 to consider Other business.",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_3459_20270102_110759871_WEB.html"
+},
+{
+"symbol": "PRAKASHSTL",
+"date": "2027-01-06",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "PRAKASH STEELAGE LIMITED has informed the Exchange about Board Meeting to be held on 06-Jan-2027 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_3459_20270102_164330576_WEB.html"
 },
 {
 "symbol": "PRECOT",
