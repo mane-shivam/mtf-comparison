@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T04:34:06Z",
+"fetchedAt": "2027-01-02T04:45:38Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T04:34:01Z",
+"fetchedAt": "2027-01-02T04:45:29Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T04:34:02Z",
+"fetchedAt": "2027-01-02T04:45:30Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T04:34:06Z",
-"count": 329,
+"fetchedAt": "2027-01-02T04:45:38Z",
+"count": 330,
 "error": null
 }
 },
@@ -4775,6 +4775,15 @@
 "title": "Credit rating update",
 "detail": "Vedanta Aluminium Metal Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/VAML_31122026181018_VAMLSEIntimationICRAratingsigned.pdf"
+},
+{
+"symbol": "VEEDOL",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Credit rating update",
+"detail": "Veedol Corporation Limited has informed the Exchange about Credit Rating",
+"link": "https://nsearchives.nseindia.in/corporate/TIDEWATER1_02012027100823_Regulation30CRI.pdf"
 },
 {
 "symbol": "VEEFIN",
