@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T15:40:50Z",
+"fetchedAt": "2027-01-02T16:00:25Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T15:40:45Z",
+"fetchedAt": "2027-01-02T16:00:19Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T15:40:46Z",
+"fetchedAt": "2027-01-02T16:00:20Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T15:40:50Z",
-"count": 348,
+"fetchedAt": "2027-01-02T16:00:25Z",
+"count": 350,
 "error": null
 }
 },
@@ -4343,6 +4343,15 @@
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_358_20261230_194804354_WEB.html"
 },
 {
+"symbol": "RELINFRA",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Reliance Infrastructure Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RELINFRA_02012027211125_RInfraSEDisPAO332026STF172012026Rinfra.pdf"
+},
+{
 "symbol": "RHL",
 "date": "2027-01-01",
 "kind": "news",
@@ -4367,6 +4376,15 @@
 "title": "Results",
 "detail": "RANE (MADRAS) LIMITED has informed the Exchange about Board Meeting to be held on 25-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2317_20261230_194900483_WEB.html"
+},
+{
+"symbol": "RPOWER",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "Reliance Power Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/RPOWER_02012027211453_Reg_30_Reliance_Power_Attachment_Order_Signed.pdf"
 },
 {
 "symbol": "RPPL",
