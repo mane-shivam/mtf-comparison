@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T05:35:28Z",
+"fetchedAt": "2027-01-02T05:45:26Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T05:35:23Z",
+"fetchedAt": "2027-01-02T05:45:21Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T05:35:24Z",
+"fetchedAt": "2027-01-02T05:45:22Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T05:35:28Z",
-"count": 330,
+"fetchedAt": "2027-01-02T05:45:26Z",
+"count": 331,
 "error": null
 }
 },
@@ -4161,6 +4161,14 @@
 "title": "Results",
 "detail": "Poonawalla Fincorp Limited has informed the Exchange about Board Meeting to be held on 11-Jan-2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the Quarterly ended December 2026 .",
 "link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_2184_20261229_162606673_WEB.html"
+},
+{
+"symbol": "PRAKASHSTL",
+"date": "2027-01-05",
+"kind": "meeting",
+"title": "Board meeting",
+"detail": "PRAKASH STEELAGE LIMITED has informed the Exchange about Board Meeting to be held on 05-Jan-2027 to consider Other business.",
+"link": "https://nsearchives.nseindia.in/corporate/ixbrl/PRIOR_INTIMATION_3459_20270102_110759871_WEB.html"
 },
 {
 "symbol": "PRECOT",
