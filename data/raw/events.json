@@ -1,20 +1,20 @@
 {
-"fetchedAt": "2027-01-02T13:45:36Z",
+"fetchedAt": "2027-01-02T14:00:29Z",
 "sources": {
 "ban": {
 "status": "ok",
-"fetchedAt": "2027-01-02T13:45:31Z",
+"fetchedAt": "2027-01-02T14:00:24Z",
 "error": null
 },
 "bands": {
 "status": "ok",
-"fetchedAt": "2027-01-02T13:45:32Z",
+"fetchedAt": "2027-01-02T14:00:25Z",
 "error": null
 },
 "events": {
 "status": "ok",
-"fetchedAt": "2027-01-02T13:45:36Z",
-"count": 346,
+"fetchedAt": "2027-01-02T14:00:29Z",
+"count": 347,
 "error": null
 }
 },
@@ -3363,6 +3363,15 @@
 "title": "Credit rating update",
 "detail": "IIFL Finance Limited has informed the Exchange about Credit Rating",
 "link": "https://nsearchives.nseindia.in/corporate/IIFL_31122026192258_SE_Intimation.pdf"
+},
+{
+"symbol": "INDIACEM",
+"date": "2027-01-02",
+"kind": "news",
+"level": "watch",
+"title": "Regulatory/tax order",
+"detail": "The India Cements Limited has informed the Exchange about Action(s) taken or orders passed",
+"link": "https://nsearchives.nseindia.in/corporate/INDIACEM_02012027192333_ImpositionofFineorPenaltybyAuthoritiesunderReg30ofLODR.pdf"
 },
 {
 "symbol": "INDIACEM",
